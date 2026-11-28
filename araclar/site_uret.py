@@ -2115,17 +2115,12 @@ def hakkinda_sayfasi(belgeler):
         u = next((u for ad, u in kaynak_url.items() if k.startswith(ad)), "")
         return f'<li>{e(k)} — <a href="{e(u)}" rel="noopener" target="_blank">{e(u)}</a></li>' if u else f"<li>{e(k)}</li>"
     lis = "".join(kaynak_li(k) for k in kaynaklar if k)
-    dk = sorted((b for b in belgeler.values() if dayanak_kaldirildi(b)), key=lambda b: sade(b["baslik"]))
-    dk_lis = "".join(f'<li><a href="mevzuat/{e(b["tur"])}/{e(b["id"])}.html">{e(b["baslik"])}</a> ({e(TUR_TEKIL[b["tur"]])}{", " + e(tarih_tr(b.get("tarih"))) if b.get("tarih") else ""}) — '
-                     f'dayanağı: {e(DAYANAK_KALDIRILDI[b["id"]]["dayanak"])}</li>' for b in dk)
     icerik = f"""<h1>Hakkında</h1>
 <p class="ithaf-buyuk"><em>Her zaman ufkumu açan Prof. Dr. Cemil Özcan'a en derin saygılarımla.</em></p>
 <p>Siteyi düzenleyen: <strong>Mithat Temizer</strong> — <a href="mailto:{ILETISIM}">{ILETISIM}</a></p>
 <p>Canlı Sağlık Mevzuatı, mevzuat.gov.tr örneğinde olduğu gibi sağlık alanındaki düzenlemeleri tek yerde toplamayı amaçlar. Resmî Gazete'de yayımlanan kanun ve yönetmeliklerin yanında, Resmî Gazete'de yayımlanmadığı için ulaşılması güç olan yönerge, genelge ve Sağlık Bakanlığı yazışmalarını da içerir.</p>
 <p>Her tam metinli belge Word (.docx) ve PDF olarak indirilebilir. Tam metni henüz eklenmemiş kayıtlarda künye ve resmî kaynağa bağlantı yer alır.</p>
 <h2>Kaynaklar <span class="h2-not">(her mevzuattaki kaynak kısmından derlenerek oluşturulmuştur)</span></h2><ul>{lis}<li>mevzuat.gov.tr, saglik.gov.tr ve resmigazete.gov.tr</li></ul>
-<h2>Dayanak bilgisi</h2><p>Mevzuatın künyesindeki “Dayanak” satırı, metindeki dayanak maddesinden otomatik olarak çıkarılır; dayanak sitede varsa adı ilgili sayfaya bağlanır. Bir mevzuatın sayfasında, ona dayanan düzenlemeler de listelenir.</p>
-<p>Bazı genelge ve yönergeler açıkça yürürlükten kaldırılmamış, ancak dayandıkları kanun ya da yönetmelik kaldırılmıştır. Bunlar sitede “dayanağı kaldırılmış” olarak işaretlenir ve tarihsel bilgi olarak yer alır; uygulamada güncel mevzuat esas alınmalıdır.</p>{f"<ul>{dk_lis}</ul>" if dk_lis else ""}
 <h2>Uyarı</h2><p>Metinler basılı derlemelerden otomatik olarak aktarılmıştır ve aktarım hataları içerebilir. Güncel ve bağlayıcı metin için Resmî Gazete ve ilgili kurumun yayını esas alınmalıdır. Gözden kaçan bir mevzuatı, hatayı ya da önerinizi <a href="mailto:{ILETISIM}?subject=Canl%C4%B1%20Sa%C4%9Fl%C4%B1k%20Mevzuat%C4%B1%20%E2%80%93%20Bildirim">{ILETISIM}</a> adresine yazabilirsiniz. Her mevzuat sayfasındaki “Hata bildir / öneri gönder” bağlantısı, e-postayı o sayfanın adıyla birlikte hazırlar. GitHub kullananlar depoda konu (issue) da açabilir.</p>
 <p class="kucuk">Son güncelleme: {dt.date.today().strftime('%d.%m.%Y')}</p>"""
     return sayfa("Hakkında", icerik, "")
