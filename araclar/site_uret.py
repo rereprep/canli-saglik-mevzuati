@@ -271,6 +271,130 @@ _BELGE = {}
 _KIMLIK = {}  # her (güncel ya da eski) kimlik -> sayfası olan (tür, kimlik)
 
 
+# ---------------------------------------------------------------- dayanak
+def _json_yukle(ad):
+    yol = Path(__file__).resolve().parent.parent / "kaynak-isleme" / ad
+    return json.loads(yol.read_text(encoding="utf-8")) if yol.exists() else {}
+
+
+# Açıkça yürürlükten kaldırılmamış, ama dayandığı kanun ya da yönetmelik kaldırılmış düzenlemeler (elle doğrulanır)
+DAYANAK_KALDIRILDI = _json_yukle("dayanak-kaldirildi.json")
+_DAY_GERI = {}   # dayanak kaydı -> ona dayanan kayıtlar
+_DAY_HTML = {}   # kayıt -> künyedeki "Dayanak" satırının HTML'i
+_DAY_BASLIK = re.compile(r"^\W*Dayanak(?:lar)?\W*$", re.M)
+_DAY_CUMLE = re.compile(r"[^.]{0,700}?(?:dayanılarak|dayanarak|istinaden)[^.]{0,400}?(?:hazırlanmıştır|çıkarılmıştır|düzenlenmiştir|yürürlüğe konulmuştur|hazırlanmış|belirlenmiştir)\.", re.S)
+_DAY_RG = re.compile(r"(\d{1,2})\s*[./]\s*(\d{1,2})\s*[./]\s*(\d{4})\s*tarih(?:li)?\s*(?:ve|,)?\s*(\d{4,5})\s*sayılı\s*Resm[iî]\s*Gazete\S*\s*(?:yayımlan\w*\s*)?(?:yürürlüğe giren\s*)?")
+_DAY_NO = re.compile(r"(?<![\d/.])(\d{1,4})\s*(?:sayılı|numaralı|nolu|No\.?lu)\s+((?:[^.;:()\d]{0,180}?)(?:Kanun Hükmünde Kararname|Cumhurbaşkanlığı Kararname|Kanun|KHK)\w*)", re.I)
+_DAY_AD = re.compile(r"[^.;()]{3,200}?(?:Yönetmeli|Tebliğ|Tüzü|Kararname|Yönerge|Esaslar)\w*")
+
+
+def _dayanak_metni(b):
+    if b["tur"] not in ("yonetmelik", "teblig", "yonerge", "tuzuk", "cbk", "ck", "bkk"):
+        return ""
+    g = b.get("govde") or ""
+    m = _DAY_BASLIK.search(g[:20000])
+    if m:
+        parca = g[m.end():m.end() + 1500]
+        parca = re.split(r"\n\s*\n\s*(?:#+\s*|\*\*)?[A-ZÇĞİÖŞÜ][^\n.]{0,70}(?:\*\*)?\s*\n", parca)[0]
+        parca = re.split(r"\n\s*(?:\*\*)?\s*(?:MADDE|Madde)\s*\d+", "\n" + parca.strip())
+        parca = next((x for x in parca if x.strip()), "")
+    else:
+        m = _DAY_CUMLE.search(g[:8000])
+        if not m:
+            return ""
+        parca = m.group(0)
+    t = re.sub(r"<[^>]+>|\*\*|#+ ", " ", parca)
+    t = re.sub(r"^\s*[-–—.:]?\s*(?:\(\d+\)\s*)?", "", t)
+    t = re.sub(r"\[\d+\]", "", re.sub(r"\s+", " ", t)).strip()
+    for _ in range(3):
+        t = re.sub(r"^(?:Hukuk[iî]\s+|Yasal\s+)?Dayanak\w*\s*[:.]?\s*", "", t, flags=re.I)
+        t = re.sub(r"^(?:MADDE|Madde)\s*\d+\s*[-–—.:]?\s*", "", t)
+        t = re.sub(r"^(?:\([^()]{0,90}\)\s*)+", "", t).strip()
+    if not re.search(r"sayılı|numaralı|Kanun|Kararname|Resm", t) or len(t) < 25:
+        return ""
+    if not re.search(r"dayan|istinaden|göre hazırlan|çerçevesinde hazırlan", t):
+        return ""
+    return t[:900]
+
+
+def _dayanak_indeksi():
+    no, rg = {}, {}
+    for b in sorted(_BELGE.values(), key=lambda x: mulga(x)):  # yürürlükteki kayıt önce gelsin
+        if b["tur"] in ("kanun", "khk", "cbk") and b.get("sayi"):
+            no.setdefault((b["tur"], str(b["sayi"]).strip()), b["id"])
+        if b.get("rg_tarih") and b.get("rg_sayi"):
+            rg.setdefault((b["rg_tarih"], str(b["rg_sayi"]).strip()), []).append(b)
+    return no, rg
+
+
+def _dayanak_bagla(t, no, rg, kendi):
+    """Metindeki kanun / kararname / yönetmelik atıflarını sitedeki kayıtlara bağlar: [(metin, kimlik|None)]."""
+    araliklar = []
+    for m in _DAY_RG.finditer(t):
+        iso = f"{m[3]}-{int(m[2]):02d}-{int(m[1]):02d}"
+        aday = rg.get((iso, m[4]), [])
+        ad = _DAY_AD.match(t, m.end())
+        son = ad.end() if ad else m.end()
+        hedef = None
+        if aday:
+            adsade = sade(t[m.end():son])
+            hedef = next((x["id"] for x in aday if sade(x["baslik"])[:40] and sade(x["baslik"])[:40] in adsade), None)
+            if not hedef and len(aday) == 1:
+                hedef = aday[0]["id"]
+        araliklar.append((m.start(), son, hedef))
+    for m in _DAY_NO.finditer(t):
+        if any(a <= m.start() < s for a, s, _ in araliklar):
+            continue
+        ad = m[2].lower()
+        turler = ("cbk",) if "cumhurbaşkanlığı" in ad else ("khk", "kanun") if ("hükmünde" in ad or "khk" in ad) else ("kanun", "khk")
+        hedef = next((no[(x, m[1])] for x in turler if (x, m[1]) in no), None)
+        araliklar.append((m.start(), m.end(), hedef))
+    araliklar.sort()
+    parcalar, i = [], 0
+    for a, s, h in araliklar:
+        if a < i:
+            continue
+        parcalar.append((t[i:a], None))
+        parcalar.append((t[a:s], h if h != kendi else None))
+        i = s
+    parcalar.append((t[i:], None))
+    return [p for p in parcalar if p[0]]
+
+
+def dayanaklari_hazirla(belgeler):
+    no, rg = _dayanak_indeksi()
+    kok = "../../"
+
+    def bag(metin, h):
+        if not h or h not in _KIMLIK:
+            return e(metin)
+        tur_, k2 = _KIMLIK[h]
+        ek = ' <span class="rozet mulga">mülga</span>' if mulga(_BELGE.get(k2, {})) else ""
+        return f'<a href="{kok}mevzuat/{e(tur_)}/{e(k2)}.html">{e(metin)}</a>{ek}'
+
+    for b in belgeler.values():
+        elle = DAYANAK_KALDIRILDI.get(b["id"])
+        if elle:
+            h = elle.get("dayanak_id")
+            html = bag(elle["dayanak"], h) + ("" if h and h in _KIMLIK and mulga(_BELGE.get(_KIMLIK[h][1], {})) else ' <span class="rozet mulga">mülga</span>')
+            hedefler = [h] if h else []
+        else:
+            t = _dayanak_metni(b)
+            if not t:
+                continue
+            parcalar = _dayanak_bagla(t, no, rg, b["id"])
+            html = "".join(bag(x, h) for x, h in parcalar)
+            hedefler = [h for _, h in parcalar if h]
+        _DAY_HTML[b["id"]] = html
+        for h in dict.fromkeys(hedefler):
+            if h in _KIMLIK:
+                _DAY_GERI.setdefault(_KIMLIK[h][1], []).append(b["id"])
+
+
+def dayanak_kaldirildi(b):
+    return DAYANAK_KALDIRILDI.get(b["id"]) if not mulga(b) else None
+
+
 SD_TURLERI = {"kanun", "khk", "cbk", "bkk", "ck", "tuzuk", "yonetmelik", "teblig", "yonerge", "genelge"}
 
 # Yönergelerdeki değişiklik notları Resmî Gazete'ye değil Bakan/Makam onayına dayanır; yazımları çok çeşitlidir:
@@ -1446,6 +1570,14 @@ def belge_sayfasi(b):
         return f'<a href="{kok}mevzuat/{e(tur_)}/{e(k2)}.html">{e(h.get("baslik", k2))}</a>' + (f" ({onek}{e(ek)})" if ek else "")
     if b.get("kaldiran") and _bag(b["kaldiran"]):
         k += f'<tr><th>Yürürlükten Kaldıran</th><td>{_bag(b["kaldiran"])}</td></tr>'
+    if b["id"] in _DAY_HTML:
+        k += f'<tr><th>Dayanak</th><td>{_DAY_HTML[b["id"]]}</td></tr>'
+    geri = sorted((x for x in _DAY_GERI.get(b["id"], []) if x in _BELGE and x != b["id"]),
+                  key=lambda x: (mulga(_BELGE[x]), sade(_BELGE[x]["baslik"])))
+    if geri:
+        lis = "".join(f"<li>{_bag(x)}{' <span class=\"rozet mulga\">mülga</span>' if mulga(_BELGE[x]) else ''}</li>" for x in geri)
+        k += (f'<tr><th>Buna Dayanan Düzenlemeler</th><td><details><summary>{len(geri)} düzenleme</summary>'
+              f'<ul class="dayanan">{lis}</ul></details></td></tr>')
     if b.get("yerine") and _bag(b["yerine"]):
         k += f'<tr><th>Yerine Geçen</th><td>{_bag(b["yerine"])}</td></tr>'
     onceki = [x["id"] for x in _BELGE.values() if b["id"] in (_KIMLIK.get(x.get("yerine") or "", (0, 0))[1], _KIMLIK.get(x.get("kaldiran") or "", (0, 0))[1])]
@@ -1497,6 +1629,13 @@ def belge_sayfasi(b):
         yeni = _bag(b.get("yerine") or "") or _bag(b.get("kaldiran") or "")
         mulga_serit = ('<p class="mulga-serit"><strong>Bu düzenleme yürürlükte değildir.</strong>'
                        + (f" Yerine geçen ya da yürürlükten kaldıran düzenleme: {yeni}" if yeni else "") + "</p>\n")
+    dk = dayanak_kaldirildi(b)
+    if dk:
+        guncel = _bag(dk["guncel_id"]) if dk.get("guncel_id") and _bag(dk["guncel_id"]) else ""
+        mulga_serit += ('<p class="dayanak-serit"><strong>Dayanağı yürürlükten kaldırılmıştır.</strong> '
+                        f'Bu düzenlemenin dayandığı {e(dk["dayanak"])}, {e(dk["kaldiran"])} yürürlükten kaldırılmıştır.'
+                        + (f' Konu bugün {e(dk["guncel"])} ile düzenlenmektedir' + (f" ({guncel})" if guncel else "") + "." if dk.get("guncel") else "")
+                        + " Düzenleme açıkça yürürlükten kaldırılmadığı için sitede tarihsel bilgi olarak yer almaktadır; uygulamada güncel mevzuat esas alınmalıdır.</p>\n")
     guven = metin_turu(b)
     if guven:
         k += f'<tr><th>Metin</th><td><span class="guven {guven[0]}">{e(guven[1])}</span> — {e(guven[2])}</td></tr>'
@@ -1848,6 +1987,8 @@ def tablo(belgeler, kok, son_tarih=False):
         isaret = "" if b["tam_metin"] else ' <span class="rozet">künye</span>'
         if mulga(b):
             isaret += ' <span class="rozet mulga">mülga</span>'
+        elif dayanak_kaldirildi(b):
+            isaret += ' <span class="rozet dayanak">dayanağı kaldırılmış</span>'
         siralama_tarihi = b.get("tarih") or b.get("rg_tarih") or ""
         rg_metin = " / ".join(x for x in [tarih_tr(b.get("rg_tarih")), b.get("rg_sayi")] if x)
         rg = f"<td>{e(rg_metin)}</td>" if rg_sutun else ""
@@ -1860,7 +2001,7 @@ def tablo(belgeler, kok, son_tarih=False):
         if yz and yz.get("tarih") == sirala_anahtar(b):
             isaret += f'<div class="yz-satir"><span class="yz-rozet" title="Yapay zekâ notu">YZ</span> {e(yz["not"])}</div>'
         satirlar.append(
-            f'<tr data-ad="{e(sade(b["baslik"]))}" data-tarih="{e(siralama_tarihi)}" data-son="{e(sd)}"{" data-mulga" if mulga(b) else ""}{birim_oz}>'
+            f'<tr data-ad="{e(sade(b["baslik"]))}" data-tarih="{e(siralama_tarihi)}" data-son="{e(sd)}"{" data-mulga" if mulga(b) else ""}{" data-dayanak" if dayanak_kaldirildi(b) else ""}{birim_oz}>'
             f'<td><a href="{kok}mevzuat/{b["tur"]}/{e(b["id"])}.html">{e(b["baslik"])}</a>{isaret}</td>'
             f'<td>{e(TUR_TEKIL[b["tur"]])}</td><td>{e(tarih_tr(gorunen_tarih))}</td>{sdh}{sayi}{rg}</tr>')
     tarih_baslik = "Son değişiklik / yayım" if son_tarih else "Tarih"
@@ -1877,7 +2018,7 @@ def ana_sayfa(belgeler):
     kartlar = "".join(
         f'<a class="kart" href="tur/{t}.html"><span class="sayi">{sayac[t]}</span><span>{e(ad)}</span></a>'
         for t, ad in TUR_ADLARI.items() if sayac[t])
-    son = sorted((b for b in belgeler.values() if (b.get("rg_tarih") or b.get("tarih")) and not mulga(b)), key=sirala_anahtar, reverse=True)[:15]
+    son = sorted((b for b in belgeler.values() if (b.get("rg_tarih") or b.get("tarih")) and not mulga(b) and not dayanak_kaldirildi(b)), key=sirala_anahtar, reverse=True)[:15]
     tam = sum(1 for b in belgeler.values() if b["tam_metin"])
     icerik = f"""<section class="kahraman">
   <h1>Sağlık mevzuatına tek noktadan ulaşın</h1>
@@ -1896,6 +2037,8 @@ def tur_sayfasi(tur, belgeler):
     liste = sorted((b for b in belgeler.values() if grup(b["tur"]) == tur), key=lambda b: sade(b["baslik"]))
     mulga_kutu = (' <label class="mulga-sec"><input type="checkbox" id="mulga-goster" checked> Mülga olanları göster</label>'
                   if any(mulga(b) for b in liste) else "")
+    mulga_kutu += (' <label class="mulga-sec"><input type="checkbox" id="dayanak-goster" checked> Dayanağı kaldırılmış olanları göster</label>'
+                   if any(dayanak_kaldirildi(b) for b in liste) else "")
     sd_secenek = ('<option value="son-yeni">Son değişikliğe göre (yeniden eskiye)</option><option value="son-eski">Son değişikliğe göre (eskiden yeniye)</option>'
                   if any(b["tur"] in SD_TURLERI for b in liste) else "")
     birim_say = {}
@@ -1968,12 +2111,17 @@ def hakkinda_sayfasi(belgeler):
         u = next((u for ad, u in kaynak_url.items() if k.startswith(ad)), "")
         return f'<li>{e(k)} — <a href="{e(u)}" rel="noopener" target="_blank">{e(u)}</a></li>' if u else f"<li>{e(k)}</li>"
     lis = "".join(kaynak_li(k) for k in kaynaklar if k)
+    dk = sorted((b for b in belgeler.values() if dayanak_kaldirildi(b)), key=lambda b: sade(b["baslik"]))
+    dk_lis = "".join(f'<li><a href="mevzuat/{e(b["tur"])}/{e(b["id"])}.html">{e(b["baslik"])}</a> ({e(TUR_TEKIL[b["tur"]])}{", " + e(tarih_tr(b.get("tarih"))) if b.get("tarih") else ""}) — '
+                     f'dayanağı: {e(DAYANAK_KALDIRILDI[b["id"]]["dayanak"])}</li>' for b in dk)
     icerik = f"""<h1>Hakkında</h1>
 <p class="ithaf-buyuk"><em>Her zaman ufkumu açan Prof. Dr. Cemil Özcan'a en derin saygılarımla.</em></p>
 <p>Siteyi düzenleyen: <strong>Mithat Temizer</strong> — <a href="mailto:{ILETISIM}">{ILETISIM}</a></p>
 <p>Canlı Sağlık Mevzuatı, mevzuat.gov.tr örneğinde olduğu gibi sağlık alanındaki düzenlemeleri tek yerde toplamayı amaçlar. Resmî Gazete'de yayımlanan kanun ve yönetmeliklerin yanında, Resmî Gazete'de yayımlanmadığı için ulaşılması güç olan yönerge, genelge ve Sağlık Bakanlığı yazışmalarını da içerir.</p>
 <p>Her tam metinli belge Word (.docx) ve PDF olarak indirilebilir. Tam metni henüz eklenmemiş kayıtlarda künye ve resmî kaynağa bağlantı yer alır.</p>
 <h2>Kaynaklar <span class="h2-not">(her mevzuattaki kaynak kısmından derlenerek oluşturulmuştur)</span></h2><ul>{lis}<li>mevzuat.gov.tr, saglik.gov.tr ve resmigazete.gov.tr</li></ul>
+<h2>Dayanak bilgisi</h2><p>Mevzuatın künyesindeki “Dayanak” satırı, metindeki dayanak maddesinden otomatik olarak çıkarılır; dayanak sitede varsa adı ilgili sayfaya bağlanır. Bir mevzuatın sayfasında, ona dayanan düzenlemeler de listelenir.</p>
+<p>Bazı genelge ve yönergeler açıkça yürürlükten kaldırılmamış, ancak dayandıkları kanun ya da yönetmelik kaldırılmıştır. Bunlar sitede “dayanağı kaldırılmış” olarak işaretlenir ve tarihsel bilgi olarak yer alır; uygulamada güncel mevzuat esas alınmalıdır.</p>{f"<ul>{dk_lis}</ul>" if dk_lis else ""}
 <h2>Uyarı</h2><p>Metinler basılı derlemelerden otomatik olarak aktarılmıştır ve aktarım hataları içerebilir. Güncel ve bağlayıcı metin için Resmî Gazete ve ilgili kurumun yayını esas alınmalıdır. Gözden kaçan bir mevzuatı, hatayı ya da önerinizi <a href="mailto:{ILETISIM}?subject=Canl%C4%B1%20Sa%C4%9Fl%C4%B1k%20Mevzuat%C4%B1%20%E2%80%93%20Bildirim">{ILETISIM}</a> adresine yazabilirsiniz. Her mevzuat sayfasındaki “Hata bildir / öneri gönder” bağlantısı, e-postayı o sayfanın adıyla birlikte hazırlar. GitHub kullananlar depoda konu (issue) da açabilir.</p>
 <p class="kucuk">Son güncelleme: {dt.date.today().strftime('%d.%m.%Y')}</p>"""
     return sayfa("Hakkında", icerik, "")
@@ -2219,6 +2367,7 @@ def main():
     a = ap.parse_args()
     belgeler = belgeleri_oku()
     birim_etiketle(belgeler)
+    dayanaklari_hazirla(belgeler)
     if CIKTI.exists():
         shutil.rmtree(CIKTI)
     (CIKTI / "tur").mkdir(parents=True)
@@ -2253,6 +2402,7 @@ def main():
                     hatalar.append(f"{b['id']}.{ad}: {hata}")
         dizin.append({"i": b["id"], "b": b["baslik"], "t": b["tur"], "d": b.get("tarih", ""), "s": b.get("sayi", ""),
                       "r": b.get("rg_tarih", ""), "rs": b.get("rg_sayi", ""), "k": b.get("konu", ""), "x": 1 if mulga(b) else 0,
+                      **({"y": 1} if dayanak_kaldirildi(b) else {}),
                       "e": b.get("etiketler", []), "m": 1 if b["tam_metin"] else 0, **({"u": b["birimler"]} if b.get("birimler") else {})})
         if b["tam_metin"]:
             duz = re.sub(r"[*#<>/]|small", " ", re.sub(r"</?i>", "", b["govde"]))

@@ -536,3 +536,8 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - icerik/kanun/k-devlet-memurlari-kanunu.md ve k-yuksekogretim-kanunu.md mevzuat.gov.tr güncel metninden eklendi; künyede özlük hakları notu var.
 - 657 Ek Madde 33: AYM E.2026/129 K.2026/191 iptali metinde ve değişiklik listesinde; dipnot [300]'e RG 26.11.2026/33442 yayım bilgisi eklendi. elle-duzeltme: son_degisiklik 2026-11-26.
 - YZ notları eklendi (657 değişiklik, 2547 özet).
+
+## 28.11.2026 — Dayanak sistemi
+- site_uret: künyede "Dayanak" satırı (yönetmelik/tebliğ/yönerge/tüzük/cbk/ck/bkk metnindeki Dayanak maddesinden ya da 'dayanılarak hazırlanmıştır' cümlesinden). Kanun/KHK/CBK numarası ya da RG tarih+sayısı ile sitedeki kayda bağlanır; hedef sayfada 'Buna Dayanan Düzenlemeler' listesi. ~422 kayıt, 340'ı bağlantılı.
+- kaynak-isleme/dayanak-kaldirildi.json: açıkça kaldırılmamış ama dayanağı kaldırılmış 12 genelge/yazı (2514, 506, 832 sayılı kanunlar; 2010 AH Uygulama Yön., 2010 Diyaliz Yön., 2008 Ayakta Teşhis Yön.). Sayfada sarı şerit, listede 'dayanağı kaldırılmış' rozeti ve süzme kutusu, aramada etiket, Hakkında'da liste; ana sayfa son düzenlemelerde gösterilmez.
+- 181 sayılı KHK'yi genel yetki maddesi olarak anan eski yönergeler bu etikete alınmadı (bilinçli karar).
