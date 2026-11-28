@@ -376,7 +376,8 @@ def dayanaklari_hazirla(belgeler):
         elle = DAYANAK_KALDIRILDI.get(b["id"])
         if elle:
             h = elle.get("dayanak_id")
-            html = bag(elle["dayanak"], h) + ("" if h and h in _KIMLIK and mulga(_BELGE.get(_KIMLIK[h][1], {})) else ' <span class="rozet mulga">mülga</span>')
+            rozet = elle.get("rozet", "mülga")
+            html = bag(elle["dayanak"], h) + ("" if rozet == "mülga" and h and h in _KIMLIK and mulga(_BELGE.get(_KIMLIK[h][1], {})) else f' <span class="rozet mulga">{e(rozet)}</span>')
             hedefler = [h] if h else []
         else:
             t = _dayanak_metni(b)
@@ -1634,8 +1635,9 @@ def belge_sayfasi(b):
     dk = dayanak_kaldirildi(b)
     if dk:
         guncel = _bag(dk["guncel_id"]) if dk.get("guncel_id") and _bag(dk["guncel_id"]) else ""
-        mulga_serit += ('<p class="dayanak-serit"><strong>Dayanağı yürürlükten kaldırılmıştır.</strong> '
-                        f'Bu düzenlemenin dayandığı {e(dk["dayanak"])}, {e(dk["kaldiran"])} yürürlükten kaldırılmıştır.'
+        fiil = dk.get("fiil", "yürürlükten kaldırılmıştır")
+        mulga_serit += (f'<p class="dayanak-serit"><strong>Dayanağı {e(fiil)}.</strong> '
+                        f'Bu düzenlemenin dayandığı {e(dk["dayanak"])}, {e(dk["kaldiran"])} {e(fiil)}.'
                         + (f' Konu bugün {e(dk["guncel"])} ile düzenlenmektedir' + (f" ({guncel})" if guncel else "") + "." if dk.get("guncel") else "")
                         + " Düzenleme açıkça yürürlükten kaldırılmadığı için sitede tarihsel bilgi olarak yer almaktadır; uygulamada güncel mevzuat esas alınmalıdır.</p>\n")
     guven = metin_turu(b)

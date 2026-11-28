@@ -2452,7 +2452,7 @@ Değiştirilen ve Yürürlükten Kaldırılan Hükümler
 
 **MADDE 105 –** (Değişik: 17/4/2008-5754/63 md.)
 
-21/4/2005 tarihli ve 5335 sayılı Kanunun 30 uncu maddesi, 26/10/1990 tarihli ve 3671 sayılı Kanunun 4 üncü maddesi ile 10/7/1987 tarihli ve 285 sayılı Kanun Hükmünde Kararnamenin 5 inci maddesinin onbirinci fıkrası hariç olmak üzere, diğer kanunların bu Kanuna aykırı hükümleri uygulanmaz.
+21/4/2005 tarihli ve 5335 sayılı Kanunun 30 uncu maddesi, 26/10/1990 tarihli ve 3671 sayılı Kanunun 4 üncü maddesi, (Ek ibare:18/11/2026-7598/7 md.) 18/11/2026 tarihli ve 7598 sayılı Türk Kızılay Kanununun 4 üncü maddesinin altıncı fıkrası ile 10/7/1987 tarihli ve 285 sayılı Kanun Hükmünde Kararnamenin 5 inci maddesinin onbirinci fıkrası hariç olmak üzere, diğer kanunların bu Kanuna aykırı hükümleri uygulanmaz.
 
 #### Yürürlükten kaldırılan hükümler
 
@@ -4610,6 +4610,7 @@ yürürlüğe girer.
 | 7590 | 81 | 1/8/2026 |
 | Ek Madde 19 | 2026 yılı Temmuz ayı ödeme döneminden itibaren uygulanmak üzere yayımı tarihinde (31/7/2026) |
 | 7594 | Geçici Madde 18 | 18/8/2026 |
+| 7598 | 105 | 28/11/2026 |
 
 <small>[1] <i>13/2/2011 tarihli ve 6111 sayılı Kanunun 23 üncü maddesiyle, (10) numaralı bentte yer alan “Bu Kanunun 60 ıncı maddesinin birinci fıkrasının (c) bendinin (1) ve (2) numaralı alt bentlerinin dışında kalan genel sağlık sigortalısının,” ibaresi “5 inci maddenin birinci fıkrasının (b) bendi ile 60 ıncı maddenin birinci fıkrasının (c) bendinin (1), (2) ve (7) numaralı alt bentleri ile yedinci ve sekizinci fıkralarının dışında kalan genel sağlık sigortalısının,” olarak, aynı bendin (c) alt bendinde yer alan “sigortalı” ibaresi “genel sağlık sigortalısı” olarak değiştirilmiştir.</i></small>
 

@@ -542,3 +542,7 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - kaynak-isleme/dayanak-kaldirildi.json: açıkça kaldırılmamış ama dayanağı kaldırılmış 12 genelge/yazı (2514, 506, 832 sayılı kanunlar; 2010 AH Uygulama Yön., 2010 Diyaliz Yön., 2008 Ayakta Teşhis Yön.). Sayfada sarı şerit, listede 'dayanağı kaldırılmış' rozeti ve süzme kutusu, aramada etiket, Hakkında'da liste; ana sayfa son düzenlemelerde gösterilmez.
 - 181 sayılı KHK'yi genel yetki maddesi olarak anan eski yönergeler bu etikete alınmadı (bilinçli karar).
 - Künye Durum satırı bu 12 kayıtta "Dayanağı kaldırılmış (açıkça yürürlükten kaldırılmamıştır)". Canlıda doğrulandı (df797f3).
+
+## 28.11.2026 — Günlük tarama
+- RG 27-28.11: 7598 Türk Kızılay Kanunu 5510 md.105'e ek ibare getirdi; metne, tabloya (7598 | 105 | 28/11/2026), YZ notuna işlendi; son_degisiklik 2026-11-28. Dört AYM norm kararı (6362, 2 no CBK, 3194, 7542) sitedeki kanunlara dokunmuyor. HSGM ve saglik.gov.tr'de yeni yok.
+- Genel Kadınlar Tüzüğü dayanağı (UHK md.128, AYM iptali) nedeniyle dayanak-kaldirildi.json'a eklendi; json'da 'rozet' ve 'fiil' alanları desteklenir.
