@@ -531,3 +531,8 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - Kalan: Müfettiş Yardımcılarının Yetiştirilmelerine İlişkin Yönerge (2023), ASHGM Teşkilat ve Görevlerine Dair Yönerge (2012) ve eski İç Denetim yönergesi sitede yok; yeni yönergeler bunları kaldırıyor.
 - Mülga künyeler (kaynak-isleme/katalog/mulga-yonergeler.json): Müfettiş Yardımcılarının Yetiştirilmelerine İlişkin Yönerge (26.01.2023), ASHGM Teşkilat ve Görevlerine Dair Yönerge (09.07.2012/1985), İç Denetim Yönergesi (07.02.2017) ve İç Denetim Birimi Yönergesi (2009); kaldıran yönergelere bağlı. 2017 ve 2009 metinleri Bakanlık sayfasında PDF olarak duruyor (tam metin istenirse oradan).
 - İç Denetim Yönergesi 2017 (76 madde) ve İç Denetim Birimi Yönergesi 2009 (63 madde) künyeden tam metne çevrildi (Bakanlık PDF'lerinin metin katmanı); mulga-yonergeler.json'dan çıkarıldı, YZ notu eklendi.
+
+## 28.11.2026 — 657 ve 2547 eklendi
+- icerik/kanun/k-devlet-memurlari-kanunu.md ve k-yuksekogretim-kanunu.md mevzuat.gov.tr güncel metninden eklendi; künyede özlük hakları notu var.
+- 657 Ek Madde 33: AYM E.2026/129 K.2026/191 iptali metinde ve değişiklik listesinde; dipnot [300]'e RG 26.11.2026/33442 yayım bilgisi eklendi. elle-duzeltme: son_degisiklik 2026-11-26.
+- YZ notları eklendi (657 değişiklik, 2547 özet).

@@ -7453,5 +7453,15 @@
   "tur": "ozet",
   "tarih": "",
   "not": "Sağlık Bakanlığı İç Denetim Biriminin işleyiş ve yönetimini, iç denetçilerin ve üst yöneticinin iç denetime ilişkin görev, yetki ve sorumluluklarını düzenliyordu. 07.02.2017 tarihli İç Denetim Yönergesi ile yürürlükten kalkmıştır."
+ },
+ "k-devlet-memurlari-kanunu": {
+  "tur": "degisiklik",
+  "tarih": "2026-11-26",
+  "not": "Anayasa Mahkemesinin E.2026/129, K.2026/191 sayılı kararıyla Ek Madde 33'teki nöbet ücreti hükmünden “nöbet süresi kesintisiz 6 saatten az olmamak üzere” ibaresi iptal edildi. Karar 26.11.2026'da Resmî Gazete'de yayımlanarak erteleme olmaksızın yürürlüğe girdi; böylece altı saatten kısa nöbetler için de nöbet ücreti ödenmesinin önü açıldı."
+ },
+ "k-yuksekogretim-kanunu": {
+  "tur": "ozet",
+  "tarih": "1981-11-06",
+  "not": "Yükseköğretim kurumlarının kuruluşunu, yönetimini, öğretim elemanlarının görev, hak ve yükümlülüklerini düzenler. Tıp fakülteleri ve üniversite hastanelerinde çalışan öğretim üyeleri ile sağlık personelinin atanma, çalışma, döner sermaye ve özlük hakları bakımından temel kanundur."
  }
 }
