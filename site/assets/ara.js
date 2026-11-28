@@ -39,19 +39,16 @@
 
   var suz=document.getElementById("liste-suz");
   var mg0=document.getElementById("mulga-goster");
-  var dg0=document.getElementById("dayanak-goster");
   var lb=document.getElementById("liste-birim");
-  var suzUygula=function(){var q=suz?sade(suz.value):"",mul=!mg0||mg0.checked,day=!dg0||dg0.checked,br=lb?lb.value:"",say=0,tum=0;document.querySelectorAll("table.liste tbody tr").forEach(function(tr){tum++;
-    var gor=(!q||sade(tr.textContent).indexOf(q)>=0)&&(mul||!tr.hasAttribute("data-mulga"))&&(day||!tr.hasAttribute("data-dayanak"))&&(!br||("|"+(tr.getAttribute("data-birim")||"")+"|").indexOf("|"+br+"|")>=0);
+  var suzUygula=function(){var q=suz?sade(suz.value):"",mul=!mg0||mg0.checked,br=lb?lb.value:"",say=0,tum=0;document.querySelectorAll("table.liste tbody tr").forEach(function(tr){tum++;
+    var gor=(!q||sade(tr.textContent).indexOf(q)>=0)&&(mul||!(tr.hasAttribute("data-mulga")||tr.hasAttribute("data-dayanak")))&&(!br||("|"+(tr.getAttribute("data-birim")||"")+"|").indexOf("|"+br+"|")>=0);
     tr.style.display=gor?"":"none";if(gor)say++;});
-    var bl=document.getElementById("liste-bilgi");if(bl)bl.textContent=(q||br||!mul||!day)?(say+" / "+tum+" kayıt gösteriliyor"):"";};
+    var bl=document.getElementById("liste-bilgi");if(bl)bl.textContent=(q||br||!mul)?(say+" / "+tum+" kayıt gösteriliyor"):"";};
   if(lb){var bp=new URLSearchParams(location.search).get("birim");if(bp){for(var bi=0;bi<lb.options.length;bi++)if(lb.options[bi].value===bp)lb.value=bp;}
     lb.addEventListener("change",function(){history.replaceState(null,"",lb.value?"?birim="+encodeURIComponent(lb.value):location.pathname);suzUygula();});if(lb.value)suzUygula();}
   if(suz)suz.addEventListener("input",suzUygula);
   if(mg0){try{if(localStorage.getItem("csm-mulga")==="0")mg0.checked=false;}catch(x){}
     mg0.addEventListener("change",function(){try{localStorage.setItem("csm-mulga",mg0.checked?"1":"0");}catch(x){}suzUygula();});suzUygula();}
-  if(dg0){try{if(localStorage.getItem("csm-dayanak")==="0")dg0.checked=false;}catch(x){}
-    dg0.addEventListener("change",function(){try{localStorage.setItem("csm-dayanak",dg0.checked?"1":"0");}catch(x){}suzUygula();});suzUygula();}
 
   // Liste sıralama: ada göre ya da tarihe göre (tarihi olmayanlar her zaman sonda)
   function karsilastir(tur){var son=tur.indexOf("son-")===0,yon=son?tur.slice(4):tur;return function(a,b){
@@ -236,8 +233,7 @@
         if(!turler[b.t==="khk"?"kanun":b.t==="ck"?"bkk":b.t])return;
         var yil=+((b.r||b.d||"").slice(0,4))||0; if((y1>0||y2<9999)&&(yil<y1||yil>y2))return;
         if(sayi&&String(b.s).indexOf(sayi)<0&&String(b.rs).indexOf(sayi)<0)return;
-        var da=document.getElementById("durum-ara"),dv=da?da.value:"";
-        if(dv==="yururlukte"&&(b.x||b.y))return; if(dv==="mulga"&&!b.x)return; if(dv==="dayanak"&&!b.y)return;
+        var ma=document.getElementById("mulga-ara");if(ma&&!ma.checked&&(b.x||b.y))return;
         if(birimEl&&birimEl.value&&(b.u||[]).indexOf(birimEl.value)<0)return;
         var parca="";
         if(!sorgu.bos){
@@ -269,13 +265,11 @@
       if(metinAra&&(parcaSay===null||yuklenen<parcaSay))metinleriYukle();
     }).catch(function(){if(benim===calismaNo)document.getElementById("sonuc-bilgi").textContent="Arama dizini yüklenemedi. Sayfayı yenileyip tekrar deneyin.";});
   }
-  var durumEl=document.getElementById("durum-ara");
-  if(durumEl){var dp=new URLSearchParams(location.search).get("durum");if(dp)durumEl.value=dp;}
-  var adresYaz=function(){history.replaceState(null,"","?q="+encodeURIComponent(qEl.value)+(form.querySelector("input[value=metin]").checked?"&kapsam=metin":"")+(birimEl&&birimEl.value?"&birim="+encodeURIComponent(birimEl.value):"")+(durumEl&&durumEl.value?"&durum="+durumEl.value:""));};
+  var adresYaz=function(){history.replaceState(null,"","?q="+encodeURIComponent(qEl.value)+(form.querySelector("input[value=metin]").checked?"&kapsam=metin":"")+(birimEl&&birimEl.value?"&birim="+encodeURIComponent(birimEl.value):""));};
   form.addEventListener("submit",function(ev){ev.preventDefault();adresYaz();calistir();});
   if(birimEl)birimEl.addEventListener("change",function(){adresYaz();calistir();});
   var ssir2=document.getElementById("sonuc-sirala"); if(ssir2)ssir2.addEventListener("change",calistir);
-  if(durumEl)durumEl.addEventListener("change",function(){adresYaz();calistir();});
+  var ma2=document.getElementById("mulga-ara"); if(ma2)ma2.addEventListener("change",calistir);
   calistir();
 })();
 

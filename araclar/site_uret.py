@@ -2039,10 +2039,10 @@ def ana_sayfa(belgeler):
 
 def tur_sayfasi(tur, belgeler):
     liste = sorted((b for b in belgeler.values() if grup(b["tur"]) == tur), key=lambda b: sade(b["baslik"]))
-    mulga_kutu = (' <label class="mulga-sec"><input type="checkbox" id="mulga-goster" checked> Mülga olanları göster</label>'
-                  if any(mulga(b) for b in liste) else "")
-    mulga_kutu += (' <label class="mulga-sec"><input type="checkbox" id="dayanak-goster" checked> Dayanağı kaldırılmış olanları göster</label>'
-                   if any(dayanak_kaldirildi(b) for b in liste) else "")
+    var_m, var_d = any(mulga(b) for b in liste), any(dayanak_kaldirildi(b) for b in liste)
+    kutu_ad = "Mülga ve dayanağı kaldırılmış olanları göster" if var_m and var_d else ("Mülga olanları göster" if var_m else "Dayanağı kaldırılmış olanları göster")
+    mulga_kutu = (f' <label class="mulga-sec"><input type="checkbox" id="mulga-goster" checked> {kutu_ad}</label>'
+                  if var_m or var_d else "")
     sd_secenek = ('<option value="son-yeni">Son değişikliğe göre (yeniden eskiye)</option><option value="son-eski">Son değişikliğe göre (eskiden yeniye)</option>'
                   if any(b["tur"] in SD_TURLERI for b in liste) else "")
     birim_say = {}
@@ -2087,7 +2087,7 @@ def ara_sayfasi():
     <label><input type="radio" name="kapsam" value="baslik" checked> Mevzuat adında</label>
     <label><input type="radio" name="kapsam" value="metin"> Tam metinde</label>
     <label>Sayı <input type="text" id="sayi" size="10"></label>
-    <label class="sirala">Durum <select id="durum-ara" aria-label="Duruma göre süz"><option value="">Tümü</option><option value="yururlukte">Yürürlükte olanlar</option><option value="mulga">Mülga olanlar</option><option value="dayanak">Dayanağı kaldırılmış olanlar</option></select></label>
+    <label><input type="checkbox" id="mulga-ara" checked> Mülga ve dayanağı kaldırılmış olanlar dahil</label>
     <label class="birim-sec">Birim <select id="birim-ara" aria-label="Birime göre süz"><option value="">Tümü</option></select></label>
     <label>Yıl <input type="number" id="yil1" min="1900" max="2100" placeholder="başlangıç"> – <input type="number" id="yil2" min="1900" max="2100" placeholder="bitiş"></label>
   </div>
