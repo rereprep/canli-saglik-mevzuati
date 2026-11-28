@@ -236,7 +236,8 @@
         if(!turler[b.t==="khk"?"kanun":b.t==="ck"?"bkk":b.t])return;
         var yil=+((b.r||b.d||"").slice(0,4))||0; if((y1>0||y2<9999)&&(yil<y1||yil>y2))return;
         if(sayi&&String(b.s).indexOf(sayi)<0&&String(b.rs).indexOf(sayi)<0)return;
-        var ma=document.getElementById("mulga-ara");if(ma&&!ma.checked&&b.x)return;
+        var da=document.getElementById("durum-ara"),dv=da?da.value:"";
+        if(dv==="yururlukte"&&(b.x||b.y))return; if(dv==="mulga"&&!b.x)return; if(dv==="dayanak"&&!b.y)return;
         if(birimEl&&birimEl.value&&(b.u||[]).indexOf(birimEl.value)<0)return;
         var parca="";
         if(!sorgu.bos){
@@ -268,10 +269,13 @@
       if(metinAra&&(parcaSay===null||yuklenen<parcaSay))metinleriYukle();
     }).catch(function(){if(benim===calismaNo)document.getElementById("sonuc-bilgi").textContent="Arama dizini yüklenemedi. Sayfayı yenileyip tekrar deneyin.";});
   }
-  form.addEventListener("submit",function(ev){ev.preventDefault();history.replaceState(null,"","?q="+encodeURIComponent(qEl.value)+(form.querySelector("input[value=metin]").checked?"&kapsam=metin":"")+(birimEl&&birimEl.value?"&birim="+encodeURIComponent(birimEl.value):""));calistir();});
-  if(birimEl)birimEl.addEventListener("change",function(){history.replaceState(null,"","?q="+encodeURIComponent(qEl.value)+(birimEl.value?"&birim="+encodeURIComponent(birimEl.value):""));calistir();});
+  var durumEl=document.getElementById("durum-ara");
+  if(durumEl){var dp=new URLSearchParams(location.search).get("durum");if(dp)durumEl.value=dp;}
+  var adresYaz=function(){history.replaceState(null,"","?q="+encodeURIComponent(qEl.value)+(form.querySelector("input[value=metin]").checked?"&kapsam=metin":"")+(birimEl&&birimEl.value?"&birim="+encodeURIComponent(birimEl.value):"")+(durumEl&&durumEl.value?"&durum="+durumEl.value:""));};
+  form.addEventListener("submit",function(ev){ev.preventDefault();adresYaz();calistir();});
+  if(birimEl)birimEl.addEventListener("change",function(){adresYaz();calistir();});
   var ssir2=document.getElementById("sonuc-sirala"); if(ssir2)ssir2.addEventListener("change",calistir);
-  var ma2=document.getElementById("mulga-ara"); if(ma2)ma2.addEventListener("change",calistir);
+  if(durumEl)durumEl.addEventListener("change",function(){adresYaz();calistir();});
   calistir();
 })();
 

@@ -2087,7 +2087,7 @@ def ara_sayfasi():
     <label><input type="radio" name="kapsam" value="baslik" checked> Mevzuat adında</label>
     <label><input type="radio" name="kapsam" value="metin"> Tam metinde</label>
     <label>Sayı <input type="text" id="sayi" size="10"></label>
-    <label><input type="checkbox" id="mulga-ara" checked> Mülga olanlar dahil</label>
+    <label class="sirala">Durum <select id="durum-ara" aria-label="Duruma göre süz"><option value="">Tümü</option><option value="yururlukte">Yürürlükte olanlar</option><option value="mulga">Mülga olanlar</option><option value="dayanak">Dayanağı kaldırılmış olanlar</option></select></label>
     <label class="birim-sec">Birim <select id="birim-ara" aria-label="Birime göre süz"><option value="">Tümü</option></select></label>
     <label>Yıl <input type="number" id="yil1" min="1900" max="2100" placeholder="başlangıç"> – <input type="number" id="yil2" min="1900" max="2100" placeholder="bitiş"></label>
   </div>
