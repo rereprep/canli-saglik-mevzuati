@@ -1489,7 +1489,9 @@ def kunye(b):
         satirlar.append(("Resmî Gazete", " – ".join(x for x in [tarih_tr(b.get("rg_tarih")), b.get("rg_sayi") and "Sayı: " + b["rg_sayi"]] if x)))
     if b.get("birim"):
         satirlar.append(("Yayımlayan Birim", b["birim"]))
-    if b.get("durum"):
+    if dayanak_kaldirildi(b):
+        satirlar.append(("Durum", "Dayanağı kaldırılmış (açıkça yürürlükten kaldırılmamıştır)"))
+    elif b.get("durum"):
         satirlar.append(("Durum", b["durum"].capitalize()))
     if b.get("konu") or b.get("konu_ek"):
         satirlar.append(("Açıklama", b.get("konu_ek") or b["konu"]))
