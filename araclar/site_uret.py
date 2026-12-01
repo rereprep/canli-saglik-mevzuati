@@ -402,7 +402,7 @@ _DEG_AD = re.compile(r"Değişiklik Yapılmas|Yönergede(?:ki)? Değişiklik|De�
 def degistiren_yonerge(b):
     """Başka bir yönergeyi değiştiren yönerge: ana listede ayrı mevzuat olarak gösterilmez,
     değiştirdiği yönergenin değişiklik tablosundan erişilir."""
-    return (b.get("tur") == "yonerge" and bool(_DEG_AD.search(b.get("baslik", "")))
+    return (b.get("tur") in ("yonerge", "genelge") and bool(_DEG_AD.search(b.get("baslik", "")))
             and any(d.get("id") in _KIMLIK for d in b.get("degistirdigi") or []))
 
 
@@ -1652,7 +1652,8 @@ def belge_sayfasi(b):
                         + " Düzenleme açıkça yürürlükten kaldırılmadığı için sitede tarihsel bilgi olarak yer almaktadır; uygulamada güncel mevzuat esas alınmalıdır.</p>\n")
     if degistiren_yonerge(b):
         analar = [_bag(d["id"]) for d in b.get("degistirdigi") or [] if d.get("id") in _KIMLIK and _bag(d["id"])]
-        mulga_serit += ('<p class="dayanak-serit"><strong>Bu bir değişiklik yönergesidir.</strong> Getirdiği değişiklikler, değiştirdiği yönergenin '
+        tad = "genelge" if b["tur"] == "genelge" else "yönerge"
+        mulga_serit += (f'<p class="dayanak-serit"><strong>Bu bir değişiklik {tad}sidir.</strong> Getirdiği değişiklikler, değiştirdiği {tad}nin '
                         'sayfasındaki değişiklik tablosunda gösterilir: ' + "; ".join(analar) + "</p>\n")
     guven = metin_turu(b)
     if guven:

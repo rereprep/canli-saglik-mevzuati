@@ -1,6 +1,6 @@
 ---
 id: "poliklinik-hizmetlerinde-oncelik-sirasi-genelge-degisikligi"
-baslik: "Poliklinik Hizmetlerinde Öncelik Sırası Genelge Değişikliği"
+baslik: "Poliklinik Hizmetlerinde Öncelik Sırası Genelgesi"
 tarih: "2024-12-04"
 sayi: "2024/11"
 birim: "Hukuk Hizmetleri Genel Müdürlüğü"
