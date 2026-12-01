@@ -324,7 +324,7 @@ def _dayanak_indeksi():
             no.setdefault((b["tur"], str(b["sayi"]).strip()), b["id"])
         if b.get("rg_tarih") and b.get("rg_sayi"):
             rg.setdefault((b["rg_tarih"], str(b["rg_sayi"]).strip()), []).append(b)
-        if b["tur"] in ("yonetmelik", "tuzuk", "teblig", "yonerge") and not degistiren_yonerge(b):
+        if b["tur"] in ("yonetmelik", "tuzuk", "teblig", "yonerge", "bkk", "ck") and not degistiren_yonerge(b):
             ad.setdefault(sade(b["baslik"]), []).append(b)
     tek = {}
     for k, xs in ad.items():  # aynı adlı birden çok kayıt: yalnız tek yürürlükteki kayda bağla, belirsizse bağlama
@@ -337,8 +337,8 @@ def _dayanak_indeksi():
 
 # "1/8/1998 tarihli ve 23420 sayılı Hasta Hakları Yönetmeliği" gibi (Resmî Gazete kelimesi geçmeyen) atıflar
 _DAY_RG2 = re.compile(r"(\d{1,2})\s*[./]\s*(\d{1,2})\s*[./]\s*(\d{4})\s*tarih(?:li)?\s*(?:ve|,)?\s*(\d{4,5})\s*sayılı\s+(?!Resm)(?=[^.;()\d]{3,200}?(?:Yönetmeli|Tebliğ|Tüzü))")
-_DAY_ADLI = re.compile(r"((?:(?:[A-ZÇĞİÖŞÜ0-9][\wçğıöşüâîû'’/()-]*|ve|ile|veya|için|ait|dair|ilişkin|olan|ilgili|hakkında)\s+){1,16})(Yönetmeli|Tüzü|Tebliğ|Yönerge)\w*")
-_DAY_KOK = {"Yönetmeli": ("Yönetmelik", "Yönetmeliği"), "Tüzü": ("Tüzük", "Tüzüğü"), "Tebliğ": ("Tebliğ", "Tebliği"), "Yönerge": ("Yönerge", "Yönergesi")}
+_DAY_ADLI = re.compile(r"((?:(?:[A-ZÇĞİÖŞÜ0-9][\wçğıöşüâîû'’/()-]*|ve|ile|veya|için|ait|dair|ilişkin|olan|ilgili|hakkında)\s+){1,16})(Yönetmeli|Tüzü|Tebliğ|Yönerge|Esaslar)\w*")
+_DAY_KOK = {"Yönetmeli": ("Yönetmelik", "Yönetmeliği"), "Tüzü": ("Tüzük", "Tüzüğü"), "Tebliğ": ("Tebliğ", "Tebliği"), "Yönerge": ("Yönerge", "Yönergesi"), "Esaslar": ("Esaslar", "Esasları")}
 
 
 def _dayanak_bagla(t, no, rg, kendi):
@@ -355,7 +355,8 @@ def _dayanak_bagla(t, no, rg, kendi):
             hedef = next((x["id"] for x in aday if sade(x["baslik"])[:40] and sade(x["baslik"])[:40] in adsade), None)
             if not hedef and len(aday) == 1:
                 hedef = aday[0]["id"]
-        araliklar.append((m.start(), son, hedef))
+        if hedef:  # eşleşmezse ad ile bağlama denensin
+            araliklar.append((m.start(), son, hedef))
     for m in _DAY_RG2.finditer(t):
         if any(a <= m.start() < s for a, s, _ in araliklar):
             continue
@@ -380,8 +381,6 @@ def _dayanak_bagla(t, no, rg, kendi):
         araliklar.append((m.start(), m.end(), hedef))
     adlar = no.get("_ad", {})
     for m in _DAY_ADLI.finditer(t):
-        if any(a < m.end() and m.start() < s for a, s, _ in araliklar):
-            continue
         kelimeler = m[1].split()
         bulundu = None
         for i in range(len(kelimeler) - 1):  # en uzun eşleşmeden kısaya
@@ -393,7 +392,7 @@ def _dayanak_bagla(t, no, rg, kendi):
                     break
             if bulundu:
                 break
-        if bulundu:
+        if bulundu and not any(a < m.end() and bulundu[0] < s for a, s, _ in araliklar):
             araliklar.append((bulundu[0], m.end(), bulundu[1]))
     araliklar.sort()
     parcalar, i = [], 0
