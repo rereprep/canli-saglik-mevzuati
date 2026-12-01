@@ -548,3 +548,10 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - Genel Kadınlar Tüzüğü dayanağı (UHK md.128, AYM iptali) nedeniyle dayanak-kaldirildi.json'a eklendi; json'da 'rozet' ve 'fiil' alanları desteklenir.
 - Detaylı aramada "Mülga olanlar dahil" kutusu yerine Durum seçimi (Tümü / Yürürlükte / Mülga / Dayanağı kaldırılmış; ?durum= adres parametresi).
 - Kullanıcı kararı: mülga ve dayanağı kaldırılmış kayıtlar listelerde ve detaylı aramada TEK kutuyla gösterilir/gizlenir (Durum menüsü kaldırıldı); ayrım rozet ve künyede.
+
+## 02.12.2026 — Değişiklik yönergeleri, mükerrer ve ad düzeltmeleri
+- site_uret: degistiren_yonerge(b) (yönerge + adında değişiklik + degistirdigi sitede) listelerde, ana sayfa sayılarında ve aramada gösterilmez; sayfası durur, üstte ana yönergeye bağlantılı not var. 13 kayıt.
+- degisiklik-baglari.json: 11242, döner sermaye 2024, bağlı hastaneler-2, 103768, GTİ+ÖTİ 2025 liste değişikliği ana yönergelere bağlandı.
+- katalog/kunye-yonergeler.json: Yataklı Tedavi Kurumları Tıbbi Kayıt ve Arşiv Hizmetleri Yönergesi (06.11.2001, 10588) künye (durumu doğrulanmadı).
+- 11242: tarih 2007-06-06, sayı 5228, ad 'Yönergesi'->'Yönerge'. 11255 adı tamamlandı. Poliklinik hekim seçme: 11253 (onay yazısı) + 11245 (yönerge metni) tek kayıtta birleşti.
+- Açık soru: genelgelerdeki değişiklik genelgeleri (2017/10, 2024/11 poliklinik öncelik; 2020/06 ihale yasaklama) aynı işleme alınsın mı?

@@ -1,9 +1,9 @@
 ---
 id: "sbg-11245-saglik-hizmeti-sunumunda-poliklinik-hizmetlerinin-hastalarin-hekimini"
-baslik: "Sağlık Hizmeti Sunumunda Poliklinik Hizmetlerinin Hastaların Hekimini Seçmesine ve Değiştirmesine İmkan"
+baslik: "Sağlık Hizmeti Sunumunda Poliklinik Hizmetlerinin Hastaların Hekimini Seçmesine ve Değiştirmesine İmkân Verecek Şekilde Düzenlenmesi Hakkında Yönerge"
 tur: "yonerge"
 tarih: "2007-10-17"
-sayi: "9379"
+sayi: "B.10.0.THG.0.12.00.04.254.99/9379"
 birim: "Hukuk Hizmetleri Genel Müdürlüğü"
 not: "Başlık kaynak listede kısaltılmış."
 durum: "yürürlükte"

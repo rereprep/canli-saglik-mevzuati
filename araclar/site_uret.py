@@ -396,6 +396,16 @@ def dayanak_kaldirildi(b):
     return DAYANAK_KALDIRILDI.get(b["id"]) if not mulga(b) else None
 
 
+_DEG_AD = re.compile(r"Değişiklik Yapılmas|Yönergede(?:ki)? Değişiklik|Değişikliği(?: Yönergesi)?$|Esaslarda Değişiklik", re.I)
+
+
+def degistiren_yonerge(b):
+    """Başka bir yönergeyi değiştiren yönerge: ana listede ayrı mevzuat olarak gösterilmez,
+    değiştirdiği yönergenin değişiklik tablosundan erişilir."""
+    return (b.get("tur") == "yonerge" and bool(_DEG_AD.search(b.get("baslik", "")))
+            and any(d.get("id") in _KIMLIK for d in b.get("degistirdigi") or []))
+
+
 SD_TURLERI = {"kanun", "khk", "cbk", "bkk", "ck", "tuzuk", "yonetmelik", "teblig", "yonerge", "genelge"}
 
 # Yönergelerdeki değişiklik notları Resmî Gazete'ye değil Bakan/Makam onayına dayanır; yazımları çok çeşitlidir:
@@ -1640,6 +1650,10 @@ def belge_sayfasi(b):
                         f'Bu düzenlemenin dayandığı {e(dk["dayanak"])}, {e(dk["kaldiran"])} {e(fiil)}.'
                         + (f' Konu bugün {e(dk["guncel"])} ile düzenlenmektedir' + (f" ({guncel})" if guncel else "") + "." if dk.get("guncel") else "")
                         + " Düzenleme açıkça yürürlükten kaldırılmadığı için sitede tarihsel bilgi olarak yer almaktadır; uygulamada güncel mevzuat esas alınmalıdır.</p>\n")
+    if degistiren_yonerge(b):
+        analar = [_bag(d["id"]) for d in b.get("degistirdigi") or [] if d.get("id") in _KIMLIK and _bag(d["id"])]
+        mulga_serit += ('<p class="dayanak-serit"><strong>Bu bir değişiklik yönergesidir.</strong> Getirdiği değişiklikler, değiştirdiği yönergenin '
+                        'sayfasındaki değişiklik tablosunda gösterilir: ' + "; ".join(analar) + "</p>\n")
     guven = metin_turu(b)
     if guven:
         k += f'<tr><th>Metin</th><td><span class="guven {guven[0]}">{e(guven[1])}</span> — {e(guven[2])}</td></tr>'
@@ -2017,6 +2031,7 @@ def tablo(belgeler, kok, son_tarih=False):
 
 def ana_sayfa(belgeler):
     sayac = {t: 0 for t in TUR_ADLARI}
+    belgeler = {k: b for k, b in belgeler.items() if not degistiren_yonerge(b)}
     for b in belgeler.values():
         sayac[grup(b["tur"])] += 1
     kartlar = "".join(
@@ -2038,7 +2053,7 @@ def ana_sayfa(belgeler):
 
 
 def tur_sayfasi(tur, belgeler):
-    liste = sorted((b for b in belgeler.values() if grup(b["tur"]) == tur), key=lambda b: sade(b["baslik"]))
+    liste = sorted((b for b in belgeler.values() if grup(b["tur"]) == tur and not degistiren_yonerge(b)), key=lambda b: sade(b["baslik"]))
     var_m, var_d = any(mulga(b) for b in liste), any(dayanak_kaldirildi(b) for b in liste)
     kutu_ad = "Mülga ve dayanağı kaldırılmış olanları göster" if var_m and var_d else ("Mülga olanları göster" if var_m else "Dayanağı kaldırılmış olanları göster")
     mulga_kutu = (f' <label class="mulga-sec"><input type="checkbox" id="mulga-goster" checked> {kutu_ad}</label>'
@@ -2399,6 +2414,8 @@ def main():
                     uretici(b, klasor / f"{b['id']}.{ad}")
                 except Exception as hata:  # tek belge yüzünden yayın durmasın
                     hatalar.append(f"{b['id']}.{ad}: {hata}")
+        if degistiren_yonerge(b):  # ayrı mevzuat olarak aranmaz; değiştirdiği yönergenin tablosundan erişilir
+            continue
         dizin.append({"i": b["id"], "b": b["baslik"], "t": b["tur"], "d": b.get("tarih", ""), "s": b.get("sayi", ""),
                       "r": b.get("rg_tarih", ""), "rs": b.get("rg_sayi", ""), "k": b.get("konu", ""), "x": 1 if mulga(b) else 0,
                       **({"y": 1} if dayanak_kaldirildi(b) else {}),

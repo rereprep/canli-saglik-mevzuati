@@ -2,11 +2,13 @@
 tur: "yonerge"
 not: "Başlık kaynak listede kısaltılmış."
 id: "sbg-11242-yatakli-tedavi-kurumlari-tibbi-kayit-ve-arsiv-hizmetleri-yonergesinde"
-baslik: "Yataklı Tedavi Kurumları Tıbbi Kayıt ve Arşiv Hizmetleri Yönergesinde Değişiklik Yapılmasına Dair Yönergesi"
+baslik: "Yataklı Tedavi Kurumları Tıbbi Kayıt ve Arşiv Hizmetleri Yönergesinde Değişiklik Yapılmasına Dair Yönerge"
 birim: "Hukuk Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11242/yatakli-tedavi-kurumlari-tibbi-kayit-ve-arsiv-hizmetleri-yonergesinde-degisiklik-yapilmasina-dair-yonergesi.html"
 durum: "yürürlükte"
+tarih: "2007-06-06"
+sayi: "5228"
 ---
 
 06.06.2007 tarihli ve 5228 sayılı makam onayı ile yürürlüğe girmiştir.

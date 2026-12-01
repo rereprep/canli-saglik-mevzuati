@@ -6007,8 +6007,9 @@
  "sbg-11242-yatakli-tedavi-kurumlari-tibbi-kayit-ve-arsiv-hizmetleri-yonergesinde": {
   "degistirdigi": [
    {
-    "ad": "Yataklı Tedavi Kurumları Tıbbi Kayıt ve Arşiv Hizmetleri Yönergesi",
-    "url": ""
+    "id": "k-yatakli-tedavi-kurumlari-tibbi-kayit-ve-arsiv-hizmetleri-yonergesi",
+    "ad": "Yataklı Tedavi Kurumları Tıbbi Kayıt ve Arşiv Hizmetleri Yönergesi (06.11.2001, 10588 sayılı Olur)",
+    "aciklama": "Ek 1 inci maddenin birinci fıkrası değiştirildi, yeni fıkralar eklendi"
    }
   ]
  },
@@ -9214,6 +9215,45 @@
   ],
   "ek_kaynaklar": [
    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=31297&MevzuatTur=7&MevzuatTertip=5"
+  ]
+ },
+ "k-doner-sermaye-isletmesi-kapsaminda-destekleyici-talebi-ile-yurutulecek-calismalar-ve-hizmetler-hakkinda-yonerge-degisikligi": {
+  "degistirdigi": [
+   {
+    "id": "sbg-103767-doner-sermaye-isletmesi-kapsaminda-destekleyici-talebi-ile-yurutulecek",
+    "ad": "Döner Sermaye İşletmesi Kapsamında Destekleyici Talebi ile Yürütülecek Çalışmalar ve Hizmetler Hakkında Yönerge (15.09.2023)"
+   }
+  ]
+ },
+ "sb-saglik-bakanligi-bagli-hastaneler-ve-ek-saglik-2": {
+  "degistirdigi": [
+   {
+    "id": "sb-saglik-bakanligi-bagli-hastaneler-ve-ek-saglik",
+    "ad": "Sağlık Bakanlığı Bağlı Hastaneler ve Ek Sağlık Tesislerinin Açılması ve İşleyişi ile Hizmet Birleştirmesi Yapılması Hakkında Yönerge (26.01.2011)"
+   }
+  ]
+ },
+ "sbg-103768-genel-tibbi-islemler-yonergesi-eki-liste-degisikligi-yonergesi": {
+  "degistirdigi": [
+   {
+    "id": "sbg-103769-genel-tibbi-islemler-yonergesi",
+    "ad": "Genel Tıbbi İşlemler Yönergesi (13.10.2022)",
+    "aciklama": "Ek listede 520.020 kodlu Acil poliklinik muayenesi işlem puanı 26 olarak değiştirildi"
+   }
+  ]
+ },
+ "k-genel-tibbi-islemler-ve-ozellikli-tibbi-islemler-yonergeleri-eki-liste-degisikligi": {
+  "degistirdigi": [
+   {
+    "id": "k-genel-tibbi-islemler-yonergesi-2025",
+    "ad": "Genel Tıbbi İşlemler Yönergesi (07.08.2024)",
+    "aciklama": "Ek liste değiştirildi"
+   },
+   {
+    "id": "k26b-ozellikli-tibbi-islemler-yonergesi-2024",
+    "ad": "Özellikli Tıbbi İşlemler Yönergesi (07.08.2024)",
+    "aciklama": "Ek liste değiştirildi"
+   }
   ]
  }
 }

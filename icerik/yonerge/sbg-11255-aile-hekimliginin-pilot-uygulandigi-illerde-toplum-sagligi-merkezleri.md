@@ -1,6 +1,6 @@
 ---
 id: "sbg-11255-aile-hekimliginin-pilot-uygulandigi-illerde-toplum-sagligi-merkezleri"
-baslik: "Aile Hekimliğinin Pilot Uygulandığı İllerde Toplum Sağlığı Merkezleri Kurulması Ve Çalıştırılmasına Dair"
+baslik: "Aile Hekimliğinin Pilot Uygulandığı İllerde Toplum Sağlığı Merkezleri Kurulması ve Çalıştırılmasına Dair Yönerge"
 tur: "yonerge"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
