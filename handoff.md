@@ -555,3 +555,4 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - katalog/kunye-yonergeler.json: Yataklı Tedavi Kurumları Tıbbi Kayıt ve Arşiv Hizmetleri Yönergesi (06.11.2001, 10588) künye (durumu doğrulanmadı).
 - 11242: tarih 2007-06-06, sayı 5228, ad 'Yönergesi'->'Yönerge'. 11255 adı tamamlandı. Poliklinik hekim seçme: 11253 (onay yazısı) + 11245 (yönerge metni) tek kayıtta birleşti.
 - Genelgelere genişletildi: degistiren_yonerge yonerge+genelge. 2017/10 (mülga) ve 2020/06 değişiklik genelgeleri listeden çıktı. 2024/11 aslında 2010/73-80, 2016/22, 2017/10'u kaldıran yürürlükteki ana genelge; adı 'Poliklinik Hizmetlerinde Öncelik Sırası Genelgesi' yapıldı, listede kaldı.
+- Dayanak bağlama genişletildi: 'g/a/yyyy tarihli ve NNNNN sayılı X Yönetmeliği' (Resmî Gazete kelimesi olmadan) RG künyesiyle; ayrıca adı sitede birebir olan yönetmelik/tüzük/tebliğ/yönerge adla bağlanır (aynı adlı birden çok yürürlükteki kayıt varsa bağlanmaz). 608 bağlantı.
