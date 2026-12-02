@@ -1,9 +1,9 @@
 name: Bağlantı denetimi
 
-# Her ayın 1'inde kaynak bağlantılarını dener; açılmayan varsa bir konu (issue) açar.
+# Kaynak bağlantılarını dener. saglik.gov.tr ve mevzuat.gov.tr GitHub sunucularından gelen istekleri
+# çoğu zaman engellediği için burada yüzlerce yanlış "sorun" çıkıyor; bu yüzden zamanlanmış çalışma kapalı,
+# yalnız elle başlatılır. Asıl denetim yerel olarak yapılır: python3 araclar/baglanti_denetle.py
 on:
-  schedule:
-    - cron: "0 5 1 * *"
   workflow_dispatch:
 
 permissions:
@@ -21,7 +21,9 @@ jobs:
       - id: denetle
         run: python araclar/baglanti_denetle.py
       - if: steps.denetle.outputs.sorun != '0'
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue create --title "Bağlantı denetimi - ${{ steps.denetle.outputs.sorun }} sorunlu kaynak bağlantısı" --body-file baglanti-raporu.md
+          head -c 60000 baglanti-raporu.md > rapor-kisa.md
+          gh issue create --title "Bağlantı denetimi - ${{ steps.denetle.outputs.sorun }} sorunlu kaynak bağlantısı" --body-file rapor-kisa.md
