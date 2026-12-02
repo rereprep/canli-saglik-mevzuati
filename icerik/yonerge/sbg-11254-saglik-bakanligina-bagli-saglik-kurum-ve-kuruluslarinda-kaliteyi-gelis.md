@@ -1,12 +1,13 @@
 ---
 id: "sbg-11254-saglik-bakanligina-bagli-saglik-kurum-ve-kuruluslarinda-kaliteyi-gelis"
-baslik: "Sağlık Bakanlığına Bağlı Sağlık Kurum Ve Kuruluşlarında Kaliteyi Geliştirme Ve Performans Değerlendirme"
+baslik: "Sağlık Bakanlığına Bağlı Sağlık Kurum ve Kuruluşlarında Kaliteyi Geliştirme ve Performans Değerlendirme Yönergesi Hakkında Değişiklik Yapılmasına Dair Yönerge"
 tur: "yonerge"
 birim: "Hukuk Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11254/saglik-bakanligina-bagli-saglik-kurum-ve-kuruluslarinda-kaliteyi-gelistirme-ve-performans-degerlendirme-yonergesi-hakkinda-degisiklik-yapilmasina-dair-yonerge.html"
 not: "Başlık kaynak listede kısaltılmış."
 durum: "yürürlükte"
+tarih: "2007"
 ---
 
 ## SAĞLIK BAKANLIĞINA BAĞLI SAĞLIK KURUM VE KURULUŞLARINDA KALİTEYİ GELİŞTİRME VE PERFORMANS DEĞERLENDİRME YÖNERGESİ HAKKINDA DEĞİŞİKLİK YAPILMASINA DAİR YÖNERGE

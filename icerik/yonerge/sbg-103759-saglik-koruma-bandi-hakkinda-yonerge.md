@@ -1,10 +1,10 @@
 ---
 id: "sbg-103759-saglik-koruma-bandi-hakkinda-yonerge"
-baslik: "Sağlık Koruma Bandı Hakkında Yönerge"
+baslik: "Çevre ve Toplum Sağlığını Olumsuz Etkileyebilecek Gayrisıhhi Müesseselerin Etrafında Bırakılacak Sağlık Koruma Bandı Mesafesi Belirlenmesi Hakkında Yönerge"
 konu: "Çevre ve toplum sağlığını olumsuz etkileyebilecek gayrisıhhî müesseselerin etrafında bırakılacak sağlık koruma bandı mesafesinin belirlenmesine ilişkin usul ve esaslar."
 tur: "yonerge"
 tarih: "2011-02-17"
-sayi: "B100TSH0100002"
+sayi: "6359"
 birim: "Temel Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-103759/saglik-koruma-bandi-hakkinda-yonerge.html"
@@ -12,6 +12,8 @@ durum: "yürürlükte"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+tercih: true
+ek_kaynaklar: ["https://hsgm.saglik.gov.tr/depo/Mevzuat/Yonergeler/cevre_toplum_olumsz_etk_hakknda_yonerge.pdf"]
 ---
 
 **T.C.**  

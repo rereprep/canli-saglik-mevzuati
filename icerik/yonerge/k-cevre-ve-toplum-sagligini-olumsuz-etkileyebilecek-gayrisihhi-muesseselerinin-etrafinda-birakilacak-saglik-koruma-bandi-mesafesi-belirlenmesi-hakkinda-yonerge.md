@@ -1,6 +1,6 @@
 ---
 id: "k-cevre-ve-toplum-sagligini-olumsuz-etkileyebilecek-gayrisihhi-muesseselerinin-etrafinda-birakilacak-saglik-koruma-bandi-mesafesi-belirlenmesi-hakkinda-yonerge"
-baslik: "Çevre ve Toplum Sağlığını Olumsuz Etkileyebilecek Gayrisıhhi Müesseselerinin Etrafında Bırakılacak Sağlık Koruma Bandı Mesafesi Belirlenmesi Hakkında Yönerge"
+baslik: "Çevre ve Toplum Sağlığını Olumsuz Etkileyebilecek Gayrisıhhi Müesseselerin Etrafında Bırakılacak Sağlık Koruma Bandı Mesafesi Belirlenmesi Hakkında Yönerge"
 tur: "yonerge"
 tarih: "2011-02-17"
 sayi: "6359"
