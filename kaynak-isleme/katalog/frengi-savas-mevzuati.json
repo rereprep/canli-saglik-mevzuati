@@ -1,0 +1,38 @@
+[
+ {
+  "id": "rg-19830412-frengi-savas-yonetmeligi",
+  "baslik": "Frengi Savaş Yönetmeliği",
+  "tur": "yonetmelik",
+  "rg_tarih": "1983-04-12",
+  "rg_sayi": "18016",
+  "birim": "Sağlık ve Sosyal Yardım Bakanlığı",
+  "konu": "6 Temmuz 2019 tarihli ve 30823 sayılı Resmî Gazete’de yayımlanan yönetmeliğin 1. maddesiyle yürürlükten kaldırılmıştır.",
+  "kaynak": "Resmî Gazete, 12.04.1983, Sayı 18016",
+  "kaynak_url": "https://www.resmigazete.gov.tr/arsiv/18016.pdf",
+  "durum": "yürürlükten kaldırıldı",
+  "kaldiran": "rg-20190706-frengi-savas-yonetmeliginin-yururlukten-kaldirilmasina-dair-yonetmelik",
+  "etiketler": [
+   "mülga yönetmelik",
+   "frengi",
+   "sifiliz",
+   "bulaşıcı hastalıklar"
+  ]
+ },
+ {
+  "id": "rg-20190706-frengi-savas-yonetmeliginin-yururlukten-kaldirilmasina-dair-yonetmelik",
+  "baslik": "Frengi Savaş Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik",
+  "tur": "yonetmelik",
+  "rg_tarih": "2019-07-06",
+  "rg_sayi": "30823",
+  "birim": "Sağlık Bakanlığı",
+  "konu": "12 Nisan 1983 tarihli ve 18016 sayılı Resmî Gazete’de yayımlanan Frengi Savaş Yönetmeliğini yürürlükten kaldırır. Yayımı tarihinde yürürlüğe girmiştir.",
+  "kaynak": "Resmî Gazete, 06.07.2019, Sayı 30823",
+  "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2019/07/20190706-7.htm",
+  "durum": "yürürlükte",
+  "etiketler": [
+   "frengi",
+   "sifiliz",
+   "mevzuat ilgası"
+  ]
+ }
+]
