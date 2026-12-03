@@ -1,11 +1,13 @@
 ---
 tur: "genelge"
 id: "sbg-10949-kaliteyi-gelistirme-ve-performans-degerlendirme-yonergesi"
-baslik: "Kaliteyi Geliştirme ve Performans Değerlendirme Yönergesi"
+baslik: "Kaliteyi Geliştirme ve Performans Değerlendirme Genelgesi"
 birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10949/kaliteyi-gelistirme-ve-performans-degerlendirme-yonergesi.html"
 durum: "yürürlükte"
+sayi: "2006/124"
+tarih: "2006-12-05"
 ---
 
 ### T.C.

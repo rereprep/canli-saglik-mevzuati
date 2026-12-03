@@ -1,11 +1,14 @@
 ---
-tur: "yonerge"
+tur: "genelge"
 id: "sbg-11237-kaliteyi-gelistirme-ve-performans-degerlendirme-yonergesi"
-baslik: "Kaliteyi Geliştirme ve Performans Değerlendirme Yönergesi"
+baslik: "Kaliteyi Geliştirme ve Performans Değerlendirme Genelgesi"
 birim: "Hukuk Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11237/kaliteyi-gelistirme-ve-performans-degerlendirme-yonergesi.html"
 durum: "yürürlükte"
+eski_tur: "yonerge"
+sayi: "2006/127"
+tarih: "2006-12-11"
 ---
 
 ### T.C.
