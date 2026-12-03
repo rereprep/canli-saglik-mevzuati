@@ -564,3 +564,4 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 ## 03.12.2026 — Disk temizliği (kullanıcı onayıyla)
 - Silindi: ../arastirma içindeki JSON dışı ve 5 MB üstü dosyalar (8.9 GB -> 47 MB; sonuc*.json, atla.json, hsgm/*.json kaldı), ../calisma (tamamı, depo dışı), kaynak-isleme/indirilen (önbellek), calisma/ içindeki izlenmeyen dosyalar (surum-is korundu).
 - Etkisi: surum_indir, resmi_gazete_aktar, saglik_gov_tara/aktar, kaynaktan_aktar, bicim_aktar/tarama, paragraf_onar, rg_arsiv_* yeniden çalıştırılırsa kaynakları baştan indirir. Site üretimi ve testler etkilenmedi. Proje klasörü 14 GB -> 1.3 GB; disk boş alanı 17 GB.
+- 03.12: Engelli Hakları Eylem Planı genelgesi (2026/14) tam metin (OCR) + YZ notu; Atıkların Karayolunda Taşınması değişiklik tebliği kaldırıldı. rg_takip.py: DEGISIKLIK başlıkları ayrı kayıt önerilmiyor, ekrana "~ değişiklik" olarak yazılıyor.

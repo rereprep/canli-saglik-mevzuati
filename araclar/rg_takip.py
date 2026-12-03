@@ -23,6 +23,7 @@ ANAHTAR = re.compile(
     r"diş hekim|ağız ve diş|biyosidal|tütün|organ ve doku|organ nakli|kan ve kan ürün|tıbbi laboratuvar|ambulans|"
     r"hıfzıssıhha|gıda|beslenme|engelli|radyasyon|uyuşturucu|bağımlılık|genel sağlık sigortası|tıbbi cihaz|klinik|"
     r"veteriner|zehir|psikolog|fizyoterap|diyetisyen|optisyen|odyolog|diyaliz|aile danışma|ruh sağlığı", re.I)
+DEGISIKLIK = re.compile(r"Değişiklik Yapılmas|Değiştirilmesine Dair|Yürürlükten Kaldırılmasına Dair", re.I)
 ILAN = re.compile(r"ilan|ilân|ilanlar", re.I)
 
 BOLUM_TUR = [
@@ -135,6 +136,10 @@ def gun_tara(gun, mevcut, mevcut_kunye=None):
             continue
         # Gövdeyi indirmeden önce ilgisiz başlıkları ele.
         if not ANAHTAR.search(oge["metin"]):
+            continue
+        # Değişiklik yapan düzenlemeler ayrı kayıt olmaz; ana metne ve değişiklik tablosuna elle işlenir.
+        if DEGISIKLIK.search(oge["metin"]):
+            print(f"  ~ değişiklik (ana metne işlenmeli, ayrı kayıt önerilmedi): {baslik}")
             continue
         metin = ""
         if url.lower().endswith((".htm", ".html")):
