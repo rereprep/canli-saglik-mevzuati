@@ -1,6 +1,6 @@
 ---
 id: "sbg-49332-saglik-bakanligi-birinci-basamak-saglik-kurum-ve-kuruluslarinin-acilma"
-baslik: "Sağlık Bakanlığı Birinci Basamak Sağlık Kurum Ve Kuruluşlarının Açılması, Kapatılması Ve Bunlara Ad Verilmesi"
+baslik: "Sağlık Bakanlığı Birinci Basamak Sağlık Kurum ve Kuruluşlarının Açılması, Kapatılması ve Bunlara Ad Verilmesi Hakkında Yönerge"
 tur: "yonerge"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
@@ -11,8 +11,8 @@ ocr: true
 duzeltildi: true
 kontrol_edildi: true
 konu: "Düzenlemenin amacı ve kapsamı ile uygulama usul ve esaslarını belirler."
-tarih: ""
-sayi: ""
+tarih: "2013-11-15"
+sayi: "2013.5679.125371"
 ---
 
 ## SAĞLIK BAKANLIĞI

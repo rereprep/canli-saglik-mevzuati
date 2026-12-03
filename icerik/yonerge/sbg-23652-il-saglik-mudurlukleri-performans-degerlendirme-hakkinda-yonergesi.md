@@ -1,11 +1,15 @@
 ---
 id: "sbg-23652-il-saglik-mudurlukleri-performans-degerlendirme-hakkinda-yonergesi"
-baslik: "İl Sağlık Müdürlükleri Performans Değerlendirme Hakkında Yönergesi"
+baslik: "İl Sağlık Müdürlükleri Performans Değerlendirme Yönergesi"
 tur: "yonerge"
-birim: "Acil Sağlık Hizmetleri Genel Müdürlüğü"
+birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-23652/il-saglik-mudurlukleri-performans-degerlendirme-hakkinda-yonergesi.html"
 durum: "yürürlükte"
+tarih: "2017-04-21"
+sayi: "149"
+tercih: true
+ek_kaynaklar: ["https://www.saglik.gov.tr/TR-86529/il-saglik-mudurlukleri-performans-degerlendirme-yonergesi.html"]
 ---
 
 ## İL SAĞLIK MÜDÜRLÜKLERİ PERFORMANS DEĞERLENDİRME YÖNERGESİ
