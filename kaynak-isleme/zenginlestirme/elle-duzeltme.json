@@ -674,5 +674,11 @@
  },
  "k-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanunu": {
   "son_degisiklik": "2026-11-28"
+ },
+ "hsgm-990-misafir-anne-programi": {
+  "ayri": true
+ },
+ "hsgm-1117-misafir-anne-programi": {
+  "baslik": "Misafir Anne Programı"
  }
 }
