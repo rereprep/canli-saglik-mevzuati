@@ -560,4 +560,7 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 02.12: 'Bağlantı denetimi' iş akışı 01.12'de 407 yanlış sorun bulup konu açarken hata verdi (GitHub sunucuları saglik.gov.tr/mevzuat.gov.tr'ye erişemiyor). Yerelde 1382 bağlantının hepsi açık. Zamanlama kapatıldı (yalnız elle); rapor 60 KB ile sınırlandı, adım continue-on-error. Bağlantı denetimini ayda bir yerelde çalıştır: python3 araclar/baglanti_denetle.py (ağ izni).
 - 02.12 (geri bildirim): Sağlık Koruma Bandı yönergesi iki kayıt -> sbg-103759'da birleşti (ad metindeki resmî ad, sayı 6359; onay yazısındaki 16359 OCR hatası sayıldı). sbg-11254 aslında 2007 kalite yönergesini değiştiren yönerge: ad tamamlandı, tarih yalnız yıl 2007; ana yönerge (23.03.2007, 2542) kunye-yonergeler.json'a künye eklendi.
 - sbg-11237 genelgeye taşındı (2006/127, 11.12.2006, eski_tur yonerge); sbg-10949 (2006/124, 05.12.2006). İkisinin adı 'Kaliteyi Geliştirme ve Performans Değerlendirme Genelgesi'.
-- 03.12: Disk %98-99 dolu (boş ~2-5 GB); site üretimi bir kez 'No space left' ile kesildi. Büyük klasör: arastirma (8.9 GB), calisma (1.8 GB). Kullanıcıya soruldu.
+
+## 03.12.2026 — Disk temizliği (kullanıcı onayıyla)
+- Silindi: ../arastirma içindeki JSON dışı ve 5 MB üstü dosyalar (8.9 GB -> 47 MB; sonuc*.json, atla.json, hsgm/*.json kaldı), ../calisma (tamamı, depo dışı), kaynak-isleme/indirilen (önbellek), calisma/ içindeki izlenmeyen dosyalar (surum-is korundu).
+- Etkisi: surum_indir, resmi_gazete_aktar, saglik_gov_tara/aktar, kaynaktan_aktar, bicim_aktar/tarama, paragraf_onar, rg_arsiv_* yeniden çalıştırılırsa kaynakları baştan indirir. Site üretimi ve testler etkilenmedi. Proje klasörü 14 GB -> 1.3 GB; disk boş alanı 17 GB.
