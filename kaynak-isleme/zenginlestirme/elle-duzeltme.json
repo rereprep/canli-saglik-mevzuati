@@ -674,5 +674,47 @@
  },
  "k-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanunu": {
   "son_degisiklik": "2026-11-28"
+ },
+ "hsgm-990-misafir-anne-programi": {
+  "ayri": true
+ },
+ "hsgm-1117-misafir-anne-programi": {
+  "baslik": "Misafir Anne Programı"
+ },
+ "sbg-23652-il-saglik-mudurlukleri-performans-degerlendirme-hakkinda-yonergesi": {
+  "ayni": "sb-il-saglik-mudurlukleri-performans-degerlendirme-yonergesi"
+ },
+ "sb-il-saglik-mudurlukleri-performans-degerlendirme-yonergesi": {
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/9786/0/ismperformans-yonergesi-1pdf.pdf",
+   "https://www.saglik.gov.tr/TR-23652/il-saglik-mudurlukleri-performans-degerlendirme-hakkinda-yonergesi.html"
+  ]
+ },
+ "sbg-49332-saglik-bakanligi-birinci-basamak-saglik-kurum-ve-kuruluslarinin-acilma": {
+  "baslik": "Sağlık Bakanlığı Birinci Basamak Sağlık Kurum ve Kuruluşlarının Açılması, Kapatılması ve Bunlara Ad Verilmesi Hakkında Yönerge",
+  "tarih": "2013-11-15",
+  "sayi": "125371",
+  "birim": "Türkiye Halk Sağlığı Kurumu",
+  "durum": "yürürlükten kaldırıldı",
+  "kaldiran": "dx-saglik-bakanligi-birinci-basamak-saglik-kuruluslarina-ad-verilmesi-hakkinda-yonerge",
+  "konu": "15.11.2013 tarihli ve 125371 sayılı Makam Onayı ile yürürlüğe giren tarihsel metin. 2019 yönergesinin 11. maddesiyle yürürlükten kaldırılmıştır.",
+  "not": "Başlık, Bakanlığın mevzuat listesindeki ad ve 2019 yönergesinin 11. maddesindeki atıf esas alınarak verilmiştir. Arşiv metninin iç başlığı farklıdır."
+ },
+ "sbg-103790-saglik-teknolojileri-degerlendirme-yonergesi": {
+  "baslik": "Sağlık Teknolojisi Değerlendirme Yönergesi",
+  "tercih": true
+ },
+ "sb-saglik-teknolojileri-degerlendirme-yonergesi": {
+  "baslik": "Sağlık Teknolojisi Değerlendirme Yönergesi"
+ },
+ "k-saglik-teknolojileri-degerlendirme-yonergesi": {
+  "esi": "sbg-103790-saglik-teknolojileri-degerlendirme-yonergesi"
+ },
+ "sb-gecici-koruma-altina-alinanlara-verilecek-saglik-hizmetlerine-dair-esaslarda-degisiklik-yapilmasi-yonergesi": {
+  "tarih": "2015-11-04",
+  "sayi": "9648",
+  "ek_kaynaklar": [
+   "https://hsgm.saglik.gov.tr/depo/birimler/goc-sagligi-db/Mevzuat/9648_YONERGE.pdf"
+  ]
  }
 }
