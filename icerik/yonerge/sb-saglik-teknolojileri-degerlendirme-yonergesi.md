@@ -1,6 +1,6 @@
 ---
 id: "sb-saglik-teknolojileri-degerlendirme-yonergesi"
-baslik: "Sağlık Teknolojisi Değerlendirme Yönergesi"
+baslik: "Sağlık Teknolojileri Değerlendirme Yönergesi"
 tur: "yonerge"
 birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 konu: "Sağlık teknolojilerinin klinik ve maliyet etkililiklerinin incelenmesi, bilimsel değerlendirme komisyonlarının çalışma usullerini düzenler."
