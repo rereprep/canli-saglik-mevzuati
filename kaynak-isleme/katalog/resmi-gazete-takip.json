@@ -5,10 +5,32 @@
   "tur": "genelge",
   "rg_tarih": "2026-12-03",
   "rg_sayi": "33449",
-  "birim": "",
-  "konu": "",
-  "etiketler": [],
+  "birim": "Cumhurbaşkanlığı",
+  "konu": "II. Engelli Hakları Ulusal Eylem Planı (2026–2030) kapsamında sorumlu kurumların görevleri ve uygulama koordinasyonu",
+  "etiketler": [
+   "engelli hakları",
+   "erişilebilirlik",
+   "sağlık hizmetleri"
+  ],
   "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-2.pdf",
+  "kaynak": "Resmî Gazete, 03.12.2026, Sayı 33449",
+  "durum": "yürürlükte",
+  "sayi": "2026/14"
+ },
+ {
+  "id": "rg-20261203-atiklarin-karayolunda-tasinmasina-iliskin-tebligde-degisiklik",
+  "baslik": "Atıkların Karayolunda Taşınmasına İlişkin Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
+  "tur": "teblig",
+  "rg_tarih": "2026-12-03",
+  "rg_sayi": "33449",
+  "birim": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+  "konu": "Atık taşıma araçlarına ilişkin 14. maddenin birinci fıkrasının (a) bendinin ilk cümlesinin yürürlükten kaldırılması",
+  "etiketler": [
+   "çevre sağlığı",
+   "atık taşıma",
+   "tıbbi atık"
+  ],
+  "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-3.htm",
   "kaynak": "Resmî Gazete, 03.12.2026, Sayı 33449",
   "durum": "yürürlükte"
  }
