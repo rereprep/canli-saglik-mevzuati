@@ -2062,7 +2062,8 @@ def tablo(belgeler, kok, son_tarih=False):
         sdh = f"<td>{e(tarih_tr(sd))}</td>" if sd_sutun else ""
         birim_oz = f' data-birim="{e("|".join(b["birimler"]))}"' if b.get("birimler") else ""
         yz = YZ_NOT.get(b["id"]) if son_tarih else None
-        if yz and yz.get("tarih") == sirala_anahtar(b):
+        if yz and (yz.get("tarih") == sirala_anahtar(b)
+                   or (yz.get("tur") == "yeni" and yz.get("tarih") in (b.get("tarih"), b.get("rg_tarih")))):
             isaret += f'<div class="yz-satir"><span class="yz-rozet" title="Yapay zekâ notu">YZ</span> {e(yz["not"])}</div>'
         satirlar.append(
             f'<tr data-ad="{e(sade(b["baslik"]))}" data-tarih="{e(siralama_tarihi)}" data-son="{e(sd)}"{" data-mulga" if mulga(b) else ""}{" data-dayanak" if dayanak_kaldirildi(b) else ""}{birim_oz}>'
