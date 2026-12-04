@@ -15,8 +15,25 @@
   "tur": "yonerge",
   "tarih": "2007-03-23",
   "sayi": "2542",
-  "konu": "Tam metni sitede yok. Künye bilgisi, bu yönergeyi değiştiren yönergedeki atıftan alınmıştır (23/03/2007 tarih ve 2542 sayılı Makam Onayı).",
-  "kaynak": "Değiştiren yönergedeki atıf",
-  "kaynak_url": "https://www.saglik.gov.tr/TR-11254/saglik-bakanligina-bagli-saglik-kurum-ve-kuruluslarinda-kaliteyi-gelistirme-ve-performans-degerlendirme-yonergesi-hakkinda-degisiklik-yapilmasina-dair-yonerge.html"
+  "konu": "Tam metni sitede yok. 02.07.2008 tarihli ve 2011 sayılı Sağlıkta Performans ve Kalite Yönergesinin 21 ve 22’nci maddeleri uyarınca 01.09.2008 itibarıyla yürürlükten kaldırıldı.",
+  "kaynak": "Sağlık Bakanlığı, Sağlıkta Performans ve Kalite Yönergesi (2008), md. 21–22",
+  "kaynak_url": "https://adanakarsiyakaadsh.saglik.gov.tr/TR-317828/sks-kalite-yonetimi.html",
+  "birim": "Sağlık Bakanlığı",
+  "durum": "yürürlükten kaldırıldı",
+  "kaldiran": "k-saglikta-performans-ve-kalite-yonergesi-2008",
+  "ayri": true
+ },
+ {
+  "id": "k-saglikta-performans-ve-kalite-yonergesi-2008",
+  "baslik": "Sağlıkta Performans ve Kalite Yönergesi (2008)",
+  "tur": "yonerge",
+  "tarih": "2008-07-02",
+  "sayi": "2011",
+  "birim": "Sağlık Bakanlığı",
+  "konu": "23.03.2007 tarihli ve 2542 sayılı yönergeyi kaldırdı. 2011 tarihli Sağlıkta Performans ve Kalite Yönergesinin 15’inci maddesi uyarınca 01.07.2011 itibarıyla yürürlükten kaldırıldı.",
+  "kaynak": "Sağlık Bakanlığı, 2008 yönergesi ve değişiklik tablosu",
+  "kaynak_url": "https://adanakarsiyakaadsh.saglik.gov.tr/TR-317828/sks-kalite-yonetimi.html",
+  "durum": "yürürlükten kaldırıldı",
+  "ayri": true
  }
 ]
