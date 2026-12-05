@@ -10,7 +10,8 @@ birim: "Bakanlar Kurulu"
 konu: "Eczacıların meslektaşları, hastalar ve toplumla olan mesleki ve etik ilişkileri."
 etiketler: ["eczacilik", "deontoloji", "meslek etigi", "tuzuk"]
 kaynak: "Mevzuat Bilgi Sistemi (metin); Resmî Gazete (künye)"
-kaynak_url: "https://www.resmigazete.gov.tr/arsiv/12961.pdf#page=1"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=610314&MevzuatTur=2&MevzuatTertip=5"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/arsiv/12961.pdf"]
 durum: "yürürlükte"
 ---
 
