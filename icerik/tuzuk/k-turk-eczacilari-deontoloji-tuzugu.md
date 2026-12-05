@@ -2,14 +2,15 @@
 id: "k-turk-eczacilari-deontoloji-tuzugu"
 baslik: "Türk Eczacıları Deontoloji Tüzüğü"
 tur: "tuzuk"
-tarih: "1968-01-19"
-rg_tarih: "1968-01-25"
-rg_sayi: "12809"
+tarih: "1968-07-09"
+sayi: "6/10314"
+rg_tarih: "1968-07-27"
+rg_sayi: "12961"
 birim: "Bakanlar Kurulu"
 konu: "Eczacıların meslektaşları, hastalar ve toplumla olan mesleki ve etik ilişkileri."
 etiketler: ["eczacilik", "deontoloji", "meslek etigi", "tuzuk"]
-kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
-kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=610314&MevzuatTur=2&MevzuatTertip=5"
+kaynak: "Mevzuat Bilgi Sistemi (metin); Resmî Gazete (künye)"
+kaynak_url: "https://www.resmigazete.gov.tr/arsiv/12961.pdf#page=1"
 durum: "yürürlükte"
 ---
 

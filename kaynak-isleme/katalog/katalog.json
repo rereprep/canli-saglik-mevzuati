@@ -1174,10 +1174,10 @@
   {
     "baslik": "Türk Eczacıları Deontoloji Tüzüğü",
     "tur": "tuzuk",
-    "sayi": "",
-    "tarih": "1968-01-19",
-    "rg_tarih": "1968-01-25",
-    "rg_sayi": "12809",
+    "sayi": "6/10314",
+    "tarih": "1968-07-09",
+    "rg_tarih": "1968-07-27",
+    "rg_sayi": "12961",
     "birim": "Bakanlar Kurulu",
     "konu": "Eczacıların meslektaşları, hastalar ve toplumla olan mesleki ve etik ilişkileri.",
     "etiketler": [
@@ -1186,8 +1186,8 @@
       "meslek-etigi",
       "tuzuk"
     ],
-    "kaynak": "Mevzuat Bilgi Sistemi",
-    "kaynak_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6727&MevzuatTur=2&MevzuatTertip=5",
+    "kaynak": "Resmî Gazete",
+    "kaynak_url": "https://www.resmigazete.gov.tr/arsiv/12961.pdf#page=1",
     "id": "k-turk-eczacilari-deontoloji-tuzugu"
   },
   {
@@ -2667,7 +2667,9 @@
     ],
     "kaynak": "Mevzuat Bilgi Sistemi",
     "kaynak_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11949&MevzuatTur=7&MevzuatTertip=5",
-    "id": "k-ayakta-teshis-ve-tedavi-yapilan-ozel-saglik-kuruluslari-hakkinda-yonetmelik"
+    "durum": "yürürlükten kaldırıldı",
+    "kaldiran": "k-ayakta-teshis-ve-tedavi-yapilan-ozel-saglik-kuruluslari-hakkinda-yonetmelik",
+    "id": "eski-ayakta-teshis-ve-tedavi-yapilan-ozel-saglik-kuruluslari-hakkinda-yonetmelik-2008"
   },
   {
     "id": "k-agiz-ve-dis-sagligi-hizmeti-sunulan-ozel-saglik-kuruluslari-hakkinda-yonetmelik",
