@@ -1,9 +1,13 @@
 ---
 id: "sbg-10415-kozmetik-yonetmeligi"
-baslik: "Kozmetik Yönetmeliği"
+baslik: "Kozmetik Ürünler Yönetmeliği"
 tur: "yonetmelik"
-kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-10415/kozmetik-yonetmeligi.html"
+tarih: "2023-05-08"
+rg_tarih: "2023-05-08"
+rg_sayi: "32184"
+birim: "Türkiye İlaç ve Tıbbi Cihaz Kurumu"
+kaynak: "Sağlık Bakanlığı (metin); Mevzuat Bilgi Sistemi"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
 ---
 

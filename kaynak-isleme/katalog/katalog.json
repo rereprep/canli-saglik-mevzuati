@@ -3190,7 +3190,7 @@
     "id": "k-kordon-kani-bankaciligi-yonetmeligi"
   },
   {
-    "baslik": "Kozmetik Yönetmeliği",
+    "baslik": "Kozmetik Ürünler Yönetmeliği",
     "tur": "yonetmelik",
     "sayi": "",
     "tarih": "2023-05-08",
@@ -3205,7 +3205,7 @@
       "urun-guvenligi"
     ],
     "kaynak": "Mevzuat Bilgi Sistemi",
-    "kaynak_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39912&MevzuatTur=7&MevzuatTertip=5",
+    "kaynak_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5",
     "id": "k-kozmetik-yonetmeligi"
   },
   {
@@ -3380,9 +3380,9 @@
     "baslik": "Sağlık Bakanlığı Taşra Teşkilatı İdari ve Hizmet Birimleri Kadro Standartları Yönetmeliği",
     "tur": "yonetmelik",
     "sayi": "",
-    "tarih": "2011-04-19",
-    "rg_tarih": "2011-04-19",
-    "rg_sayi": "27910",
+    "tarih": "2012-01-04",
+    "rg_tarih": "2012-01-04",
+    "rg_sayi": "28163",
     "birim": "Sağlık Bakanlığı",
     "konu": "Taşra teşkilatında yer alan sağlık birimlerinin kadro unvan ve standartlarının tespiti.",
     "etiketler": [
@@ -3392,7 +3392,7 @@
       "yonetmelik"
     ],
     "kaynak": "Mevzuat Bilgi Sistemi",
-    "kaynak_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=14920&MevzuatTur=7&MevzuatTertip=5",
+    "kaynak_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15741&MevzuatTur=7&MevzuatTertip=5",
     "id": "k-saglik-bakanligi-tasra-teskilati-idari-ve-hizmet-birimleri-kadro-standartlari-yonetmeligi"
   },
   {
@@ -3747,9 +3747,9 @@
     "baslik": "Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliği",
     "tur": "yonetmelik",
     "sayi": "",
-    "tarih": "2022-09-02",
-    "rg_tarih": "2022-09-02",
-    "rg_sayi": "31941",
+    "tarih": "2022-09-03",
+    "rg_tarih": "2022-09-03",
+    "rg_sayi": "31942",
     "birim": "Sağlık Bakanlığı",
     "konu": "Tıpta ve diş hekimliğinde uzmanlık eğitimi, kurumların yetkilendirilmesi ve sınav esasları.",
     "etiketler": [
@@ -3759,7 +3759,7 @@
       "asistan-egitimi"
     ],
     "kaynak": "Mevzuat Bilgi Sistemi",
-    "kaynak_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39783&MevzuatTur=7&MevzuatTertip=5",
+    "kaynak_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39700&MevzuatTur=7&MevzuatTertip=5",
     "id": "k-tipta-ve-dis-hekimliginde-uzmanlik-egitimi-yonetmeligi"
   },
   {

@@ -2,9 +2,9 @@
 id: "k-saglik-bakanligi-tasra-teskilati-idari-ve-hizmet-birimleri-kadro-standartlari-yonetmeligi"
 baslik: "Sağlık Bakanlığı Taşra Teşkilatı İdari ve Hizmet Birimleri Kadro Standartları Yönetmeliği"
 tur: "yonetmelik"
-tarih: "2011-04-19"
-rg_tarih: "2011-04-19"
-rg_sayi: "27910"
+tarih: "2012-01-04"
+rg_tarih: "2012-01-04"
+rg_sayi: "28163"
 birim: "Sağlık Bakanlığı"
 konu: "Taşra teşkilatında yer alan sağlık birimlerinin kadro unvan ve standartlarının tespiti."
 etiketler: ["kadro standartlari", "tasra teskilati", "personel", "yonetmelik"]

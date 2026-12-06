@@ -2,9 +2,9 @@
 id: "k-tipta-ve-dis-hekimliginde-uzmanlik-egitimi-yonetmeligi"
 baslik: "Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliği"
 tur: "yonetmelik"
-tarih: "2022-09-02"
-rg_tarih: "2022-09-02"
-rg_sayi: "31941"
+tarih: "2022-09-03"
+rg_tarih: "2022-09-03"
+rg_sayi: "31942"
 birim: "Sağlık Bakanlığı"
 konu: "Tıpta ve diş hekimliğinde uzmanlık eğitimi, kurumların yetkilendirilmesi ve sınav esasları."
 etiketler: ["uzmanlik egitimi", "tus", "dus", "asistan egitimi"]

@@ -1475,7 +1475,14 @@
   "rg_sayi": "25823",
   "not": "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler.",
   "kaynak": "Özcan C. Halk Sağlığı, 2. baskı, Ek V",
-  "id": "oz-kozmetik-yonetmeligi-2005-05-23"
+  "id": "oz-kozmetik-yonetmeligi-2005-05-23",
+    "tarih": "2005-05-23",
+    "birim": "Sağlık Bakanlığı",
+    "durum": "yürürlükten kaldırıldı",
+    "kaldiran": "sbg-10415-kozmetik-yonetmeligi",
+    "ayri": true,
+    "konu": "08.05.2023 tarihli ve 32184 (Mükerrer) sayılı Resmî Gazete’de yayımlanan Kozmetik Ürünler Yönetmeliğinin 38 ve 39’uncu maddeleri uyarınca 08.11.2023 itibarıyla yürürlükten kaldırıldı.",
+    "kaynak_url": "https://e-kutuphane.teb.org.tr/pdf/raporlar/eczacilik_yasa/13.pdf#page=11"
  },
  {
   "tur": "yonetmelik",
@@ -1978,7 +1985,14 @@
   "rg_sayi": "28983",
   "not": "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler.",
   "kaynak": "Özcan C. Halk Sağlığı, 2. baskı, Ek V",
-  "id": "oz-tipta-ve-dis-hekimliginde-uzmanlik-egitimi-yonetmeligi-2014-04-26"
+  "id": "oz-tipta-ve-dis-hekimliginde-uzmanlik-egitimi-yonetmeligi-2014-04-26",
+    "tarih": "2014-04-26",
+    "birim": "Sağlık Bakanlığı",
+    "durum": "yürürlükten kaldırıldı",
+    "kaldiran": "k-tipta-ve-dis-hekimliginde-uzmanlik-egitimi-yonetmeligi",
+    "ayri": true,
+    "konu": "03.09.2022 tarihli aynı adlı yönetmeliğin 28’inci maddesiyle yürürlükten kaldırıldı. Ankara Üniversitesi bağlantısı, 2014 ilk yayım metnini gösterir.",
+    "kaynak_url": "https://www.medicine.ankara.edu.tr/wp-content/uploads/sites/31/2014/05/Tiptavedishekimligindeuzmanlikegitimiy%C3%B6netmeligi_26.04.2014.pdf#page=1"
  },
  {
   "tur": "yonetmelik",
