@@ -2170,7 +2170,7 @@ KAYNAK_GRUPLARI = [
         ("Resmî Gazete (resmigazete.gov.tr)", "https://www.resmigazete.gov.tr/", r"Resm[iî] Gazete"),
         ("TBMM kanun metinleri", "https://www.tbmm.gov.tr/", r"TBMM"),
         ("T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)", "https://hsgm.saglik.gov.tr/tr/mevzuat.html", r"Halk Sağlığı Genel Müdürlüğü|(?<!a)hsgm\.saglik"),
-        ("T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü (shgm.saglik.gov.tr)", "https://shgm.saglik.gov.tr/", r"SHGM|shgm\.saglik"),
+        ("T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü (shgm.saglik.gov.tr)", "https://shgm.saglik.gov.tr/", r"(?<![Aa])(?:SHGM|shgm\.saglik)"),
         ("T.C. Sağlık Bakanlığı Acil Sağlık Hizmetleri Genel Müdürlüğü (ashgm.saglik.gov.tr)", "https://ashgm.saglik.gov.tr/", r"ASHGM|ashgm\.saglik"),
         ("T.C. Sağlık Bakanlığı Kamu Hastaneleri Genel Müdürlüğü (khgm.saglik.gov.tr)", "https://khgm.saglik.gov.tr/", r"Kamu Hastaneleri Genel Müdürlüğü|khgm"),
         ("T.C. Sağlık Bakanlığı mevzuat sayfası ve dosya arşivi (saglik.gov.tr)", "https://www.saglik.gov.tr/TR-10357/saglik-mevzuati.html", r"Sağlık Bakanlığı|saglik\.gov\.tr|Resmî kurum sitesi"),
