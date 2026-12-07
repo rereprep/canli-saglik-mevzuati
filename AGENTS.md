@@ -1,4 +1,5 @@
 # Bu depoda çalışan ajanlar için kurallar (Canlı Sağlık Mevzuatı)
+> **Bu dosyayı yalnız ana Codex oturumu günceller.** Diğer ajanlar (Dot dahil) bu dosyayı yalnız okur, değiştirmez; bir kuralın değişmesi gerektiğini düşünürsen handoff.md'ye not düş.
 
 Bu dosyayı ve handoff.md'nin son bölümlerini işe başlamadan oku. Başka bir oturum da aynı depoda çalışıyor: işe başlamadan ve göndermeden önce `git fetch && git merge origin/main` yap; asla `reset --hard` ya da zorla gönderme (force push) yapma.
 
