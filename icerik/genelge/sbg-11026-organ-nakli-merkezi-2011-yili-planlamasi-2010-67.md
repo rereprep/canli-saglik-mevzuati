@@ -2,6 +2,7 @@
 id: "sbg-11026-organ-nakli-merkezi-2011-yili-planlamasi-2010-67"
 baslik: "Organ Nakli Merkezi 2011 Yılı Planlaması(2010/67)"
 tur: "genelge"
+tarih: "2010-09-16"
 sayi: "2010/67"
 birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"

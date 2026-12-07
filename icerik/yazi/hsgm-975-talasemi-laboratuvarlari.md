@@ -2,6 +2,8 @@
 id: "hsgm-975-talasemi-laboratuvarlari"
 baslik: "Talasemi Laboratuvarları"
 tur: "yazi"
+tarih: "2014"
+sayi: "62665021"
 birim: "Halk Sağlığı Referans Laboratuvarları Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Talesemi_Laboratuvarlari.pdf"

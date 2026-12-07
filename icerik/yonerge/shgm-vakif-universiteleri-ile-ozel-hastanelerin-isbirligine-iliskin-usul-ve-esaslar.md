@@ -3,6 +3,7 @@ id: "shgm-vakif-universiteleri-ile-ozel-hastanelerin-isbirligine-iliskin-usul-ve
 baslik: "Vakıf Üniversiteleri ile Özel Hastanelerin İşbirliğine İlişkin Usul ve Esaslar"
 tur: "yonerge"
 tarih: "2017"
+sayi: "54567092-010.03-2274"
 birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 konu: "3359 sayılı Kanunun Ek 15 inci maddesi uyarınca vakıf yükseköğretim kurumları ile özel hastaneler arasındaki eğitim işbirliğinin usul ve esaslarını düzenler."
 kaynak: "SHGM internet sitesi (shgm.saglik.gov.tr)"

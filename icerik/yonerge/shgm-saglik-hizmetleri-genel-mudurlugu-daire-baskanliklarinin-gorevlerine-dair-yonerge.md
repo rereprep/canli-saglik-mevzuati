@@ -3,6 +3,7 @@ id: "shgm-saglik-hizmetleri-genel-mudurlugu-daire-baskanliklarinin-gorevlerine-d
 baslik: "Sağlık Hizmetleri Genel Müdürlüğü Daire Başkanlıklarının Görevlerine Dair Yönerge"
 tur: "yonerge"
 tarih: "2020"
+sayi: "54567092-010.04-2812"
 birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 konu: "Sağlık Hizmetleri Genel Müdürlüğü daire başkanlıklarının görev ve sorumluluklarını belirler."
 kaynak: "SHGM internet sitesi (shgm.saglik.gov.tr)"
