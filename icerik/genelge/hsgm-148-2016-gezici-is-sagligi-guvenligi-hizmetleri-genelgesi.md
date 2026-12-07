@@ -2,6 +2,8 @@
 id: "hsgm-148-2016-gezici-is-sagligi-guvenligi-hizmetleri-genelgesi"
 baslik: "2016/… Gezici İş Sağlığı Güvenliği Hizmetleri Genelgesi"
 tur: "genelge"
+tarih: "2016-04-29"
+sayi: "54567092-010.06.02-E.1919"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/Genelgeler/2016-7_Gezici_Is_Sagligi_Guvenligi_Hizmetleri_Genelgesi.pdf"

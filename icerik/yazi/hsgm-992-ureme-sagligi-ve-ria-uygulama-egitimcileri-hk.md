@@ -2,6 +2,8 @@
 id: "hsgm-992-ureme-sagligi-ve-ria-uygulama-egitimcileri-hk"
 baslik: "Üreme Sağlığı ve RİA Uygulama Eğitimcileri Hk."
 tur: "yazi"
+tarih: "2018-06-01"
+sayi: "57536863-774.01.06-E.824"
 birim: "Kadın ve Üreme Sağlığı Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ureme_Sagligi_ve_RIA_Uygulama_Egitimcileri_Hk.pdf"

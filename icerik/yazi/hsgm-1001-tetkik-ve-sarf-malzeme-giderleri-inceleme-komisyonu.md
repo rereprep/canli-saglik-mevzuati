@@ -2,6 +2,7 @@
 id: "hsgm-1001-tetkik-ve-sarf-malzeme-giderleri-inceleme-komisyonu"
 baslik: "Tetkik ve Sarf Malzeme Giderleri İnceleme Komisyonu"
 tur: "yazi"
+tarih: "2018-01-12"
 birim: "Hukuk ve Mevzuat Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/SARF_MALZEME_TETKIK_GIDERLERI.pdf"

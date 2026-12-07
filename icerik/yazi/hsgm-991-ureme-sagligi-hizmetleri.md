@@ -2,6 +2,8 @@
 id: "hsgm-991-ureme-sagligi-hizmetleri"
 baslik: "Üreme Sağlığı Hizmetleri"
 tur: "yazi"
+tarih: "2014-03-11"
+sayi: "23248055/232"
 birim: "Kadın ve Üreme Sağlığı Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ureme_Sagligi_Hizmetleri.pdf"

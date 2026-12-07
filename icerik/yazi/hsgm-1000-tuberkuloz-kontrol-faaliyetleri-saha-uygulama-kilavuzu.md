@@ -2,6 +2,7 @@
 id: "hsgm-1000-tuberkuloz-kontrol-faaliyetleri-saha-uygulama-kilavuzu"
 baslik: "Tüberküloz Kontrol Faaliyetleri Saha Uygulama Kılavuzu"
 tur: "yazi"
+tarih: "2019-12-19"
 birim: "Tüberküloz Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/UstYazi.pdf"

@@ -2,6 +2,8 @@
 id: "sbg-103537-yenidogan-sma-taramasi-2014-7-sayili-genelge-ye-iliskin-degisiklik-2"
 baslik: "Yenidoğan SMA Taraması (2014/7 sayılı Genelge’ye ilişkin Değişiklik-2)"
 tur: "genelge"
+tarih: "2022-05-11"
+sayi: "E-67414668-234.01.02-463"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-103537/yenidogan-sma-taramasi-20147-sayili-genelgeye-iliskin-degisiklik-2.html"

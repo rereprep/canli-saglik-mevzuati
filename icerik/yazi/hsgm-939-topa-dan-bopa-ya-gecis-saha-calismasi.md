@@ -2,6 +2,8 @@
 id: "hsgm-939-topa-dan-bopa-ya-gecis-saha-calismasi"
 baslik: "tOPA'dan bOPA'ya Geçiş Saha Çalışması"
 tur: "yazi"
+tarih: "2016-04-22"
+sayi: "21001706-131.10.01-E.653"
 birim: "Aşı ile Önlenebilir Hastalıklar ve Bağışıklama Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/tOPAdan_bOPAya_Gecis_Saha_Calismasi.pdf"

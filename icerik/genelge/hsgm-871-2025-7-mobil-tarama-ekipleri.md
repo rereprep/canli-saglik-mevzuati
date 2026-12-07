@@ -2,6 +2,7 @@
 id: "hsgm-871-2025-7-mobil-tarama-ekipleri"
 baslik: "2025/7 Mobil Tarama Ekipleri"
 tur: "genelge"
+tarih: "2025-07-08"
 sayi: "2025/7"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"

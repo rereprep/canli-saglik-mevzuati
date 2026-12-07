@@ -2,6 +2,7 @@
 id: "sbg-103622-yetki-devri-genelgesi-2024-5"
 baslik: "Yetki Devri Genelgesi (2024/5)"
 tur: "genelge"
+tarih: "2024-03-26"
 sayi: "2024/5"
 birim: "Strateji Geliştirme Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"

@@ -2,6 +2,8 @@
 id: "hsgm-891-trsm-ve-cim-izleme-ve-degerlendirmesi"
 baslik: "TRSM ve ÇİM İzleme ve Değerlendirmesi"
 tur: "yazi"
+tarih: "2022-03-08"
+sayi: "E-19831278-661.01-31"
 birim: "Aile Hekimliği Eğitim ve İzleme Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/TRSM_ve_CIM_Izleme.pdf"

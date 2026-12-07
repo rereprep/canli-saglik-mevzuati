@@ -2,6 +2,7 @@
 id: "sbg-103619-odenek-islemleri-hakkinda-genelge-2018-15"
 baslik: "Ödenek İşlemleri Hakkında Genelge (2018/15)"
 tur: "genelge"
+tarih: "2018-03-03"
 sayi: "2018/15"
 birim: "Strateji Geliştirme Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"

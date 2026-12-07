@@ -2,6 +2,8 @@
 id: "hsgm-985-egitim-ekibi"
 baslik: "Eğitim Ekibi"
 tur: "yazi"
+tarih: "2015-09-02"
+sayi: "57536863/232/1134"
 birim: "Kadın ve Üreme Sağlığı Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Egitim_Ekibi.pdf"

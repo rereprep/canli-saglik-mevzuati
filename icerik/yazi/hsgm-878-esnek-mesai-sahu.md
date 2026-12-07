@@ -2,6 +2,8 @@
 id: "hsgm-878-esnek-mesai-sahu"
 baslik: "Esnek Mesai (SAHU)"
 tur: "yazi"
+tarih: "2014-10-27"
+sayi: "E-67350377-770-2014.5729.220"
 birim: "Aile Hekimliği Eğitim ve İzleme Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Esnek_Mesai_SAHU.pdf"

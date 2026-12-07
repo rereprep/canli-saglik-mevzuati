@@ -2196,7 +2196,7 @@ KAYNAK_GRUPLARI = [
     ]),
     ("Kitaplar ve derlemeler", [
         ("Özcan C. Halk Sağlığı, 2. baskı (Ekler: sağlık mevzuatı listeleri)", "", r"Özcan C\. Halk Sağlığı"),
-        ("Özcan C., Temizer M. Sağlık Mevzuatında 2020 Yılından Sonra Yapılan Değişiklikler", "", r"2020 Yılından Sonra"),
+        ("Özcan C., Temizer M. Sağlık Mevzuatında 2020 Yılından Sonra Yapılan Değişiklikler. İçinde: Türkiye Sağlık Raporu 2025, HASUDER Yayın No 2025/3", "https://avesis.inonu.edu.tr/yayin/6848c068-ad57-46d5-8d15-4c4f3391561c/turkiye-saglik-raporu-2025", r"2020 Yılından Sonra"),
         ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026, İkinci Güncelleme)", KITAP_2026_2_URL, r"2026 \(İkinci Güncelleme\)"),
         ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026)", "https://dosyamerkez.saglik.gov.tr/Eklenti/53936/0/sb-yonergevegenelge2026pdf.pdf", r"Genelgeler Kitabı \(2026\)|Genelgeler Kitabı, 7"),
         ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2025)", "https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf", r"Genelgeler Kitabı \(2025\)|2025 Yönergeler Listesi"),

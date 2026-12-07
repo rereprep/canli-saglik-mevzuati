@@ -2,6 +2,7 @@
 id: "hsgm-135-2019-5-kuresel-grip-salgini-pandemi-genelgesi"
 baslik: "2019/5 Küresel Grip Salgını (Pandemi) Genelgesi"
 tur: "genelge"
+tarih: "2019-04-12"
 sayi: "2019/5"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"

@@ -2,6 +2,8 @@
 id: "hsgm-890-tibbi-atiklarin-kontrolu"
 baslik: "Tıbbi Atıkların Kontrolü"
 tur: "yazi"
+tarih: "2015-04-17"
+sayi: "19831278/164"
 birim: "Aile Hekimliği Eğitim ve İzleme Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/TIBBI_ATIK_USTYAZI.pdf"

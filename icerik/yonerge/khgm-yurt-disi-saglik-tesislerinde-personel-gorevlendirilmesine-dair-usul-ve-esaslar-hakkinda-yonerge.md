@@ -2,7 +2,7 @@
 id: "khgm-yurt-disi-saglik-tesislerinde-personel-gorevlendirilmesine-dair-usul-ve-esaslar-hakkinda-yonerge"
 baslik: "Yurt Dışı Sağlık Tesislerinde Personel Görevlendirilmesine Dair Usul ve Esaslar Hakkında Yönerge"
 tur: "yonerge"
-tarih: "2018"
+tarih: "2018-12-13"
 sayi: "97014916-319"
 birim: "Kamu Hastaneleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr), Kamu Hastaneleri Genel Müdürlüğü mevzuat sayfası"
