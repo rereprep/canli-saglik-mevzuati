@@ -2,7 +2,8 @@
 id: "hsgm26-asm-lerde-ats-kullanimi-hakkinda"
 baslik: "ASM'lerde ATS Kullanımı Hakkında"
 tur: "yazi"
-sayi: "21001706-131.07"
+tarih: "2019-10-08"
+sayi: "21001706-131.07-E.1069"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 konu: "Aşı Takip Sistemi (ATS) stoklarının fiziki stoklarla uyumlu tutulması ve aşı taleplerinde ATS stoğunun esas alınması."
 etiketler: ["mevzuat", "birinci-basamak"]

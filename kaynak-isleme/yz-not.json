@@ -7471,12 +7471,12 @@
  },
  "hsgm26-asm-lerde-ats-kullanimi-hakkinda": {
   "tur": "yeni",
-  "tarih": "2026-04-13",
+  "tarih": "2019-10-08",
   "not": "Aşı uygulayan kamu ve özel birimlerin fiziki aşı stoklarını Aşı Takip Sistemi (ATS) kayıtlarıyla eşitlemesi isteniyor. Aşı talepleri ATS stoğuna göre değerlendirilecek; kayıt dışı kalan uygulamalar kamu zararı sayılabilecek."
  },
  "hsgm26-asi-antiserum-soguk-zincir-ve-stok-takip-sisteminin-kurdurulmasi": {
   "tur": "yeni",
-  "tarih": "2026-04-13",
+  "tarih": "2015",
   "not": "Halk sağlığı müdürlüklerinden ücretsiz aşı ve antiserum alan özel sağlık kuruluşlarının, 23.01.2015'te başlayan soğuk zincir ve stok takip sistemine katılması ve aşı dolaplarına sıcaklık takip cihazı kurdurması isteniyor."
  },
  "hsgm26-otomatik-eksternal-defibrilatorler-2025": {
@@ -7487,7 +7487,7 @@
  "hsgm26-asm-de-bulundurulmasi-zorunlu-santrifuj-cihazi": {
   "tur": "yeni",
   "tarih": "2025-09-01",
-  "not": "ASM'lerdeki santrifüj cihazlarının soğutmasız, CE sertifikalı, yatay rotorlu, 2.000 G'ye ulaşabilen, kapak kilidi ve dengesizlik algılayıcısı olan ve 20-22 °C aralığında çalışan cihazlar olması öneriliyor."
+  "not": "ASM'lerdeki santrifüj cihazlarının soğutmasız, CE sertifikalı, en az 8 (tercihen 24) tüp kapasiteli, yatay rotorlu, 2.000 G'ye ulaşabilen, kapak kilidi ve dengesizlik algılayıcısı olan ve 20-22 °C aralığında çalışan cihazlar olması öneriliyor."
  },
  "hsgm26-asm-de-kullanilan-malzemelerin-sterilizasyon-ve-dezenfeksiyonu": {
   "tur": "yeni",
@@ -7501,12 +7501,12 @@
  },
  "hsgm26-15-49-yas-kadin-izlemleri-hakkinda": {
   "tur": "yeni",
-  "tarih": "2026-04-13",
+  "tarih": "2015-02-27",
   "not": "15-49 yaş kadınların aile hekimlerince altı ay arayla yılda iki kez izlenmesi, risk değerlendirmesi ve aile planlaması danışmanlığı yapılması, izlem verilerinin düzenli girilmesi isteniyor."
  },
  "hsgm26-verilerin-yedeklenmesi-hakkinda": {
   "tur": "yeni",
-  "tarih": "2026-04-13",
+  "tarih": "2019-07-03",
   "not": "Sağlık Bilgi Sistemleri Genel Müdürlüğü, aile hekimliği birimlerinde kişisel sağlık verilerinin yedeklenmesinin 6698 sayılı Kanun ve Kişisel Sağlık Verileri Hakkında Yönetmeliğe aykırı olmadığını, aksine gerekli bir güvenlik önlemi olduğunu bildiriyor."
  },
  "hsgm26-sertifikali-personelin-egitimine-uygun-istihdam-edilmesi": {

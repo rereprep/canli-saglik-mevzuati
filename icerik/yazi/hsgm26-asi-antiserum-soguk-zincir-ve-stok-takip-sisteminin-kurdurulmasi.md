@@ -2,6 +2,7 @@
 id: "hsgm26-asi-antiserum-soguk-zincir-ve-stok-takip-sisteminin-kurdurulmasi"
 baslik: "Aşı Antiserum Soğuk Zincir ve Stok Takip Sisteminin Kurdurulması Hakkında"
 tur: "yazi"
+tarih: "2015"
 sayi: "21001706/131.06"
 birim: "Türkiye Halk Sağlığı Kurumu"
 konu: "Halk sağlığı müdürlüklerinden aşı ve antiserum alan özel sağlık kuruluşlarının aşı dolaplarına sıcaklık takip cihazı kurdurması."

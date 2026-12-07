@@ -2203,8 +2203,8 @@ KAYNAK_GRUPLARI = [
         ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2024)", "https://ohsad.org/wp-content/uploads/2024/10/sb-yonerge-ve-genelge-kitabi-2024.pdf", r"Genelgeler Kitabı \(2024\)"),
         ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2026)", "https://hsgm.saglik.gov.tr/depo/birimler/aile-hekimligi-egitim-ve-izleme-db/Dokumanlar/Mevzuat/mevzuat-kitabi.pdf", r"Mevzuat Kitabı \(2026\)"),
         ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2025)", "https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf", r"Mevzuat Kitabı \(2025\)"),
-        ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2022)", "", r"Mevzuat Kitabı \(2022\)"),
-        ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2020)", "", r"HSGM, 2020|Mevzuat Kitabı \(2020\)"),
+        ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2022)", "https://hsgm.saglik.gov.tr/depo/birimler/aile-hekimligi-egitim-ve-izleme-db/Dokumanlar/Rehberler/MEVZUAT_KITABI_2022.pdf", r"Mevzuat Kitabı \(2022\)"),
+        ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2020) — resmî adreste artık bulunmadığı için Scribd kopyası", "https://www.scribd.com/document/674422104/Halk-Sa%C4%9Fl%C4%B1%C4%9F%C4%B1-Genel-M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC-2020-Mevzuat-Kitab%C4%B1-Halk-Sa%C4%9Fl%C4%B1%C4%9F%C4%B1-Hizmetleri-%C4%B0zleme-ve-De%C4%9Ferlendirme-Personeli-icin", r"HSGM, 2020|Mevzuat Kitabı \(2020\)"),
     ]),
     ("İkincil kaynaklar (resmî metne ulaşılamayan birkaç kayıt için; resmî yayın değildir)", [
         ("lexpera.com.tr, memurlar.net, ttb.org.tr, mevzuat.wiki, saglikaktuel.com, portal.aifd.org.tr", "", r"lexpera|memurlar\.net|ttb\.org|mevzuat\.wiki|saglikaktuel|aifd|resmî yayın değildir"),

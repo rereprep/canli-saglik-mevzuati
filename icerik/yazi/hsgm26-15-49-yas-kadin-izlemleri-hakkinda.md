@@ -2,7 +2,8 @@
 id: "hsgm26-15-49-yas-kadin-izlemleri-hakkinda"
 baslik: "15-49 Yaş Kadın İzlemleri Hakkında"
 tur: "yazi"
-sayi: "23248055/230"
+tarih: "2015-02-27"
+sayi: "23248055/230/10878"
 birim: "Türkiye Halk Sağlığı Kurumu"
 konu: "15-49 yaş kadınların altı ay arayla yılda iki kez nitelikli izleminin yapılması ve verilerin düzenli girilmesi."
 etiketler: ["mevzuat", "birinci-basamak"]

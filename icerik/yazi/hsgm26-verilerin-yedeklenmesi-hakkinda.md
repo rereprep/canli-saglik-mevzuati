@@ -2,7 +2,8 @@
 id: "hsgm26-verilerin-yedeklenmesi-hakkinda"
 baslik: "Verilerin Yedeklenmesi Hakkında"
 tur: "yazi"
-sayi: "75730711"
+tarih: "2019-07-03"
+sayi: "E-75730711-719-E.126"
 birim: "Sağlık Bilgi Sistemleri Genel Müdürlüğü"
 konu: "Aile hekimliği birimlerinde kişisel sağlık verilerinin yedeklenmesinin mevzuata aykırı olmadığına ilişkin görüş."
 etiketler: ["mevzuat", "birinci-basamak"]

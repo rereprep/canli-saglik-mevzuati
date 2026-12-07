@@ -32,7 +32,7 @@ Konu : ASM'de Bulundurulması Zorunlu Santrifüj Cihazı
 
 İlgi yazıda, santrifüj cihazlarının hangi asgari teknik özelliklerle temin edilmesi gerektiğine dair Daire Başkanlığımızın görüşü istenmiş olup, bu doğrultuda gerçekleştirilen Birinci Basamak Laboratuvar Hizmetleri Bilim Kurulu toplantısında söz konusu cihazların temel teknik nitelikleri, soğutmalı/soğutmasız kullanımı ve numune bütünlüğünü koruyacak kalite kriterleri ele alınmıştır.
 
-Bu çerçevede yapılan literatür incelemeleri, uluslararası laboratuvar kalite ölçütleri ve birinci basamak sağlık hizmetlerinin gereksinimleri dikkate alınarak; ASM'lerde bulunacak santrifüj cihazlarının soğutmasız, CE sertifikalı, en az [?] (tercihen 24) tüp kapasiteli, yatay rotorlu (açılır başlıklı), 2.000 G kuvvetine ulaşabilen, kapak kilidi ve dengesizlik algılayıcısına sahip, numunelerin aşırı ısınmasını engelleyecek biçimde tasarlanmış, sıcaklık kontrollü ve 20-22 °C aralığında çalışabilir özellikte olmasının preanalitik hataları önleyeceği ve laboratuvar süreçlerinde güvenilirliği artıracağı değerlendirilmiştir.
+Bu çerçevede yapılan literatür incelemeleri, uluslararası laboratuvar kalite ölçütleri ve birinci basamak sağlık hizmetlerinin gereksinimleri dikkate alınarak; ASM'lerde bulunacak santrifüj cihazlarının soğutmasız, CE sertifikalı, en az 8 (tercihen 24) tüp kapasiteli, yatay rotorlu (açılır başlıklı), 2.000 G kuvvetine ulaşabilen, kapak kilidi ve dengesizlik algılayıcısına sahip, numunelerin aşırı ısınmasını engelleyecek biçimde tasarlanmış, sıcaklık kontrollü ve 20-22 °C aralığında çalışabilir özellikte olmasının preanalitik hataları önleyeceği ve laboratuvar süreçlerinde güvenilirliği artıracağı değerlendirilmiştir.
 
 Bilgilerini ve gereğini rica ederim.
 
