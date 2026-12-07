@@ -63,9 +63,7 @@ kontrol_edildi: true
 
 **MADDE 5 –** (1) (Değişik fıkra: 03.12.2026 tarihli ve Z-11045126-010.99-338391311 sayılı Bakan Oluru) Başhekim tarafından, sözleşmeli tabip ve uzman tabiplerin sözleşmede belirlenen hedefleri gerçekleştirip gerçekleştirmediğinin değerlendirmesi her yıl haziran ve kasım aylarının ilk yarısında yapılır. Haziran ayında gerçekleştirilecek değerlendirme, uyarı ve bilgilendirme amacı taşıyacak olup değerlendirme sonucu, değerlendirme tarihini takip eden ilk üç iş günü içerisinde ilgili hekime yazılı olarak tebliğ edilecektir. Kasım ayında gerçekleştirilecek değerlendirme ise nihai değerlendirme amacıyla yapılacaktır.
 
-(2) (Ek fıkra: 26.11.2025 tarihli ve Z-11045126-010.99-295990170 sayılı Bakan Oluru) Kasım ayında Başhekim tarafından yapılacak nihai değerlendirmelerde; ilgili ayın ilk 3 iş günü içerisinde (başhekimlerce, önceki aylara ilişkin hekimin performansı değerlendirilerek değerlendirme sonucu değerlendirme ve tebliğ dahil) yazılı olarak ilgili hekime tebliğ edilir. Bu
-
-tebliğe istinaden ilgili hekim tarafından 3 iş günü içinde değerlendirmeye esas itirazları yazılı olarak alınır. Bu itirazlar başhekim tarafından değerlendirilip verilen nihai karar ilgili hekime 2 iş günü içerisinde tebliğ edilir. Tebliğ sonrası ilgili hekim tarafından 3 iş günü içerisinde, görev yaptığı sağlık tesisi Başhekimliği aracılığıyla İl Sağlık Müdürlükleri bünyesinde oluşturulan “Sözleşmeli Personel Hizmet Hedefleri İtiraz Değerlendirme Komisyonu”na yazılı olarak başvuruda bulunulur.
+(2) (Ek fıkra: 26.11.2025 tarihli ve Z-11045126-010.99-295990170 sayılı Bakan Oluru) Kasım ayında Başhekim tarafından yapılacak nihai değerlendirmelerde; ilgili ayın ilk 3 iş günü içerisinde (başhekimlerce, önceki aylara ilişkin hekimin performansı değerlendirilerek değerlendirme sonucu değerlendirme ve tebliğ dahil) yazılı olarak ilgili hekime tebliğ edilir. Bu tebliğe istinaden ilgili hekim tarafından 3 iş günü içinde değerlendirmeye esas itirazları yazılı olarak alınır. Bu itirazlar başhekim tarafından değerlendirilip verilen nihai karar ilgili hekime 2 iş günü içerisinde tebliğ edilir. Tebliğ sonrası ilgili hekim tarafından 3 iş günü içerisinde, görev yaptığı sağlık tesisi Başhekimliği aracılığıyla İl Sağlık Müdürlükleri bünyesinde oluşturulan “Sözleşmeli Personel Hizmet Hedefleri İtiraz Değerlendirme Komisyonu”na yazılı olarak başvuruda bulunulur.
 
 (3) Yıllık imzalanan sözleşmeler yılda (Değişik ibare: 26.11.2025 tarihli ve Z-11045126-010.99-295990170 sayılı Bakan Oluru) (Değişik ibare: 03.12.2026 tarihli ve Z-11045126-010.99-338391311 sayılı Bakan Oluru) iki kez, altı aydan fazla ve bir yıldan az süreli imzalanan sözleşmeler ise yılda (Değişik ibare: 26.11.2025 tarihli ve Z-11045126-010.99-295990170 sayılı Bakan Oluru) (Değişik ibare: 03.12.2026 tarihli ve Z-11045126-010.99-338391311 sayılı Bakan Oluru) bir kez değerlendirilir. Bir mali yılda altı aydan az süreli imzalanan sözleşmeler değerlendirilmez.
 
@@ -95,9 +93,7 @@ f) Hastanın yatışı için hasta yatağının bulunmaması veya servisin olmam
 
 (9) (Ek fıkra: 03.12.2026 tarihli ve Z-11045126-010.99-338391311 sayılı Bakan Oluru) 4924 sayılı Kanunun 3 üncü maddesinin beşinci fıkrası kapsamında görevlendirilenlerin görevlendirme süreleri değerlendirme sonucunun ortalaması hesabında dikkate alınmaz.
 
-(10) (Ek fıkra: 03.12.2026 tarihli ve Z-11045126-010.99-338391311 sayılı Bakan Oluru) Sağlık kurulu raporu ile belgelendirilmesi halinde fiilen çalışılmayan süreler
-
-değerlendirme sonucunun ortalaması hesabında dikkate alınmaz.
+(10) (Ek fıkra: 03.12.2026 tarihli ve Z-11045126-010.99-338391311 sayılı Bakan Oluru) Sağlık kurulu raporu ile belgelendirilmesi halinde fiilen çalışılmayan süreler değerlendirme sonucunun ortalaması hesabında dikkate alınmaz.
 
 (11) (Ek fıkra: 03.12.2026 tarihli ve Z-11045126-010.99-338391311 sayılı Bakan Oluru) 4924 sayılı Kanun kapsamında sözleşme imzalayarak görev yapmakta iken 663 sayılı KHK nın 42 nci maddesinin yirmi ikinci fıkrası uyarınca görevlendirilenler bu usul ve esaslar kapsamında belirlenen hizmet hedeflerini gerçekleştirme yükümlülüğünden muaf tutulur.
 
