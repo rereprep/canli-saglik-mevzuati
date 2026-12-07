@@ -658,6 +658,14 @@
   "durum": "yürürlükten kaldırıldı",
   "yerine": "sb-toplum-ruh-sagligi-merkezleri-hakkinda-yonerge"
  },
+ "sb-aile-hekimligi-tarama-ve-takip-katsayisina-iliskin-yonerge": {
+  "ayri": true,
+  "ayni": "aile-hekimligi-tarama-ve-takip-katsayisina-iliskin-yonerge"
+ },
+ "sbg-103723-aile-hekimligi-tarama-ve-takip-katsayisina-iliskin-yonerge": {
+  "ayri": true,
+  "ayni": "aile-hekimligi-tarama-ve-takip-katsayisina-iliskin-yonerge"
+ },
  "aile-hekimligi-tarama-ve-takip-katsayisina-iliskin-yonerge": {
   "durum": "yürürlükten kaldırıldı",
   "yerine": "dx-aile-hekimligi-tarama-ve-takip-katsayisina-iliskin-yonerge"

@@ -567,3 +567,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 03.12: Engelli Hakları Eylem Planı genelgesi (2026/14) tam metin (OCR) + YZ notu; Atıkların Karayolunda Taşınması değişiklik tebliği kaldırıldı. rg_takip.py: DEGISIKLIK başlıkları ayrı kayıt önerilmiyor, ekrana "~ değişiklik" olarak yazılıyor.
 - Kural (kullanıcı, 05.12): Başka oturumdan depoya gelen değişiklikler ve bulunan her yeni düzenleme, birleştirmeden/eklemeden sonra kaynağıyla (RG, mevzuat.gov.tr) karşılaştırılarak doğrulanır. 2915b98 doğrulandı: eczacı tüzüğü künyesi doğru; kaynak_url mevzuat.gov.trye döndü, RG arşiv PDF ek kaynak.
 - 07.12: 6baa2f3 (4924 usul ve esaslar, 03.12.2026 değişikliği) KHGM PDF ile doğrulandı; iki sayfa geçişi birleştirildi, YZ değişiklik notu eklendi. Diğer oturumlar için AGENTS.md (püf noktaları) eklendi.
+
+- 07.12: Aile Hekimliği Tarama ve Takip Katsayısı: 103722 değişiklik metni, 1. maddede açıkça belirtilen mülga 30.06.2021/1091 yönergesine bağlandı. 2021 metninin iki kopyası mülga kayda yönlendi; 2025/277723519 ayrı kaldı, katalog sayısı HSGM üst yazısıyla doğrulandı.
