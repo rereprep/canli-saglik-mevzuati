@@ -8,6 +8,8 @@ Bu dosyayı ve handoff.md'nin son bölümlerini işe başlamadan oku. Başka bir
 - kaynak_url, metnin gerçekten alındığı adres olmalı. RG arşiv PDF'inin ilk sayfası başka düzenleme içerebilir; böyle bağlantıları ek_kaynaklar'a koy.
 - Görüntüden okunan metinlerde (OCR) ocr: true kalsın.
 
+- Kitap kaynaklarında yalnız şu adları kullan (sonuna ", s. X" eklenebilir): "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (YYYY)", "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026, İkinci Güncelleme)", "Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (YYYY)", "Özcan C. Halk Sağlığı, 2. baskı", "Özcan C., Temizer M. Sağlık Mevzuatında 2020 Yılından Sonra Yapılan Değişiklikler". Yeni kitap eklenirse site_uret.py'deki KAYNAK_ADLARI ve KAYNAK_GRUPLARI'na da ekle.
+
 ## Metni güncellerken (eski metnin üzerine yazma)
 - Değişiklik yapan düzenleme ayrı kayıt olmaz: ana metne "(Değişik/Ek/Mülga …: tarih ve sayılı Olur)" notlarıyla işlenir, sondaki değişiklik tablosuna satır eklenir, son_degisiklik güncellenir.
 - Konsolide metni PDF'ten alırken sayfa geçişlerinde bölünen paragrafları birleştir (cümle ortasında boş satır kalmasın); kaynakta olmayan başlık ekleme, kaynaktaki yazım hatalarını aynen bırak.

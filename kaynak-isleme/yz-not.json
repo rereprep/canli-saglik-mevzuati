@@ -7468,5 +7468,50 @@
   "tur": "yeni",
   "tarih": "2026-12-03",
   "not": "Aile ve Sosyal Hizmetler Bakanlığı koordinasyonunda hazırlanan II. Engelli Hakları Ulusal Eylem Planı (2026-2030), 2030 Engelsiz Vizyon Belgesi'nin uygulanmasını sürdürmek için yürürlüğe kondu. Plan, engelli bireylerin haklardan eşit yararlanmasına, topluma katılımına ve bağımsız yaşamına yönelik faaliyetler belirliyor; sorumlu kurumların bunları iş birliği içinde yürütmesi isteniyor. Planın kendisi aile.gov.tr'de yayımlanacak."
+ },
+ "hsgm26-asm-lerde-ats-kullanimi-hakkinda": {
+  "tur": "yeni",
+  "tarih": "2026-04-13",
+  "not": "Aşı uygulayan kamu ve özel birimlerin fiziki aşı stoklarını Aşı Takip Sistemi (ATS) kayıtlarıyla eşitlemesi isteniyor. Aşı talepleri ATS stoğuna göre değerlendirilecek; kayıt dışı kalan uygulamalar kamu zararı sayılabilecek."
+ },
+ "hsgm26-asi-antiserum-soguk-zincir-ve-stok-takip-sisteminin-kurdurulmasi": {
+  "tur": "yeni",
+  "tarih": "2026-04-13",
+  "not": "Halk sağlığı müdürlüklerinden ücretsiz aşı ve antiserum alan özel sağlık kuruluşlarının, 23.01.2015'te başlayan soğuk zincir ve stok takip sistemine katılması ve aşı dolaplarına sıcaklık takip cihazı kurdurması isteniyor."
+ },
+ "hsgm26-otomatik-eksternal-defibrilatorler-2025": {
+  "tur": "yeni",
+  "tarih": "2025-05-15",
+  "not": "TİTCK, ASM'lerdeki defibrilatörlerin bataryasının değiştirilmesi ve uyarı devresinin devre dışı bırakılması gibi üretici talimatı dışındaki müdahalelerin cihazı tehlikeli hale getirebileceğini, bu durumda doğacak sonuçlardan sağlık hizmet sunucusunun sorumlu olacağını bildiriyor."
+ },
+ "hsgm26-asm-de-bulundurulmasi-zorunlu-santrifuj-cihazi": {
+  "tur": "yeni",
+  "tarih": "2025-09-01",
+  "not": "ASM'lerdeki santrifüj cihazlarının soğutmasız, CE sertifikalı, yatay rotorlu, 2.000 G'ye ulaşabilen, kapak kilidi ve dengesizlik algılayıcısı olan ve 20-22 °C aralığında çalışan cihazlar olması öneriliyor."
+ },
+ "hsgm26-asm-de-kullanilan-malzemelerin-sterilizasyon-ve-dezenfeksiyonu": {
+  "tur": "yeni",
+  "tarih": "2025-07-09",
+  "not": "ASM izleme formundaki sterilizasyon sorusu için tek bir yöntem önerilmiyor; malzemelerin sterilizasyonu ve raf ömrü Dezenfeksiyon Antisepsi Sterilizasyon Rehberi'nin (2024) 14. bölümüne göre değerlendirilecek."
+ },
+ "hsgm26-asm-tabelalari-ve-ah-kaseleri": {
+  "tur": "yeni",
+  "tarih": "2012-01-13",
+  "not": "Aile sağlığı merkezi giriş ve iç tabelalarının ölçü ve içerikleri ile aile hekimlerinin reçete ve raporlarda kullanacağı kaşenin dört satırlık biçimi belirleniyor; 'Sağlık Ocağı' tabelalarının kaldırılması isteniyor."
+ },
+ "hsgm26-15-49-yas-kadin-izlemleri-hakkinda": {
+  "tur": "yeni",
+  "tarih": "2026-04-13",
+  "not": "15-49 yaş kadınların aile hekimlerince altı ay arayla yılda iki kez izlenmesi, risk değerlendirmesi ve aile planlaması danışmanlığı yapılması, izlem verilerinin düzenli girilmesi isteniyor."
+ },
+ "hsgm26-verilerin-yedeklenmesi-hakkinda": {
+  "tur": "yeni",
+  "tarih": "2026-04-13",
+  "not": "Sağlık Bilgi Sistemleri Genel Müdürlüğü, aile hekimliği birimlerinde kişisel sağlık verilerinin yedeklenmesinin 6698 sayılı Kanun ve Kişisel Sağlık Verileri Hakkında Yönetmeliğe aykırı olmadığını, aksine gerekli bir güvenlik önlemi olduğunu bildiriyor."
+ },
+ "hsgm26-sertifikali-personelin-egitimine-uygun-istihdam-edilmesi": {
+  "tur": "yeni",
+  "tarih": "2018-10-18",
+  "not": "Birinci basamakta sertifikalı ya da sertifikasız eğitim alan personelin, kamu kaynağının verimli kullanılması için eğitim aldığı halk sağlığı alanlarında görevlendirilmesi isteniyor."
  }
 }

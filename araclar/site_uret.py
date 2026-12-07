@@ -1535,6 +1535,25 @@ def duz_bloklar(govde):
                 yield ("p", blok)
 
 
+# Kitap adlarının tek biçimi (künye ve Hakkında'da gösterilir; veri dosyalarındaki eski yazımlar burada çevrilir)
+KAYNAK_ADLARI = [
+    (r"(?:T\.C\. )?Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı 2026 \(İkinci Güncelleme\)", "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026, İkinci Güncelleme)"),
+    (r"(?:T\.C\. )?Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı \((20\d\d)\)", r"Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (\1)"),
+    (r"Halk Sağlığı Hizmetleri Mevzuat Kitabı \((20\d\d)\)", r"Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (\1)"),
+    (r"Mevzuat Kitabı: Halk Sağlığı Hizmetleri İzleme ve Değerlendirme Personeli İçin \(HSGM, (20\d\d)\)", r"Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (\1)"),
+    (r"^Mevzuat Kitabı \((20\d\d)\)", r"Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (\1)"),
+    (r"Sağlık Mevzuatında 2020 Yılından Sonra Yapılan Değişiklikler \(Cemil Özcan & Mithat Temizer\)", "Özcan C., Temizer M. Sağlık Mevzuatında 2020 Yılından Sonra Yapılan Değişiklikler"),
+    (r"Özcan C\. Halk Sağlığı, 2\. baskı", "Özcan C. Halk Sağlığı, 2. baskı"),
+]
+
+
+def kaynak_ad(s):
+    s = str(s or "")
+    for desen, yeni in KAYNAK_ADLARI:
+        s = re.sub(desen, yeni, s)
+    return s
+
+
 def kunye(b):
     satirlar = [("Mevzuat Türü", TUR_TEKIL[b["tur"]])]
     if b.get("tarih"):
@@ -1552,9 +1571,9 @@ def kunye(b):
     if b.get("konu") or b.get("konu_ek"):
         satirlar.append(("Açıklama", b.get("konu_ek") or b["konu"]))
     if b.get("kaynak"):
-        satirlar.append(("Kaynak", b["kaynak"]))
+        satirlar.append(("Kaynak", kaynak_ad(b["kaynak"])))
     for k in b.get("diger_kaynaklar", []):
-        satirlar.append(("Diğer kaynak", k))
+        satirlar.append(("Diğer kaynak", kaynak_ad(k)))
     if b.get("not"):
         satirlar.append(("Not", b["not"]))
     if b.get("ocr"):
@@ -2178,13 +2197,14 @@ KAYNAK_GRUPLARI = [
     ("Kitaplar ve derlemeler", [
         ("Özcan C. Halk Sağlığı, 2. baskı (Ekler: sağlık mevzuatı listeleri)", "", r"Özcan C\. Halk Sağlığı"),
         ("Özcan C., Temizer M. Sağlık Mevzuatında 2020 Yılından Sonra Yapılan Değişiklikler", "", r"2020 Yılından Sonra"),
-        (KITAP_2026_2, KITAP_2026_2_URL, r"2026 \(İkinci Güncelleme\)"),
+        ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026, İkinci Güncelleme)", KITAP_2026_2_URL, r"2026 \(İkinci Güncelleme\)"),
         ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026)", "https://dosyamerkez.saglik.gov.tr/Eklenti/53936/0/sb-yonergevegenelge2026pdf.pdf", r"Genelgeler Kitabı \(2026\)|Genelgeler Kitabı, 7"),
         ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2025)", "https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf", r"Genelgeler Kitabı \(2025\)|2025 Yönergeler Listesi"),
         ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2024)", "https://ohsad.org/wp-content/uploads/2024/10/sb-yonerge-ve-genelge-kitabi-2024.pdf", r"Genelgeler Kitabı \(2024\)"),
-        ("Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025)", "", r"Halk Sağlığı Hizmetleri Mevzuat Kitabı"),
-        ("Mevzuat Kitabı: Halk Sağlığı Hizmetleri İzleme ve Değerlendirme Personeli İçin (HSGM, 2020)", "", r"İzleme ve Değerlendirme Personeli"),
-        ("Mevzuat Kitabı (2022)", "", r"Mevzuat Kitabı \(2022\)"),
+        ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2026)", "https://hsgm.saglik.gov.tr/depo/birimler/aile-hekimligi-egitim-ve-izleme-db/Dokumanlar/Mevzuat/mevzuat-kitabi.pdf", r"Mevzuat Kitabı \(2026\)"),
+        ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2025)", "https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf", r"Mevzuat Kitabı \(2025\)"),
+        ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2022)", "", r"Mevzuat Kitabı \(2022\)"),
+        ("Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (2020)", "", r"HSGM, 2020|Mevzuat Kitabı \(2020\)"),
     ]),
     ("İkincil kaynaklar (resmî metne ulaşılamayan birkaç kayıt için; resmî yayın değildir)", [
         ("lexpera.com.tr, memurlar.net, ttb.org.tr, mevzuat.wiki, saglikaktuel.com, portal.aifd.org.tr", "", r"lexpera|memurlar\.net|ttb\.org|mevzuat\.wiki|saglikaktuel|aifd|resmî yayın değildir"),
