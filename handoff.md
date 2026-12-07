@@ -570,3 +570,4 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 
 - 07.12: Aile Hekimliği Tarama ve Takip Katsayısı: 103722 değişiklik metni, 1. maddede açıkça belirtilen mülga 30.06.2021/1091 yönergesine bağlandı. 2021 metninin iki kopyası mülga kayda yönlendi; 2025/277723519 ayrı kaldı, katalog sayısı HSGM üst yazısıyla doğrulandı.
 - Kullanıcı kararı (07.12): AGENTS.md'yi yalnız bu (ana) oturum günceller; her güncellemede yeni kuralları buraya işle. Dot yalnız okur.
+- 07.12: Hakkında kaynakları KAYNAK_GRUPLARI ile 4 başlıkta toplandı (resmî siteler, kitaplar, ikincil, atıftan künye); her satırda bağlantı ve kayıt sayısı. Yeni kaynak türü eklenirse KAYNAK_GRUPLARI desenine ekle.

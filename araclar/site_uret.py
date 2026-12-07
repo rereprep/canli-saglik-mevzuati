@@ -2163,26 +2163,71 @@ def ara_sayfasi():
     return sayfa("Detaylı Arama", icerik, "")
 
 
-def hakkinda_sayfasi(belgeler):
-    kaynaklar = sorted({b.get("kaynak", "").split(", s.")[0] for b in belgeler.values() if b.get("kaynak")})
-    kaynak_url = {"Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026)":
-                  "https://dosyamerkez.saglik.gov.tr/Eklenti/53936/0/sb-yonergevegenelge2026pdf.pdf",
-                  KITAP_2026_2: KITAP_2026_2_URL,
-                  "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2024)":
-                  "https://ohsad.org/wp-content/uploads/2024/10/sb-yonerge-ve-genelge-kitabi-2024.pdf"}
-    if any(str(x).startswith(KITAP_2026_2) for b in belgeler.values() for x in b.get("diger_kaynaklar", [])):
-        kaynaklar = sorted(set(kaynaklar) | {KITAP_2026_2})
+# Hakkında sayfasındaki kaynak listesi: her kaydın kaynak satırı bu gruplardan birine düşer
+KAYNAK_GRUPLARI = [
+    ("Resmî kaynaklar", [
+        ("Mevzuat Bilgi Sistemi (mevzuat.gov.tr)", "https://www.mevzuat.gov.tr/", r"Mevzuat Bilgi Sistemi|mevzuat\.gov\.tr"),
+        ("Resmî Gazete (resmigazete.gov.tr)", "https://www.resmigazete.gov.tr/", r"Resm[iî] Gazete"),
+        ("TBMM kanun metinleri", "https://www.tbmm.gov.tr/", r"TBMM"),
+        ("T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)", "https://hsgm.saglik.gov.tr/tr/mevzuat.html", r"Halk Sağlığı Genel Müdürlüğü|(?<!a)hsgm\.saglik"),
+        ("T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü (shgm.saglik.gov.tr)", "https://shgm.saglik.gov.tr/", r"SHGM|shgm\.saglik"),
+        ("T.C. Sağlık Bakanlığı Acil Sağlık Hizmetleri Genel Müdürlüğü (ashgm.saglik.gov.tr)", "https://ashgm.saglik.gov.tr/", r"ASHGM|ashgm\.saglik"),
+        ("T.C. Sağlık Bakanlığı Kamu Hastaneleri Genel Müdürlüğü (khgm.saglik.gov.tr)", "https://khgm.saglik.gov.tr/", r"Kamu Hastaneleri Genel Müdürlüğü|khgm"),
+        ("T.C. Sağlık Bakanlığı mevzuat sayfası ve dosya arşivi (saglik.gov.tr)", "https://www.saglik.gov.tr/TR-10357/saglik-mevzuati.html", r"Sağlık Bakanlığı|saglik\.gov\.tr|Resmî kurum sitesi"),
+    ]),
+    ("Kitaplar ve derlemeler", [
+        ("Özcan C. Halk Sağlığı, 2. baskı (Ekler: sağlık mevzuatı listeleri)", "", r"Özcan C\. Halk Sağlığı"),
+        ("Özcan C., Temizer M. Sağlık Mevzuatında 2020 Yılından Sonra Yapılan Değişiklikler", "", r"2020 Yılından Sonra"),
+        (KITAP_2026_2, KITAP_2026_2_URL, r"2026 \(İkinci Güncelleme\)"),
+        ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026)", "https://dosyamerkez.saglik.gov.tr/Eklenti/53936/0/sb-yonergevegenelge2026pdf.pdf", r"Genelgeler Kitabı \(2026\)|Genelgeler Kitabı, 7"),
+        ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2025)", "", r"Genelgeler Kitabı \(2025\)|2025 Yönergeler Listesi"),
+        ("Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2024)", "https://ohsad.org/wp-content/uploads/2024/10/sb-yonerge-ve-genelge-kitabi-2024.pdf", r"Genelgeler Kitabı \(2024\)"),
+        ("Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025)", "", r"Halk Sağlığı Hizmetleri Mevzuat Kitabı"),
+        ("Mevzuat Kitabı: Halk Sağlığı Hizmetleri İzleme ve Değerlendirme Personeli İçin (HSGM, 2020)", "", r"İzleme ve Değerlendirme Personeli"),
+        ("Mevzuat Kitabı (2022)", "", r"Mevzuat Kitabı \(2022\)"),
+    ]),
+    ("İkincil kaynaklar (resmî metne ulaşılamayan birkaç kayıt için; resmî yayın değildir)", [
+        ("lexpera.com.tr, memurlar.net, ttb.org.tr, mevzuat.wiki, saglikaktuel.com, portal.aifd.org.tr", "", r"lexpera|memurlar\.net|ttb\.org|mevzuat\.wiki|saglikaktuel|aifd|resmî yayın değildir"),
+    ]),
+    ("Başka düzenlemedeki atıftan oluşturulan künyeler", [
+        ("Metni bulunamayan mülga ya da değiştirilmiş düzenlemeler; künye, onları kaldıran veya değiştiren düzenlemedeki atıftan alınmıştır", "", r"atıf"),
+    ]),
+]
 
-    def kaynak_li(k):
-        u = next((u for ad, u in kaynak_url.items() if k.startswith(ad)), "")
-        return f'<li>{e(k)} — <a href="{e(u)}" rel="noopener" target="_blank">{e(u)}</a></li>' if u else f"<li>{e(k)}</li>"
-    lis = "".join(kaynak_li(k) for k in kaynaklar if k)
+
+def _kaynak_grubu(k):
+    import re as _r
+    for gi in (3, 2, 1, 0):  # özelden genele: atıf, ikincil, kitap, resmî site
+        for oi, (_, _, desen) in enumerate(KAYNAK_GRUPLARI[gi][1]):
+            if _r.search(desen, k):
+                return gi, oi
+    return None
+
+
+def hakkinda_sayfasi(belgeler):
+    say = {}
+    for b in belgeler.values():
+        bul = {_kaynak_grubu(str(k)) for k in [b.get("kaynak")] + list(b.get("diger_kaynaklar", [])) if k}
+        for x in bul - {None}:
+            say[x] = say.get(x, 0) + 1
+    bolumler = []
+    for gi, (gad, ogeler) in enumerate(KAYNAK_GRUPLARI):
+        lis = ""
+        for oi, (ad, url, _) in enumerate(ogeler):
+            n = say.get((gi, oi), 0)
+            if not n:
+                continue
+            adh = f'<a href="{e(url)}" rel="noopener" target="_blank">{e(ad)}</a>' if url else e(ad)
+            lis += f'<li>{adh} <span class="kucuk">({n} kayıt)</span></li>'
+        if lis:
+            bolumler.append(f"<h3>{e(gad)}</h3><ul>{lis}</ul>")
+    lis = "".join(bolumler)
     icerik = f"""<h1>Hakkında</h1>
 <p class="ithaf-buyuk"><em>Her zaman ufkumu açan Prof. Dr. Cemil Özcan'a en derin saygılarımla.</em></p>
 <p>Siteyi düzenleyen: <strong>Mithat Temizer</strong> — <a href="mailto:{ILETISIM}">{ILETISIM}</a></p>
 <p>Canlı Sağlık Mevzuatı, mevzuat.gov.tr örneğinde olduğu gibi sağlık alanındaki düzenlemeleri tek yerde toplamayı amaçlar. Resmî Gazete'de yayımlanan kanun ve yönetmeliklerin yanında, Resmî Gazete'de yayımlanmadığı için ulaşılması güç olan yönerge, genelge ve Sağlık Bakanlığı yazışmalarını da içerir.</p>
 <p>Her tam metinli belge Word (.docx) ve PDF olarak indirilebilir. Tam metni henüz eklenmemiş kayıtlarda künye ve resmî kaynağa bağlantı yer alır.</p>
-<h2>Kaynaklar <span class="h2-not">(her mevzuattaki kaynak kısmından derlenerek oluşturulmuştur)</span></h2><ul>{lis}<li>mevzuat.gov.tr, saglik.gov.tr ve resmigazete.gov.tr</li></ul>
+<h2>Kaynaklar <span class="h2-not">(her mevzuattaki kaynak kısmından derlenerek oluşturulmuştur)</span></h2><p class="kucuk">Her mevzuatın sayfasındaki künyede, metnin alındığı kaynak ve bağlantısı ayrıca yazılıdır.</p>{lis}
 <h2>Uyarı</h2><p>Metinler basılı derlemelerden otomatik olarak aktarılmıştır ve aktarım hataları içerebilir. Güncel ve bağlayıcı metin için Resmî Gazete ve ilgili kurumun yayını esas alınmalıdır. Gözden kaçan bir mevzuatı, hatayı ya da önerinizi <a href="mailto:{ILETISIM}?subject=Canl%C4%B1%20Sa%C4%9Fl%C4%B1k%20Mevzuat%C4%B1%20%E2%80%93%20Bildirim">{ILETISIM}</a> adresine yazabilirsiniz. Her mevzuat sayfasındaki “Hata bildir / öneri gönder” bağlantısı, e-postayı o sayfanın adıyla birlikte hazırlar. GitHub kullananlar depoda konu (issue) da açabilir.</p>
 <p class="kucuk">Son güncelleme: {dt.date.today().strftime('%d.%m.%Y')}</p>"""
     return sayfa("Hakkında", icerik, "")
