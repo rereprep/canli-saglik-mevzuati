@@ -958,6 +958,20 @@ def metin_benzer(a, b):
     return difflib.SequenceMatcher(None, x, y).ratio() >= 0.8
 
 
+def _onceki_ekle(ana, diger):
+    """Birleştirilen kopyanın metni ana metinden farklıysa (ör. kitaptaki eski hali) sitede ayrı sayfa olarak korunur."""
+    if not diger.get("tam_metin") or not diger.get("govde") or not ana.get("govde"):
+        return
+    import difflib
+    x, y = sade(ana["govde"]), sade(diger["govde"])
+    if min(len(x), len(y)) / max(len(x), len(y), 1) > 0.95 and difflib.SequenceMatcher(None, x[:6000], y[:6000]).ratio() >= 0.97:
+        return  # aynı metnin başka kaynaktaki kopyası
+    ana.setdefault("onceki_metinler", []).append({
+        "tur": diger["tur"], "id": diger["id"], "kaynak": diger.get("kaynak", ""), "govde": diger["govde"],
+        "ocr": diger.get("ocr"), "duzeltildi": diger.get("duzeltildi"), "kaynak_url": diger.get("kaynak_url", "")})
+    ana["onceki_metinler"] += diger.get("onceki_metinler", [])
+
+
 def birlestir(ana, diger):
     # Daha eksiksiz başlığı koru (ör. kısaltma ve "Yönergesi" eki olan)
     if len(diger.get("baslik", "")) > len(ana.get("baslik", "")) and sade(ana.get("baslik", "")) in sade(diger["baslik"]) \
@@ -965,6 +979,7 @@ def birlestir(ana, diger):
         ana["baslik"] = diger["baslik"]
     ana.setdefault("eski_kimlikler", []).append((diger["tur"], diger["id"]))
     ana["eski_kimlikler"] += diger.get("eski_kimlikler", [])
+    _onceki_ekle(ana, diger)
     for alan in ("tarih", "sayi", "rg_tarih", "rg_sayi", "birim", "konu", "etiketler", "kaynak_url"):
         if diger.get(alan) and not ana.get(alan):
             ana[alan] = diger[alan]
@@ -1082,6 +1097,7 @@ def tekillestir(liste):
             ana = kume[0]
             for diger in kume[1:]:
                 ana.setdefault("eski_kimlikler", []).append((diger["tur"], diger["id"]))
+                _onceki_ekle(ana, diger)
                 for alan in ("tarih", "sayi", "rg_tarih", "rg_sayi", "birim", "konu", "etiketler", "kaynak_url"):
                     if diger.get(alan) and not ana.get(alan):
                         ana[alan] = diger[alan]
@@ -1572,8 +1588,10 @@ def kunye(b):
         satirlar.append(("Açıklama", b.get("konu_ek") or b["konu"]))
     if b.get("kaynak"):
         satirlar.append(("Kaynak", kaynak_ad(b["kaynak"])))
+    _onc = {o.get("kaynak") for o in b.get("onceki_metinler", [])}
     for k in b.get("diger_kaynaklar", []):
-        satirlar.append(("Diğer kaynak", kaynak_ad(k)))
+        if k not in _onc:
+            satirlar.append(("Diğer kaynak", kaynak_ad(k)))
     if b.get("not"):
         satirlar.append(("Not", b["not"]))
     if b.get("ocr"):
@@ -1637,6 +1655,12 @@ def belge_sayfasi(b):
     if kaynaklar:
         baglar = "<br>".join(f'<a href="{e(u)}" rel="noopener" target="_blank">{e(u)}</a>' for u in kaynaklar)
         k += f'<tr><th>Resmî Kaynak</th><td>{baglar}</td></tr>'
+    if b.get("onceki_metinler"):
+        lis = "<br>".join(f'<a href="{kok}mevzuat/{e(o["tur"])}/{e(o["id"])}.html">{e(kaynak_ad(o.get("kaynak")) or "Metin")}</a>'
+                          for o in b["onceki_metinler"])
+        k += f'<tr><th>Diğer Kaynaktaki Metin</th><td>{lis}</td></tr>'
+    if b.get("guncel"):
+        k += f'<tr><th>Esas Alınan Metin</th><td><a href="{kok}mevzuat/{e(b["guncel"][0])}/{e(b["guncel"][1])}.html">{e(b["baslik"])}</a></td></tr>'
     def _bag(kimlik):
         if kimlik not in _KIMLIK:
             return ""
@@ -2513,7 +2537,27 @@ def main():
         eskiler = list(b.get("eski_kimlikler", []))
         if b.get("eski_tur") and b["eski_tur"] != b["tur"]:  # türü değiştirilen kaydın eski adresi
             eskiler.append((b["eski_tur"], b["id"]))
+        onceki_idler = set()
+        for o in b.get("onceki_metinler", []):
+            onceki_idler.add(o["id"])
+            ob = dict(b, id=o["id"], tur=o["tur"], govde=o["govde"], kaynak=o.get("kaynak", ""), kaynak_url=o.get("kaynak_url", ""),
+                      ocr=o.get("ocr"), duzeltildi=o.get("duzeltildi"), diger_kaynaklar=[], ek_kaynaklar=[], onceki_metinler=[], eski_kimlikler=[],
+                      degisiklikler=[], guncel=(b["tur"], b["id"]),
+                      not_="")
+            ob["not"] = ("Bu sayfa belgenin yukarıdaki kaynakta yer alan metnidir. Sitede esas alınan metinden farklı olabilir "
+                         "(ör. belgenin önceki hali ya da farklı bir aktarım); esas alınan metin için aşağıdaki bağlantıya bakınız.")
+            ok = CIKTI / "mevzuat" / o["tur"]
+            ok.mkdir(parents=True, exist_ok=True)
+            (ok / f"{o['id']}.html").write_text(belge_sayfasi(ob), encoding="utf-8")
+            if not a.hizli:
+                for ad, uretici in (("docx", word_uret), ("pdf", pdf_uret)):
+                    try:
+                        uretici(ob, ok / f"{o['id']}.{ad}")
+                    except Exception as hata:
+                        hatalar.append(f"{o['id']}.{ad}: {hata}")
         for eski_tur, eski_id in eskiler:
+            if eski_id in onceki_idler:
+                continue
             # Birleştirilen kopyaların adresleri çalışmaya devam etsin
             hedef_klasor = CIKTI / "mevzuat" / eski_tur
             hedef_klasor.mkdir(parents=True, exist_ok=True)
