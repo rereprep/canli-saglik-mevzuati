@@ -581,3 +581,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 07.12: Türkiye Sağlık Raporu 2025 bağlantısı kullanıcının verdiği İÜ AVESİS PDF'i (avesis.istanbul.edu.tr/yayin/2c86669f-.../document.pdf, 1180 s., bölüm PDF s. 148; #page=148). HASUDER icerik sunucusu erişilemiyor.
 
 - 2026-12-08: Birleştirilen kopyaların metni esas metinden farklıysa (benzerlik <0,97) artık yönlendirme yerine kendi adresinde tam sayfa üretiliyor (site_uret._onceki_ekle, b["onceki_metinler"]). Esas sayfada "Diğer Kaynaktaki Metin" satırı, eski sayfada "Esas Alınan Metin" bağlantısı ve açıklama notu var; arama dizinine girmiyor. 186 metin / 151 kayıt. Adında usul ve esas geçen 6 resmî yazı incelendi: hepsi üst yazı, yazı olarak kaldı.
+
+- 2026-12-08: Birleştirilen 186 kopya elle incelendi; kararlar kaynak-isleme/onceki-metin-kararlari.json (ayni 156, onceki 31, ayri 2, onek 1; 7 kopya esas yapıldı: Yenidoğan Tarama, İl Ambulans, Mesai Dışı, Kadro Standartları, Akkiz, Performans, Kızamık). Esas sayfada "Önceki Metin", eski sayfada "Güncel Metin". Kural AGENTS.md "Birleştirilen kopyalar" bölümünde.

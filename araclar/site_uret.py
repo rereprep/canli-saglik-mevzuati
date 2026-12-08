@@ -115,6 +115,10 @@ def belgeleri_oku():
             if deger and (not veri.get(alan) or alan in ("baslik", "konu", "etiketler")):
                 veri[alan] = deger
         veri.update({a: d for a, d in elle.get(veri["id"], {}).items() if a != "gizle"})
+        if veri["id"] in _kararlar()["esas"]:  # elle: bu kopyanın metni daha yeni, esas alınır
+            veri["tercih"] = True
+        if _kararlar()["karar"].get(veri["id"]) == "ayri":  # elle: aynı adlı başka belge
+            veri["ayri"] = True
         alanlari_duzelt(veri)
         veri["govde"] = govde_temizle(govde, veri)
         # Yalnız başlık satırı kalmış (metni aktarılamamış) kayıt künye olarak gösterilir
@@ -958,14 +962,45 @@ def metin_benzer(a, b):
     return difflib.SequenceMatcher(None, x, y).ratio() >= 0.8
 
 
+_KARAR = None
+_NOT_TARIH = re.compile(r"(?:Değişik|Ek|Mülga|İptal|Yürürlükten kaldır)[^()\n]{0,60}?(\d{1,2})\s*[./]\s*(\d{1,2})\s*[./]\s*((?:19|20)\d\d)", re.I)
+
+
+def _kararlar():
+    """kaynak-isleme/onceki-metin-kararlari.json: birleştirilen kopyalar için elle verilmiş kararlar (bkz. AGENTS.md)."""
+    global _KARAR
+    if _KARAR is None:
+        yol = KOK / "kaynak-isleme" / "onceki-metin-kararlari.json"
+        d = json.loads(yol.read_text(encoding="utf-8")) if yol.exists() else {}
+        _KARAR = {"karar": d.get("karar", {}), "esas": set(d.get("esas", []))}
+    return _KARAR
+
+
+def _degisiklik_tarihleri(g):
+    out = set()
+    for d, a, y in _NOT_TARIH.findall(g or ""):
+        try:
+            out.add(f"{int(y)}-{int(a):02d}-{int(d):02d}")
+        except ValueError:
+            pass
+    return out
+
+
 def _onceki_ekle(ana, diger):
-    """Birleştirilen kopyanın metni ana metinden farklıysa (ör. kitaptaki eski hali) sitede ayrı sayfa olarak korunur."""
+    """Birleştirilen kopyanın metni için karar: önceki hal ise ayrı sayfada "Önceki Metin" olarak korunur;
+    aynı metnin başka aktarımıysa tek metin kalır (kopyanın adresi esas metne yönlenir)."""
     if not diger.get("tam_metin") or not diger.get("govde") or not ana.get("govde"):
         return
-    import difflib
-    x, y = sade(ana["govde"]), sade(diger["govde"])
-    if min(len(x), len(y)) / max(len(x), len(y), 1) > 0.95 and difflib.SequenceMatcher(None, x[:6000], y[:6000]).ratio() >= 0.97:
-        return  # aynı metnin başka kaynaktaki kopyası
+    karar = _kararlar()["karar"].get(diger["id"])
+    if karar is None:  # incelenmemiş yeni birleşme: esas metinde kopyada olmayan daha yeni değişiklik notu varsa önceki hal
+        ta, td = _degisiklik_tarihleri(ana["govde"]), _degisiklik_tarihleri(diger["govde"])
+        yeni = ta - td
+        karar = "onceki" if yeni and (not td or max(yeni) > max(td)) else "ayni"
+    if karar == "onek":  # ör. üst yazı + ek: iki parça tek metinde birleşir
+        ana["govde"] = diger["govde"].rstrip() + "\n\n" + ana["govde"]
+        return
+    if karar != "onceki":
+        return
     ana.setdefault("onceki_metinler", []).append({
         "tur": diger["tur"], "id": diger["id"], "kaynak": diger.get("kaynak", ""), "govde": diger["govde"],
         "ocr": diger.get("ocr"), "duzeltildi": diger.get("duzeltildi"), "kaynak_url": diger.get("kaynak_url", "")})
@@ -1656,11 +1691,11 @@ def belge_sayfasi(b):
         baglar = "<br>".join(f'<a href="{e(u)}" rel="noopener" target="_blank">{e(u)}</a>' for u in kaynaklar)
         k += f'<tr><th>Resmî Kaynak</th><td>{baglar}</td></tr>'
     if b.get("onceki_metinler"):
-        lis = "<br>".join(f'<a href="{kok}mevzuat/{e(o["tur"])}/{e(o["id"])}.html">{e(kaynak_ad(o.get("kaynak")) or "Metin")}</a>'
+        lis = "<br>".join(f'<a href="{kok}mevzuat/{e(o["tur"])}/{e(o["id"])}.html">{e(kaynak_ad(o.get("kaynak")) or "Önceki metin")}</a>'
                           for o in b["onceki_metinler"])
-        k += f'<tr><th>Diğer Kaynaktaki Metin</th><td>{lis}</td></tr>'
+        k += f'<tr><th>Önceki Metin</th><td>{lis}</td></tr>'
     if b.get("guncel"):
-        k += f'<tr><th>Esas Alınan Metin</th><td><a href="{kok}mevzuat/{e(b["guncel"][0])}/{e(b["guncel"][1])}.html">{e(b["baslik"])}</a></td></tr>'
+        k += f'<tr><th>Güncel Metin</th><td><a href="{kok}mevzuat/{e(b["guncel"][0])}/{e(b["guncel"][1])}.html">{e(b["baslik"])}</a></td></tr>'
     def _bag(kimlik):
         if kimlik not in _KIMLIK:
             return ""
@@ -2544,8 +2579,8 @@ def main():
                       ocr=o.get("ocr"), duzeltildi=o.get("duzeltildi"), diger_kaynaklar=[], ek_kaynaklar=[], onceki_metinler=[], eski_kimlikler=[],
                       degisiklikler=[], guncel=(b["tur"], b["id"]),
                       not_="")
-            ob["not"] = ("Bu sayfa belgenin yukarıdaki kaynakta yer alan metnidir. Sitede esas alınan metinden farklı olabilir "
-                         "(ör. belgenin önceki hali ya da farklı bir aktarım); esas alınan metin için aşağıdaki bağlantıya bakınız.")
+            ob["not"] = ("Bu sayfa belgenin önceki metnidir; sonraki değişiklikler işlenmemiştir. "
+                         "Güncel metin için aşağıdaki bağlantıya bakınız.")
             ok = CIKTI / "mevzuat" / o["tur"]
             ok.mkdir(parents=True, exist_ok=True)
             (ok / f"{o['id']}.html").write_text(belge_sayfasi(ob), encoding="utf-8")

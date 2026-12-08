@@ -16,6 +16,15 @@ Bu dosyayı ve handoff.md'nin son bölümlerini işe başlamadan oku. Başka bir
 - Değişiklikten sonra kaynak-isleme/yz-not.json'a {tur: "degisiklik", tarih: değişikliğin tarihi, not} ekle (≤450 karakter, metinde amaç yoksa amaç uydurma).
 - Aynı belgenin ikinci kaydını açma; varsa birleştir (tercih: true / elle-duzeltme "ayni"/"esi").
 
+## Birleştirilen kopyalar: önceki metin mi, aynı metin mi?
+Aynı belge birden çok kaynaktan (ör. saglik.gov.tr, yönerge-genelge kitapları, mevzuat.gov.tr) gelip birleştirildiğinde, esas alınmayan kopyanın metni için karar ver ve kaynak-isleme/onceki-metin-kararlari.json'a yaz (kullanıcı kuralı):
+- **Belgenin eski hali ise "onceki":** tarih ve içerikten anlaşılır. Esas metinde kopyada olmayan daha sonraki değişiklik notları (Değişik/Ek/Mülga …, sonraki Olur/Onay) varsa, ya da kopya aynı konudaki daha eski tarihli metinse. Kopya kendi adresinde ayrı sayfa olarak kalır; esas sayfada "Önceki Metin", eski sayfada "Güncel Metin" bağlantısı görünür.
+- **Aynı metnin farklı aktarımı ise "ayni":** OCR farkı, eksik/kısmi aktarım, yalnız üst yazı, biçim farkı. Tek metin kalır; kopyanın adresi esas metne yönlenir, kaynağı "Diğer kaynak" olarak künyede durur.
+- **Kopya esas metinden daha yeniyse:** kopyanın kimliğini "esas" listesine koy (metni esas alınır) ve eski esasın kimliğine "onceki" yaz. Aynı metnin daha eksiksiz aktarımıysa yine "esas" listesine koy, eski esasa "ayni" yaz.
+- **Aynı adlı ama farklı belge ise "ayri":** birleştirilmez, ayrı kayıt olur.
+- **Üst yazı + ek gibi tamamlayıcı parçalar ise "onek":** kopya metni esas metnin başına eklenir.
+Karar verilmemiş yeni birleşmelerde site_uret._onceki_ekle kendiliğinden karar verir: esas metinde daha yeni değişiklik notu varsa "onceki", yoksa "ayni". Bu kendiliğinden karar yerine metinleri okuyup elle karar yaz.
+
 ## Kapsam kararları (kullanıcı)
 - Kanun/KHK listesi Cemil Özcan kitabının ekleriyle sınırlı (657, 2547, 4924 ve 663 istisna). SUT, 1 ve 4 sayılı CBK'nin tarihli sürümleri kapsam dışı.
 - Mülga ama metni olmayan düzenleme künye olarak eklenir (durum, kaldiran). Açıkça kaldırılmamış ama dayanağı kaldırılmış olanlar kaynak-isleme/dayanak-kaldirildi.json'a.
