@@ -1,6 +1,9 @@
 ---
 id: "hsgm-888-sahu-sozlesmeli-aile-hekimlerine-verilecek-aile-hekimligi-uzmanlik-egi"
 baslik: "SAHU Sözleşmeli Aile Hekimlerine Verilecek Aile Hekimliği Uzmanlık Eğitimi Usul ve Esasları"
+tarih: "2025-09-29"
+sayi: "288931079"
+not: "29.09.2025 tarihli ve 288931079 sayılı Makam Oluru ile yürürlüğe konulmuş; 14.04.2026 tarihli ve 2816 sayılı TUK Kararı doğrultusunda güncellenerek 08.10.2026 tarihli ve E-19831278-422.99-331720478 sayılı yazı ile duyurulmuştur. Metin güncellenmiş halidir."
 tur: "yonerge"
 birim: "Aile Hekimliği Eğitim ve İzleme Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"

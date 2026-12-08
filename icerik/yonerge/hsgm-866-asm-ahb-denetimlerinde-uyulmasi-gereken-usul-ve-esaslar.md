@@ -1,6 +1,9 @@
 ---
 id: "hsgm-866-asm-ahb-denetimlerinde-uyulmasi-gereken-usul-ve-esaslar"
 baslik: "ASM-AHB Denetimlerinde Uyulması Gereken Usul ve Esaslar"
+tarih: "2025-12-31"
+sayi: "E-19831278-663.02-299342014"
+not: "Usul ve esaslar, Halk Sağlığı Genel Müdürlüğünün 31.12.2025 tarihli ve E-19831278-663.02-299342014 sayılı yazısının ekidir; tarih ve sayı bu yazıya aittir (ayrı bir onay tarihi yayımlanmamıştır)."
 tur: "yonerge"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
