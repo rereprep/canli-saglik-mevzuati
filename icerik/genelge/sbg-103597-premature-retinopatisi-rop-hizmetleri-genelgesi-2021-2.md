@@ -3,30 +3,32 @@ id: "sbg-103597-premature-retinopatisi-rop-hizmetleri-genelgesi-2021-2"
 baslik: "Prematüre Retinopatisi (ROP) Hizmetleri Genelgesi (2021/2)"
 tur: "genelge"
 sayi: "2021/2"
+tarih: "2021-04-22"
 birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-103597/premature-retinopatisi-rop-hizmetleri-genelgesi-20212.html"
+kaynak_url: "https://dosyamerkez.saglik.gov.tr/Eklenti/40672/0/2021-2-sayili-premature-retinopatisi-rop-hizmetleri-hakkinda-genelgepdf.pdf"
+ek_kaynaklar: ["https://shgmshpdb.saglik.gov.tr/TR-82784/20212-sayili-premature-retinopatisi-hizmetleri--genelgemiz--yayimlanmistir.html", "https://www.saglik.gov.tr/TR-103597/premature-retinopatisi-rop-hizmetleri-genelgesi-20212.html"]
+not: "Belge tarihi ve evrak sayısı resmî nüshanın ilk sayfasındaki kayıt şerhinden alınmıştır. Evrak sayısı: E-54567092-010.06.02-2306."
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
 ---
 
-**2.3.35. Prematüre Retinopatisi (ROP) Hizmetleri Genelgesi** (2021/2)
-
 ### T.C.
 ### SAĞLIK BAKANLIĞI
 Sağlık Hizmetleri Genel Müdürlüğü
 
-Sayı : E-54567092-010.03-  
+Sayı : E-54567092-010.03
+
 Konu : Prematüre Retinopatisi (ROP) Hizmetleri
 
 ### GENELGE
 ### 2021/2
 
-Prematüre retinopatisi (ROP), prematürelerde görülen retina damarlarının gelişimsel bozukluğuna bağlı olarak gelişen bir göz hastalığıdır. Gebelik haftası, düşük doğum ağırlığı, uygulanan oksijen tedavisinin süresi ve konsantrasyonunun ROP için en iyi bilinen risk faktörü olmasının yanı sıra, prematüre bebeğin ek hastalıklarının, uygulanan tedavilerin ve girişimsel işlemlerin de ROP gelişimi için risk oluşturduğu bilinmektedir.
+Prematüre retinopatisi (ROP), prematürelerde görülen retina damarlarının gelişimsel bozukluğuna bağlı olarak gelişen bir göz hastalığıdır. Gebelik haftası, düşük doğum ağırlığı, uygulanan oksijen tedavisinin süresi ve konsantrasyonunun ROP için en iyi bilinen risk faktörü olmasının yanı sıra, prematüre bebeğin ek hastalıklarının, uygulanan tedavilerin ve girişimsel işlemlerin de ROP gelişiminde rol oynadığı düşünülmektedir.
 
-ROP sıklığı ülkelerin gelişmişlik düzeyleri ve yenidoğan yoğun bakım servislerinin hasta bakım kaliteleri ile ilişki göstermektedir. Ülkemizde her yıl canlı doğan bebekler içerisindeki prematüre sıklığı, bu prematürelerde gerçekleştirilen ROP taramaları sıklığı, ROP hastalığının tedavi edilmediği takdirde kalıcı körlükle sonuçlanması, erken tanı ve doğru zamanda uygun tedaviler ile kalıcı körlük riskinin yüksek düzeyde azalmasının sağlanması sebebiyle Bakanlığımızca ROP hizmetleri ile ilgili iş ve işlemlerin düzenlenmesi ihtiyacı hasıl olmuştur.
+ROP sıklığı ülkelerin gelişmişlik düzeyleri ve yenidoğan yoğun bakım servislerinin hasta bakım kaliteleri ile ilişki göstermektedir. Ülkemizde her yıl canlı doğan bebekler içerisindeki prematüre sıklığı, bu prematürelerde gerçekleştirilen ROP taramaları sıklığı, ROP hastalığının tedavi edilmediği takdirde kalıcı körlükle sonuçlanması, erken tanı ve doğru zamanda uygun tedaviler ile kalıcı körlük riskinin yüksek düzeyde azalmasının sağlanması sebebiyle Bakanlığımızca ROP hizmetleri ile ilgili iş ve işlemlerin düzenlenmesi ihtiyacı doğmuştur.
 
 Bu kapsamda, ülkemizde sunulacak ROP hizmetine ilişkin usul ve esaslar aşağıda düzenlenmiştir.
 
@@ -68,7 +70,7 @@ ifade eder.
 
 4.1. ROP merkezleri, faaliyet izni ile kurulur.
 
-4.2. Faaliyet izni için ROP merkezlerine ait başvuru, sağlık tesisi yöneticisi tarafından Ek-1'de yer alan "Faaliyet İzni Başvuru Formu" ile birlikte il sağlık müdürlüğüne yapılır.
+4.2. Faaliyet izni için ROP merkezlerine ait başvuru, sağlık tesisi yöneticisi tarafından Ek-1 de yer alan "Faaliyet İzni Başvuru Formu" ile birlikte il sağlık müdürlüğüne yapılır.
 
 4.3. Başvuru, il sağlık müdürlüğünce incelenir ve bu Genelgeye göre oluşturulan denetim ekibince yerinde inceleme yapılır.
 
@@ -78,7 +80,7 @@ ifade eder.
 
 ### 5. ROP merkezlerinin denetim usul ve esasları
 
-5.1. ROP merkezleri, şikâyet veya ihbar üzerine yapılan olağan dışı denetimler hariç olmak üzere, yılda en az bir kere ROP merkezi sınıflamasına uygun olarak Ek-2'de yer alan "Yerinde Denetim ve Değerlendirme Formu"na göre il sağlık müdürlüklerince denetlenir. İl sağlık müdürlüğü, denetim sonuçlarını değerlendirir ve tespit edilen sorun ve aksaklıklarla ilgili gerekli tedbirleri alır. Lüzumu halinde denetim sonuçlarını raporlar ve Sağlık Bakanlığına bildirir. Sağlık Bakanlığı gerekli gördüğü hallerde Bakanlıkça oluşturulacak denetim ekibine de denetim yaptırabilir.
+5.1. ROP merkezleri, şikâyet veya ihbar üzerine yapılan olağan dışı denetimler hariç olmak üzere, yılda en az bir kere ROP merkezi sınıflamasına uygun olarak Ek-2 de yer alan "Yerinde Denetim ve Değerlendirme Formu"na göre il sağlık müdürlüklerince denetlenir. İl sağlık müdürlüğü, denetim sonuçlarını değerlendirir ve tespit edilen sorun ve aksaklıklarla ilgili gerekli tedbirleri alır. Lüzumu halinde denetim sonuçlarını raporlar ve Sağlık Bakanlığına bildirir. Sağlık Bakanlığı gerekli gördüğü hallerde Bakanlıkça oluşturulacak denetim ekibine de denetim yaptırabilir.
 
 5.2. İl sağlık müdürlüğü tarafından, ROP merkezleri denetimleri için sağlık hizmetleri başkanının veya sağlık hizmetleri başkan yardımcısının başkanlığında bir neonatoloji uzmanı ile bir göz hastalıkları uzmanının katılımı ile denetim ekibi oluşturulur. Neonatoloji uzmanının olmadığı illerde yerine çocuk sağlığı ve hastalıkları uzmanı denetim ekibine dahil edilir.
 
@@ -101,13 +103,16 @@ Bakan a.
 Bakan Yardımcısı
 
 Ek:  
-1- Faaliyet İzni Başvuru Formu  
-2- Yerinde Denetim ve Değerlendirme Formu
+1- [Faaliyet İzni Başvuru Formu](https://dosyamerkez.saglik.gov.tr/Eklenti/40672/0/2021-2-sayili-premature-retinopatisi-rop-hizmetleri-hakkinda-genelgepdf.pdf#page=4)
+
+2- [Yerinde Denetim ve Değerlendirme Formu](https://dosyamerkez.saglik.gov.tr/Eklenti/40672/0/2021-2-sayili-premature-retinopatisi-rop-hizmetleri-hakkinda-genelgepdf.pdf#page=5)
 
 Dağıtım:  
 Gereği:  
-A Planı  
+A Planı
 
-Bilgi:  
-Sosyal Güvenlik Kurumu  
 Yükseköğretim Kurulu Başkanlığı
+
+Bilgi:
+
+Sosyal Güvenlik Kurumu
