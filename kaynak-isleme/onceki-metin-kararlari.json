@@ -1,6 +1,7 @@
 {
  "_aciklama": "Birleştirilen kopyaların kararları (2026-12-08, elle inceleme). onceki: belgenin önceki hali, ayrı sayfada Önceki Metin olarak durur; ayni: aynı metnin başka aktarımı, tek metin kalır; ayri: farklı belge, birleştirilmez; onek: metin esas metnin başına eklenir (ör. üst yazı + ek). esas: bu kimliklerin metni esas alınır.",
  "karar": {
+  "sb-i-halelere-katilmaktan-yasaklama-i-slemleri-konulu-2020-06": "ayni",
   "sb-asi-sonrasi-istenmeyen-etkiler-asie-genelgesi-2023-03": "ayni",
   "asi-sonrasi-istenmeyen-etkiler-genelgesi": "ayni",
   "sbg-11144-2009-51-sayili-dogrudan-gozetimli-tedavi-hakkinda-genelge": "ayni",
@@ -157,6 +158,7 @@
   "sbg-103786-kompozit-doku-nakli-merkezleri-yonergesi": "ayni",
   "sb-kompozit-doku-nakli-merkezleri-yonergesi": "ayni",
   "sbg-103798-merkez-pay-tahsilat-orani": "ayni",
+  "sb-merkez-pay-yonergesi": "ayni",
   "sbg-103799-merkez-pay-yonergesi": "ayni",
   "sb-palyatif-bakim-hizmetleri-uygulama-usul-ve-esaslari-hakkinda-yonerge": "ayni",
   "sbg-103781-saglik-bakanligina-bagli-hastaneler-agiz-ve-dis-sagligi-merkezleri-ile": "ayni",
@@ -193,6 +195,7 @@
   "sbg-10521-mezarlik-yerlerinin-insasi-ile-cenaze-nakil-ve-defin-islemleri-hakkinda-yonetmelik": "onceki"
  },
  "esas": [
+  "sbg-103615-ihalelere-katilmaktan-yasaklama-islemleri-konulu-genelgede-degisiklik",
   "saglik-bakanligi-tasra-teskilati-kadro-sandartlari-ile-calisma-usul-ve-esaslarina-dair-yonerge",
   "sb-akkiz-i-mmun-yetersizligi-sendromu-genelgesi",
   "sb-il-ambulans-servisi-calisma-yonergesi",

@@ -6,13 +6,53 @@ tarih: "2013-02-28"
 sayi: "649"
 birim: "T.C. Sağlık Bakanlığı"
 konu: "Sağlık Bakanlığı ile Bağlı Kuruluşlarına Bağlı Döner Sermaye İşletmelerinden Merkeze Aktarılan Tutarın Dağılım ve Sarfına Dair Yönerge"
-etiketler: ["yonerge", "saglik bakanligi"]
+etiketler: ["yonerge", "saglik bakanligi", "merkez pay yönergesi", "döner sermaye"]
 kaynak: "T.C. Sağlık Bakanlığı (dosyamerkez.saglik.gov.tr)"
-kaynak_url: "https://dosyamerkez.saglik.gov.tr/Eklenti/34055/0/bagli-kuruluslarina-bagli-doner-sermaye-isletmelerinden-merkeze-aktarilan-tutarin-dagilim-ve-sarfina-dair-yonergepdf.pdf"
+kaynak_url: "https://dosyamerkez.saglik.gov.tr/Eklenti/47585/0/merkez-pay-yonergesi-28022023-onaylipdf.pdf"
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/34055/0/bagli-kuruluslarina-bagli-doner-sermaye-isletmelerinden-merkeze-aktarilan-tutarin-dagilim-ve-sarfina-dair-yonergepdf.pdf"]
+not: "Merkez Pay Yönergesi adıyla da yayımlanmıştır. 28.02.2013 tarihi ve 649 sayısı imzalı üst yazının 43553240/840/649 evrak kaydından doğrulanmıştır."
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
 ---
+
+### Bakanlık Makamına sunuş yazısı
+
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Strateji Geliştirme Başkanlığı
+
+Sayı: 15722819/840-
+
+Konu: Merkez Pay Yönergesi
+
+**BAKANLIK MAKAMINA**
+
+4/1/1961 tarihli ve 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları İle Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanunun 5 inci maddesine istinaden sağlık hizmetlerinin iyileştirilmesi, kaliteli ve verimli hizmet sunumunun teşvik edilmesi, sağlık kurum ve kuruluşlarının kendi imkânlarıyla karşılayamadıkları ihtiyaçların giderilmesi, eğitim, araştırma ve geliştirme faaliyetlerinin desteklenmesi maksadıyla hazırlanan ve Maliye Bakanlığı'nın 18/01/2013 tarih 390/521 sayılı yazısı ile uygun görülen "Sağlık Bakanlığı İle Bağlı Kuruluşlarına Bağlı Döner Sermaye İşletmelerinden Merkeze Aktarılan Tutarın Dağılım Ve Sarfına Dair Yönerge"nin onaylanarak yürürlüğe konulması hususunu,
+
+Tensiplerinize arz ederim.
+
+Memet ATASEVER
+
+Başkan
+
+EKLER:
+
+1- Yönerge (4 Sayfa)
+
+Uygun görüşle arz ederim. …/…/2013
+
+Prof. Dr. Nihat TOSUN
+
+**Müsteşar**
+
+OLUR …/…/2013
+
+**Dr. Mehmet MÜEZZİNOĞLU**
+
+Bakan
 
 # SAĞLIK BAKANLIĞI İLE BAĞLI KURULUŞLARINA BAĞLI DÖNER SERMAYE İŞLETMELERİNDEN MERKEZE AKTARILAN TUTARIN DAĞILIM VE SARFINA DAİR YÖNERGE
 

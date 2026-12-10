@@ -2,11 +2,15 @@
 id: "sb-i-halelere-katilmaktan-yasaklama-i-slemleri-genelgesi-2018-12"
 baslik: "İhalelere Katılmaktan Yasaklama İşlemleri Genelgesi (2018/12)"
 tur: "genelge"
+tarih: "2018-04-11"
 sayi: "2018/12"
+son_degisiklik: "2020-07-01"
 birim: "Strateji Geliştirme Başkanlığı"
 konu: "İhalelere Katılmaktan Yasaklama İşlemleri Genelgesi (2018/12) uyarınca yürütülecek sağlık hizmetleri ve idari uygulamaları düzenler."
 etiketler: ["mali hizmetler", "kamu ihale", "yasaklama"]
 kaynak: "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2025), s. 1085-1091"
+kaynak_url: "https://dosyamerkez.saglik.gov.tr/Eklenti/15358/0/ihalelere-katilmaktan-yasaklama-islemlerigenelgepdf.pdf"
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/55445/0/saglik-bakanligi-yonergeler-ve-genelgeler-kitabi---2026-ikinci-guncellemepdf.pdf#page=1164"]
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
@@ -16,7 +20,7 @@ kontrol_edildi: true
 ### T.C. SAĞLIK BAKANLIĞI
 #### Strateji Geliştirme Başkanlığı
 
-**Sayı :** 933774658/09
+**Sayı :** 93377465/869
 **Konu :** İhalelere Katılmaktan Yasaklama İşlemleri
 
 ### GENELGE
@@ -156,7 +160,7 @@ Bu süre geçirildikten sonra yasaklama kararı verilmesi mümkün olmadığınd
 
 Yasaklama bildirimlerinin Bakanlığımızca sağlıklı bir şekilde değerlendirilebilmesi için; yasaklama bildirimine ilişkin üst yazılarda, idarece tespit edilen yasak fiil veya davranışın 4734 sayılı Kanunun 17 nci ve 4735 sayılı Kanunun 25 inci maddeleri ile 2886 sayılı Kanunun 83 üncü maddelerinde belirtilen hangi yasak fiil veya davranış kapsamında değerlendirildiği net olarak belirtilmeli ve yasaklamayı gerektirir durumun ayrıntısıyla ve kronolojik sıralamaya tabi tutularak açıklanması gerekmektedir.
 
-Bu bağlamda, yasak fiil veya davranışın özelliğine göre bazı belgeler değişiklik göstermekle birlikte, aşağıda sayılan belgelerin kurumlarımız tarafından asılları idarede saklanmak üzere bekletilerek, suretlerinin “aslı gibidir” yapılarak zamanında ve eksiksiz olarak gönderilmesi gerekmektedir.
+**(Değişik: 1/7/2020 tarihli ve 2020/06 sayılı Genelge)** Bu bağlamda, yasak fiil veya davranışın özelliğine göre, gerekli belgeler idarelerimiz tarafından sadece EBYS'ye yüklenerek gönderilecek olup fiziki olarak evrak gönderilmeyecektir. Bakanlığımıza gönderilecek işlem dosyası toplu tarama yapılarak EBYS'ye yüklenmeyecektir. EBYS'de üst yazı eki olarak yüklenecek bilgi ve belgelerin ayrı ayrı taranması, adlandırılması (ihalelere katılmaktan yasaklama formu, sözleşme, idari şartname, ihale komisyon kararı, sipariş yazıları, ihtarname vb. şeklinde adlandırılarak) ve EBYS'ye ayrı ayrı yüklenilmesi gerekmektedir.
 
 **a) Bütün yasaklama bildirimlerinde gönderilmesi gereken ortak belgeler**
 
