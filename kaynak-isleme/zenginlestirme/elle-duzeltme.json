@@ -72,7 +72,10 @@
   "tercih": true
  },
  "sbg-103801-tasit-edinilmesine-iliskin-esas-ve-usuller-degisiklik-islenmis-hali": {
-  "tercih": true
+  "tercih": true,
+  "baslik": "Taşıt Edinilmesine İlişkin Esas ve Usuller",
+  "tarih": "2020",
+  "son_degisiklik": "2023-06-22"
  },
  "sbg-103538-yenidogan-tarama-programi-genelgesi-2014-7": {
   "tercih": true
@@ -643,14 +646,17 @@
  },
  "sb-saglik-bakanligi-on-mali-kontrol-i-slemleri": {
   "durum": "değişiklikten önceki metin",
-  "yerine": "sbg-103800-saglik-bakanligi-on-mali-kontrol-islemleri-yonergesi-degisiklikler-isl"
+  "yerine": "sbg-103800-saglik-bakanligi-on-mali-kontrol-islemleri-yonergesi-degisiklikler-isl",
+  "ayni": "sbg-103800-saglik-bakanligi-on-mali-kontrol-islemleri-yonergesi-degisiklikler-isl"
  },
  "sbg-103800-saglik-bakanligi-on-mali-kontrol-islemleri-yonergesi-degisiklikler-isl": {
   "tarih": "2020-07-24",
   "sayi": "356",
   "durum": "yürürlükten kaldırıldı",
   "kaldiran": "sb-saglik-bakanligi-on-mali-kontrol-yonergesi-2026",
-  "son_degisiklik": "2026-04-15"
+  "son_degisiklik": "2026-04-15",
+  "baslik": "Sağlık Bakanlığı Ön Mali Kontrol İşlemleri Yönergesi",
+  "tercih": true
  },
  "sbg-11107-asi-sonrasi-istenmeyen-etkiler-genelgesi": {
   "durum": "yürürlükten kaldırıldı",
@@ -733,5 +739,21 @@
  },
  "oz-ayakta-teshis-ve-tedavi-yapilan-ozel-saglik-kuruluslari-hakkinda-yonetmelik-2008-02-15": {
   "esi": "eski-ayakta-teshis-ve-tedavi-yapilan-ozel-saglik-kuruluslari-hakkinda-yonetmelik-2008"
+ },
+ "k-saglik-bakanligi-on-mali-kontrol-islemleri-yonergesi": {
+  "ayni": "sbg-103800-saglik-bakanligi-on-mali-kontrol-islemleri-yonergesi-degisiklikler-isl"
+ },
+ "sb-saglik-bakanligi-saglik-hizmetleri-ve-yardimci-saglik": {
+  "sayi": "E-49635782-010.04-224106788",
+  "tercih": true
+ },
+ "sbg-103813-saglik-bakanligi-saglik-hizmetleri-ve-yardimci-saglik-hizmetleri-sinif": {
+  "ayni": "sb-saglik-bakanligi-saglik-hizmetleri-ve-yardimci-saglik"
+ },
+ "oz-saglik-bakanligi-saglik-hizmetleri-ve-yardimci-saglik-hizmetleri-sinifi-harici-p-2023-09-08": {
+  "ayni": "sb-saglik-bakanligi-saglik-hizmetleri-ve-yardimci-saglik"
+ },
+ "sb-tasit-edinilmesine-i-liskin-esas-ve-usuller": {
+  "ayni": "sbg-103801-tasit-edinilmesine-iliskin-esas-ve-usuller-degisiklik-islenmis-hali"
  }
 }
