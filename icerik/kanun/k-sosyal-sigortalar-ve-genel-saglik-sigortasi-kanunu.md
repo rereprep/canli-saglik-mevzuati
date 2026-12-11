@@ -11,6 +11,8 @@ konu: "Sosyal sigortalar ile genel sağlık sigortası bakımından kişilerin g
 etiketler: ["genel saglik sigortasi", "sgk", "sosyal guvenlik", "finansman"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
+son_degisiklik: "2026-12-10"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm", "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/KanunMetni/b29d6a9b-9f3e-46ea-9fba-ac5df00efbd7.htm"]
 durum: "yürürlükte"
 ---
 
@@ -4396,6 +4398,16 @@ Bu madde hükümleri, 5335 sayılı Kanunun 30 uncu maddesinin ikinci fıkrası 
 
 Bu maddenin uygulanmasına ilişkin usul ve esaslar Çalışma ve Sosyal Güvenlik Bakanlığı ve Türkiye İş Kurumunun görüşleri alınmak suretiyle Kurum tarafından belirlenir.
 
+**GEÇİCİ MADDE 113 –** (Ek:3/12/2026-7599/9 md.)
+
+2026 yılında götürü bedel üzerinden hizmet alım sözleşmesi yapılmış kamu üniversite sağlık hizmeti sunucularının Kuruma 31/12/2026 tarihine kadar bu sözleşme kapsamında verdikleri tedavi hizmetlerine ilişkin toplam tahakkuk tutarının götürü bedel sözleşme tutarından düşük olması durumunda, aradaki fark terkin edilir. Terkin edilen tutar, Bakanlık bütçesine bu amaçla tahsis edilecek ödenekten karşılanır.
+
+Bu maddeye ilişkin usul ve esaslar Hazine ve Maliye Bakanlığının görüşü alınarak Kurumca belirlenir.
+
+**GEÇİCİ MADDE 114 –** (Ek:3/12/2026-7599/10 md.)
+
+Bu Kanunun 60 ıncı maddesinin birinci fıkrasının (g) bendi kapsamında 1/1/2017 tarihinden önceye ait olup ödenmemiş genel sağlık sigortası primleri ile gecikme cezası ve gecikme zammı gibi ferî alacaklarının tamamının tahsilinden vazgeçilir. Bu maddenin yayımlandığı tarihe kadar söz konusu süreler için ödenmiş olan primler iade ve mahsup edilmez.
+
 #### Yürürlük
 
 **MADDE 108 –** (Değişik: 17/4/2008-5754/74 md.)
@@ -4611,6 +4623,7 @@ yürürlüğe girer.
 | Ek Madde 19 | 2026 yılı Temmuz ayı ödeme döneminden itibaren uygulanmak üzere yayımı tarihinde (31/7/2026) |
 | 7594 | Geçici Madde 18 | 18/8/2026 |
 | 7598 | 105 | 28/11/2026 |
+| 7599 | Geçici Madde 113, Geçici Madde 114 | 10/12/2026 |
 
 <small>[1] <i>13/2/2011 tarihli ve 6111 sayılı Kanunun 23 üncü maddesiyle, (10) numaralı bentte yer alan “Bu Kanunun 60 ıncı maddesinin birinci fıkrasının (c) bendinin (1) ve (2) numaralı alt bentlerinin dışında kalan genel sağlık sigortalısının,” ibaresi “5 inci maddenin birinci fıkrasının (b) bendi ile 60 ıncı maddenin birinci fıkrasının (c) bendinin (1), (2) ve (7) numaralı alt bentleri ile yedinci ve sekizinci fıkralarının dışında kalan genel sağlık sigortalısının,” olarak, aynı bendin (c) alt bendinde yer alan “sigortalı” ibaresi “genel sağlık sigortalısı” olarak değiştirilmiştir.</i></small>
 
