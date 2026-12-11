@@ -5,9 +5,11 @@
   "tur": "yonerge",
   "tarih": "2001-11-06",
   "sayi": "10588",
-  "konu": "Tam metni sitede yok. Künye bilgisi, 06.06.2007 tarihli ve 5228 sayılı Olur ile yürürlüğe giren değişiklik yönergesindeki atıftan alınmıştır.",
-  "kaynak": "Değiştiren yönergedeki atıf (06.06.2007 tarihli ve 5228 sayılı Olur)",
-  "kaynak_url": "https://www.saglik.gov.tr/TR-11242/yatakli-tedavi-kurumlari-tibbi-kayit-ve-arsiv-hizmetleri-yonergesinde-degisiklik-yapilmasina-dair-yonergesi.html"
+  "konu": "Künye Bakanlığın tarihsel envanterinden ve 2007 değişikliğindeki atıftan doğrulandı. 06.06.2007 tarihli ve 5228 sayılı Olur, Ek 1 inci maddeyi değiştirdi ve Ek-5’i ekledi. Asıl metnin Bakanlık nüshası ve güncel yürürlük durumu doğrulanamadı.",
+  "kaynak": "T.C. Sağlık Bakanlığı tarihsel mevzuat envanteri, PDF s. 50",
+  "kaynak_url": "https://saglik.gov.tr/Eklenti/1441%2C80yc4b1l20kitap-sonpdf.pdf#page=50",
+  "ek_kaynaklar": ["https://dosyasb.saglik.gov.tr/Eklenti/1319/0/tibbikayitvearsivhizmetleriyonergesindedegisiklikyapilmasinadairyonergedoc.doc"],
+  "durum": "Güncel yürürlük durumu doğrulanmadı"
  },
  {
   "id": "k-saglik-kurum-ve-kuruluslarinda-kaliteyi-gelistirme-ve-performans-degerlendirme-yonergesi-2007",
