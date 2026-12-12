@@ -5,7 +5,8 @@ tur: "genelge"
 sayi: "2022/7"
 birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-103571/ev-hemodiyalizi-genelgesi-20227.html"
+kaynak_url: "https://dosyamerkez.saglik.gov.tr/Eklenti/44369/0/20227-sayili-ev-hemodiyalizi-usul-ve-esaslari-hakkinda-genelge-ustyazisi.pdf"
+ek_kaynaklar: ["https://shgmorgandb.saglik.gov.tr/TR-93565/20227-sayili-ev-hemodiyalizi-genelgesi-yayinlanmistir.html"]
 durum: "yürürlükte"
 kontrol_edildi: true
 ---
@@ -34,7 +35,7 @@ Prof. Dr. Sabahattin AYDIN
 Bakan a.
 Bakan Yardımcısı
 
-**EK-1:** Usul ve Esaslar (4 Sayfa)
-**EK-2:** Ev Hemodiyalizi Hasta Onam Formu (4 Sayfa)
+**EK-1:** [Usul ve Esaslar](https://dosyamerkez.saglik.gov.tr/Eklenti/44367/0/20227-sayili-ev-hemodiyalizi-usul-ve-esaslari.pdf) (4 Sayfa)
+**EK-2:** [Ev Hemodiyalizi Hasta Onam Formu](https://dosyamerkez.saglik.gov.tr/Eklenti/44863/0/hasta-onay-formu.pdf) (4 Sayfa)
 
 **Dağıtım:** 81 İl Valiliğine (İl Sağlık Müdürlüğü); Kamu Hastaneleri Genel Müdürlüğüne

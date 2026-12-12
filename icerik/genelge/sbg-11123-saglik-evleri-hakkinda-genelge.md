@@ -2,9 +2,12 @@
 id: "sbg-11123-saglik-evleri-hakkinda-genelge"
 baslik: "Sağlık Evleri Hakkında Genelge"
 tur: "genelge"
+tarih: "2004-10-19"
+sayi: "2004/127"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-11123/saglik-evleri-hakkinda-genelge.html"
+kaynak_url: "https://saglik.gov.tr/Eklenti/1184%2Csaglikevigenelgesipdf.pdf?0="
+ek_kaynaklar: ["https://www.saglik.gov.tr/TR-11123/saglik-evleri-hakkinda-genelge.html"]
 durum: "yürürlükte"
 ---
 

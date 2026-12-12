@@ -7,7 +7,9 @@ birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 konu: "Ev hemodiyalizi uygulamasının izin, eğitim, cihaz ve su sistemi, takip ve denetim esaslarını belirler ve hasta onay formunu yayımlar."
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11037/ev-hemodiyalizi-genelgesi-2013--4.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+kaldiran: "sbg-103571-ev-hemodiyalizi-genelgesi-2022-7"
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/44367/0/20227-sayili-ev-hemodiyalizi-usul-ve-esaslari.pdf#page=4"]
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
