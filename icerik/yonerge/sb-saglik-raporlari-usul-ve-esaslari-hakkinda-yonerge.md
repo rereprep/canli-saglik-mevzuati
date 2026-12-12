@@ -5,10 +5,11 @@ tur: "yonerge"
 birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 konu: "Sağlık kurum ve kuruluşlarınca düzenlenecek tek hekim ve sağlık kurulu raporlarının usul ve esaslarını düzenler."
 etiketler: ["sağlık raporu", "sağlık kurulu", "tek hekim raporu"]
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+kaldiran: "shgm-saglik-raporlari-usul-ve-esaslari-yonergesinin-yururlukten-kaldirilmasi-2026"
 ocr: true
 tarih: "2019-09-30"
-sayi: "1618"
+sayi: "23642684-010.04-1618"
 duzeltildi: true
 kontrol_edildi: true
 kaynak: "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı 2026 (İkinci Güncelleme), PDF s. 64-82"
