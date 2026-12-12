@@ -2179,6 +2179,14 @@ def ana_sayfa(belgeler):
         f'<a class="kart" href="tur/{t}.html"><span class="sayi">{sayac[t]}</span><span>{e(ad)}</span></a>'
         for t, ad in TUR_ADLARI.items() if sayac[t])
     son = sorted((b for b in belgeler.values() if (b.get("rg_tarih") or b.get("tarih")) and not mulga(b) and not dayanak_kaldirildi(b)), key=sirala_anahtar, reverse=True)[:15]
+    # Mevzuatın hukukî tarihini değiştirmeden yeni eklenen tarihsel kayıtları göster.
+    son_id = {b["id"] for b in son}
+    bugun = dt.date.today()
+    alt_tarih = (bugun - dt.timedelta(days=30)).isoformat()
+    yeni = sorted((b for b in belgeler.values()
+                   if b["id"] not in son_id and alt_tarih <= b.get("siteye_eklenme", "") <= bugun.isoformat()),
+                  key=lambda b: (b["siteye_eklenme"], sirala_anahtar(b), b["id"]), reverse=True)[:15]
+    yeni_bolum = ('<section><h2>Dizine yeni eklenenler</h2>' + tablo(yeni, "", son_tarih=True) + '</section>') if yeni else ""
     tam = sum(1 for b in belgeler.values() if b["tam_metin"])
     icerik = f"""<section class="kahraman">
   <h1>Sağlık mevzuatına tek noktadan ulaşın</h1>
@@ -2189,7 +2197,8 @@ def ana_sayfa(belgeler):
   </form>
 </section>
 <section><h2>Mevzuat türleri</h2><div class="kartlar">{kartlar}</div></section>
-<section><h2>Son düzenlemeler</h2>{tablo(son, "", son_tarih=True)}</section>"""
+<section><h2>Son düzenlemeler</h2>{tablo(son, "", son_tarih=True)}</section>
+{yeni_bolum}"""
     return sayfa("Ana Sayfa", icerik, "")
 
 

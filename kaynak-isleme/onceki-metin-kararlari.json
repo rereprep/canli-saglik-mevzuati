@@ -2,6 +2,7 @@
   "sbg-11083-mahalle-saglik-evlerinin-saglik-ocagi-ebe-bolgesi-olarak-degistirilmes": "ayni",
  "_aciklama": "Birleştirilen kopyaların kararları (2026-12-08, elle inceleme). onceki: belgenin önceki hali, ayrı sayfada Önceki Metin olarak durur; ayni: aynı metnin başka aktarımı, tek metin kalır; ayri: farklı belge, birleştirilmez; onek: metin esas metnin başına eklenir (ör. üst yazı + ek). esas: bu kimliklerin metni esas alınır.",
  "karar": {
+  "yhgm-saglik-bakanligi-sozlesmeli-personel-izin-yonergesi-ilk-metin": "onceki",
   "sb-merkezi-hekim-randevu-sistemi-mhrs-calisma-usul-ve-esaslari-hakkinda-yonerge": "ayni",
   "sb-i-halelere-katilmaktan-yasaklama-i-slemleri-konulu-2020-06": "ayni",
   "sb-asi-sonrasi-istenmeyen-etkiler-asie-genelgesi-2023-03": "ayni",
@@ -197,6 +198,7 @@
   "sbg-10521-mezarlik-yerlerinin-insasi-ile-cenaze-nakil-ve-defin-islemleri-hakkinda-yonetmelik": "onceki"
  },
  "esas": [
+  "yhgm-saglik-bakanligi-sozlesmeli-personel-izin-yonergesi",
   "sbg-103615-ihalelere-katilmaktan-yasaklama-islemleri-konulu-genelgede-degisiklik",
   "saglik-bakanligi-tasra-teskilati-kadro-sandartlari-ile-calisma-usul-ve-esaslarina-dair-yonerge",
   "sb-akkiz-i-mmun-yetersizligi-sendromu-genelgesi",
