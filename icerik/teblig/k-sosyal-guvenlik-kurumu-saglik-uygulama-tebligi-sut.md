@@ -11,6 +11,9 @@ etiketler: ["sut", "sgk", "geri odeme", "saglik finansmani"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=17229&MevzuatTur=9&MevzuatTertip=5"
 durum: "yürürlükte"
+son_degisiklik: "2026-12-12"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf"]
+not: "12.12.2026 tarihli değişiklikten, bu aktarımda yalnız 1.4 numaralı sağlık hizmeti sunucuları maddesi işlendi. Bu değişiklik 01.01.2027’de yürürlüğe girer; değişiklik tebliğinin diğer hükümleri ve ekleri için Resmî Gazete nüshasına bakınız."
 ---
 
 ### SOSYAL GÜVENLİK KURUMU SAĞLIK UYGULAMA TEBLİĞİ
@@ -30,6 +33,8 @@ durum: "yürürlükte"
 **1.3 - Dayanak**
 
 (1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** SUT; 5502 sayılı Sosyal Güvenlik Kurumuna İlişkin Bazı Düzenlemeler Hakkında Kanun, 5510 sayılı Kanun ve Genel Sağlık Sigortası Uygulamaları Yönetmeliği hükümleri çerçevesinde düzenlenmiştir.
+
+#### 31.12.2026 sonuna kadar uygulanan 1.4 metni
 
 1.4 - Sağlık hizmeti sunucuları (Değişik:RG-25/8/2022-31934 Mükerrer) (94)
 
@@ -130,6 +135,104 @@ durum: "yürürlükte"
 5) Bu maddenin diğer fıkraları ile 1.4.1, 1.4.2, 1.4.3 numaralı maddelerde yer almayan Sağlık Bakanlığınca ruhsatlandırılmış ve/veya izin verilmiş sağlık hizmet sunumu bakımından basamaklandırılamayan diğer özelleşmiş tanı ve tedavi ve tedarik merkezleri.
 
 **1.4.5 - (Mülga:RG-16/3/2023-32134 Mükerrer) (95)**
+
+#### 01.01.2027’den itibaren uygulanacak 1.4 metni
+
+**1.4 - Sağlık hizmeti sunucuları** (Değişik:RG-12/12/2026-33458)
+
+
+
+**1.4.1- Birinci basamak sağlık hizmeti sunucuları**
+
+(1) Bünyesinde birinci basamak sağlık kuruluşu bulunan ilçe sağlık müdürlüğü
+
+(2) Toplum sağlığı merkezi (TSM)
+
+(3) Aile sağlığı merkezi (ASM)
+
+(4) Halk sağlığı laboratuvarı (L1 ve L2)
+
+(5) Kurum tabipliği
+
+(6) 112 acil sağlık hizmeti birimleri
+
+(7) Üniversiteler bünyesindeki mediko-sosyal birimler
+
+(8) Türk Silahlı Kuvvetlerinin birinci basamak sağlık üniteleri
+
+(9) Belediyelere ait poliklinikler
+
+(10) Birinci basamak ayaktan ve yataklı teşhis, tedavi ve rehabilitasyon hizmeti sunan sağlık hizmeti sunucuları entegre ilçe devlet hastaneleri
+
+(11) Evde bakım merkezleri veya birimler
+
+(12) İşyeri sağlık ve güvenlik hizmeti sunulan birimler
+
+(13) Özel poliklinikler
+
+(14) Ağız ve diş sağlığı hizmeti veren özel sağlık kuruluşları
+
+(15) 18/12/1953 tarihli ve 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun kapsamında serbest faaliyet gösteren eczaneler.
+
+**1.4.2- İkinci basamak sağlık hizmeti sunucuları**
+
+(1) Sağlık Bakanlığına bağlı eğitim ve araştırma hastanesi olmayan devlet hastaneleri ve dal hastaneleri ile bu hastanelere bağlı semt poliklinikleri
+
+(2) Entegre ilçe hastaneleri
+
+(3) Sağlık Bakanlığına bağlı ağız ve diş sağlığı merkezleri ile ağız ve diş sağlığı hastaneleri
+
+(4) Kamu kurumlarına ait olup Sağlık Bakanlığınca ruhsatlandırılmış olan hastaneler, tıp merkezleri ve dal merkezleri
+
+(5) Kamu kurumlarına ait diyaliz merkezleri, üremeye yardımcı tedavi merkezleri, hiperbarik oksijen tedavi merkezleri, tıbbi laboratuvarlar gibi müstakil olarak ruhsatlandırılan tanı ve tedavi merkezleri
+
+(6) Özel hastaneler
+
+(7) Sağlık Bakanlığınca ikinci basamak hastane olarak kabul edilen tıp fakülteleri bulunan vakıf üniversiteleri ile iş birliği protokolü bulunan özel hastaneler
+
+(8) Özel tıp merkezleri ve dal merkezleri
+
+(9) Özel diyaliz merkezleri
+
+(10) Özel üremeye yardımcı tedavi merkezleri
+
+(11) Özel hiperbarik oksijen tedavi merkezleri
+
+(12) Tıbbi laboratuvarlar gibi müstakil olarak ruhsatlandırılan özel tanı ve tedavi merkezleri
+
+(13) Türk Silahlı Kuvvetleri hastaneleri.
+
+**1.4.3- Üçüncü basamak sağlık hizmeti sunucuları**
+
+(1) Sağlık Bakanlığına bağlı eğitim ve araştırma hastaneleri ile bu hastanelere bağlı semt poliklinikleri
+
+(2) Tıp fakülteleri bulunan devlet üniversitelerine ait sağlık uygulama ve araştırma merkezleri (devlet üniversitelerine ait hastaneler)
+
+(3) Tıp fakülteleri bulunan vakıf üniversitelerine ait sağlık uygulama ve araştırma merkezleri (vakıf üniversitelerine ait hastaneler)
+
+(4) Diş hekimliği fakülteleri bulunan devlet/vakıf üniversite hastaneleri
+
+(5) Sağlık Bakanlığınca üçüncü basamak hastane olarak basamaklandırılan Sağlık Bakanlığına bağlı hastaneler
+
+(6) Sağlık Bakanlığınca üçüncü basamak hastane olarak basamaklandırılan özel hastaneler
+
+(7) Tıp fakülteleri bulunan devlet üniversiteleri ile ortak kullanım protokolü imzalayan Sağlık Bakanlığı hastaneleri
+
+(8) Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen tıp fakülteleri bulunan vakıf üniversiteleri ile iş birliği protokolü bulunan özel hastaneler
+
+(9) Türkiye Kök Hücre Koordinasyon Merkezi (TÜRKÖK).
+
+**1.4.4- Sağlık hizmeti sunumu bakımından basamaklandırılamayan sağlık hizmeti sunucuları**
+
+(1) Optisyenlik müesseseleri
+
+(2) Tıbbi cihaz ve malzeme tedarikçileri
+
+(3) Kaplıcalar
+
+(4) Beşeri tıbbi ürün/ürün sunan ve/veya üreten özel hukuk tüzel kişileri ile bunların tüzel kişiliği olmayan şubeleri
+
+(5) Bu maddenin diğer fıkraları ile 1.4.1, 1.4.2, 1.4.3 numaralı maddelerde yer almayan Sağlık Bakanlığınca ruhsatlandırılmış ve/veya izin verilmiş sağlık hizmeti sunumu bakımından basamaklandırılamayan diğer özelleşmiş tanı, tedavi ve tedarik merkezleri.
 
 **1.5 - Sağlık hizmeti sunucularına müracaat ve yükümlülükler**
 
@@ -8763,3 +8866,9 @@ Tebliğ olunur.
 <i>(158) Bu değişiklik yayımı tarihinden 5 iş günü sonra yürürlüğe girer.</i>
 
 <i>(159) Bu değişiklik yayımı tarihinden 30 gün sonra yürürlüğe girer.</i>
+
+## 12.12.2026 tarihli değişiklik
+
+| Resmî Gazete tarihi | Sayısı | İşlenen hüküm | Yürürlüğe giriş |
+| --- | --- | --- | --- |
+| 12/12/2026 | 33458 | 1.4 (değişiklik tebliği md. 1) | 01/01/2027 (değişiklik tebliği md. 35/a) |

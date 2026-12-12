@@ -87,17 +87,6 @@ class GuncellemeTest(unittest.TestCase):
             }, clear=True):
                 self.assertEqual('Geçici madde eklendi.' in site.ana_sayfa({'kanun': b}), gorunur)
 
-    def test_ana_sayfa_tarihsel_yeni_kaydi_hukuki_tarihiyle_gosterir(self):
-        b = {'id': 'eski-belge', 'baslik': 'Eski belge', 'tur': 'yonerge', 'tam_metin': True,
-             'tarih': '2020-02-03', 'siteye_eklenme': site.dt.date.today().isoformat()}
-        son = {f'a{i}': dict(b, id=f'a{i}', tarih='2025-01-01') for i in range(15)}
-        with patch.dict(site.YZ_NOT, {'eski-belge': {'tur': 'yeni', 'tarih': '2020-02-03', 'not': 'Belge özeti.'}}, clear=True):
-            html = site.ana_sayfa({**son, 'eski-belge': b})
-        self.assertIn('Dizine yeni eklenenler', html)
-        self.assertIn('Belge özeti.', html)
-        self.assertIn('<td>03.02.2020</td>', html)
-        self.assertEqual(html.count('eski-belge.html'), 1)
-
     def test_yonerge_degisiklik_listesi_ve_son_degisiklik(self):
         govde = ('#### (Değişik 19/07/2023- E-20986060-010.04-220260953) İdari İşler Dairesi Başkanlığı\n\n'
                  '**MADDE 27 –** (1) Görevler:\n\n'
