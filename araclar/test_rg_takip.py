@@ -52,6 +52,27 @@ class GuncellemeTest(unittest.TestCase):
         self.assertIn('<td>17.11.2026</td>', site.tablo([b], '', son_tarih=True))
         self.assertIn('<td>28.03.2015</td>', site.tablo([b], ''))
 
+    def test_ana_sayfa_belge_ozetini_imza_ve_yayim_tarihinden_bagimsiz_gosterir(self):
+        b = {'id': 'okul', 'baslik': 'Okul güvenliği', 'tur': 'genelge', 'tam_metin': True,
+             'tarih': '2026-12-11', 'rg_tarih': '2026-12-12'}
+        for tur, tarih in [('ozet', '2026-12-12'), ('ozet', ''), ('yeni', '2026-12-11')]:
+            with self.subTest(tur=tur, tarih=tarih), patch.dict(site.YZ_NOT, {
+                'okul': {'tur': tur, 'tarih': tarih, 'not': 'Çocukların <korunması> & izlenmesi.'}
+            }, clear=True):
+                ozet = 'Çocukların &lt;korunması&gt; &amp; izlenmesi.'
+                self.assertIn(ozet, site.ana_sayfa({'okul': b}))
+                self.assertIn(ozet, site.yz_kutu(b))
+                self.assertNotIn(ozet, site.tablo([b], ''))
+
+    def test_ana_sayfa_sadece_listelenen_degisikligin_notunu_gosterir(self):
+        b = {'id': 'kanun', 'baslik': 'Kanun', 'tur': 'kanun', 'tam_metin': True,
+             'tarih': '2006-05-31', 'rg_tarih': '2006-06-16', 'son_degisiklik': '2026-12-10'}
+        for tarih, gorunur in [('2026-12-10', True), ('2026-11-26', False)]:
+            with self.subTest(tarih=tarih), patch.dict(site.YZ_NOT, {
+                'kanun': {'tur': 'degisiklik', 'tarih': tarih, 'not': 'Geçici madde eklendi.'}
+            }, clear=True):
+                self.assertEqual('Geçici madde eklendi.' in site.ana_sayfa({'kanun': b}), gorunur)
+
     def test_yonerge_degisiklik_listesi_ve_son_degisiklik(self):
         govde = ('#### (Değişik 19/07/2023- E-20986060-010.04-220260953) İdari İşler Dairesi Başkanlığı\n\n'
                  '**MADDE 27 –** (1) Görevler:\n\n'

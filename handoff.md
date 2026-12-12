@@ -605,3 +605,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-12: TİTCK’nin 11.12.2026 tarihli dört kenevir ürünleri duyurusunun bağlantıları mevcut yönetmelik künyesine eklendi (ruhsat, kullanım, ambalaj/KT/KÜB ve form); hüküm, son değişiklik tarihi ve kayıt sayısı değişmedi.
 
 - 2026-12-12: Genel Tıbbi İşlemler Yönergesinin md. 5(8) uygulama tablosu (07.08.2026) ve KHGM duyurusu güncel kayda bağlandı; Makam Oluru ve PDF belge numarası ayrı belirtildi. 05.01.2023 tarihli KHGM imzalı yazısı, 520.020 için 26 puanı belirleyen 04.01.2023 tarihli E-42516296-030.02-206261258 sayılı Oluru doğruladı; künye ve ek kaynak 2022 mülga yönergesinin değişiklik geçmişine işlendi. Ayrı kayıt açılmadı.
+
+- 2026-12-12: Ana sayfadaki Son düzenlemeler tablosu artık belge düzeyindeki YZ özetlerini (`ozet` ve `yeni`) imza/yayım tarihi farkından bağımsız gösteriyor. Değişiklik notu yalnız listelenen tarihle eşleşirse gösteriliyor; belge sayfaları değişmedi. 2026/15 örneği ve tarih eşleşmesi için test eklendi.

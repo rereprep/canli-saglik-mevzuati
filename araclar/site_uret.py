@@ -23,7 +23,7 @@ ILETISIM = "mithat.temizer@cbu.edu.tr"
 
 
 def _yz_yukle():
-    """kaynak-isleme/yz-not.json: {kimlik: {"tur": "yeni"|"degisiklik", "tarih": "YYYY-MM-DD", "not": "..."}}
+    """kaynak-isleme/yz-not.json: {kimlik: {"tur": "yeni"|"ozet"|"degisiklik", "tarih": "YYYY-MM-DD", "not": "..."}}
     Son eklenen/değişen mevzuat için yapay zekâ ile yazılmış kısa özet (değişiklikte özet ve amaç)."""
     import json as _j
     yol = Path(__file__).resolve().parent.parent / "kaynak-isleme" / "yz-not.json"
@@ -2140,8 +2140,10 @@ def tablo(belgeler, kok, son_tarih=False):
         sdh = f"<td>{e(tarih_tr(sd))}</td>" if sd_sutun else ""
         birim_oz = f' data-birim="{e("|".join(b["birimler"]))}"' if b.get("birimler") else ""
         yz = YZ_NOT.get(b["id"]) if son_tarih else None
-        if yz and (yz.get("tarih") == sirala_anahtar(b)
-                   or (yz.get("tur") == "yeni" and yz.get("tarih") in (b.get("tarih"), b.get("rg_tarih")))):
+        # Belge özeti imza/yayım veya değişiklik tarihine bağlı değildir.
+        # Tarihli değişiklik notunu ise yalnız listelenen değişiklik için göster.
+        if yz and yz.get("not") and (yz.get("tur") in ("yeni", "ozet")
+                                    or (yz.get("tur") == "degisiklik" and yz.get("tarih") == gorunen_tarih)):
             isaret += f'<div class="yz-satir"><span class="yz-rozet" title="Yapay zekâ notu">YZ</span> {e(yz["not"])}</div>'
         satirlar.append(
             f'<tr data-ad="{e(sade(b["baslik"]))}" data-tarih="{e(siralama_tarihi)}" data-son="{e(sd)}"{" data-mulga" if mulga(b) else ""}{" data-dayanak" if dayanak_kaldirildi(b) else ""}{birim_oz}>'
