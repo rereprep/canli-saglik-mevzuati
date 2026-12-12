@@ -730,14 +730,26 @@ def _yonetmelik_tablosu(b, govde, yeni):
     """Metindeki düzensiz 'Yönetmeliğin Yayımlandığı Resmî Gazete' tablosunu temiz satırlara çevirir."""
     kalan = set(yeni.split("\n"))
     rg = []
+    kararlar = []
+    karar_cizelgesi = False
+    tarih_hucresi = re.compile(r"\d{1,2}/\d{1,2}/\d{4}")
     for ln in govde.split("\n"):
         if ln in kalan or not ln.strip().startswith("|"):
             continue
         h = [c.strip() for c in ln.strip().strip("|").split("|")]
+        if h and "yururluge koyan" in sade(h[0]) and "yururluge giris tarihi" in sade(h[-1]):
+            karar_cizelgesi = True
+        if (len(h) == 4 and tarih_hucresi.fullmatch(h[0]) and tarih_hucresi.fullmatch(h[3])
+                and re.fullmatch(r"(?:\d{4}/)?\d+", h[1]) and h[2]):
+            kararlar.append(h)
         for j, c in enumerate(h):
             if re.fullmatch(r"\d{1,2}/\d{1,2}/\d{4}", c):
                 rg.append((c, h[j + 1] if j + 1 < len(h) else ""))
                 break
+    # Karar tarihi ve sayısı, Resmî Gazete tarihi ve sayısı değildir.
+    # Bu yapıda madde ve yürürlük bilgilerini özgün çizelgeden koru.
+    if karar_cizelgesi and kararlar and len(kararlar) == len(rg):
+        return [["Karar tarihi", "Karar numarası", "Değişen maddeler", "Yürürlüğe giriş tarihi"]] + kararlar
     if not rg:
         return None
     maddeler = {}
@@ -817,8 +829,10 @@ def degisiklik_listesi_ekle(b):
             if b["tur"] in ("yonetmelik", "tuzuk"):
                 liste = _yonetmelik_tablosu(b, govde, yeni)
                 if liste:
-                    b["govde"] = yeni.rstrip() + ("\n\n## DEĞİŞİKLİK LİSTESİ\n\n<small>Resmî Gazete bilgileri mevzuat.gov.tr metninden, "
-                                                  "değişen maddeler metindeki değişiklik notlarından derlenmiştir.</small>\n\n") + _md_tablo(liste) + "\n"
+                    aciklama = ("Karar, değişen maddeler ve yürürlük tarihleri yönetmelikteki çizelgeden aktarılmıştır."
+                                if liste[0][0] == "Karar tarihi" else "Resmî Gazete bilgileri mevzuat.gov.tr metninden, "
+                                "değişen maddeler metindeki değişiklik notlarından derlenmiştir.")
+                    b["govde"] = yeni.rstrip() + f"\n\n## DEĞİŞİKLİK LİSTESİ\n\n<small>{aciklama}</small>\n\n" + _md_tablo(liste) + "\n"
                     return
             if _tablo_korunur(govde, yeni):
                 return  # metinde düzgün tablo halinde liste var

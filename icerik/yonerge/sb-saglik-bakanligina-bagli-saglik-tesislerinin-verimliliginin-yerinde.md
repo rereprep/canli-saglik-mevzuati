@@ -6,10 +6,13 @@ birim: "Kamu Hastaneleri Genel Müdürlüğü"
 konu: "Sağlık Bakanlığına bağlı sağlık tesislerinin yerinde verimlilik değerlendirmesi, gözlem faaliyetleri ve puanlama esaslarını düzenler."
 etiketler: ["kamu hastaneleri", "sağlık yönetimi"]
 kaynak: "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2025), s. 811-815"
-durum: "yürürlükte"
+not: "Onay tarihi ve sayısı, 2025 tarihli Değerlendirilmesi ve Geliştirilmesine Dair Yönergenin 16. maddesinden doğrulanmıştır. Aynı yönergenin 16 ve 17. maddeleri uyarınca 01.06.2025 tarihinde yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/51057/0/saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelistirilmesine-dair-yonergepdf.pdf"]
+durum: "yürürlükten kaldırıldı"
+kaldiran: "dx-saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelistirilmesine-dair-yo"
 ocr: true
-tarih: ""
-sayi: ""
+tarih: "2018-07-06"
+sayi: "E-31057445-44.9-171"
 duzeltildi: true
 kontrol_edildi: true
 ---

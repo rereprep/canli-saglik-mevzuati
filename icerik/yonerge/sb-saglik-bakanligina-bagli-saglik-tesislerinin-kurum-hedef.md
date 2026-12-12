@@ -1,15 +1,19 @@
 ---
 id: "sb-saglik-bakanligina-bagli-saglik-tesislerinin-kurum-hedef"
-baslik: "Sağlık Bakanlığına Bağlı Sağlık Tesislerinin Kurum Hedef Katsayısının Hesaplanmasına İlişkin Yönerge"
+baslik: "Sağlık Tesisleri Kurum Hedef Katsayısının Belirlenmesine İlişkin Yönerge"
 tur: "yonerge"
 birim: "Kamu Hastaneleri Genel Müdürlüğü"
 konu: "Sağlık Bakanlığına bağlı sağlık tesislerinde kurum hedef katsayısının belirlenmesi ve ek ödemeye esas hesaplama kriterlerini düzenler."
 etiketler: ["kamu hastaneleri", "sağlık tesisleri", "verimlilik"]
 kaynak: "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2025), s. 799-801"
-durum: "yürürlükte"
+not: "Yönerge 01.04.2023 tarihinden geçerlidir. İlk sayfadaki Hesaplanmasına ifadesi sunuş yazısının başlığındadır. Onay tarihi ve sayısı, 2025 yönergesinin 6. maddesindeki ilga hükmüyle doğrulanmıştır. 01.06.2025 tarihinde yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/51072/0/saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonergepdf.pdf"]
+durum: "yürürlükten kaldırıldı"
+kaldiran: "dx-saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonerge"
+ayri: true
 ocr: true
-tarih: "2025-05-23"
-sayi: "277164646"
+tarih: "2023-02-02"
+sayi: "E-32693113-010.04-208632646"
 duzeltildi: true
 kontrol_edildi: true
 ---

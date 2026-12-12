@@ -3,10 +3,13 @@ id: "dx-saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonerge
 baslik: "Sağlık Tesisleri Kurum Hedef Katsayısının Belirlenmesine İlişkin Yönerge"
 tur: "yonerge"
 tarih: "2025-05-23"
-sayi: "277164646"
+sayi: "E-11045126-010.04-277164646"
 birim: "Kamu Hastaneleri Genel Müdürlüğü (KHGM)"
 konu: "Sağlık Tesisleri Kurum Hedef Katsayısının Belirlenmesine İlişkin Yönerge"
 kaynak: "Sağlık Bakanlığı yönerge metni (Word) — kaynak sayfa 13.11.2026 itibarıyla erişilemiyor (https://khgmdegerlendirmegelistirmedb.saglik.gov.tr/TR-109151/saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonerge-2025.html)"
+kaynak_url: "https://dosyamerkez.saglik.gov.tr/Eklenti/51072/0/saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonergepdf.pdf"
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/51105/0/bakanlik-makam-olurupdf.pdf"]
+not: "23.05.2025 tarihli Bakanlık Makam Oluru; 7. maddeye göre 01.06.2025 tarihinde yürürlüğe girmiştir."
 durum: "yürürlükte"
 ---
 

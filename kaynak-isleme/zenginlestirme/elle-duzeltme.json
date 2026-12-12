@@ -1,4 +1,31 @@
 {
+ "sbg-110003-saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-geli": {
+  "esi": "dx-saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelistirilmesine-dair-yo"
+ },
+ "sbg-110002-saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yoner": {
+  "esi": "dx-saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonerge"
+ },
+ "oz-saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonerge-2025-05-23": {
+  "esi": "dx-saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonerge"
+ },
+ "k-saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonerge": {
+  "esi": "dx-saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonerge"
+ },
+ "oz-saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelistirilmesi-2025-05-23": {
+  "esi": "dx-saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelistirilmesine-dair-yo"
+ },
+ "k-saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelistirilmesine-dair-yonerge": {
+  "esi": "dx-saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelistirilmesine-dair-yo"
+ },
+ "k-saglik-bakanligina-bagli-saglik-tesislerinin-kurum-hedef-katsayisinin-hesaplanmasina-iliskin-yonerge": {
+  "esi": "sb-saglik-bakanligina-bagli-saglik-tesislerinin-kurum-hedef"
+ },
+ "k-saglik-bakanligina-bagli-saglik-tesislerinin-verimliliginin-yerinde-degerlendirilmesi-hakkinda-yonerge": {
+  "esi": "sb-saglik-bakanligina-bagli-saglik-tesislerinin-verimliliginin-yerinde"
+ },
+ "sbg-11165-yenidoganlarda-k-vitamini-uygulamasina-iliskin-2010-17-sayili-genelge": {
+  "esi": "mulga-genelge-2010-17"
+ },
  "sb-merkez-pay-yonergesi": {
   "ayni": "k-saglik-bakanligi-ile-bagli-kuruluslarina-bagli-doner-sermaye-isletmelerinden-merkeze-aktarilan-tutarin-dagilim-ve-sarfina-dair-yonerge"
  },
@@ -270,7 +297,7 @@
   "baslik": "Genişletilmiş Bağışıklama Programı Genelgesi"
  },
  "sb-saglik-bakanligina-bagli-saglik-tesislerinin-kurum-hedef": {
-  "ayni": "dx-saglik-tesisleri-kurum-hedef-katsayisinin-belirlenmesine-iliskin-yonerge"
+  "ayri": true
  },
  "sbg-103558-2018-30-sayili-genelgede-pratisyen-tabiplerin-hasta-yatirmalari-ve-uzm": {
   "tercih": true,

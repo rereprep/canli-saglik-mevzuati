@@ -46,6 +46,20 @@ class GuncellemeTest(unittest.TestCase):
         b['govde'] = '**MADDE 1 –** (Ek:RG-1/1/2026-33124-CBK-200/1 md.) Metin.'
         self.assertIn('CBK/200', str(site._govdeden_liste(b)))
 
+    def test_karar_cizelgesi_rg_sayi_ve_tarihiyle_karismaz(self):
+        govde = ('**Madde 8 –** (Ek cümle:RG-10/12/2026-33456-C.K.-12111/1 md.) Metin.\n\n'
+                 '**YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE**\n\n'
+                 '| Ek ve Değişiklik Getiren Yönetmeliği Yürürlüğe Koyan Cumhurbaşkanı Kararının | Değişen Maddeler | Yürürlüğe Giriş Tarihi |\n'
+                 '| Tarihi | Numarası |\n'
+                 '| 9/1/2026 | 10852 | Geçici Madde 9 | 10/1/2026 |\n'
+                 '| 9/12/2026 | 12111 | 8, Ek-2, Örnek 9, Örnek 10 | 10/12/2026 |\n')
+        b = {'id': 'isyeri-ruhsat', 'tur': 'yonetmelik', 'rg_tarih': '2005-08-10', 'tam_metin': True, 'govde': govde}
+        tablo = site._yonetmelik_tablosu(b, govde, site._govde_listesini_sil(govde))
+        self.assertEqual(tablo[0], ['Karar tarihi', 'Karar numarası', 'Değişen maddeler', 'Yürürlüğe giriş tarihi'])
+        self.assertEqual(tablo[-1], ['9/12/2026', '12111', '8, Ek-2, Örnek 9, Örnek 10', '10/12/2026'])
+        site.degisiklik_listesi_ekle(b)
+        self.assertNotIn('| 10/12/2026 | 33456 |', b['govde'])
+
     def test_ana_sayfa_gorunen_tarih_son_degisikliktir(self):
         b = {'id': 'adli', 'baslik': 'Adli Tıp', 'tur': 'yonetmelik', 'tam_metin': True,
              'tarih': '2015-03-28', 'rg_tarih': '2015-03-28', 'son_degisiklik': '2026-11-17'}

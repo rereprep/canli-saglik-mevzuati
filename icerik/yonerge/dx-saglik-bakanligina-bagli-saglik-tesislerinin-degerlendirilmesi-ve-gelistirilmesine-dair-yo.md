@@ -3,12 +3,15 @@ id: "dx-saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelist
 baslik: "Sağlık Bakanlığına Bağlı Sağlık Tesislerinin Değerlendirilmesi ve Geliştirilmesine Dair Yönerge"
 tur: "yonerge"
 tarih: "2025-05-23"
-sayi: "64390"
+sayi: "E-11045126-010.04-277164390"
 birim: "Kamu Hastaneleri Genel Müdürlüğü (KHGM)"
 konu: "Sağlık Bakanlığına Bağlı Sağlık Tesislerinin Değerlendirilmesi ve Geliştirilmesine Dair Yönerge"
 kaynak_url: "https://khgm.saglik.gov.tr/TR-109185/saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelistirilmesine-dair-yonerge.html"
 kaynak: "Sağlık Bakanlığı yönerge metni (Word)"
-durum: "yürürlükte"
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/51057/0/saglik-bakanligina-bagli-saglik-tesislerinin-degerlendirilmesi-ve-gelistirilmesine-dair-yonergepdf.pdf", "https://dosyamerkez.saglik.gov.tr/Eklenti/51055/0/bakanlik-makam-olurupdf.pdf"]
+not: "01.06.2025 tarihinde yürürlüğe giren yönerge, 2026 tarihli İzlenmesi ve Değerlendirilmesine Dair Yönergenin 17 ve 18. maddeleri uyarınca 01.11.2026 tarihinde yürürlükten kaldırılmıştır."
+durum: "yürürlükten kaldırıldı"
+kaldiran: "khgm-saglik-bakanligina-bagli-saglik-tesislerinin-izlenmesi-ve-degerlendirilmesine-dair-yonerge"
 ---
 
 ### SAĞLIK BAKANLIĞINA BAĞLI SAĞLIK TESİSLERİNİN DEĞERLENDİRİLMESİ VE GELİŞTİRİLMESİNE DAİR YÖNERGE
