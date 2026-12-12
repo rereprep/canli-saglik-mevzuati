@@ -5,6 +5,8 @@ tur: "yonerge"
 birim: "Sağlık Bilgi Sistemleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11289/merkezi-hekim-randevu-sistemi-calisma-usul-ve-esaslari-hakkinda-yonerge.html"
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=390"]
+not: "Bakanlığın 2025 kitabındaki aktarım (s. 376–380) aynı metindir. EK-1 ve EK-2’nin yer aldığı Bakanlık aktarımı esas alındı. 18.06.2026 tarihli yönergenin 12. maddesiyle yürürlükten kaldırıldı."
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true

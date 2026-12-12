@@ -614,3 +614,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-12: Kurum Hedef Katsayısı metinleri karşılaştırıldı. 01.04.2023’ten geçerli eski metin 02.02.2023 / E-32693113-010.04-208632646, 23.05.2025 / E-11045126-010.04-277164646 sayılı yeni yönergenin 6–7. maddeleri uyarınca 01.06.2025’te mülga. Eski adres, tam metin ve yeni yönerge ayrı kayıtlarda korundu; aynı belge kararı kaldırıldı.
 
 - 2026-12-12: Tarihsel taramada KHGM’nin 04.06.2025 / E-11045126-010.99-278363075 sayılı KÖİ Nihai Tamamlama Süreçlerine İlişkin Usul ve Esasları bulundu. İmzalı Bakan Oluru ve 13 sayfalık resmî nüsha ile 26 madde ve 11 satırlık komisyon eki tam metin eklendi. Madde 24 önceki komisyonların görevlerini sonlandırır; başka bir düzenlemeyi adıyla kaldırmaz.
+
+- 2026-12-12: 30.04.2018 / 67523305-045.02-2043 sayılı MHRS Yönergesinin aynı 15 maddeyi içeren iki aktarımı tek mülga kayıtta toplandı. EK-1 ve EK-2’li Bakanlık aktarımı esas; 2025 kitabı ek kaynak ve kopya adresi yönlendirme. 18.06.2026 / E-11045126-010.04-318340972 sayılı ilga eden yönerge ayrı güncel kayıttır (md. 12–13).
