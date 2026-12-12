@@ -7,7 +7,8 @@ rg_tarih: "2026-01-31"
 rg_sayi: "33154"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=44995&MevzuatTur=7&MevzuatTertip=5"
-not: "Cemil Özcan, Halk Sağlığı (2. baskı), Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
+ek_kaynaklar: ["https://www.titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunlerinin-ruhsatlandirilmasina-iliskin-basvuru-formunun-yayimlanmasina-dair-duyuru", "https://www.titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunleri-ambalaj-kt-kub-bilgilerine-iliskin-kilavuzlarin-yayimlanmasina-dair-duyuru", "https://www.titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunleri-kullanim-kilavuzunun-yayimlanmasina-dair-duyuru", "https://www.titck.gov.tr/duyuru/kenevirden-elde-edilen-saglik-ve-destek-urunleri-icin-ruhsat-basvurusu-kilavuzunun-yayimlanmasina-dair-duyuru"]
+not: "Cemil Özcan, Halk Sağlığı (2. baskı), Ek V: Sağlık ve sağlıkla ilgili yönetmelikler. TİTCK’nin 11.12.2026’da duyurduğu ruhsat başvurusu ve kullanım kılavuzları, ambalaj ve ürün bilgisi kılavuzları ile başvuru formu Resmî Kaynak bölümünde bağlantılıdır; bunlar yönetmelik metnini değiştirmez."
 durum: "yürürlükte"
 ---
 
