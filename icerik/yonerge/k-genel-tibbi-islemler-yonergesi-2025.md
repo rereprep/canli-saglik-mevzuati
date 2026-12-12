@@ -113,3 +113,5 @@ Ek-2 Mesai Dışına Esas Tıbbi İşlemler Listesi
 [Ek-1 Genel Tıbbi İşlemler Listesi (01.08.2026)](https://dosyamerkez.saglik.gov.tr/Eklenti/55507/0/3-genel-tibbi-islemler-listesi-1082026-tarihinden-itibaren-gecerli--yenipdf.pdf)
 
 [Ek-2 Mesai Dışına Esas Tıbbi İşlemler Listesi (01.08.2026)](https://dosyamerkez.saglik.gov.tr/Eklenti/55509/0/5-mesai-disina-esas-tibbi-islemler-listesi-1082026-tarihinden-itibaren-gecerli--yenipdf.pdf)
+
+**Madde 5(8) için uygulama tablosu:** [Acil Muayene Oranı Eşik Değerleri (07.08.2026, PDF)](https://dosyamerkez.saglik.gov.tr/Eklenti/55630/0/tablo-acil-muayene-orani-esik-degerleripdf.pdf). [KHGM duyurusu](https://khgm.saglik.gov.tr/TR-121626/acil-poliklinik-muayene-islemlerinin-puanlandirilmasinda-uygulanacak-esik-deger-tablosu.html) eşiklerin E-49022165-020-324375860 sayılı Makam Oluru ile belirlendiğini bildirir. Tablo nüshasının belge sayısı E-49022165-045.03-324438127’dir.

@@ -1,13 +1,15 @@
 ---
 id: "sbg-103768-genel-tibbi-islemler-yonergesi-eki-liste-degisikligi-yonergesi"
 baslik: "Genel Tıbbi İşlemler Yönergesi Eki Liste Değişikliği Yönergesi"
-tarih: "2023"
-sayi: "E-42516296-030.02"
+tarih: "2023-01-04"
+sayi: "E-42516296-030.02-206261258"
 konu: "Genel Tıbbi İşlemler Listesindeki 520.020 kodlu Acil poliklinik muayenesi işlem puanının 26 olarak düzenlenmesi."
 tur: "yonerge"
 birim: "Kamu Hastaneleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı, 7.2.3 (s. 769)"
 kaynak_url: "https://dosyasb.saglik.gov.tr/Eklenti/48532/0/genel-tibbi-islemler-yonergesi-eki-liste-degisikligi-yonergesipdf.pdf?_tag1=372EBFCA6B4BD642B1C300E51377D99558299132"
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/44740/0/genel-tibbi-islemler-yonergesi-eki-liste-degisikligipdf.pdf"]
+not: "05.01.2023 tarihli ve E-49022165-010.99-206381342 sayılı KHGM dağıtım yazısı, 04.01.2023 tarihli Makam Olurunu ve 520.020 kodu için 26 puanın aynı gün yürürlüğe girdiğini doğrular. Değişiklik, daha sonra yürürlükten kaldırılan 13.10.2022 tarihli yönergenin ekine aittir."
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
