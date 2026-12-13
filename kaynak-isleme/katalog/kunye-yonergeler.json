@@ -8,7 +8,9 @@
   "konu": "Künye Bakanlığın tarihsel envanterinden ve 2007 değişikliğindeki atıftan doğrulandı. 06.06.2007 tarihli ve 5228 sayılı Olur, Ek 1 inci maddeyi değiştirdi ve Ek-5’i ekledi. Asıl metnin Bakanlık nüshası ve güncel yürürlük durumu doğrulanamadı.",
   "kaynak": "T.C. Sağlık Bakanlığı tarihsel mevzuat envanteri, PDF s. 50",
   "kaynak_url": "https://saglik.gov.tr/Eklenti/1441%2C80yc4b1l20kitap-sonpdf.pdf#page=50",
-  "ek_kaynaklar": ["https://dosyasb.saglik.gov.tr/Eklenti/1319/0/tibbikayitvearsivhizmetleriyonergesindedegisiklikyapilmasinadairyonergedoc.doc"],
+  "ek_kaynaklar": [
+   "https://dosyasb.saglik.gov.tr/Eklenti/1319/0/tibbikayitvearsivhizmetleriyonergesindedegisiklikyapilmasinadairyonergedoc.doc"
+  ],
   "durum": "Güncel yürürlük durumu doğrulanmadı"
  },
  {
@@ -34,8 +36,12 @@
   "birim": "Sağlık Bakanlığı",
   "konu": "23.03.2007 tarihli ve 2542 sayılı yönergeyi kaldırdı. 2011 tarihli Sağlıkta Performans ve Kalite Yönergesinin 15’inci maddesi uyarınca 01.07.2011 itibarıyla yürürlükten kaldırıldı.",
   "kaynak": "Sağlık Bakanlığı, 2008 yönergesi ve değişiklik tablosu",
-  "kaynak_url": "https://adanakarsiyakaadsh.saglik.gov.tr/TR-317828/sks-kalite-yonetimi.html",
+  "kaynak_url": "https://adanakarsiyakaadsh.saglik.gov.tr/TR-318055/saglikta-kalite-ve-perfonmans-yonergesi.html",
   "durum": "yürürlükten kaldırıldı",
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://adanadsm.saglik.gov.tr/TR-680248/saglikta-kalite-ve-performans-yonergesi.html"
+  ],
+  "kaldiran": "k-saglikta-performans-ve-kalite-yonergesi-2011"
  }
 ]
