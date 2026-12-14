@@ -6,7 +6,8 @@ rg_tarih: "2017-04-25"
 rg_sayi: "30048"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23536&MevzuatTur=7&MevzuatTertip=5"
-not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
+ek_kaynaklar: ["https://www.titck.gov.tr/duyuru/ilac-firmalarinin-dikkatine-6","https://titck.gov.tr/storage/Archive/2026/announcement/BeeriTbbirnlerinAmbalajBilgileriKullanmaTalimatveTakibiYnetmeliiKlavuzu_04dd987d-3c40-461d-8e4e-254929bca2db.pdf"]
+not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler. TİTCK, ambalaj bilgileri ve kullanma talimatı, okunabilirlik ve yardımcı maddelere ilişkin üç kılavuzun güncel ortak nüshasını 14.12.2026’da duyurdu (İRD-KLVZ-07; 19. revizyonun yürürlük tarihi 04.12.2026). Bu, yönetmelik metninde bir değişiklik değildir."
 durum: "yürürlükte"
 ---
 
