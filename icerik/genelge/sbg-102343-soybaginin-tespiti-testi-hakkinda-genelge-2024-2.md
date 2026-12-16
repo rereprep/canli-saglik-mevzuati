@@ -5,7 +5,9 @@ tur: "genelge"
 sayi: "2024/2"
 birim: "Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-102343/soybaginin-tespiti-testi-hakkinda-genelge-20242.html"
+kaynak_url: "https://dosyamerkez.saglik.gov.tr/Eklenti/47797/0/2024-2-sayili-soybaginin-tespiti-testi-hakkinda-genelge-sonpdf.pdf"
+ek_kaynaklar: ["https://www.saglik.gov.tr/TR-102343/soybaginin-tespiti-testi-hakkinda-genelge-20242.html"]
+not: "3.1 inci bent 05.03.2024 tarihli Bakanlık nüshasından alınmıştır. 2025 kitap aktarımında bu bent farklıdır; farkın tarihi ve ayrı bir değişiklik işlemi doğrulanamadı."
 durum: "yürürlükte"
 duzeltildi: true
 konu: "Soybağının Tespiti Testi Hakkında Genelge (2024/2) konusundaki düzenleme ve uygulama esaslarını bildirir."
@@ -54,7 +56,15 @@ Bu itibarla; Soybağının Tespiti Testi yapılarak tıbbi rapor düzenlenmek ü
 
 ### 2. Genel Usul ve Esaslar
 
-2.1. Soybağının tespiti, Soybağının Tespiti Testi ile yapılır. 2.2. Soybağının Tespiti Testi için sadece ilgili nüfus müdürlüğünden Ek-1 veya Ek-2 ile yapılacak müracaatlar kabul edilir. 2.3. Soybağının Tespiti Testi, Bakanlığımızca yetkilendirilmiş, ruhsatlı ve Ek-6'da belirtilen genetik hastalıklar değerlendirme merkezlerinde yapılır. 2.4. Numune alımını gerçekleştiren kamu sağlık kurum/kuruluşu tarafından genetik hastalıklar değerlendirme merkezine numune ile birlikte gönderilecek kargo paketinde Ek-1 veya Ek-2, Ek-4 ile ödeme makbuzu bulundurulur. 2.5. Soybağının tespiti testi bedeli, talep sahipleri tarafından ilk müracaat edilen kamu sağlık kurum/kuruluşuna numune başına ödenir. Soybağı tespitine yönelik herhangi bir işlem Sosyal Güvenlik Kurumuna fatura edilmez. İşlem bedelleri talep eden kurum veya kişi tarafından karşılanır.
+2.1. Soybağının tespiti, Soybağının Tespiti Testi ile yapılır.
+
+2.2. Soybağının Tespiti Testi için sadece ilgili nüfus müdürlüğünden Ek-1 veya Ek-2 ile yapılacak müracaatlar kabul edilir.
+
+2.3. Soybağının Tespiti Testi, Bakanlığımızca yetkilendirilmiş, ruhsatlı ve Ek-6'da belirtilen genetik hastalıklar değerlendirme merkezlerinde yapılır.
+
+2.4. Numune alımını gerçekleştiren kamu sağlık kurum/kuruluşu tarafından genetik hastalıklar değerlendirme merkezine numune ile birlikte gönderilecek kargo paketinde Ek-1 veya Ek-2, Ek-4 ile ödeme makbuzu bulundurulur.
+
+2.5. Soybağının tespiti testi bedeli, talep sahipleri tarafından ilk müracaat edilen kamu sağlık kurum/kuruluşuna numune başına ödenir. Soybağı tespitine yönelik herhangi bir işlem Sosyal Güvenlik Kurumuna fatura edilmez. İşlem bedelleri talep eden kurum veya kişi tarafından karşılanır.
 
 a) Soybağının tespiti testi işlemleri; numunenin alındığı kamu sağlık kurum/kuruluşu
 
@@ -92,11 +102,37 @@ yerinde hizmet alımı ile çalışılması durumunda, söz konusu tetkikin en a
 
 ile çalışılması nedeniyle Sağlık Uygulama Tebliğinde (SUT) yer alan G100380
 
-kodlu "Konvansiyonel (Sanger) DNA Dizileme, 2-5 reaksiyon" işlem puanının üç Sağlık Hizmetleri Genel Müdürlüğü Üniversiteler Mah. Dumlupınar Bulv. 6001. Cad. No:9 Tetkik ve Teşhis Hizmetleri Dairesi Başkanlığı Kat:5 Çankaya/Ankara E-posta: shgm.tthdb@saglik.gov.tr Tel: 0 (312) 585 25 97
+kodlu "Konvansiyonel (Sanger) DNA Dizileme, 2-5 reaksiyon" işlem puanının üç
 
-katı üzerinden hesaplanacak hakediş bedeli, hizmet alımı yapılan yüklenici firmaya ödenir. 3- Numune Alımı Yapılan Sağlık Kurum/Kuruluşu Çalışma Usul ve Esasları: 3.1- 18 yaş üstü talep sahipleri için personel nezaretinde ilgili nüfus müdürlüğünden alınacak Ek-1 ile birlikte, 18 yaş altı talep sahipleri için ise sağ veya sol kol nüfus müdürlüğü mührü ile mühürlenmiş olarak ve ilgili nüfus müdürlüğünden alınacak Ek-2 ile birlikte kamu sağlık kurum/kuruluşuna başvuru yapılacaktır. Tüm kamu sağlık kurum ve kuruluşları tarafından Soybağının Tespiti Testi için numune almak üzere poliklinikten giriş yapılması için gerekli düzenlemeler yapılacaktır. 3.2- Kimlik Tespit Formu-1 (Ek-1)'e 6 yaş altı çocuklar için fotoğraf yapıştırılmayacaktır. 15 yaş altı çocuklar için "Sözlü Bildirimde Bulunulan Çocuğa Ait Bilgiler" alanına imza alınmayacaktır. Kimlik Tespit Formu-1 (Ek-1) ve Kimlik Tespit Formu-2 (Ek-2)'ye yapıştırılacak fotoğraflar, nüfus müdürlüğü mührü ile mühürlenecektir. 3.3- Kamu sağlık kurum/kuruluşunun numune alımı bölümüne Ek-1 (personel nezaretinde) veya Ek-2 ve Ödeme Makbuzu ile birlikte başvurulur. 3.4- Numune alımı bölümünde, numune alınmadan önce kimlik doğrulanması amacı ile, Ek- 1 veya Ek-2 de belirtilen 18 yaş üstü kişilerin fotoğrafı, 6-18 yaş arasındaki kişilerin fotoğraf ve nüfus müdürlüğü mührü ve 6 yaş altı çocukların ise nüfus müdürlüğü mührü kontrolü sağlanır. 3.5- Genetik hastalıklar değerlendirme merkezine gönderilmek üzere Soybağının Tespiti Testi yapılacak kişilerin her birinden alınacak 2'şer adet EDA'lı tüpe numune alımı gerçekleştirilir. 3.6-Numune alımı bölümünce, Ek-4 doldurularak başhekim tarafından belirlenen ve numune transferini sağlayacak ilgili laboratuvara imza karşılığında numuneler teslim edilir. 3.7- Kabul edilen numuneler Bakanlığımızca belirlenen genetik hastalıklar değerlendirme merkezlerine transferi sağlanmak üzere ilgili laboratuvar tarafından, Ek-1 veya Ek-2, Ek-4 ve Ödeme Makbuzu ile birlikte kargoya teslim edilir. 4- Soybağının Tespiti Testi Yapılacak Genetik Değerlendirme Merkezi Çalışma Usul ve Esasları; 4.1- Genetik hastalıklar değerlendirme merkezine kargo ile gelen numune, Bakanlıkça belirlenen Ek-5 kabul kriterleri doğrultusunda değerlendirilir ve Ek-4 imzalanarak teslim alınır. 4.2- Kabul kriterlerine uygun olmayan numuneler reddedilir. İlgili numuneler Ek-3'e red gerekçesi belirtilerek, ilçe nüfus müdürlüğüne bilgi verilir. Ayrıca, ivedilikle tekrar numune gönderilmesi istenilir. 4.3- Soybağının Tespiti Testi sonucu, Ek-3 formatına uygun olarak düzenlenir ve Ek-1 veya Ek-2' de talep eden ilçe nüfus müdürlüğüne kapalı zarf ile gönderilir. Sağlık Hizmetleri Genel Müdürlüğü Üniversiteler Mah. Dumlupınar Bulv. 6001. Cad. No:9 Tetkik ve Teşhis Hizmetleri Dairesi Başkanlığı Kat:5 Çankaya/Ankara E-posta: shgm.tthdb@saglik.gov.tr Tel: 0 (312) 585 25 97
+katı üzerinden hesaplanacak hakediş bedeli, hizmet alımı yapılan yüklenici firmaya ödenir.
 
-### 4.4- Test sonucu, yazılı veya sözlü olarak kesinlikle kişilere beyan edilmez.
+### 3- Numune Alımı Yapılan Sağlık Kurum/Kuruluşu Çalışma Usul ve Esasları:
+
+3.1- 18 yaş üstü talep sahipleri için personel nezaretinde ilgili nüfus müdürlüğünden alınacak Ek-1 ile birlikte, 18 yaş altı talep sahipleri için ise sağ veya sol kol nüfus müdürlüğü mührü ile mühürlenmiş olarak ve ilgili nüfus müdürlüğünden alınacak Ek-2 ile birlikte kamu sağlık kurum/kuruluşuna başvuru yapılacaktır. Tüm kamu sağlık kurum ve kuruluşları tarafından Soybağının Tespiti Testi için numune almak üzere poliklinikten giriş yapılması için gerekli düzenlemeler yapılacaktır.
+
+3.2- Kimlik Tespit Formu-1 (Ek-1)'e 6 yaş altı çocuklar için fotoğraf yapıştırılmayacaktır. 15 yaş altı çocuklar için "Sözlü Bildirimde Bulunulan Çocuğa Ait Bilgiler" alanına imza alınmayacaktır. Kimlik Tespit Formu-1 (Ek-1) ve Kimlik Tespit Formu-2 (Ek-2)'ye yapıştırılacak fotoğraflar, nüfus müdürlüğü mührü ile mühürlenecektir.
+
+3.3- Kamu sağlık kurum/kuruluşunun numune alımı bölümüne Ek-1 (personel nezaretinde) veya Ek-2 ve Ödeme Makbuzu ile birlikte başvurulur.
+
+3.4- Numune alımı bölümünde, numune alınmadan önce kimlik doğrulanması amacı ile, Ek-1 veya Ek-2 de belirtilen 18 yaş üstü kişilerin fotoğrafı, 6-18 yaş arasındaki kişilerin fotoğraf ve nüfus müdürlüğü mührü ve 6 yaş altı çocukların ise nüfus müdürlüğü mührü kontrolü sağlanır.
+
+3.5- Genetik hastalıklar değerlendirme merkezine gönderilmek üzere Soybağının Tespiti Testi yapılacak kişilerin her birinden alınacak 2'şer adet EDTA'lı tüpe numune alımı gerçekleştirilir.
+
+3.6- Numune alımı bölümünce, Ek-4 doldurularak başhekim tarafından belirlenen ve numune transferini sağlayacak ilgili laboratuvara imza karşılığında numuneler teslim edilir.
+
+3.7- Kabul edilen numuneler Bakanlığımızca belirlenen genetik hastalıklar değerlendirme merkezlerine transferi sağlanmak üzere ilgili laboratuvar tarafından, Ek-1 veya Ek-2, Ek-4 ve Ödeme Makbuzu ile birlikte kargoya teslim edilir.
+
+### 4- Soybağının Tespiti Testi Yapılacak Genetik Değerlendirme Merkezi Çalışma Usul ve Esasları;
+
+4.1- Genetik hastalıklar değerlendirme merkezine kargo ile gelen numune, Bakanlıkça belirlenen Ek-5 kabul kriterleri doğrultusunda değerlendirilir ve Ek-4 imzalanarak teslim alınır.
+
+4.2- Kabul kriterlerine uygun olmayan numuneler reddedilir. İlgili numuneler Ek-3'e red gerekçesi belirtilerek, ilçe nüfus müdürlüğüne bilgi verilir. Ayrıca, ivedilikle tekrar numune gönderilmesi istenilir.
+
+4.3- Soybağının Tespiti Testi sonucu, Ek-3 formatına uygun olarak düzenlenir ve Ek-1 veya Ek-2’de talep eden ilçe nüfus müdürlüğüne kapalı zarf ile gönderilir.
+
+###
+
+4.4- Test sonucu, yazılı veya sözlü olarak kesinlikle kişilere beyan edilmez.
 
 İşbu Genelge ile ilgide kayıtlı 2022/6 sayılı Soybağının Tespiti Testi Hakkında Genelge yürürlükten kaldırılmış olup konunun ilinizde bulunan tüm kamu sağlık kurum/kuruluşlarına duyurulması ile, Soybağının Tespiti Testi çalışmasına ilişkin iş ve işlemlerin Genelgemiz kapsamında yürütülmesi hususunda;
 
@@ -265,7 +301,7 @@ EK-5
 
 Numune kabul kriterleri:
 
-• Numune EDA'lı tüp içinde ve 2 cc olacak şekilde alınmalıdır.
+• Numune EDTA'lı tüp içinde ve 2 cc olacak şekilde alınmalıdır.
 
 • Tüpte barkod/etiket olmalı ve bilgiler uyumlu olmalıdır.
 

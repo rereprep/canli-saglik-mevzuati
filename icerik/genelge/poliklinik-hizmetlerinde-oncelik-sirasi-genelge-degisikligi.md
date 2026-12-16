@@ -8,6 +8,7 @@ tur: "genelge"
 konu: "Sağlık kurum ve kuruluşlarında poliklinik muayenelerinde öncelik sırası alacak grupların belirlenmesine ilişkin usul ve esaslar."
 etiketler: ["mevzuat", "birinci-basamak"]
 kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 542-543"
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/49808/0/ekpoliklinik-hizmetlerinde-oncelik-sirasipdf.pdf"]
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
