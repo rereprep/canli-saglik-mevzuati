@@ -1,11 +1,17 @@
 ---
 tur: "yonetmelik"
-not: "Başlık kaynak listede kısaltılmış."
 id: "sbg-10478-seriri-ve-gidai-taharriyat-ve-tahlilat-yapan-masli-teamuller-aranilan"
-baslik: "Seriri ve Gidai Taharriyat ve Tahlilat Yapan Masli Teamüller Aranılan Umuma Mahsus Bakteriyoloji Ve Kimya"
+baslik: "Seriri ve Gidai Taharriyat ve Tahlilat Yapan Masli Teamüller Aranılan Umuma Mahsus Bakteriyoloji ve Kimya Laboratuvarları Kanununa Müteferri Olarak Tanzim Olunan Yönetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10478/seriri-ve-gidai-taharriyat-ve-tahlilat-yapan-masli-teamuller-aranilan-umuma-mahsus-bakteriyoloji-ve-kimya-laboratuvarlari-kanununa-muteferri-olarak-tanzim-olunan-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+tarih: "1928-06-30"
+sayi: "6831"
+rg_tarih: "1928-07-31"
+rg_sayi: "952"
+kaldiran: "rg-20110409-992-sayili-kanuna-muteferri-talimatnamenin-yururlukten-kaldirilmasi"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2011/04/20110409-25.htm"]
+not: "09.04.2011 tarihli ve 27900 sayılı Resmî Gazete’de yayımlanan 2011/1569 sayılı Kararla yürürlüğe konulan Yönetmeliğin 1. maddesiyle, ek ve değişiklikleriyle birlikte yürürlükten kaldırılmıştır. İlga, 992 sayılı Kanunun kendisine değil, Kanuna dayanılarak çıkarılan Talimatnameye ilişkindir."
 ---
 
 #### Seriri Ve Gidai Taharriyat Ve Tahlilat Yapan Masli

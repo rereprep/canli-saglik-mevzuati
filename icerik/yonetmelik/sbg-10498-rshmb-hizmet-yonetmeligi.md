@@ -4,7 +4,12 @@ baslik: "Rshmb Hizmet Yönetmeliği"
 tur: "yonetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10498/rshmb-hizmet-yonetmeligi.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+tarih: "1982-10-19"
+rg_tarih: "1982-10-19"
+rg_sayi: "17843"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/arsiv/17843.pdf#page=4", "https://www.resmigazete.gov.tr/eskiler/2013/05/20130528-8.htm"]
+not: "28.05.2013 tarihli ve 28660 sayılı Resmî Gazete’de yayımlanan ilga yönetmeliğinin 1 ve 2. maddeleri uyarınca 28.05.2013’te yürürlükten kaldırılmıştır. 1982’deki ilk yayımda başlıkta «Merkez Hıfzıssıhha Müessesesi» adı kullanılmıştır; ilga metni aynı tarih ve sayıyla «Hıfzıssıhha Merkezi Başkanlığı» adını kullanır."
 ---
 
 ## SAĞLIK VE SOSYAL YARDIM BAKANLIĞI REFİK SAYDAM HIFZISSIHHA MERKEZİ BAŞKANLIĞI HİZMET YÖNETMELİĞİ

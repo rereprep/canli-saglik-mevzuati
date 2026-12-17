@@ -4,12 +4,14 @@ baslik: "Karayolları Trafik Yönetmeliği (Sürücü Belgesi Alacakların Sağl
 tur: "yonetmelik"
 tarih: "1997-07-18"
 rg_tarih: "1997-07-18"
-rg_sayi: "23053"
+rg_sayi: "23053 (Mükerrer)"
 birim: "İçişleri Bakanlığı"
 konu: "Karayolları Trafik Yönetmeliğinin Beşinci Kısım İkinci Bölümü: sürücü belgesi alacakların sağlık muayenelerine ait esaslar (güncel metin)."
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8182&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2007/05/20070518-8.htm", "https://www.resmigazete.gov.tr/eskiler/2020/03/20200321-2.htm", "https://www.resmigazete.gov.tr/eskiler/2006/09/20060926-6.htm"]
+not: "Sürücü adaylarının sağlık şartları 26.09.2006 tarihli ayrı yönetmelikte düzenlenir; o metin açık ilga hükmü içermez. Bu bölümdeki 77 ve 78. maddeleri 18.05.2007 tarihli ve 26526 sayılı Resmî Gazete’de yayımlanan değişiklik yönetmeliğinin 43. maddesi kaldırmıştır (yürürlük: md. 45/c, 18.05.2007). Bölümün tamamı kaldırılmamıştır: 21.03.2020’de değiştirilen 79. madde (psiko-teknik değerlendirme ve psikiyatri muayenesi) yürürlüktedir."
 ---
 
 ### KARAYOLLARI TRAFİK YÖNETMELİĞİ

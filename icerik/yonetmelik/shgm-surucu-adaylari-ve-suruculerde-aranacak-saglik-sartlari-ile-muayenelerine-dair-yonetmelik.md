@@ -8,6 +8,8 @@ rg_sayi: "26301"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10664&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2006/09/20060926-6.htm", "https://www.resmigazete.gov.tr/eskiler/2007/05/20070518-8.htm"]
+not: "2006 tarihli bu yönetmelik Karayolları Trafik Yönetmeliğini veya ilgili bölümünü açıkça yürürlükten kaldırmaz. Trafik Yönetmeliğinin 77 ve 78. maddeleri daha sonra 18.05.2007 tarihli ve 26526 sayılı Resmî Gazete’de yayımlanan değişiklik yönetmeliğinin 43. maddesiyle kaldırılmıştır; 79. madde yürürlüktedir."
 ---
 
 ### SÜRÜCÜ ADAYLARI VE SÜRÜCÜLERDE ARANACAK SAĞLIK ŞARTLARI İLE

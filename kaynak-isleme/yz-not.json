@@ -3547,7 +3547,7 @@
  "karayollari-trafik-yonetmeligi-surucu-belgesi-saglik-muayenesi-esaslari": {
   "tur": "ozet",
   "tarih": "",
-  "not": "Belirli trafik suçlarını işleyen veya diğer mevzuat uyarınca şart aranan sürücülerin psiko-teknik değerlendirmesi ve psikiyatri muayenesini düzenler. Raporlama, itiraz, yeniden değerlendirme ve sürücü belgesinin iadesine ilişkin esasları belirler."
+  "not": "Sürücü belgesi sağlık muayenesi bölümünün 77 ve 78. maddeleri 18.05.2007’de kaldırıldı. 79. madde yürürlüktedir ve belirli sürücüler için psiko-teknik değerlendirme, psikiyatri muayenesi, rapor, itiraz ve belgenin iadesini düzenler."
  },
  "hsgm-1109-karbonmonoksit-co-zehirlenmeleri": {
   "tur": "ozet",
@@ -4785,9 +4785,9 @@
   "not": "Refik Saydam Hıfzıssıhha Merkezi merkez ve taşra personeline döner sermaye gelirlerinden yapılacak ek ödemenin esaslarını belirler. Ödemede görev, unvan, katkı, çalışma süresi ve koşulları ile performans gibi ölçütler dikkate alınır."
  },
  "sbg-10498-rshmb-hizmet-yonetmeligi": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "Refik Saydam Merkez Hıfzıssıhha Müessesesinin kuruluşunu, görevlerini, yetki ve sorumlulukları ile idari ve bilimsel çalışma esaslarını düzenler. Aşı ve serum üretimi, laboratuvar analizleri, kalite kontrol, araştırma ve eğitim görevlerini sayar."
+  "tur": "degisiklik",
+  "tarih": "2013-05-28",
+  "not": "Refik Saydam Hıfzıssıhha Merkezi Başkanlığının görevlerini ve çalışma esaslarını düzenleyen 1982 tarihli yönetmelik, 28.05.2013 tarihli ve 28660 sayılı Resmî Gazete’de yayımlanan ayrı yönetmeliğin 1. maddesiyle yürürlükten kaldırıldı."
  },
  "sbg-103516-ruh-hastalarinin-sevk-ve-takipleri-genelgesi-2005-155": {
   "tur": "ozet",
@@ -5700,9 +5700,9 @@
   "not": "Seferberlik ve savaş hâline hazırlık, teşkilatlanma, görev ve yükümlülükler ile ilan ve kaldırma duyurularını düzenler. Kamu kurumlarını ve planlamaya tabi özel kuruluşlarla gerçek ve tüzel kişileri kapsar."
  },
  "sbg-10478-seriri-ve-gidai-taharriyat-ve-tahlilat-yapan-masli-teamuller-aranilan": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "Bakteriyoloji ve kimya laboratuvarlarının izin başvurusu, fiziki bölümleri ve donanımına ilişkin koşulları belirler. Su, havalandırma, kimyasal madde saklama ve deney hayvanlarının tutulmasına ilişkin hükümler içerir."
+  "tur": "degisiklik",
+  "tarih": "2011-04-09",
+  "not": "1928 tarihli laboratuvar talimatnamesi, 09.04.2011’de yayımlanan 2011/1569 sayılı kararla yürürlüğe konulan yönetmeliğin 1. maddesiyle ek ve değişiklikleriyle birlikte kaldırıldı. İlga, 992 sayılı Kanunun kendisine yönelik değildir."
  },
  "oz-seriri-ve-gidai-taharriyat-ve-tahlilat-yapilan-ve-masli-teamuller-aranilan-umuma-1927-03-30": {
   "tur": "ozet",
@@ -7589,5 +7589,10 @@
   "tarih": "2026",
   "not": "Bakanlığın merkez ve taşra teşkilatındaki işçiler için yıllık, analık, süt, mazeret, hastalık, refakat ve ücretsiz izinleri; izin vermeye yetkili amirleri ve izin kayıtlarını düzenler. Yönergeden farklı hükümler içeren yeni toplu iş sözleşmesinin uygulanacağını belirtir."
  },
-  "k-saglikta-performans-ve-kalite-yonergesi-2011": {"tur": "degisiklik", "tarih": "2012-01-31", "not": "31 Ocak 2012 tarihli ve 4565 sayılı değişiklik, hizmet kalite katsayısı ve kurumsal performans katsayısı hükümlerini ve veri izleme seti ekini değiştirdi; ruh sağlığı ve hastalıkları hastanelerinin 2012 dönemi için Geçici Madde 2’yi ekledi. Yönergenin 15. maddesi, 2008 tarihli yönergeyi 1 Temmuz 2011 itibarıyla kaldırdı."}
+  "k-saglikta-performans-ve-kalite-yonergesi-2011": {"tur": "degisiklik", "tarih": "2012-01-31", "not": "31 Ocak 2012 tarihli ve 4565 sayılı değişiklik, hizmet kalite katsayısı ve kurumsal performans katsayısı hükümlerini ve veri izleme seti ekini değiştirdi; ruh sağlığı ve hastalıkları hastanelerinin 2012 dönemi için Geçici Madde 2’yi ekledi. Yönergenin 15. maddesi, 2008 tarihli yönergeyi 1 Temmuz 2011 itibarıyla kaldırdı."},
+ "rg-20110409-992-sayili-kanuna-muteferri-talimatnamenin-yururlukten-kaldirilmasi": {
+  "tur": "ozet",
+  "tarih": "2011-04-09",
+  "not": "1928 tarihli ve 6831 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan, 992 sayılı Kanuna bağlı bakteriyoloji ve kimya laboratuvarları talimatnamesini ek ve değişiklikleriyle birlikte kaldırır. İlga yayım günü yürürlüğe girmiştir."
+ }
 }
