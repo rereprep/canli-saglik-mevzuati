@@ -4,8 +4,12 @@ baslik: "Madde Bağımlılığı Tedavi Merkezleri Yönetmeliği"
 tur: "yonetmelik"
 rg_tarih: "2013-12-29"
 rg_sayi: "28866"
-not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
-durum: "yürürlükte"
+not: "26. maddesiyle 16.02.2004/25375 tarihli ayrı yönetmeliği kaldırdı. Bu yönetmelik ise 10.03.2019/30710 tarihli Bağımlılık Danışma, Arındırma ve Rehabilitasyon Merkezleri Hakkında Yönetmeliğin 32. maddesiyle yayımı tarihinde yürürlükten kaldırıldı (md. 33)."
+durum: "yürürlükten kaldırıldı"
+ayri: true
+kaldiran: "khgm-bagimlilik-danisma-arindirma-ve-rehabilitasyon-merkezleri-hakkinda-yonetmelik"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2019/03/20190310-2.htm"]
+kontrol_edildi: true
 kaynak: "Resmî Gazete (ilk yayımlanan metin; sonraki değişiklikler işlenmemiş olabilir)"
 kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2013/12/20131229-2.htm"
 ---
@@ -300,4 +304,4 @@ d) Bakanlıkça belirlenecek diğer konularda görüş bildirmek.
 
 **MADDE 28 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Yönetmeliğin ekleri için tıklayınız**
+[2013 Yönetmeliğinin resmî ekleri (Word)](https://www.resmigazete.gov.tr/eskiler/2013/12/20131229-2-1.docx)
