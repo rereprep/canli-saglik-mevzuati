@@ -2,6 +2,10 @@
 id: "hsgm-82-lejyoner-hastaligi-kontrol-usul-ve-esaslari-hakkinda-yonetmelik"
 baslik: "Lejyoner Hastalığı Kontrol Usul ve Esasları Hakkında Yönetmelik"
 tur: "yonetmelik"
+tarih: "2015-05-13"
+rg_tarih: "2015-05-13"
+rg_sayi: "29354"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2015/05/20150513-4.htm"]
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20750&MevzuatTur=7&MevzuatTertip=5"

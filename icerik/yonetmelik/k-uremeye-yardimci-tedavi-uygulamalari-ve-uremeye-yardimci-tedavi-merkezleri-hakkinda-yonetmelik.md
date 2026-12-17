@@ -11,6 +11,7 @@ etiketler: ["tup bebek", "uyte", "laboratuvar", "ozel saglik"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20085&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2014/09/20140930-4.htm"]
 ---
 
 ### ÜREMEYE YARDIMCI TEDAVİ UYGULAMALARI VE ÜREMEYE YARDIMCI TEDAVİ MERKEZLERİ HAKKINDA YÖNETMELİK

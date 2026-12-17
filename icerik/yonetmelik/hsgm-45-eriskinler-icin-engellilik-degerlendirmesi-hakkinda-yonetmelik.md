@@ -2,6 +2,10 @@
 id: "hsgm-45-eriskinler-icin-engellilik-degerlendirmesi-hakkinda-yonetmelik"
 baslik: "Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik"
 tur: "yonetmelik"
+tarih: "2019-02-20"
+rg_tarih: "2019-02-20"
+rg_sayi: "30692"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2019/02/20190220-2.htm"]
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=31275&MevzuatTur=7&MevzuatTertip=5"
@@ -280,4 +284,4 @@ d) Engel ikiden fazla ise birinci ve ikinci rahatsızlıkların engel oranı bir
 
 **MADDE 20 –** (1) Bu Yönetmelik hükümlerini Aile, Çalışma ve Sosyal Hizmetler Bakanı ve Sağlık Bakanı müştereken yürütür.
 
-**Ekleri için tıklayınız**
+[İlk yayımın ekleri (Resmî Gazete, PDF)](https://www.resmigazete.gov.tr/eskiler/2019/02/20190220-2-1.pdf)
