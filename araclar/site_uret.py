@@ -814,6 +814,8 @@ def degisiklik_listesi_ekle(b):
         return
     if b.get("tur") not in _LISTE_TURLER or not b.get("tam_metin"):
         return
+    if re.search(r"(?m)^## DEĞİŞİKLİK LİSTESİ[ \t]*$", b.get("govde") or ""):
+        return  # Elle doğrulanan tablonun yanına ikinci, türetilmiş bir liste ekleme.
     if _DL is None:
         yol = KOK / "kaynak-isleme" / "mevzuat-gov" / "degisiklik-listeleri.json"
         _DL = json.loads(yol.read_text(encoding="utf-8")) if yol.exists() else {}

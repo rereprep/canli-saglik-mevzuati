@@ -11,7 +11,8 @@ etiketler: ["ozel hastaneler", "ruhsatlandirma", "saglik kurulusu", "ozel saglik
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41265&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
-ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2025/01/20250130-9.htm"]
+son_degisiklik: "2026-08-29"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2025/01/20250130-9.htm", "https://www.resmigazete.gov.tr/eskiler/2026/08/20260829-4.htm"]
 ---
 
 ### ÖZEL HASTANELER YÖNETMELİĞİ
@@ -796,6 +797,16 @@ yürürlüğe girer.
 
 **MADDE 54 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+#### Resmî Gazete ekleri
+
+- [29/08/2026 tarihli değişiklikle yenilenen ekler (PDF)](https://www.resmigazete.gov.tr/eskiler/2026/08/20260829-4-1.pdf): Ek-1, Ek-2, Ek-3, Ek-5a, Ek-5c ve Ek-5e.
+- [30/01/2025 tarihli ilk yayımın tüm ekleri (PDF)](https://www.resmigazete.gov.tr/eskiler/2025/01/20250130-9-1.pdf): Yukarıdaki altı ekin ilk sürümlerini ve değişiklik kapsamına girmeyen ekleri içerir.
 
 <small>[1] <i>Bu değişiklik 30/1/2025 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.</i></small>
+
+## DEĞİŞİKLİK LİSTESİ
+
+| Resmî Gazete tarihi | Sayısı | Değişen maddeler ve ekler | Yürürlük tarihi |
+| --- | --- | --- | --- |
+| 30/01/2025 | 32798 | İlk yayım | Madde 53 uyarınca |
+| 29/08/2026 | [33355](https://www.resmigazete.gov.tr/eskiler/2026/08/20260829-4.htm) | 5/8, 6/2, 6/9, 6/10, 16/5, 17/4, 24/4, Geçici Madde 9; Ek-1, Ek-2, Ek-3, Ek-5a, Ek-5c, Ek-5e; Geçici Madde 15 eklendi | Geçici Madde 15, 30/01/2025 tarihinden geçerli olmak üzere 29/08/2026’da; diğer değişiklikler 29/08/2026’da |
