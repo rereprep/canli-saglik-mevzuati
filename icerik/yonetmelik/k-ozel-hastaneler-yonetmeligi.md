@@ -11,6 +11,7 @@ etiketler: ["ozel hastaneler", "ruhsatlandirma", "saglik kurulusu", "ozel saglik
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41265&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2025/01/20250130-9.htm"]
 ---
 
 ### ÖZEL HASTANELER YÖNETMELİĞİ

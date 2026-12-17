@@ -4,7 +4,13 @@ id: "sbg-10472-halk-sagligi-alaninda-haserelere-karsi-ilaclama-usul-ve-esaslari-
 baslik: "Halk Sağlığı Alanında Haşerelere Karşı İlaçlama Usul ve Esasları Hakkında Yönetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10472/halk-sagligi-alaninda-haserelere-karsi-ilaclama-usul-ve-esaslari-hakkinda-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+tarih: "2005-01-27"
+rg_tarih: "2005-01-27"
+rg_sayi: "25709"
+kaldiran: "oz-biyosidal-urunlerin-kullanim-usul-ve-esaslari-hakkinda-yonetmelik-2019-07-04"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2005/01/20050127-16.htm", "https://www.resmigazete.gov.tr/eskiler/2011/05/20110521-5.htm", "https://www.resmigazete.gov.tr/eskiler/2014/04/20140419-16.htm", "https://www.resmigazete.gov.tr/eskiler/2019/07/20190704-2.htm"]
+not: "Burada 27.01.2005 tarihli ilk yayım metni arşivlenir. Adı 21.05.2011/27940 ile Biyosidal Ürünlerin Kullanım Usul ve Esasları Hakkında Yönetmelik olarak değiştirildi. 19.04.2014/28977’de geçici 4. madde eklendi ve ekler değişti. 04.07.2019 tarihli ve 30821 sayılı Resmî Gazete’de yayımlanan yeni yönetmeliğin 30. maddesi 2005 düzenlemesini yürürlükten kaldırdı (yürürlük: md. 31)."
 ---
 
 ### YÖNETMELİK

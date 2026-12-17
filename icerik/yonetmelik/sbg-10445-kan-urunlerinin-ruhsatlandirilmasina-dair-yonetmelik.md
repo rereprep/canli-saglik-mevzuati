@@ -4,7 +4,12 @@ id: "sbg-10445-kan-urunlerinin-ruhsatlandirilmasina-dair-yonetmelik"
 baslik: "Kan Ürünlerinin Ruhsatlandırılmasına Dair Yönetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10445/kan-urunlerinin-ruhsatlandirilmasina-dair-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+tarih: "2002-05-20"
+rg_tarih: "2002-05-20"
+rg_sayi: "24760"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2002/05/20020520.htm#6", "https://www.resmigazete.gov.tr/eskiler/2003/10/20031009.htm#22", "https://www.resmigazete.gov.tr/eskiler/2005/01/20050119-7.htm", "https://www.resmigazete.gov.tr/eskiler/2005/06/20050628-3.htm"]
+not: "25. madde 09.10.2003 tarihli ve 25254 sayılı Resmî Gazete’de yayımlanan değişiklikle kaldırıldı. Yönetmeliğin tamamını 19.01.2005 tarihli ve 25705 sayılı Resmî Gazete’de yayımlanan Beşeri Tıbbi Ürünler Ruhsatlandırma Yönetmeliğinin 30. maddesi kaldırdı. 28.06.2005 tarihli ve 25859 sayılı Resmî Gazete’de yayımlanan değişiklik uyarınca bu ilga 30.12.2005’te yürürlüğe girdi."
 ---
 
 R.G. Tarihi:20.05.2002 R.G. Sayısı:24760
@@ -63,7 +68,7 @@ R.G. Tarihi:20.05.2002 R.G. Sayısı:24760
 
 **ÜÇÜNCÜ BÖLÜM Komisyon, İlân, Kanunî Satış Şekli, Satış İzni Alınması ve Denetleme**
 
-**Komisyon Madde 25-** Kan ürünlerinin ruhsatlandırılmasında, ruhsatların iptali konusunda ve gerekli görülen diğer hususlarda, 6/2/1990 tarihli ve 20425 sayılı Resmî Gazete’de yayımlanan İlaç Ruhsatlandırma Danışma Komisyonunun Kuruluş ve Görevleri Hakkında Yönetmelik uyarınca Genel Müdürlük nezdinde teşkil olunan İlaç Ruhsatlandırma Danışma Komisyonunun görüşleri ve tavsiyeleri alınmak suretiyle işlem tesis edilir.
+**Komisyon Madde 25-** (Mülga: RG 9/10/2003-25254, md. 10/c. Aşağıda ilk yayım metni korunmuştur.) Kan ürünlerinin ruhsatlandırılmasında, ruhsatların iptali konusunda ve gerekli görülen diğer hususlarda, 6/2/1990 tarihli ve 20425 sayılı Resmî Gazete’de yayımlanan İlaç Ruhsatlandırma Danışma Komisyonunun Kuruluş ve Görevleri Hakkında Yönetmelik uyarınca Genel Müdürlük nezdinde teşkil olunan İlaç Ruhsatlandırma Danışma Komisyonunun görüşleri ve tavsiyeleri alınmak suretiyle işlem tesis edilir.
 
 **İlân Madde 26-** Bakanlıkça ruhsat verilen veya ruhsatları iptal edilen kan ürünlerinin isimleri, ruhsat sahibinin adı ve ruhsat numaraları, Resmî Gazete’de ilân olunur.
 

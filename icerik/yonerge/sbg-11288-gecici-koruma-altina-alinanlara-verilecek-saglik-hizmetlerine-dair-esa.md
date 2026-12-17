@@ -5,7 +5,10 @@ tur: "yonerge"
 birim: "Acil Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11288/gecici-koruma-altina-alinanlara-verilecek-saglik-hizmetlerine-dair-esaslar-hakkinda-22102014-tarihli-ve-29153-sayili-yonerge.html"
-not: "Başlık kaynak listede kısaltılmış."
+tarih: "2015-03-25"
+sayi: "2875"
+ek_kaynaklar: ["https://hsgm.saglik.gov.tr/depo/birimler/goc-sagligi-db/Mevzuat/9648_YONERGE.pdf#page=1"]
+not: "İlk Makam Onayı 25.03.2015 tarih ve 2875 sayıdır; 04.11.2015/9648 sayılı imzalı değişiklik üst yazısı bu künyeyi açıkça belirtir. 39942531 üst yazıdaki birim kodudur, onay sayısı değildir."
 durum: "yürürlükte"
 ---
 

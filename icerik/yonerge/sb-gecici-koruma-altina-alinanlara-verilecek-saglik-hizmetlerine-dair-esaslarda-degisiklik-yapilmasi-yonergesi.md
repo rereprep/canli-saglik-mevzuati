@@ -253,7 +253,7 @@ c) Sağlık hizmetlerinden sorumlu olacak hekimin ismi (diploma, uzmanlık belge
 
 a) (Değişiklik: 04/11/2015-9648) Kesintisiz hizmet vermek isteyen vakıf veya dernek 24 saat süreyle en az bir hekim ve bir hemşire veya sağlık memuru veya acil tıp teknisyeni bulundurur.
 
-b) (Değişiklik: 04/07/2015-6482) 24 saat süreyle hizmet sunulmaması halinde ise, hizmet sunulan saatler içerisinde en az bir hekim ve mesleğini icraya yetkili asgari bir hemşire veya acil tıp teknisyeni bulundurulur.
+b) (Değişiklik: 09/07/2015-6482) 24 saat süreyle hizmet sunulmaması halinde ise, hizmet sunulan saatler içerisinde en az bir hekim ve mesleğini icraya yetkili asgari bir hemşire veya acil tıp teknisyeni bulundurulur.
 
 c) (Ek: 04/11/2015-9648) Gönüllü sağlık kuruluşları, bağışıklama hizmetlerini, halk sağlığı müdürlüklerinin koordinasyon ve gözetiminde, Genişletilmiş Bağışıklama Programına uygun olarak sunar. Aşılar, halk sağlığı müdürlükleri tarafından tedarik edilir.
 

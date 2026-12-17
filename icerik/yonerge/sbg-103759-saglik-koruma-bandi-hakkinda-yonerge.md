@@ -1,6 +1,6 @@
 ---
 id: "sbg-103759-saglik-koruma-bandi-hakkinda-yonerge"
-baslik: "Çevre ve Toplum Sağlığını Olumsuz Etkileyebilecek Gayrisıhhi Müesseselerin Etrafında Bırakılacak Sağlık Koruma Bandı Mesafesi Belirlenmesi Hakkında Yönerge"
+baslik: "Çevre ve Toplum Sağlığını Olumsuz Etkileyebilecek Gayrisıhhi Müesseselerin Etrafında Bırakılacak Sağlık Koruma Bandı Mesafesinin Belirlenmesi Hakkında Yönerge"
 konu: "Çevre ve toplum sağlığını olumsuz etkileyebilecek gayrisıhhî müesseselerin etrafında bırakılacak sağlık koruma bandı mesafesinin belirlenmesine ilişkin usul ve esaslar."
 tur: "yonerge"
 tarih: "2011-02-17"
@@ -13,7 +13,8 @@ ocr: true
 duzeltildi: true
 kontrol_edildi: true
 tercih: true
-ek_kaynaklar: ["https://hsgm.saglik.gov.tr/depo/Mevzuat/Yonergeler/cevre_toplum_olumsz_etk_hakknda_yonerge.pdf"]
+not: "HSGM’nin yayımladığı yönerge nüshasında ad «Sağlık Koruma Bandı Mesafesinin Belirlenmesi» ve künye 17.02.2011/6359 olarak geçer. İmzalı üst yazının barkodunda /6359 yazılıdır; önceki 16359 aktarımı tarama hatasıydı."
+ek_kaynaklar: ["https://hsgm.saglik.gov.tr/depo/Mevzuat/Yonergeler/cevre_toplum_olumsz_etk_hakknda_yonerge.pdf", "https://dosyasb.saglik.gov.tr/Eklenti/48526/0/saglik-koruma-bandi-yonergesipdf.pdf?_tag1=E1D94E2D893B58AE2573EE2BBF1F84DC467F464D#page=1"]
 ---
 
 **T.C.**  
@@ -23,7 +24,7 @@ ek_kaynaklar: ["https://hsgm.saglik.gov.tr/depo/Mevzuat/Yonergeler/cevre_toplum_
 **Sayı:** B100TSH0100002  
 **Konu:** Yönerge  
 **Tarih:** 17 Şubat 2011  
-**Sayı/Evrak:** 16359  
+**Sayı/Evrak:** 6359
 
 ### BAKANLIK MAKAMINA
 

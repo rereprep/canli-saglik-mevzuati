@@ -6,8 +6,11 @@ rg_tarih: "1983-09-10"
 rg_sayi: "18161"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4933&MevzuatTur=7&MevzuatTertip=5"
-not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
+not: "23.08.2002 tarihli ve 24855 sayılı Resmî Gazete’de yayımlanan değişikliğin 11. maddenin (4) numaralı bendine eklediği ikinci paragraf ile Geçici Madde 1, 1983 tarihli ana metne işlenmiştir."
 durum: "yürürlükte"
+son_degisiklik: "2002-08-23"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/arsiv/18161.pdf#page=25", "https://www.resmigazete.gov.tr/eskiler/2002/08/20020823.htm", "https://www.saglik.gov.tr/TR-10453/nufus-planlamasi-hizmetlerini-yurutecek-personelin-egitimi-gorev-yetki-ve-sorumluluklari-hakkinda-yonetmelikte-degisiklik-yapilmasina-dair-yonetmelik.html"]
+degisiklikler: [{"rg_tarih": "2002-08-23", "rg_sayi": "24855", "aciklama": "11. maddenin (4) numaralı bendine ikinci paragraf ve Geçici Madde 1 eklendi."}]
 ---
 
 ### 507 SAYILI NÜFUS PLANLAMASI HİZMETLERİNİ YÜRÜTECEK PERSONELİN
@@ -144,7 +147,7 @@ Personel Eğitimi
 
 4) Uzman hekimler asistanlıkları sırasında Nüfus Planlaması konularıyla ilgili bilgi ve beceri kazandıklarını belgeledikleri takdirde kendilerine yeterlik belgesi verilir.
 
-**(Ek: RG 23/8/2002-24855)** Pratisyen hekimler ile ebe ve hemşirelere de, mezuniyetlerini takiben en geç iki yıl içinde müracaat etmek kaydıyla, okul döneminde Yönetmeliğin 13 üncü ve 14 üncü maddelerinde belirtilen aile planlaması konularıyla ilgili bilgi ve beceri kazandıklarını belgelemeleri ve bu belgelere göre, iştirak etmiş oldukları kurs veya eğitim programının Yönetmelikte düzenlenen eğitime denkliğine karar verilmesi halinde Yeterlik Belgesi verilebilir. Bunlar ile ilgili diğer usul ve esaslar Ana Çocuk Sağlığı ve Aile Planlaması Genel Müdürlüğünce çıkarılacak bir Genelge ile düzenlenir.
+**(Ek:RG-23/8/2002-24855)** Pratisyen hekimler ile ebe ve hemşirelere de, mezuniyetlerini takiben en geç iki yıl içinde müracaat etmek kaydıyla, okul döneminde Yönetmeliğin 13 üncü ve 14 üncü maddelerinde belirtilen aile planlaması konularıyla ilgili bilgi ve beceri kazandıklarını belgelemeleri ve bu belgelere göre, iştirak etmiş oldukları kurs veya eğitim programının Yönetmelikte düzenlenen eğitime denkliğine karar verilmesi halinde Yeterlik Belgesi verilebilir. Bunlar ile ilgili diğer usul ve esaslar Ana Çocuk Sağlığı ve Aile Planlaması Genel Müdürlüğünce çıkarılacak bir Genelge ile düzenlenir.
 
 5) Eğitime alınacak uzman, pratisyen hekim ve yardımcı sağlık personeline uygulanacak eğitimin konusu ve süresi Ana Çocuk Sağlığı ve Aile Planlaması Genel Müdürlüğü tarafından tespit edilir.
 
@@ -322,11 +325,9 @@ I) Gebeliği önleyici hapları yeni uygulanacaklar için bağlatmak ve buna uyg
 
 **MADDE 21.-** 7 Nisan 1980 tarih ve 16953 sayılı Resmi Gazete’de yayınlanan 406 sayılı yönetmelik yürürlükten kaldırılmıştır.
 
-**Geçici Madde l – (Ek: RG 23/8/2002-24855)**
+**Geçici Madde 1 – (Ek:RG-23/8/2002-24855)**
 
-Yönetmeliğin 11 inci maddesinin (4) numaralı bendinin ikinci
-
-paragrafı kapsamına giren ve bu Yönetmeliğin yürürlük tarihinden önceki eğitimlerine istinaden yeterlik belgesi talep edenlerin, bu Yönetmeliğin yürürlük tarihinden itibaren en geç 6 ay içinde Bakanlığa müracaat etmeleri şarttır. Bu süre geçtikten sonra yapılan müracaatlar değerlendirmeye alınmaz.
+Yönetmeliğin 11 inci maddesinin (4) numaralı bendinin ikinci paragrafı kapsamına giren ve bu Yönetmeliğin yürürlük tarihinden önceki eğitimlerine istinaden yeterlik belgesi talep edenlerin, bu Yönetmeliğin yürürlük tarihinden itibaren en geç 6 ay içinde Bakanlığa müracaat etmeleri şarttır. Bu süre geçtikten sonra yapılan müracaatlar değerlendirmeye alınmaz.
 
 **Yürürlük:**
 

@@ -4,10 +4,12 @@ baslik: "Yeraltı ve Yerüstü Maden İşletmelerinde Sağlık ve Güvenlik Şar
 tur: "yonetmelik"
 rg_tarih: "2004-02-21"
 rg_sayi: "25380"
-not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
-durum: "yürürlükte"
+not: "19.09.2013 tarihli ve 28770 sayılı Resmî Gazete’de yayımlanan Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliğinin 14. maddesiyle yürürlükten kaldırılmıştır. Eski metin arşiv için korunmaktadır."
+durum: "yürürlükten kaldırıldı"
 kaynak: "Resmî Gazete (ilk yayımlanan metin; sonraki değişiklikler işlenmemiş olabilir)"
 kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2004/02/20040221.htm#4"
+kaldiran: "oz-maden-isyerlerinde-is-sagligi-ve-guvenligi-yonetmeligi-2013-09-19"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/09/20130919-3.htm"]
 ---
 
 Çalışma ve Sosyal Güvenlik Bakanlığından:

@@ -2630,9 +2630,9 @@
   "not": "Hac veya umre vizesi için parmak izi taraması yapılamayan kişilerin sağlık raporuna erişimini kolaylaştırır. e-Rapor sistemindeki tek hekim durum bildirir raporuna “Hac/Umre İçin Parmak İzi” verilme nedeninin eklendiğini bildirir."
  },
  "sbg-10472-halk-sagligi-alaninda-haserelere-karsi-ilaclama-usul-ve-esaslari-hakki": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "Halk sağlığını korumak için zararlılara karşı ilaçlama yapan gerçek ve tüzel kişilerin işyerleri ile kamu kuruluşlarının izin, çalışma ve denetim esaslarını ve çalışan personeli düzenler."
+  "tur": "degisiklik",
+  "tarih": "2019-07-04",
+  "not": "Halk sağlığı alanında haşerelere karşı ilaçlamaya ilişkin 2005 yönetmeliğinin adı 2011’de değiştirildi. Aynı belge, 04.07.2019 tarihli yeni Biyosidal Ürünlerin Kullanım Usul ve Esasları Hakkında Yönetmeliğin 30. maddesiyle kaldırıldı."
  },
  "sbg-11129-halk-sagligi-alaninda-kullanilan-pestisit-ve-benzeri-maddelerin-dogru": {
   "tur": "ozet",
@@ -3470,9 +3470,9 @@
   "not": "Tıbbi laboratuvarlarda kan numunelerinde etanol ölçümünün istemden raporlama ve arşivlemeye kadar aşamalarını düzenler. Kimlik doğrulama, kişisel verilerin korunması ve numunenin gözetim zinciri kayıtları öngörülür."
  },
  "sbg-10445-kan-urunlerinin-ruhsatlandirilmasina-dair-yonetmelik": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "İnsanda kullanılacak yerli veya ithal kan ürünlerinin ruhsatlandırılması, reçetelendirilmesi ve piyasadaki ruhsatlı ürünlerle ilgili işlemleri düzenler. Üretici ve ithalatçı gerçek ve tüzel kişilerin başvuru esaslarını kapsar."
+  "tur": "degisiklik",
+  "tarih": "2005-06-28",
+  "not": "Kan ürünlerinin ruhsatlandırılmasına ilişkin 2002 yönetmeliğini, 2005 Beşeri Tıbbi Ürünler Ruhsatlandırma Yönetmeliğinin 30. maddesi kaldırdı. Yürürlük değişikliği nedeniyle ilga 30.12.2005’te hüküm doğurdu. 25. madde daha önce 2003’te kaldırılmıştı."
  },
  "sbg-103226-kan-ve-kan-urunleri-kanunu": {
   "tur": "ozet",
@@ -4230,9 +4230,9 @@
   "not": "Nüfus planlaması, gebeliğin sona erdirilmesi, sterilizasyon ve gebeliği önleyici araçlara ilişkin esasları düzenler. Devlet gözetimini, eğitim ve hizmetlerin yürütülmesini ve ilgili ilaç ve araçların temini ile kullanımını kapsar."
  },
  "oz-nufus-planlamasi-hizmetlerini-yurutecek-personelin-egitimi-gorev-yetki-ve-soruml-1983-09-10": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "Nüfus planlaması hizmetlerinde çalışan sağlık personelinin eğitimini, görevlendirilmesini ve yetkilerini düzenler. Kullanılacak ilaç ve araçların niteliğini değerlendiren bilimsel komisyonun kuruluş ve çalışma esaslarını belirler."
+  "tur": "degisiklik",
+  "tarih": "2002-08-23",
+  "not": "2002 değişikliği, eğitim denkliği belgelenen pratisyen hekim, ebe ve hemşirelere yeterlik belgesi verilebilmesine ilişkin koşulları 11. maddeye ekledi. Geçici Madde 1, önceki eğitimlerine dayanan başvurular için altı aylık süre öngördü."
  },
  "sbg-10453-nufus-planlamasi-hizmetlerini-yurutecek-personelin-egitimi-gorev-yetki": {
   "tur": "ozet",
@@ -7594,5 +7594,20 @@
   "tur": "ozet",
   "tarih": "2011-04-09",
   "not": "1928 tarihli ve 6831 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan, 992 sayılı Kanuna bağlı bakteriyoloji ve kimya laboratuvarları talimatnamesini ek ve değişiklikleriyle birlikte kaldırır. İlga yayım günü yürürlüğe girmiştir."
+ },
+ "eski-asbestle-calismalarda-saglik-ve-guvenlik-onlemleri-hakkinda-yonetmelik-2003": {
+  "tur": "degisiklik",
+  "tarih": "2013-01-25",
+  "not": "Asbest tozuna maruziyetin önlenmesi, işçilerin korunması ve sağlık gözetimi için getirilen 2003 hükümleri, 25.01.2013 tarihli ve 28539 sayılı yeni yönetmeliğin 21. maddesiyle kaldırıldı."
+ },
+ "eski-biyolojik-etkenlere-maruziyet-risklerinin-onlenmesi-hakkinda-yonetmelik-2004": {
+  "tur": "degisiklik",
+  "tarih": "2013-06-15",
+  "not": "İşyerlerinde biyolojik etkenlere maruziyet riskinin değerlendirilmesi ve çalışanların korunmasına ilişkin 2004 yönetmeliği, 15.06.2013 tarihli yeni yönetmeliğin 19. maddesiyle kaldırıldı."
+ },
+ "eski-ozel-hastaneler-yonetmeligi-2002": {
+  "tur": "degisiklik",
+  "tarih": "2025-01-30",
+  "not": "2002 tarihli Özel Hastaneler Yönetmeliği, 30.01.2025’te yayımlanan yeni yönetmeliğin 52. maddesiyle kaldırıldı. Yeni metnin Geçici 6. maddesi kapsamındaki başlamış işlemler, mülga yönetmelik hükümleri uyarınca tamamlanır."
  }
 }

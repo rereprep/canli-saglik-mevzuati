@@ -8,6 +8,7 @@ kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=32642&MevzuatTur=7&MevzuatTertip=5"
 not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2019/07/20190704-2.htm"]
 ---
 
 ### BİYOSİDAL ÜRÜNLERİN KULLANIM USUL VE ESASLARI
