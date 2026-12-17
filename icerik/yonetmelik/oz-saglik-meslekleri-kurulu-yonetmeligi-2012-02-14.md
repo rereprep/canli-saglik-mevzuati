@@ -2,10 +2,11 @@
 id: "oz-saglik-meslekleri-kurulu-yonetmeligi-2012-02-14"
 baslik: "Sağlık Meslekleri Kurulu Yönetmeliği"
 tur: "yonetmelik"
-rg_tarih: "2012-02-14"
+rg_tarih: "2012-12-14"
 rg_sayi: "28497"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16842&MevzuatTur=7&MevzuatTertip=5"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2012/12/20121214-7.htm"]
 not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
 durum: "yürürlükte"
 ---

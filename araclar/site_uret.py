@@ -455,6 +455,11 @@ def degistiren_yonerge(b):
             and any(d.get("id") in _KIMLIK for d in b.get("degistirdigi") or []))
 
 
+def dizin_disinda(b):
+    """Bağlantıyla erişilebilen ancak ana listelerde gösterilmeyen belge."""
+    return bool(b.get("dizin_disi")) or degistiren_yonerge(b)
+
+
 SD_TURLERI = {"kanun", "khk", "cbk", "bkk", "ck", "tuzuk", "yonetmelik", "teblig", "yonerge", "genelge"}
 
 # Yönergelerdeki değişiklik notları Resmî Gazete'ye değil Bakan/Makam onayına dayanır; yazımları çok çeşitlidir:
@@ -2172,7 +2177,7 @@ def tablo(belgeler, kok, son_tarih=False):
 
 def ana_sayfa(belgeler):
     sayac = {t: 0 for t in TUR_ADLARI}
-    belgeler = {k: b for k, b in belgeler.items() if not degistiren_yonerge(b)}
+    belgeler = {k: b for k, b in belgeler.items() if not dizin_disinda(b)}
     for b in belgeler.values():
         sayac[grup(b["tur"])] += 1
     kartlar = "".join(
@@ -2194,7 +2199,7 @@ def ana_sayfa(belgeler):
 
 
 def tur_sayfasi(tur, belgeler):
-    liste = sorted((b for b in belgeler.values() if grup(b["tur"]) == tur and not degistiren_yonerge(b)), key=lambda b: sade(b["baslik"]))
+    liste = sorted((b for b in belgeler.values() if grup(b["tur"]) == tur and not dizin_disinda(b)), key=lambda b: sade(b["baslik"]))
     var_m, var_d = any(mulga(b) for b in liste), any(dayanak_kaldirildi(b) for b in liste)
     kutu_ad = "Mülga ve dayanağı kaldırılmış olanları göster" if var_m and var_d else ("Mülga olanları göster" if var_m else "Dayanağı kaldırılmış olanları göster")
     mulga_kutu = (f' <label class="mulga-sec"><input type="checkbox" id="mulga-goster" checked> {kutu_ad}</label>'
@@ -2622,7 +2627,7 @@ def main():
                     uretici(b, klasor / f"{b['id']}.{ad}")
                 except Exception as hata:  # tek belge yüzünden yayın durmasın
                     hatalar.append(f"{b['id']}.{ad}: {hata}")
-        if degistiren_yonerge(b):  # ayrı mevzuat olarak aranmaz; değiştirdiği yönergenin tablosundan erişilir
+        if dizin_disinda(b):  # doğrudan belge adresi korunur, arama dizinine alınmaz
             continue
         dizin.append({"i": b["id"], "b": b["baslik"], "t": b["tur"], "d": b.get("tarih", ""), "s": b.get("sayi", ""),
                       "r": b.get("rg_tarih", ""), "rs": b.get("rg_sayi", ""), "k": b.get("konu", ""), "x": 1 if mulga(b) else 0,
@@ -2663,6 +2668,8 @@ def main():
     adresler = ["", "ara.html", "hakkinda.html"] + [f"tur/{t}.html" for t in TUR_ADLARI if t not in GRUP and any(grup(b["tur"]) == t for b in belgeler.values())]
     satirlar = [f"<url><loc>{e(SITE_URL + u)}</loc></url>" for u in adresler]
     for b in belgeler.values():
+        if b.get("dizin_disi"):
+            continue
         son = b.get("son_degisiklik") or b.get("tarih") or b.get("rg_tarih") or ""
         son = f"<lastmod>{son}</lastmod>" if re.fullmatch(r"\d{4}-\d{2}-\d{2}", son) else ""
         satirlar.append(f"<url><loc>{e(SITE_URL)}mevzuat/{b['tur']}/{e(_ub.quote(b['id']))}.html</loc>{son}</url>")

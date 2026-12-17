@@ -11,6 +11,7 @@ konu: "3/11/1983 tarihli ve 83/7314 sayılı Bakanlar Kurulu Kararı ile yürür
 kaynak: "Resmî Gazete"
 kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2008/12/20081204-11.htm"
 durum: "yürürlükte"
+dizin_disi: true
 ---
 
 Karar Sayısı : 2008/14319
