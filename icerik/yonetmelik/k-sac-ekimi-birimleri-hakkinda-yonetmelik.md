@@ -191,12 +191,14 @@ c) Saç ekim birimlerinde bu Yönetmelik hükümlerine aykırı olarak ve Müdü
 
 **MADDE 15 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+[Güncel Ek-3: Saç Ekimi Birimi Denetim Sorgu ve İdari Yaptırım Formu (12.09.2025, PDF)](https://www.resmigazete.gov.tr/eskiler/2025/09/20250912-2-1.pdf)
+
+[İlk yayımın ekleri (06.05.2023, PDF)](https://www.resmigazete.gov.tr/eskiler/2023/05/20230506-11-1.pdf) — Bu dosyadaki eski Ek-3’ün yerine, 12.09.2025 tarihli değişikliğin 6. maddesiyle yukarıdaki form getirilmiştir.
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |
 | 6/5/2023 | 32182 |
 | Yönetmelikte Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazetelerin |
 | Tarihi | Sayısı |
-| 1. | 3/11/2023 | 32358 |
-| 2. | 12/9/2025 | 33015 |
+| 1. | 3/11/2023 | [32358](https://www.resmigazete.gov.tr/eskiler/2023/11/20231103-3.htm) |
+| 2. | 12/9/2025 | [33015](https://www.resmigazete.gov.tr/eskiler/2025/09/20250912-2.htm) |
