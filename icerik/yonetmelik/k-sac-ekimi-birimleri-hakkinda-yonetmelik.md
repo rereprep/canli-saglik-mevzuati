@@ -4,7 +4,7 @@ baslik: "Saç Ekimi Birimleri Hakkında Yönetmelik"
 tur: "yonetmelik"
 tarih: "2023-05-06"
 rg_tarih: "2023-05-06"
-rg_sayi: "32171"
+rg_sayi: "32182"
 birim: "Sağlık Bakanlığı"
 konu: "Saç Ekimi Birimleri Hakkında Yönetmelik ile ilgili usul ve esaslar."
 etiketler: ["yonetmelik", "saglik mevzuati"]
