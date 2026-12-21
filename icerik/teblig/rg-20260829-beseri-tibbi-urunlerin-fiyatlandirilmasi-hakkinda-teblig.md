@@ -7,6 +7,8 @@ rg_tarih: "2026-08-29"
 rg_sayi: "33355"
 kaynak: "Resmî Gazete, 29.08.2026, Sayı 33355"
 kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2026/08/20260829-7.htm"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm"]
+son_degisiklik: "2026-12-22"
 durum: "yürürlükte"
 ---
 
@@ -206,7 +208,7 @@ a) Fransa, İspanya, İtalya, Portekiz ve Yunanistan ile seri serbest bırakma �
 
 b) Yoksa AB ülkelerindeki ürünün en düşük fabrika çıkış fiyatı,
 
-c) Yoksa Bakanlıkça yayımlanmış ülkelerdeki ürünün en düşük fabrika çıkış fiyatı,
+c) (Değişik: RG-22/12/2026-33468) Yoksa Bakanlıkça yayımlanmış ülkeler arasında, ürünün en düşük fabrika çıkış fiyatının bulunduğu beş ülkenin fabrika çıkış fiyatlarının aritmetik ortalaması,
 
 dikkate alınır.
 
@@ -216,7 +218,7 @@ a) Fransa, İspanya, İtalya, Portekiz ve Yunanistan’daki ürünün en düşü
 
 b) Yoksa AB ülkelerindeki ürünün en düşük fabrika çıkış fiyatı,
 
-c) Yoksa Bakanlıkça yayımlanmış ülkelerdeki ürünün en düşük fabrika çıkış fiyatı,
+c) (Değişik: RG-22/12/2026-33468) Yoksa Bakanlıkça yayımlanmış ülkeler arasında, ürünün en düşük fabrika çıkış fiyatının bulunduğu beş ülkenin fabrika çıkış fiyatlarının aritmetik ortalaması,
 
 dikkate alınır.
 
@@ -240,7 +242,7 @@ b) İthal eşdeğer ürünün fiyat araştırması yapılırken sırasıyla;
 
 2) Yoksa AB ülkelerindeki ürünün en düşük fabrika çıkış fiyatı,
 
-3) Yoksa Bakanlıkça yayımlanmış ülkelerdeki ürünün en düşük fabrika çıkış fiyatı,
+3) (Değişik: RG-22/12/2026-33468) Yoksa Bakanlıkça yayımlanmış ülkeler arasında, ürünün en düşük fabrika çıkış fiyatının bulunduğu beş ülkenin fabrika çıkış fiyatlarının aritmetik ortalaması,
 
 dikkate alınır.
 
@@ -312,7 +314,15 @@ g) Yoksa farklı miktarda etkin madde içeren en yakın yüksek etkin madde mikt
 
 kaynak ürün olarak tespit edilir.
 
-(9) Bu maddede belirtilen usullerle gerçek kaynak fiyatı tespiti yapılamayan ürünlerin fiyatları Komisyon tarafından belirlenir.
+(9) (Değişik: RG-22/12/2026-33468) Üçüncü fıkranın (c) bendi, dördüncü fıkranın (c) bendi ve beşinci fıkranın (b) bendinin (3) numaralı alt bendi kapsamında fiyatlanacak ürünler için; Bakanlıkça yayımlanmış ülkeler arasında yedinci fıkrada yer alan sıralama dikkate alınarak tespit edilen ürünün en düşük fabrika çıkış fiyatının bulunduğu beş ülke verisinin aritmetik ortalama hesabı yapılır. Beş ülke verisinin bulunmaması durumunda esas alınan ülke sayısı kadar ülke verisi aritmetik ortalama hesabında dikkate alınır. Aritmetik ortalama hesabı yapılırken sırasıyla aşağıdaki işlemler takip edilir:
+
+a) Her bir ülke için ayrı ayrı olmak üzere yedinci fıkraya göre belirlenmiş kaynak ürünün fabrika çıkış fiyatı, ürünün kutu içerisindeki toplam etkin madde miktarına bölünerek etkin madde birim fiyatı bulunur.
+
+b) Hesaplanan etkin madde birim fiyatı ile başvuru yapılan ürünün kutu içerisindeki toplam etkin madde miktarı çarpılarak oranlanmış kutu fabrika çıkış fiyatı hesaplanır.
+
+c) Her bir ülke için hesaplanan oranlanmış kutu fabrika çıkış fiyatları toplanıp hesaplamaya dahil edilmiş ülke sayısına bölünerek ürün için fabrika çıkış fiyatının aritmetik ortalaması bulunur.
+
+(10) (Ek: RG-22/12/2026-33468) Bu maddede belirtilen usullerle gerçek kaynak fiyat tespiti yapılamayan ürünlerin fiyatları Komisyon tarafından belirlenir.
 
 #### Mihenk kaynak fiyat belirleme
 
@@ -512,7 +522,7 @@ b) Maliyet kartı ile fiyatlandırılmamış imal ürünler için gerçek kaynak
 
 a) Firma satış fiyatındaki artış oranı kaynak fiyatta gerçekleşen artış kadar olabilir.
 
-b) Kaynak ülke değişikliği olması halinde mevcut firma satış fiyatının %20’sine kadar olan artış talepleri Kurumca değerlendirilir.
+b) Kaynak ülke değişikliği olması halinde mevcut firma satış fiyatının %20’sine kadar olan artış talepleri Kurumca değerlendirilir. (Ek: RG-22/12/2026-33468) 5 inci maddenin üçüncü fıkrasının (c) bendi, dördüncü fıkrasının (c) bendi, beşinci fıkrasının (b) bendinin (3) numaralı alt bendi ve dokuzuncu fıkrası hükümlerine göre fiyatlandırılacak ürünler de bu bent kapsamında değerlendirilir.
 
 c) Kaynak ülke değişikliği olmaması halinde mevcut firma satış fiyatının %50’sine kadar olan artış talepleri Kurumca değerlendirilir.
 
@@ -808,6 +818,10 @@ olarak belirlenir.
 
 **GEÇİCİ MADDE 5 –** (1) Halihazırda fiyat listesinde 4 üncü maddenin yirmi üçüncü fıkrasına uygun olmayan şekilde geri ödemesiz olarak fiyatlandırılmış ürünler en geç 3 ay içerisinde geri ödemeli olarak fiyatlandırılmak için başvuruda bulunmak zorundadır. Başvuruda bulunmayan ürünler bu Tebliğ hükümlerince re'sen fiyatlandırılır.
 
+#### Bakanlıkça yayımlanmış ülkelerden fiyatlandırılma durumuna ilişkin geçiş hükümleri
+
+**GEÇİCİ MADDE 6 –** (Ek: RG-22/12/2026-33468) (1) 2026 yılı gerçek kaynak fiyat değişiklik döneminde; bu maddeyi ihdas eden Tebliğ ile değiştirilen 5 inci maddenin üçüncü fıkrasının (c) bendi, dördüncü fıkrasının (c) bendi, beşinci fıkrasının (b) bendinin (3) numaralı alt bendi ve dokuzuncu fıkrası kapsamında fiyatlanacak referans ürünler ile ithal eşdeğer ürünler için geçici birinci maddenin birinci fıkrasında yer alan takvimin birinci başvuru dönemi kapsamında başvurusu olan ürünler için başvuru sahiplerinden yeniden başvuru alınır. Söz konusu ürünler ve bu ürünler ile fiyatlandırılacak eşdeğer ürünler için başvurunun Bakanlıkça duyurulacak takvime göre yapılması gerekir.
+
 #### Yürürlük
 
 **MADDE 18 –** (1) Bu Tebliğ yayımı tarihinde yürürlüğe girer.
@@ -815,3 +829,9 @@ olarak belirlenir.
 #### Yürütme
 
 **MADDE 19 –** (1) Bu Tebliğ hükümlerini Sağlık Bakanı yürütür.
+
+### Değişiklik çizelgesi
+
+| Resmî Gazete | Değişen hükümler | Yürürlük tarihi |
+| --- | --- | --- |
+| [22.12.2026 / 33468](https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm) | Md. 5/3-c, 5/4-c, 5/5-b-3 ve 5/9 değişti; 5/10 eklendi. Md. 11/5-b’ye cümle ve Tebliğe geçici md. 6 eklendi. | 22.12.2026 |
