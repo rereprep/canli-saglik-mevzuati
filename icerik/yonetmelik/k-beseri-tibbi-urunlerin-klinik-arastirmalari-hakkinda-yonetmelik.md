@@ -10,7 +10,8 @@ konu: "Beşeri Tıbbi Ürünlerin Klinik Araştırmaları Hakkında Yönetmelik 
 etiketler: ["yonetmelik", "saglik mevzuati"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40207&MevzuatTur=7&MevzuatTertip=5"
-not: "Yürürlükten kaldırılan önceki düzenleme: İlaç ve Biyolojik\nÜrünlerin Klinik Araştırmaları Hakkında Yönetmelik | Önceki RG: RG: 13.042013 / 28617"
+ek_kaynaklar: ["https://www.titck.gov.tr/duyuru/etik-kurullar-ve-tum-klinik-arastirma-taraflarinin-dikkatine", "https://titck.gov.tr/storage/Archive/2026/announcement/KADKLVZ02TTCKKlinikAratrmalarDaireBakanlnaYaplanKlinikAratrmaBavurularnalikinKlavuz_c6ee061e-9bc8-44fa-aa1b-8e886635dcfc.pdf", "https://titck.gov.tr/storage/Archive/2026/announcement/KADKLVZ03EtikKurullaraYaplanKlinikAratrmaBavurularnalikinKlavuz_9f2ba15e-4652-4981-92de-1e01295b1ad2.pdf", "https://titck.gov.tr/storage/Archive/2026/announcement/KADKLVZ07KlinikAratrmalardaGvenlilikBildirimlerinelikinKlavuz_af7efbeb-f0d2-4788-b759-cd136bbd77fc.pdf"]
+not: "Yürürlükten kaldırılan önceki düzenleme: İlaç ve Biyolojik\nÜrünlerin Klinik Araştırmaları Hakkında Yönetmelik | Önceki RG: RG: 13.042013 / 28617 TİTCK’nin 21.12.2026 duyurusuna göre Kuruma başvuru (KAD-KLVZ-02, rev. 11), etik kurula başvuru (KAD-KLVZ-03, rev. 10) ve güvenlilik bildirimleri (KAD-KLVZ-07, rev. 14) kılavuzları 18.12.2026’da yürürlüğe girdi. İlk başvuru üst yazısı şablonu da güncellendi. Yönetmelik metni değişmedi."
 durum: "yürürlükte"
 ---
 
