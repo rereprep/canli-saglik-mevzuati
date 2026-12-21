@@ -10,6 +10,7 @@ birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/Kanunlar/Eleman_Temininde_Gucluk_Cekilen_Yerlerde_Soz_SP_Calistirilmasi_Ile_Bazi_Kanun_Ve_HK_Degisiklik_Yapilmasi_Hk_Kanun_4924.pdf"
 durum: "yürürlükte"
+not: "2026/339 ve 2025/404 sayılı Cumhurbaşkanı kararları, bu Kanunun 1. maddesi kapsamında yıllık sözleşmeli sağlık personeli pozisyon dağılımını belirler. Kanun değişikliği veya personel alım ilanı değildir."
 kontrol_edildi: true
 ---
 
@@ -262,10 +263,6 @@ Kararı
 6225 5 inci maddenin son fıkrası 26/4/2011
 
 6428 1 9/3/2013
-
-### İlgili kaynaklar: yıllık sözleşmeli personel pozisyon dağılımı
-
-Aşağıdaki Cumhurbaşkanı kararları, 4924 sayılı Kanunun 1. maddesi kapsamında yıllık pozisyon dağılımını belirler. Kanun değişikliği veya personel alım ilanı değildir.
 
 - [2027 yılı pozisyon dağılımı: 2026/339 sayılı Karar ve eki (17.10.2026 / 33403)](https://www.resmigazete.gov.tr/eskiler/2026/10/20261017-1.pdf#page=2). 01.01.2027’den itibaren geçerlidir. Ek listede toplam 31.054 pozisyon öngörülür.
 - [2026 yılı pozisyon dağılımı: 2025/404 sayılı Karar ve eki (21.10.2025 / 33054)](https://www.resmigazete.gov.tr/eskiler/2025/10/20251021-1.pdf#page=2). 01.01.2026’dan itibaren geçerlidir.
