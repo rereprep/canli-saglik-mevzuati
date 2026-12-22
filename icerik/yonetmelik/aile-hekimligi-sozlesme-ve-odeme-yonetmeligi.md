@@ -663,36 +663,6 @@ b) Sözleşmeli aile hekimliği uzmanlık eğitimi klinik rotasyonları sırası
 
 **MADDE 30 –** (1) Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.
 
-### 29/6/2021 TARİHLİ VE 4198 SAYILI CUMHURBAŞKANI KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN TABLO
-
-Ek ve Değişiklik Getiren Yönetmeliği 4198 Sayılı Cumhurbaşkanı Yürürlüğe Giriş Tarihi
-
-Yürürlüğe Koyan Yönetmeliğin Kararı ile Yürürlüğe Konulan Tarihi Numarası Yönetmeliğin Değişen
-
-Maddeleri
-
-1/7/2021 tarihinden geçerli
-
-14/7/2021 4301 Geçici Madde 1 olmak üzere yayımı tarihinde
-
-(15/7/2021)
-
-24/8/2022 5988 18, 19, 21, 22 1/9/2022
-
-1/2/2023 tarihinden geçerli
-
-5/4/2023 7036 19, 22, 25/A olmak üzere yayımı tarihinde
-
-(5/4/2023)
-
-29/7/2023 32263 1,6,7,8,10,11,15,16,18,21, EK-3 29/7/2023
-
-4,7,8,10,18,19,20,21,22,25/A,
-
-29/10/2024 9073 1/11/2024
-
-Ek 1,Ek 2,Ek 4
-
 EK- 1
 
 ### AİLE HEKİMİ SÖZLEŞME ÖRNEĞİ<sup>[17]</sup> T.C. SAĞLIK BAKANLIĞI AİLE HEKİMİ HİZMET SÖZLEŞMESİ
@@ -2742,3 +2712,14 @@ SIRA NO İL ADI İLÇE ADI Skor Kademe Ödeme Göstergesi
 **Dipnotlar**
 
 <small><sup>[9]</sup>5/4/2023 tarihli ve 32154 sayılı Resmî Gazete’de yayımlanan 7036 sayılı Cumhurbaşkanı Kararının 1 inci maddesiyle bu fıkrada yer alan “taban ödeme” ibaresinden sonra gelmek üzere “ve teşvik ek ödemesi” ibaresi eklenmiştir. <sup>[10]</sup>30/10/2024 tarihli ve 32707 sayılı Resmî Gazete’de yayımlanan 9073 sayılı Cumhurbaşkanı Kararının 6 ncı maddesiyle, bu fıkrada yer alan “(sabit ödeme dahil)” ibaresi “(taban ödeme ve teşvik ek ödeme dahil)” şeklinde değiştirilmiş, “sabit ödeme mahsup edilip” ibaresi “teşvik ek ödemesi mahsup edilip” şeklinde değiştirilmiş ve aynı fıkraya “maaş,” ibaresinden sonra gelmek üzere “ilave ödeme,” ibaresi eklenmiştir. Bu değişiklik 1/11/2024 tarihinde yürürlüğe girer. <sup>[11]</sup>30/10/2024 tarihli ve 32707 sayılı Resmî Gazete’de yayımlanan 9073 sayılı Cumhurbaşkanı Kararının 7 nci maddesiyle, bu maddenin birinci, ikinci ve üçüncü fıkralarına “gebe,” ibarelerinden sonra gelmek üzere “lohusa,” ibareleri eklenmiştir. Bu değişiklik 1/11/2024 tarihinde yürürlüğe girer. <sup>[12]</sup>30/10/2024 tarihli ve 32707 sayılı Resmî Gazete’de yayımlanan 9073 sayılı Cumhurbaşkanı Kararının 8 inci maddesiyle, bu alt bentte yer alan “4000” ibaresi “3500” şeklinde değiştirilmiştir. Bu değişiklik 1/11/2024 tarihinde yürürlüğe girer. <sup>[18]</sup>30/10/2024 tarihli ve 32707 sayılı Resmî Gazete’de yayımlanan 9073 sayılı Cumhurbaşkanı Kararının 12 nci maddesiyle, bu örnekte yer alan “İl Sağlık Müdürlüğü” ibaresi “Valiliği” şeklinde, “(İL SAĞLIK MÜDÜRÜ)” ibaresi “(... VALİSİ)” şeklinde değiştirilmiştir. Bu değişiklik 1/11/2024 tarihinde yürürlüğe girer.</small>
+
+## DEĞİŞİKLİK LİSTESİ
+
+| Karar tarihi | Karar numarası | Değişen maddeler | Yürürlüğe giriş tarihi |
+| --- | --- | --- | --- |
+| 29/6/2021 | 4198 | İlk yayım (RG 30/6/2021, 31527) | |
+| 14/7/2021 | 4301 | Geçici Madde 1 | 1/7/2021 tarihinden geçerli olmak üzere yayımı tarihinde (15/7/2021) |
+| 24/8/2022 | 5988 | 18, 19, 21, 22 | 1/9/2022 |
+| 5/4/2023 | 7036 | 19, 22, 25/A | 1/2/2023 tarihinden geçerli olmak üzere yayımı tarihinde (5/4/2023) |
+| 29/7/2023 | 7432 (RG 32263) | 1, 6, 7, 8, 10, 11, 15, 16, 18, 21, EK-3 | 29/7/2023 |
+| 29/10/2024 | 9073 | 4, 7, 8, 10, 18, 19, 20, 21, 22, 25/A, Ek 1, Ek 2, Ek 4 | 1 Kasım 2024 |

@@ -15,6 +15,9 @@ Bu dosyayı ve handoff.md'nin son bölümlerini işe başlamadan oku. Başka bir
 - Konsolide metni PDF'ten alırken sayfa geçişlerinde bölünen paragrafları birleştir (cümle ortasında boş satır kalmasın); kaynakta olmayan başlık ekleme, kaynaktaki yazım hatalarını aynen bırak.
 - Değişiklikten sonra kaynak-isleme/yz-not.json'a {tur: "degisiklik", tarih: değişikliğin tarihi, not} ekle (≤450 karakter, metinde amaç yoksa amaç uydurma).
 - Aynı belgenin ikinci kaydını açma; varsa birleştir (tercih: true / elle-duzeltme "ayni"/"esi").
+- Sondaki değişiklik tablosu bütün türlerde (tebliğler dahil) aynı: başlık "## DEĞİŞİKLİK LİSTESİ", sütunlar "Resmî Gazete tarihi | Resmî Gazete sayısı | Değişen maddeler", ilk satır "İlk yayım". Metinde RG notları varsa tablo kendiliğinden üretilir; elle yazarken de bu biçimi kullan, "Değişiklik çizelgesi" gibi başka başlık açma.
+- Künyede tek ana kaynak olsun: mevzuat.gov.tr'de güncel metin varsa kaynak_url odur (kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"). İlk yayım ve değişiklik RG bağlantılarını tablodaki sayı hücresine koy, ek_kaynaklar'da yineleme.
+- Değişikliği elle işlemeden önce metni mevzuat.gov.tr'deki güncel metinle karşılaştır; orada listelenen bütün değişikliklerin ve metin içindeki tabloların bizde de bulunduğunu doğrula.
 
 ## Birleştirilen kopyalar: önceki metin mi, aynı metin mi?
 Aynı belge birden çok kaynaktan (ör. saglik.gov.tr, yönerge-genelge kitapları, mevzuat.gov.tr) gelip birleştirildiğinde, esas alınmayan kopyanın metni için karar ver ve kaynak-isleme/onceki-metin-kararlari.json'a yaz (kullanıcı kuralı):

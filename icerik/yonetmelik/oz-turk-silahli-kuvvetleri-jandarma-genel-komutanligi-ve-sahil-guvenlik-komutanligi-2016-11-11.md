@@ -4811,96 +4811,6 @@ D) 1. Cerrahi yöntemlerle tedavisi imkânsız olan karın duvarı fıtıkları,
 
 2) (1) ve (2) Numaralı Subay ve Astsubay Adayları Değerlendirme sütunlarındaki sınıf ve branşlar yönergede belirtilmektedir.
 
-31/10/2016 TARİHLİ VE 2016/9431 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE
-
-Ek ve Değişiklik Getiren Yönetmeliği Yürürlüğe Koyan Kararnamenin
-
-Değişen Maddeler
-
-Yürürlüğe Giriş
-
-Tarihi
-
-Tarihi
-
-Numarası
-
-22/9/2017
-
-2017/10844
-
-3, 4, 6, 7, 8, 9, 14, 17, 18, 19, 23, 24, 26, 30, 32, 34, 35, 36, 38, 44, 48, 50, 51, 55, 57, 58, 60, 63, 64, 65, 67, 70, 71, 75, 76, 77, 79, 81, 83, 82, EK MADDE 1, EK MADDE 2, EK MADDE 3, EK-A, EK-C, EK-D
-
-25/9/2017 tarihinden geçerli olmak üzere yayım tarihi olan 3/10/2017
-
-Ek ve Değişiklik Getiren Yönetmeliği Yürürlüğe Koyan Cumhurbaşkanı Kararının
-
-Değişen Maddeler
-
-Yürürlüğe Giriş
-
-Tarihi
-
-Tarihi
-
-Numarası
-
-9/5/2019
-
-1054
-
-72, 73, 88
-
-10/5/2019
-
-14/4/2020
-
-2413
-
-### 4, 19, 22, 23, 24, 28, 35, 36, 41, 42, 44, 47, 52, 55, 57, 58, 67, 71, 75, 76, EK-B, EK-C, EK-D
-
-15/4/2020
-
-15/10/2020
-
-3092
-
-26,30,42
-
-16/10/2020
-
-3/8/2022
-
-5926
-
-JANDARMA GENEL KOMUTANLIĞI VE SAHİL GÜVENLİK KOMUTANLIĞI GENERAL/AMİRAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ BRANŞLARI GÖSTEREN (2) NUMARALI BRANŞ BELİRLEME ÇİZELGESİ
-
-4/8/2022
-
-23/2/2023
-
-6861
-
-23, 26, 31, 36, 41, 47, 58, 62, 65, EK-C, KARA KUVVETLERİ KOMUTANLIĞI GENERAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ SINIFLARI GÖSTEREN (1) ve (2) NUMARALI SINIFLANDIRMA ÇİZELGESİ, DENİZ KUVVETLERİ KOMUTANLIĞI AMİRAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ SINIFLARI GÖSTEREN (1) ve (2) NUMARALI SINIFLANDIRMA ÇİZELGESİ, HAVA KUVVETLERİ KOMUTANLIĞI GENERAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ SINIFLARI GÖSTEREN (1) ve (2) NUMARALI SINIFLANDIRMA ÇİZELGESİ, JANDARMA GENEL KOMUTANLIĞI VE SAHİL GÜVENLİK KOMUTANLIĞI GENERAL/AMİRAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ BRANŞLARI GÖSTEREN (1) ve (2) NUMARALI BRANŞ BELİRLEME ÇİZELGESİ, EK-D
-
-24/2/2023
-
-10/10/2024
-
-9015
-
-4, 5, 6, 7, 8, 9, 12, 19, 24, 25, 28, 29, 36, 39, 43, 44, 48, 63, 70/A, 73, 81, 82, 85, Ek-B Hastalıklar Listesi Ve Sınıflandırma Veya Branş Belirleme Çizelgeleri Hastalıklar Listesi, Ek-C Hastalıklar Listesi’nin 4 üncü maddesi, 5 inci maddesi, 12 nci maddesi, 16 ncı maddesi, 18 inci maddesi, 29 uncu maddesi, 32 nci maddesi, 40 ıncı maddesi, 41 inci maddesi, 54 üncü maddesi, 63 üncü maddesi, 66 ncı maddesi, Kara Kuvvetleri Komutanlığı General, Subay Ve Astsubayların Hastalıklarına Göre Görevlendirilecekleri Sınıfları Gösteren (1) Numaralı Sınıflandırma Çizelgeleri, Deniz Kuvvetleri Komutanlığı Amiral, Subay Ve Astsubayların Hastalıklarına Göre Görevlendirilecekleri Sınıfları Gösteren (2) Numaralı Sınıflandırma Çizelgeleri, Hava Kuvvetleri Komutanlığı General, Subay Ve Astsubayların Hastalıklarına Göre Görevlendirilecekleri Sınıfları Gösteren (1) Numaralı Sınıflandırma Çizelgeleri,
-
-10/10/2024
-
-12/9/2025
-
-10392
-
-85, “EK-C HASTALIKLAR LİSTESİ”nin 16 ncı maddesinin (A) dilimi, “EK-C HASTALIKLAR LİSTESİ”nin 18 inci maddesinin (A) dilimi, “EK-C HASTALIKLAR LİSTESİ”nin 32 nci maddesinin (B) dilimi, “EK-C HASTALIKLAR LİSTESİ”nin 33 üncü maddesinin (B) dilimi, “EK-C HASTALIKLAR LİSTESİ”nin 63 üncü maddesinin (A) dilimi
-
-13/9/2025
-
 <small>[1] 10/10/2024 tarihli ve 32688 sayılı Resmî Gazete’ de yayımlanan 9015 sayılı Cumhurbaşkanı Kararının 1 inci maddesiyle, bu maddenin birinci fıkrasında yer alan “Askerlik Yoklama Belgesinin ilgili bölümleri muayeneyi yapan tabip tarafından” ibaresi “yoklama sağlık muayene belgesinin ilgili bölümleri” şeklinde, ikinci fıkrasında yer alan “yükümlülere yoklamada uygulanacak sağlık durumu hakkında bilgi formunda yer alan” ibaresi “sınıflandırma bilgi formunda yer alan sağlık bölümündeki bilgiler kontrol edilerek” şeklinde ve beşinci fıkrasında yer alan “ve bu form diğer formlarla birlikte askerlik şubesinde yükümlünün şahsi dosyası imha edilinceye kadar” ibaresi “askerlik şubesinde arşiv mevzuatı kapsamında” şeklinde değiştirilmiştir.</small>
 
 <small>[2] 15/4/2020 tarihli ve 31100 sayılı Resmî Gazete’ de yayımlanan 2413 sayılı Cumhurbaşkanı Kararının 1 inci maddesiyle bu fıkranın birinci cümlesinde yer alan “21/6/1927 tarihli ve 1111 sayılı Askerlik Kanunu” ibaresi “25/6/2019 tarihli ve 7179 sayılı Askeralma Kanunu” şeklinde değiştirilmiştir.</small>
@@ -5212,3 +5122,17 @@ JANDARMA GENEL KOMUTANLIĞI VE SAHİL GÜVENLİK KOMUTANLIĞI GENERAL/AMİRAL, S
 <small>[155] 15/4/2020 tarihli ve 31100 sayılı Resmi Gazete’de yayımlanan 2413 sayılı Cumhurbaşkanı Kararının 64 üncü maddesiyle, bu Çizelge’nin “MADDE NUMARASI:16, DİLİM:A” satırındaki “FIKRA NUMARASI” sütununa “,3” ibaresi ve “MADDE NUMARASI:19, DİLİM:A” satırındaki “FIKRA NUMARASI” sütununa “,4” ibaresi eklenmiştir.</small>
 
 <small>[156] 24/2/2023 tarihli ve 32114 sayılı Resmi Gazete’de yayımlanan 6861 sayılı Cumhurbaşkanı Kararının 34 üncü maddesiyle, bu Çizelge’ye “MADDE NUMARASI: 62, DİLİM: A, FIKRA NUMARASI: 1” satırından sonra gelmek üzere “MADDE NUMARASI: 63, DİLİM: A, FIKRA NUMARASI: 1” satırı eklenmiştir.</small>
+
+## DEĞİŞİKLİK LİSTESİ
+
+| Karar tarihi | Karar numarası | Değişen maddeler | Yürürlüğe giriş tarihi |
+| --- | --- | --- | --- |
+| 31/10/2016 | 2016/9431 | İlk yayım (RG 11/11/2016, 29885) | |
+| 22/9/2017 | 2017/10844 | 3, 4, 6, 7, 8, 9, 14, 17, 18, 19, 23, 24, 26, 30, 32, 34, 35, 36, 38, 44, 48, 50, 51, 55, 57, 58, 60, 63, 64, 65, 67, 70, 71, 75, 76, 77, 79, 81, 83, 82, EK MADDE 1, EK MADDE 2, EK MADDE 3, EK-A, EK-C, EK-D | 25/9/2017 tarihinden geçerli olmak üzere yayım tarihi olan 3/10/2017 |
+| 9/5/2019 | 1054 | 72, 73, 88 | 10/5/2019 |
+| 14/4/2020 | 2413 | 4, 19, 22, 23, 24, 28, 35, 36, 41, 42, 44, 47, 52, 55, 57, 58, 67, 71, 75, 76, EK-B, EK-C, EK-D | 15/4/2020 |
+| 15/10/2020 | 3092 | 26,30,42 | 16/10/2020 |
+| 3/8/2022 | 5926 | JANDARMA GENEL KOMUTANLIĞI VE SAHİL GÜVENLİK KOMUTANLIĞI GENERAL/AMİRAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ BRANŞLARI GÖSTEREN (2) NUMARALI BRANŞ BELİRLEME ÇİZELGESİ | 4/8/2022 |
+| 23/2/2023 | 6861 | 23, 26, 31, 36, 41, 47, 58, 62, 65, EK-C, KARA KUVVETLERİ KOMUTANLIĞI GENERAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ SINIFLARI GÖSTEREN (1) ve (2) NUMARALI SINIFLANDIRMA ÇİZELGESİ, DENİZ KUVVETLERİ KOMUTANLIĞI AMİRAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ SINIFLARI GÖSTEREN (1) ve (2) NUMARALI SINIFLANDIRMA ÇİZELGESİ, HAVA KUVVETLERİ KOMUTANLIĞI GENERAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ SINIFLARI GÖSTEREN (1) ve (2) NUMARALI SINIFLANDIRMA ÇİZELGESİ, JANDARMA GENEL KOMUTANLIĞI VE SAHİL GÜVENLİK KOMUTANLIĞI GENERAL/AMİRAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ BRANŞLARI GÖSTEREN (1) ve (2) NUMARALI BRANŞ BELİRLEME ÇİZELGESİ, EK-D | 24/2/2023 |
+| 10/10/2024 | 9015 | 4, 5, 6, 7, 8, 9, 12, 19, 24, 25, 28, 29, 36, 39, 43, 44, 48, 63, 70/A, 73, 81, 82, 85, Ek-B Hastalıklar Listesi Ve Sınıflandırma Veya Branş Belirleme Çizelgeleri Hastalıklar Listesi, Ek-C Hastalıklar Listesi’nin 4 üncü maddesi, 5 inci maddesi, 12 nci maddesi, 16 ncı maddesi, 18 inci maddesi, 29 uncu maddesi, 32 nci maddesi, 40 ıncı maddesi, 41 inci maddesi, 54 üncü maddesi, 63 üncü maddesi, 66 ncı maddesi, Kara Kuvvetleri Komutanlığı General, Subay Ve Astsubayların Hastalıklarına Göre Görevlendirilecekleri Sınıfları Gösteren (1) Numaralı Sınıflandırma Çizelgeleri, Deniz Kuvvetleri Komutanlığı Amiral, Subay Ve Astsubayların Hastalıklarına Göre Görevlendirilecekleri Sınıfları Gösteren (2) Numaralı Sınıflandırma Çizelgeleri, Hava Kuvvetleri Komutanlığı General, Subay Ve Astsubayların Hastalıklarına Göre Görevlendirilecekleri Sınıfları Gösteren (1) Numaralı Sınıflandırma Çizelgeleri | 10/10/2024 |
+| 12/9/2025 | 10392 | 85, “EK-C HASTALIKLAR LİSTESİ”nin 16 ncı maddesinin (A) dilimi, “EK-C HASTALIKLAR LİSTESİ”nin 18 inci maddesinin (A) dilimi, “EK-C HASTALIKLAR LİSTESİ”nin 32 nci maddesinin (B) dilimi, “EK-C HASTALIKLAR LİSTESİ”nin 33 üncü maddesinin (B) dilimi, “EK-C HASTALIKLAR LİSTESİ”nin 63 üncü maddesinin (A) dilimi | 13/9/2025 |

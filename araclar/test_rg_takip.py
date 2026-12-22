@@ -129,6 +129,16 @@ class GuncellemeTest(unittest.TestCase):
         self.assertEqual(notlu['son_degisiklik'], '2023-10-28')
 
 
+    def test_liste_temizlenirken_ekler_korunur(self):
+        liste = ('|  | Tebliğin Yayımlandığı Resmî Gazete’nin |\n| Tarihi | Sayısı |\n| 26/3/2009 | 27181 |\n'
+                 '| Tebliğde Değişiklik Yapan Tebliğlerin Yayımlandığı Resmî Gazetelerin |\n| 1. | 25/8/2026 | 33351 |')
+        govde = '**MADDE 1 –** (1) (Değişik:RG-25/8/2026-33351) Metin.\n\n' + liste + '\n\n### EK-1\n\nSertifika formu\n'
+        b = {'id': 'deneme', 'tur': 'teblig', 'tam_metin': True, 'rg_tarih': '2009-03-26', 'rg_sayi': '27181', 'govde': govde}
+        site.degisiklik_listesi_ekle(b)
+        self.assertIn('Sertifika formu', b['govde'])
+        self.assertNotIn('Yayımlandığı Resmî Gazete’nin', b['govde'])
+        self.assertIn('| 25/8/2026 | 33351 | 1 |', b['govde'])
+
     def test_turkiye_gece_yarisi_anasayfa_yz(self):
         # GitHub Actions still has the previous UTC calendar date when a new
         # Resmî Gazete has already appeared in Türkiye.

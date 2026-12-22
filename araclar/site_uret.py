@@ -648,7 +648,7 @@ def govde_temizle(govde, veri):
 # mevzuat.gov.tr'deki resmî liste varsa o (kaynak-isleme/mevzuat-gov/degisiklik-listeleri.json),
 # yoksa metindeki "(Değişik: …)", "(Ek: RG-…)" notlarından derlenen liste.
 _DL = None
-_LISTE_TURLER = ("kanun", "khk", "cbk", "bkk", "ck", "tuzuk", "yonetmelik")
+_LISTE_TURLER = ("kanun", "khk", "cbk", "bkk", "ck", "tuzuk", "yonetmelik", "teblig")
 _NOT = re.compile(r"\(([^()]{0,70}?)\s*:\s*(RG\s*[-–]\s*)?(\d{1,2})\s*/\s*(\d{1,2})\s*/\s*(\d{4})\s*[-–]\s*([^()]{1,80}?)\)")
 _GOVDE_LISTE = re.compile(r"(?im)^[^\n]*(?:GÖSTERİR\s+(?:LİSTE|TABLO|CETVEL)|YÜRÜRLÜĞE\s+GİRİŞ\s+TARİH(?:LERİNİ|İNİ))[^\n]*$")
 
@@ -664,10 +664,14 @@ def _md_tablo(satirlar):
 
 def _govdeden_liste(b):
     """Metindeki değişiklik notlarından (değiştiren, tarih) -> maddeler listesi."""
-    yon = b["tur"] in ("yonetmelik", "tuzuk")
+    yon = b["tur"] in ("yonetmelik", "tuzuk", "teblig")
     gruplar, madde = {}, ""
+    # SUT gibi "2.4.4 - …" biçiminde bölümlenmiş tebliğlerde madde yerine bölüm numarası yazılır
+    bolumlu = b["tur"] == "teblig" and len(re.findall(r"(?m)^\*\*\d+\.\d+", b["govde"])) > 50
     for satir in b["govde"].split("\n"):
-        m = re.match(r"^\W*(GEÇİCİ MADDE|Geçici Madde|EK MADDE|Ek Madde|MADDE|Madde)\s*[-–]?\s*(\d+[/A-Za-z]*)", satir)
+        if bolumlu and (bm := re.match(r"^\*\*(\d+(?:\.\d+){1,2})(?![\d])", satir)):
+            madde = bm[1]
+        m = None if bolumlu else re.match(r"^\W*(GEÇİCİ MADDE|Geçici Madde|EK MADDE|Ek Madde|MADDE|Madde)\s*[-–]?\s*(\d+[/A-Za-z]*)", satir)
         if m:
             on = m[1].lower()
             madde = ("Geçici Madde " if on.startswith("geçici") else "Ek Madde " if on.startswith("ek") else "") + m[2]
@@ -703,20 +707,46 @@ def _govdeden_liste(b):
     return [bas] + satirlar
 
 
-def _govde_listesini_sil(govde):
+_EK_BASI = re.compile(r"^\W*(?:EK|Ek)(?:LER|ler)?\s*(?:[-–—:]\s*)?(?:\d+|[IVX]+|[A-ZÇ])?\s*(?:$|[^\w\s]|\n|[A-ZÇĞİÖŞÜ]{3})|^\W*(?:Ekleri? |Dipnotlar)|^---")
+_LISTE_SOZ = re.compile(
+    r"\b(?:tarih\w*|sayı\w*|numara\w*|yönetmeli\w*|tüzü\w*|tebli\w*|kanun\w*|karar\w*|mevzuat\w*|değiş\w*|yapan|madde\w*|yayım\w*|"
+    r"resm[iî]|gazete\w*|nin|nın|yürürlü\w*|koyan|konulan|giriş|ek|getiren|geçici|bakanlar|kurulu|cumhurbaşkan\w*|ile|ve|veya|yada|ya|da|"
+    r"mükerrer|farklı|giren|geçerli|olmak|üzere|olan|olarak|itibaren|başlayarak|hüküm\w*|fıkra\w*|bent\w*|sıra|no|göster\w*|çizelge\w*|liste\w*|cetvel\w*|tablo\w*|iptal|eden|edilen|anayasa|mahkemesi\w*|rg|ck|bkk|khk|inci|ıncı|nci|ncı|üncü|uncu|[a-zçğıöşü])\b", re.I)
+
+
+def _liste_parcasi(blok):
+    """Blok, 'Yayımlandığı Resmî Gazete' listesinin parçası mı (yalnız liste sözcükleri, tarih ve sayılar)?"""
+    if _EK_BASI.search(blok) or len(blok) > 6000:
+        return False
+    duz = blok.replace("İ", "i").replace("I", "ı").lower()
+    if blok.startswith("|") and (re.search(r"\d{1,2}/\d{1,2}/\d{4}", blok) or "gazete" in duz):
+        return True
+    return not re.search(r"[^\W\d_]", _LISTE_SOZ.sub(" ", duz))
+
+
+def _govde_listesini_sil(govde, tur=""):
     """Metnin içindeki eski değişiklik listesini (başlık + tablo/satırlar) çıkarır; öncesi ve sonrası korunur."""
     bloklar = re.split(r"\n{2,}", govde)
     for i, bl in enumerate(bloklar):
         duz = re.sub(r"[#*|]", " ", bl)
-        yon = re.search(r"(?:Yönetmeliğin|Tüzüğün|YÖNETMELİĞİN|TÜZÜĞÜN)\s+Yayımlandığı\s+Resm[iî]\s+Gazete|YAYIMLANDIĞI\s+RESM[İÎ]\s+GAZETE", duz)
-        if len(duz) < 400 and (yon or re.search(r"GÖSTERİR\s+(?:LİSTE|TABLO|CETVEL)|YÜRÜRLÜĞE\s+GİRİŞ\s+TARİH", duz) and duz.upper() == duz):
+        yon = re.search(r"(?:Yönetmeliğin|Tüzüğün|Tebliğin|YÖNETMELİĞİN|TÜZÜĞÜN|TEBLİĞİN)\s+Yayımlandığı\s+Resm[iî]\s+Gazete|YAYIMLANDIĞI\s+RESM[İÎ]\s+GAZETE", duz)
+        if len(duz) < (3000 if bl.lstrip().startswith("|") else 400) and (yon or re.search(r"GÖSTERİR\s+(?:LİSTE|TABLO|CETVEL)|YÜRÜRLÜĞE\s+GİRİŞ\s+TARİH", duz) and duz.upper() == duz):
             bas = i
             while bas > 0 and i - bas < 4 and bloklar[bas - 1].lstrip().startswith("#") and bloklar[bas - 1].upper() == bloklar[bas - 1] \
                     and re.search(r"SAYILI|MEVZUAT|DEĞİŞİKLİK|HÜKÜM|İPTAL|EDİLEN|YÜRÜRLÜĞE|ANAYASA|KARAR", bloklar[bas - 1]):
                 bas -= 1
             son = i + 1
+            kanun = tur in ("kanun", "khk") or re.search(r"SAYILI\s+(?:KANUN|KHK|KANUN HÜKMÜNDE)", " ".join(re.sub(r"[#*|]", " ", x) for x in bloklar[bas:i + 1]))
             while son < len(bloklar):
                 b2 = bloklar[son].strip()
+                if not kanun:  # listeden sonra gelen ekler ve formlar metnin parçasıdır, korunur
+                    liste_adi = son - i < 4 and b2.upper() == b2 and re.search(r"YÖNETMELİ|TÜZÜ|TEBLİ", b2) and not _EK_BASI.search(b2)
+                    if not (_liste_parcasi(b2) or liste_adi):
+                        break
+                    son += 1
+                    continue
+                if _EK_BASI.search(b2):
+                    break
                 if b2.startswith("|") or (b2.startswith("#") and b2.upper() == b2) or \
                         (len(b2) < 300 and not re.match(r"^(\**(MADDE|Madde|EK MADDE|GEÇİCİ)|<small>)", b2)):
                     son += 1
@@ -733,6 +763,8 @@ def _tablo_korunur(govde, yeni):
 
 
 def _madde_sirasi(m):
+    if re.fullmatch(r"\d+(?:\.\d+)+", m):
+        return (0, int(m.split(".")[0]), ".".join(x.zfill(4) for x in m.split(".")))
     n = re.match(r"(?:(Ek|Geçici) Madde )?(\d+)", m)
     return ({None: 0, "Ek": 1, "Geçici": 2}[n[1]] if n else 3, int(n[2]) if n else 0, m)
 
@@ -831,7 +863,7 @@ def degisiklik_listesi_ekle(b):
             resmi = _DL[i]
             break
     govde = b["govde"]
-    yeni = _govde_listesini_sil(govde)
+    yeni = _govde_listesini_sil(govde, b["tur"])
     if resmi:
         if yeni is not None:  # metindeki (çoğu zaman bozuk) listeyi kaldır, yerine resmî tabloyu koy
             govde = yeni
@@ -839,7 +871,7 @@ def degisiklik_listesi_ekle(b):
               + _md_tablo(resmi["satirlar"]))
     else:
         if yeni is not None:
-            if b["tur"] in ("yonetmelik", "tuzuk"):
+            if b["tur"] in ("yonetmelik", "tuzuk", "teblig"):
                 liste = _yonetmelik_tablosu(b, govde, yeni)
                 if liste:
                     aciklama = ("Karar, değişen maddeler ve yürürlük tarihleri yönetmelikteki çizelgeden aktarılmıştır."
@@ -1709,13 +1741,35 @@ def sayfa(baslik, icerik, kok="", aciklama="", yol=None):
 """
 
 
+def _kaynak_etiketi(b, u):
+    """Birden çok resmî kaynak varsa Resmî Gazete bağlantısının ne olduğunu söyleyen kısa not."""
+    m = re.search(r"resmigazete\.gov\.tr/eskiler/\d{4}/\d{2}/(\d{4})(\d{2})(\d{2})", u)
+    if not m:
+        return ""
+    t = "-".join(m.groups())
+    kaldiran = _BELGE.get(_KIMLIK.get(b.get("kaldiran") or "", (0, 0))[1], {})
+    if t == b.get("rg_tarih"):
+        ad = "ilk yayım"
+    elif t == kaldiran.get("rg_tarih"):
+        ad = "yürürlükten kaldıran düzenleme"
+    elif re.search(rf"(?<!\d)0?{int(m[3])}[./]0?{int(m[2])}[./]{m[1]}", (b.get("govde") or "").rpartition("## DEĞİŞİKLİK LİSTESİ")[2]):
+        ad = "değişiklik"
+    else:
+        ad = "Resmî Gazete"
+    return f" ({ad}, {tarih_tr(t)})"
+
+
 def belge_sayfasi(b):
     kok = "../../"
     k = "".join(f"<tr><th>{e(a)}</th><td>{e(v)}</td></tr>" for a, v in kunye(b))
     kaynaklar = [u for u in [b.get("kaynak_url")] + list(b.get("ek_kaynaklar") or []) if u]
     kaynaklar = list(dict.fromkeys(kaynaklar))
     if kaynaklar:
-        baglar = "<br>".join(f'<a href="{e(u)}" rel="noopener" target="_blank">{e(u)}</a>' for u in kaynaklar)
+        # Değişiklik listesinde bağlantısı bulunan Resmî Gazete sayfaları künyede yinelenmez
+        listede = (b.get("govde") or "").rpartition("## DEĞİŞİKLİK LİSTESİ")
+        kaynaklar = kaynaklar[:1] + [u for u in kaynaklar[1:] if not (listede[1] and f"]({u})" in listede[2])]
+        baglar = "<br>".join(f'<a href="{e(u)}" rel="noopener" target="_blank">{e(u)}</a>'
+                             + (_kaynak_etiketi(b, u) if len(kaynaklar) > 1 else "") for u in kaynaklar)
         k += f'<tr><th>Resmî Kaynak</th><td>{baglar}</td></tr>'
     if b.get("onceki_metinler"):
         lis = "<br>".join(f'<a href="{kok}mevzuat/{e(o["tur"])}/{e(o["id"])}.html">{e(kaynak_ad(o.get("kaynak")) or "Önceki metin")}</a>'
@@ -2105,6 +2159,8 @@ def metin_turu(b):
     if "ilk yayımlanan" in kay:
         return ("ilk", "İlk yayım metni", "Resmî Gazete'de yayımlandığı hâlidir; sonraki değişiklikler işlenmemiş olabilir.")
     if "Resmî Gazete" in kay or "resmigazete" in (b.get("kaynak_url") or ""):
+        if "## DEĞİŞİKLİK LİSTESİ" in (b.get("govde") or ""):
+            return ("guncel", "Resmî Gazete metni", "listedeki değişiklikler işlenmiştir.")
         return ("ilk", "Resmî Gazete metni", "yayımlandığı hâlidir.")
     return ("kurum", "Kurum yayını", "ilgili kurumun yayımladığı metinden aktarılmıştır.")
 

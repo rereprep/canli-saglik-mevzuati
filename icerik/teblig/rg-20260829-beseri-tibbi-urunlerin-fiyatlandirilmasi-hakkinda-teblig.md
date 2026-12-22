@@ -5,9 +5,8 @@ tur: "teblig"
 tarih: "2026-08-29"
 rg_tarih: "2026-08-29"
 rg_sayi: "33355"
-kaynak: "Resmî Gazete, 29.08.2026, Sayı 33355"
-kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2026/08/20260829-7.htm"
-ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm"]
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=46265&MevzuatTur=9&MevzuatTertip=5"
 son_degisiklik: "2026-12-22"
 durum: "yürürlükte"
 ---
@@ -510,6 +509,15 @@ c) Bu fıkranın (b) bendinde belirtilen ürünler hariç olmak üzere gerçek k
 
 (2) Gerçek kaynak fiyat değişikliğine ilişkin bildirimler aşağıda belirtilen dönemlerde yapılır:
 
+| Başvurular | Dönem* |
+| --- | --- |
+| 1.Başvuru Dönemi: Tüm referans ürünler ile fiyat listesinde referans veya farmasötik benzer referans ürünü bulunmayan geri ödemeli eşdeğer ürünler için başvuru dönemi | 5 Ağustos – 31 Ağustos |
+| 2.Başvuru Dönemi: Fiyat listesinde referans veya farmasötik benzer referans ürünü bulunan geri ödemeli eşdeğer ürünler ile geri ödemesiz eşdeğer ürünler için başvuru dönemi | 23 Kasım – 6 Aralık |
+| Başvuru değerlendirme dönemi | 5 Ağustos – 21 Aralık |
+| Nihai Listenin yayımlanması | 21 Aralık |
+
+*Takvimde belirtilen son başvuru tarihlerinin resmi tatil olması durumunda sonraki ilk iş günü mesai saati sonuna kadar başvuru yapılabilir.
+
 (3) Gerçek kaynak fiyat değişiklik dönemindeki başvurularda; 5 inci maddeye göre yapılacak olan gerçek kaynak fiyat araştırması için ilgili takvim yılının 1 Temmuz tarihi itibarıyla geçerli olan gerçek kaynak fiyatlar dikkate alınır.
 
 (4) Gerçek kaynak fiyat değişiklik döneminde gerekmesine rağmen başvuruda bulunmayan ürünlerden;
@@ -776,6 +784,15 @@ e) İlaç fiyatlarında Komisyonca belirlenecek oranlarda artış yapılabilir. 
 
 **GEÇİCİ MADDE 1 –** (1) 2026 yılı gerçek kaynak fiyat değişikliğine ilişkin bildirimler aşağıda belirtilen dönemlerde yapılır:
 
+| Başvurular | Dönem |
+| --- | --- |
+| 1.Başvuru Dönemi: Biyobenzer ürünler hariç olmak üzere tüm referans ürünler ile fiyat listesinde referans veya farmasötik benzer referans ürünü bulunmayan geri ödemeli eşdeğer ürünler ile maliyet kartı ile fiyatlandırılmış/fiyatlandırılacak ürünler için başvuru dönemi | 1 Eylül - 30 Eylül |
+| 2.Başvuru Dönemi: Biyobenzer ürünler ile fiyat listesinde referans veya farmasötik benzer referans ürünü bulunan geri ödemeli eşdeğer ürünler ile geri ödemesiz eşdeğer ürünler için başvuru dönemi | 1 Aralık - 21 Aralık |
+| Başvuru Değerlendirme Dönemi | 1 Eylül - 15 Ocak |
+| Nihai Listenin yayımlanması | 15 Ocak |
+
+*Takvimde belirtilen son başvuru tarihlerinin resmi tatil olması durumunda sonraki ilk iş günü mesai saati sonuna kadar başvuru yapılabilir.
+
 (2) 2026 yılı gerçek kaynak fiyat değişiklik döneminde sunulan belgelerin geçerlilik tarihi içerisinde aksine bir hüküm yoksa mevzuat değişikliği olması durumunda yeniden belge talep edilmez, sunulan belgelerdeki veriler ile işlem tahsis edilir.
 
 (3) İmal geri ödemesiz ürünler ve geri ödemesiz geleneksel bitkisel tıbbi ürünler hariç olmak üzere tüm ürünler için birinci fıkrada belirtilen 2026 yılı gerçek kaynak fiyat değişiklik döneminde başvuru yapılmak zorundadır.
@@ -830,8 +847,9 @@ olarak belirlenir.
 
 **MADDE 19 –** (1) Bu Tebliğ hükümlerini Sağlık Bakanı yürütür.
 
-### Değişiklik çizelgesi
+## DEĞİŞİKLİK LİSTESİ
 
-| Resmî Gazete | Değişen hükümler | Yürürlük tarihi |
+| Resmî Gazete tarihi | Resmî Gazete sayısı | Değişen maddeler |
 | --- | --- | --- |
-| [22.12.2026 / 33468](https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm) | Md. 5/3-c, 5/4-c, 5/5-b-3 ve 5/9 değişti; 5/10 eklendi. Md. 11/5-b’ye cümle ve Tebliğe geçici md. 6 eklendi. | 22.12.2026 |
+| 29.08.2026 | [33355](https://www.resmigazete.gov.tr/eskiler/2026/08/20260829-7.htm) | İlk yayım |
+| 22.12.2026 | [33468](https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm) | Md. 5/3-c, 5/4-c, 5/5-b-3 ve 5/9 değişti, 5/10 eklendi. Md. 11/5-b’ye cümle ve Tebliğe geçici md. 6 eklendi. |
