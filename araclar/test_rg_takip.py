@@ -129,6 +129,54 @@ class GuncellemeTest(unittest.TestCase):
         self.assertEqual(notlu['son_degisiklik'], '2023-10-28')
 
 
+    def test_turkiye_gece_yarisi_anasayfa_yz(self):
+        # GitHub Actions still has the previous UTC calendar date when a new
+        # Resmî Gazete has already appeared in Türkiye.
+        an = dt.datetime(2026, 12, 21, 21, 5, tzinfo=dt.timezone.utc)
+
+        class UtcTarih(dt.date):
+            @classmethod
+            def today(cls):
+                return cls(2026, 12, 21)
+
+        class SabitSaat(dt.datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return an.astimezone(tz) if tz else an.replace(tzinfo=None)
+
+        kayitlar = [
+            {'id': 'gece-teblig', 'tur': 'teblig', 'baslik': 'İlaç fiyatlandırması',
+             'tarih': '2026-08-29', 'rg_tarih': '2026-08-29', 'rg_sayi': '33355',
+             'tam_metin': True, 'son_degisiklik': '2026-12-22',
+             'govde': '(Değişik: RG-22/12/2026-33468) Metin.'},
+            {'id': 'gece-yonetmelik', 'tur': 'yonetmelik', 'baslik': 'Engelli sınavı',
+             'tarih': '2022-03-08', 'rg_tarih': '2022-03-08', 'rg_sayi': '31772',
+             'tam_metin': True, 'govde': '(Ek: RG-22/12/2026-33468) Metin.'},
+        ]
+        yz = {b['id']: {'tur': 'degisiklik', 'tarih': '2026-12-22', 'not': b['id'] + ' özeti'}
+              for b in kayitlar}
+        with patch.object(site.dt, 'date', UtcTarih), patch.object(site.dt, 'datetime', SabitSaat), \
+                patch.dict(site.YZ_NOT, yz, clear=True):
+            for b in kayitlar:
+                site.son_degisiklik_bul(b)
+                self.assertEqual(b['son_degisiklik'], '2026-12-22')
+            h = site.ana_sayfa({b['id']: b for b in kayitlar})
+            self.assertEqual(h.count('data-son="2026-12-22"'), 2)
+            self.assertIn('gece-teblig özeti', h)
+            self.assertIn('gece-yonetmelik özeti', h)
+
+            # The truly future date must still not be reported as an amendment.
+            gelecek = dict(kayitlar[0], son_degisiklik='2026-12-23',
+                           govde='(Değişik: RG-23/12/2026-33469) Metin.')
+            site.son_degisiklik_bul(gelecek)
+            self.assertEqual(gelecek['son_degisiklik'], '2026-08-29')
+
+            # Timeline uses the same local day as the homepage and metadata.
+            metin = '<p class="madde" id="madde-1"><strong>MADDE 1 –</strong> (Ek: RG-22/12/2026-33468) Metin.</p>'
+            h, veri = site.zaman_isle(dict(kayitlar[0], tam_metin=False), metin)
+            self.assertIn('2026-12-22', veri['n'])
+            self.assertIn('data-z=', h)
+
     def test_zaman_isle_notlari(self):
         b = {'id': 'z', 'tur': 'kanun', 'tarih': '2008-01-01', 'govde': ''}
         h = ('<p class="madde" id="madde-2"><strong>EK MADDE 2 –</strong> (Ek: 11/8/2009-5921/3 md.; Değişik: 31/5/2012-6322/32 md.)</p>\n'

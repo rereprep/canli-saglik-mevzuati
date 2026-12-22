@@ -8,6 +8,7 @@ Kullanım: python araclar/site_uret.py [--hizli]   (--hizli: Word/PDF üretme)
 """
 import argparse, datetime as dt, html, json, re, shutil, sys, unicodedata
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 KOK = Path(__file__).resolve().parent.parent
 CIKTI = KOK / "_site"
@@ -20,6 +21,11 @@ SITE_SURUM = str(int(_time.time()))
 SITE_ADI = "Canlı Sağlık Mevzuatı"
 SITE_URL = "https://rereprep.github.io/canli-saglik-mevzuati/"
 ILETISIM = "mithat.temizer@cbu.edu.tr"
+
+
+def turkiye_bugun():
+    """Resmî Gazete tarihleri Türkiye saatine göredir; derleyicinin saat dilimine bağlı kalma."""
+    return dt.datetime.now(ZoneInfo("Europe/Istanbul")).date()
 
 
 def _yz_yukle():
@@ -577,7 +583,7 @@ def son_degisiklik_bul(b):
         return
     elle_sd = b.get("son_degisiklik") or ""  # elle-duzeltme.json ile verilmiş olabilir
     taban = b.get("tarih") or b.get("rg_tarih") or ""
-    bugun = dt.date.today().isoformat()
+    bugun = turkiye_bugun().isoformat()
     tarihler = []
     govde = b.get("govde") or ""
     i = govde.find("## DEĞİŞİKLİK LİSTESİ")
@@ -1900,7 +1906,7 @@ def zaman_isle(b, govde_html):
     """Metindeki değişiklik notlarını (Değişik/Ek/Mülga/İptal …) ve dipnotlardaki değişiklik açıklamalarını
     bloklara data-z olarak yazar; sayfadaki zaman çizelgesi için belge düzeyindeki veriyi döndürür."""
     tur = b.get("tur")
-    bugun = dt.date.today().isoformat()
+    bugun = turkiye_bugun().isoformat()
     bas = b.get("tarih") or b.get("rg_tarih") or ""
     bloklar = list(_Z_BLOK.finditer(govde_html))
     har = _z_yururluk_haritasi(govde_html)
@@ -2332,7 +2338,7 @@ def hakkinda_sayfasi(belgeler):
 <h2>Kaynaklar <span class="h2-not">(her mevzuattaki kaynak kısmından derlenerek oluşturulmuştur)</span></h2><p class="kucuk">Her mevzuatın sayfasındaki künyede, metnin alındığı kaynak ve bağlantısı ayrıca yazılıdır.</p>{lis}
 <h2>Yapay zekâ kullanımı beyanı</h2><p>Bu sitenin hazırlanmasında ve güncellenmesinde yapay zekâ araçlarından yararlanılmıştır. Yapay zekâ; mevzuat metinlerinin kaynaklardan aktarılmasında, taranmış belgelerin görüntüden okunmasında (OCR) ve okuma hatalarının düzeltilmesinde, tarih, sayı ve dayanak gibi künye bilgilerinin çıkarılmasında, değişikliklerin ana metinlere ve değişiklik tablolarına işlenmesinde, sitenin yazılımında ve mevzuat sayfalarındaki “YZ” işaretli kısa özet notlarının yazılmasında kullanılmıştır.</p><p>Yapay zekâ çıktıları Resmî Gazete, mevzuat.gov.tr ve Bakanlık yayınları gibi kaynaklarla karşılaştırılarak denetlenmeye çalışılmıştır; yine de aktarım ve yorum hataları bulunabilir. “YZ” notları mevzuatın yerine geçmez. İçeriğin seçimi, düzenlenmesi ve yayımlanmasından siteyi düzenleyen sorumludur.</p>
 <h2>Uyarı</h2><p>Metinler basılı derlemelerden otomatik olarak aktarılmıştır ve aktarım hataları içerebilir. Güncel ve bağlayıcı metin için Resmî Gazete ve ilgili kurumun yayını esas alınmalıdır. Gözden kaçan bir mevzuatı, hatayı ya da önerinizi <a href="mailto:{ILETISIM}?subject=Canl%C4%B1%20Sa%C4%9Fl%C4%B1k%20Mevzuat%C4%B1%20%E2%80%93%20Bildirim">{ILETISIM}</a> adresine yazabilirsiniz. Her mevzuat sayfasındaki “Hata bildir / öneri gönder” bağlantısı, e-postayı o sayfanın adıyla birlikte hazırlar. GitHub kullananlar depoda konu (issue) da açabilir.</p>
-<p class="kucuk">Son güncelleme: {dt.date.today().strftime('%d.%m.%Y')}</p>"""
+<p class="kucuk">Son güncelleme: {turkiye_bugun().strftime('%d.%m.%Y')}</p>"""
     return sayfa("Hakkında", icerik, "")
 
 
