@@ -6,6 +6,8 @@ birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=14646&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-7.htm"]
+not: "Uygulama bağlantısı: 23.12.2026 tarihli ve 33469 sayılı Resmî Gazete’de yayımlanan 2026/33 sayılı Tebliğ, 15. madde kapsamında 2027 yılı satış belgesi ve süre uzatım bedellerini belirler; nargilelik tütün mamulü sunum uygunluk belgesi de kapsamdadır. Tebliğ 01.01.2027’de yürürlüğe girer. Yönetmelik metni değişmedi."
 ---
 
 ### TÜTÜN MAMULLERİ VE ALKOLLÜ İÇKİLERİN SATIŞINA VE SUNUMUNA İLİŞKİN USUL VE ESASLAR HAKKINDA YÖNETMELİK

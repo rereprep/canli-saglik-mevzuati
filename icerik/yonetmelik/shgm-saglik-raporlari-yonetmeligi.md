@@ -8,6 +8,8 @@ rg_sayi: "33258"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11361&MevzuatTur=21&MevzuatTertip=5"
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-1.htm"]
+not: "Uygulama bağlantısı: 23.12.2026 tarihli ve 33469 sayılı Resmî Gazete’de yayımlanan MEB değişikliğinin 4. maddesi, evde destek eğitimi için gerekli diğer koşullar saklı kalmak üzere, ilgili açıklamayı içeren ÇÖZGER’e alternatif olarak bu Yönetmeliğin 32. maddesine göre düzenlenen evde destek eğitimi raporunu kabul eder. Hüküm yayımı tarihinde yürürlüğe girdi. Sağlık Raporları Yönetmeliğinin metni değişmedi."
 ---
 
 ### SAĞLIK RAPORLARI YÖNETMELİĞİ
