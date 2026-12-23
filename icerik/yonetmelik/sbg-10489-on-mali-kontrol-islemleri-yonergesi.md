@@ -5,6 +5,7 @@ baslik: "Ön Mali Kontrol İşlemleri Yönergesi"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10489/on-mali-kontrol-islemleri-yonergesi.html"
 durum: "yürürlükte"
+konu_ek: "Aynı konu sonraki yıllarda 11/9/2014 ve 24/7/2020 tarihli yönergelerle yeniden düzenlenmiştir; yürürlükteki metin 2026 tarihli Sağlık Bakanlığı Ön Mali Kontrol Yönergesidir. 2007 tarihli yönergeyi açıkça kaldıran metne ulaşılamamıştır."
 ---
 
 ### T.C.

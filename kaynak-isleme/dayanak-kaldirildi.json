@@ -101,17 +101,27 @@
  "sbg-11343-tasinir-mal-yonetmeligi-genel-tebligi": {
   "dayanak": "28.12.2006 tarihli ve 2006/11545 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Taşınır Mal Yönetmeliği",
   "kaldiran": "10.10.2024 tarihli ve 32688 sayılı Resmî Gazete'de yayımlanan Taşınır Mal Yönetmeliğinin 41 inci maddesiyle",
-  "guncel": "Taşınır Mal Yönetmeliği (10.10.2024)"
+  "guncel": "Taşınır Mal Yönetmeliği",
+  "guncel_id": "mg-tasinir-mal-yonetmeligi-2024"
  },
  "sbg-11306-ayniyat-islemlerinde-uyulmasi-gereken-usul-ve-esaslar": {
   "dayanak": "1050 sayılı Muhasebei Umumiye Kanunu",
   "kaldiran": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 81 inci maddesiyle",
-  "guncel": "Taşınır Mal Yönetmeliği (10.10.2024)"
+  "guncel": "Taşınır Mal Yönetmeliği",
+  "guncel_id": "mg-tasinir-mal-yonetmeligi-2024"
  },
  "sbg-11328-kaynak-ve-icme-sulari-ile-ilgili-teblig": {
   "dayanak": "18.10.1997 tarihli ve 23144 sayılı Resmî Gazete'de yayımlanan içilebilir nitelikteki sulara ilişkin yönetmelik",
   "kaldiran": "İnsani Tüketim Amaçlı Sular Hakkında Yönetmeliğin 51 inci maddesiyle",
   "guncel": "İnsani Tüketim Amaçlı Sular Hakkında Yönetmelik",
   "guncel_id": "k-insani-tuketim-amacli-sular-hakkinda-yonetmelik"
+ },
+ "kaysis-is-sagligi-ve-guvenligi-yonetmeligi-2003": {
+  "dayanak": "4857 sayılı İş Kanununun 78 inci maddesi",
+  "kaldiran": "20.06.2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 37 nci maddesiyle"
+ },
+ "oz-ozel-ve-resmi-kombinalarin-kurulus-ve-isleyisini-gosterir-yonetmelik-1982-12-12": {
+  "dayanak": "2678 sayılı Kanunla değişik 1580 sayılı Belediye Kanununun 15 inci maddesi",
+  "kaldiran": "24.12.2004 tarihli ve 25680 sayılı Resmî Gazete’de yayımlanan 5272 sayılı Belediye Kanununun 87 nci maddesiyle"
  }
 }

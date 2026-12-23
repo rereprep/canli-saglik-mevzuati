@@ -10,6 +10,7 @@ durum: "yürürlükte"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+konu_ek: "Yönetmeliğin dayandığı 1593 sayılı Kanunun 282 nci maddesi 23/1/2008 tarihli ve 5728 sayılı Kanunla değiştirilmiştir; para cezası tutarları için maddenin güncel hâline bakılmalıdır. Yönetmeliği açıkça kaldıran bir düzenleme bulunamamıştır."
 ---
 
 Bulaşıcı ve salgın hastalıklar çıktığında alınacak tedbirlere uyulmaması halinde uygulanacak Ceza Yönetmeliği

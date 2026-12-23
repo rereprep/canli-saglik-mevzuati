@@ -5,7 +5,9 @@ id: "sbg-10456-beseri-tibbi-urunler-bilimsel-danismanlik-kurulu-ve-komisyonlarin
 baslik: "Beşeri Tıbbi Ürünler Bilimsel Danışmanlık Kurulu ve Komisyonlarının Kuruluş ve Görevleri Hakkında Yönetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10456/beseri-tibbi-urunler-bilimsel-danismanlik-kurulu-ve-komisyonlarinin-kurulus-ve-gorevleri-hakkinda-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "19/3/2013 tarihli ve 28592 sayılı Resmî Gazete’de yayımlanan Türkiye İlaç ve Tıbbi Cihaz Kurumu Beşeri Tıbbi Ürünler Bilimsel Danışmanlık ve Ruhsatlandırma Komisyonlarının Teşkili ve Görevleri Hakkında Yönetmeliğin 11 inci maddesi ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/03/20130319-34.htm"]
 ---
 
 R.G. Tarihi:09.10.2003 R.G. Sayısı:25254

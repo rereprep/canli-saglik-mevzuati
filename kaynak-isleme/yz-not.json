@@ -7683,5 +7683,230 @@
   "tur": "ozet",
   "tarih": "",
   "not": "Ruhsatlı veya izinli ilaçlar, etkin maddeleri ve özel tıbbi amaçlı gıdalar için yapılacak piyasa kontrollerinin planlanmasını, numune analizini ve uygunsuzlukta uygulanacak yaptırımları düzenler. Eczanede hazırlanan (majistral) ilaçları kapsamaz. 2023 tarihli yönetmeliği kaldırır."
+ },
+ "mg-tasinir-mal-yonetmeligi-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kamu idarelerindeki taşınır malların kaydını, giriş ve çıkışını, kullanıma verilmesini, sayımını, devrini ve hurdaya ayrılmasını düzenler. Taşınır kayıt ve kontrol yetkililerinin görevlerini ve yönetim hesabının verilmesini belirler. 2006 tarihli Taşınır Mal Yönetmeliğini yürürlükten kaldırır."
+ },
+ "mg-is-hijyeni-olcum-test-ve-analizleri-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İşyerlerinde gürültü, toz, kimyasal ve biyolojik etmenler gibi maruziyetlere ilişkin ölçüm, test ve analizlerin yaptırılmasını düzenler. Bu işlemleri yapan laboratuvarların yetkilendirilmesini, belgelendirilmesini ve denetimini belirler. 24.01.2017 tarihli yönetmeliği kaldırır."
+ },
+ "mg-calisma-ve-sosyal-guvenlik-bakanligi-piyasa-gozetimi-ve-denetimi-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Çalışma ve Sosyal Güvenlik Bakanlığının görev alanındaki ürünlerin (kişisel koruyucu donanımlar gibi) piyasa gözetimi ve denetimini düzenler. Numune alma ve test, risk değerlendirmesi, uygunsuz ürüne uygulanacak önlemler ve duyuruyu belirler. 18.09.2013 tarihli yönetmeliği kaldırır."
+ },
+ "mg-kisisel-koruyucu-donanim-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kişisel koruyucu donanımların tasarım, üretim ve piyasaya arz kurallarını belirler. İmalatçı, ithalatçı ve dağıtıcının yükümlülüklerini, uygunluk değerlendirmesini ve onaylanmış kuruluşları düzenler. 29.11.2006 tarihli yönetmeliği kaldırır."
+ },
+ "mg-buyuk-endustriyel-kazalarin-onlenmesi-ve-etkilerinin-azaltilmasi-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tehlikeli madde bulunduran kuruluşlarda büyük endüstriyel kazaların önlenmesini, insana ve çevreye etkilerinin azaltılmasını düzenler. İşletmecinin bildirim, senaryo dokümanı, güvenlik raporu ve acil durum planı yükümlülüklerini belirler. 30.12.2013 tarihli yönetmeliği kaldırır."
+ },
+ "mg-isyerlerinde-isveren-veya-isveren-vekili-tarafindan-yurutulecek-is-sagligi-ve-guvenligi-hi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Elliden az çalışanı olan az tehlikeli işyerlerinde iş sağlığı ve güvenliği hizmetlerinin işveren veya vekili tarafından yürütülmesini düzenler. Bunun için alınacak eğitimi, sınavı ve üstlenilecek görevleri belirler."
+ },
+ "mg-is-sagligi-ve-guvenligi-hizmetlerinin-desteklenmesi-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kamu dışında, ondan az çalışanı olan tehlikeli ve çok tehlikeli sınıftaki işyerlerine iş sağlığı ve güvenliği hizmeti için sağlanacak mali desteği düzenler. Yararlanma koşullarını, başvuruyu, ödemeyi ve yaptırımları belirler."
+ },
+ "mg-saglik-ve-guvenlik-isaretleri-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İşyerlerinde kullanılacak sağlık ve güvenlik işaretlerinin asgari gereklerini belirler. Çalışanların işaretler hakkında bilgilendirilmesini ve eğitilmesini zorunlu tutar. 23.12.2003 tarihli yönetmeliği kaldırır."
+ },
+ "mg-balikci-gemilerinde-yapilan-calismalarda-saglik-ve-guvenlik-onlemleri-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Balıkçı gemilerinde çalışanların sağlık ve güvenliği için alınacak önlemleri belirler. Gemilerin donanımı, bakımı, onarımı ile çalışanların ve kaptanların eğitimini düzenler. 27.11.2004 tarihli yönetmeliği kaldırır."
+ },
+ "mg-askeri-isyerleri-ile-yurt-guvenligi-icin-gerekli-maddeler-uretilen-isyerlerinin-denetimi-t": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Askerî işyerlerinin ve yurt güvenliği için gerekli madde üreten işyerlerinin çalışma hayatı yönünden denetimini, teftişini ve bu yerlerde işin durdurulmasını düzenler. 1989 ve 2004 tarihli yönetmelikleri kaldırır."
+ },
+ "mg-kimyasal-maddelerle-calismalarda-saglik-ve-guvenlik-onlemleri-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kimyasal maddelerle çalışılan işyerlerinde risk değerlendirmesini, alınacak önlemleri, acil durumları, yasakları ve sağlık gözetimini düzenler. Ekinde mesleki maruziyet sınır değerleri bulunur. 26.12.2003 tarihli yönetmeliği kaldırır."
+ },
+ "mg-kanserojen-veya-mutajen-maddelerle-calismalarda-saglik-ve-guvenlik-onlemleri-hakkinda-yone": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Çalışanların kanserojen ve mutajen maddelere maruziyetinin önlenmesini düzenler. Risk değerlendirmesi, kullanımın azaltılması, hijyen, eğitim, sağlık gözetimi ve kayıt yükümlülüklerini belirler. 26.12.2003 tarihli yönetmeliği kaldırır."
+ },
+ "mg-elle-tasima-isleri-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yüklerin elle taşınmasından doğan risklerden, özellikle sırt ve bel incinmelerinden çalışanları korumak için asgari gerekleri belirler. İşin düzenlenmesini, bireysel risk etmenlerini ve eğitimi kapsar. 11.02.2004 tarihli yönetmeliği kaldırır."
+ },
+ "mg-isyeri-bina-ve-eklentilerinde-alinacak-saglik-ve-guvenlik-onlemlerine-iliskin-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İşyeri bina ve eklentilerinde bulunması gereken asgari sağlık ve güvenlik şartlarını belirler. Çalışanların bilgilendirilmesini ve görüşlerinin alınmasını düzenler. 10.02.2004 tarihli yönetmeliği kaldırır."
+ },
+ "mg-saglik-kurallari-bakimindan-gunde-azami-yedi-bucuk-saat-veya-daha-az-calisilmasi-gereken-i": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık nedeniyle günde en çok yedi buçuk saat veya daha az çalışılabilecek işleri ve süreleri sayar. Bu işlerde fazla çalışmayı ve sürenin ardından başka işte çalıştırmayı yasaklar. 15.04.2004 tarihli yönetmeliği kaldırır."
+ },
+ "mg-tehlikeli-ve-cok-tehlikeli-sinifta-yer-alan-islerde-calistirilacaklarin-mesleki-egitimleri": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tehlikeli ve çok tehlikeli sınıftaki işlerde çalışacaklar için mesleki eğitim zorunluluğunu düzenler. Hangi belgelerin geçerli sayılacağını ve eğitimin nasıl belgelendirileceğini belirler."
+ },
+ "mg-kisisel-koruyucu-donanimlarin-isyerlerinde-kullanilmasi-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Risklerin toplu korunma veya iş düzenlemesiyle önlenemediği durumlarda kullanılacak kişisel koruyucu donanımların seçimini, teminini ve kullanımını düzenler. 11.02.2004 tarihli yönetmeliği kaldırır."
+ },
+ "mg-isyerlerinde-acil-durumlar-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İşyerlerinde acil durum planı hazırlanmasını, tahliye, yangınla mücadele, ilk yardım ve tatbikatları düzenler. Görevlendirilecek ekipleri ve planın yenileneceği durumları belirler."
+ },
+ "mg-calisanlarin-patlayici-ortamlarin-tehlikelerinden-korunmasi-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Çalışanları işyerlerinde oluşabilecek patlayıcı ortamların tehlikelerinden korumak için alınacak önlemleri düzenler. 26.12.2003 tarihli yönetmeliği kaldırır."
+ },
+ "mg-ekranli-araclarla-calismalarda-saglik-ve-guvenlik-onlemleri-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ekranlı araçlarla çalışmada alınacak asgari sağlık ve güvenlik önlemlerini belirler. Risk değerlendirmesi, eğitim, ara dinlenmeleri ve göz muayenelerini düzenler. 23.12.2003 tarihli yönetmeliği kaldırır."
+ },
+ "mg-seyir-halindeki-gemilerde-daha-iyi-tibbi-hizmet-verilmesi-icin-gerekli-asgari-saglik-ve-gu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Seyir hâlindeki gemilerde bulundurulacak ilaç, tıbbi araç gereç, revir ve hekim koşullarını belirler. Sorumlulukları, eğitimi, radyo ile tıbbi danışmayı ve denetimi düzenler."
+ },
+ "mg-makina-koruyuculari-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sanayi ve ticaret işyerlerinde makinelerin tehlikeli kısımlarına takılacak koruyuculara ilişkin kuralları belirler. İlgili tüzüklerin hükümlerini açıklamak için çıkarılmıştır."
+ },
+ "mg-buyuk-endustriyel-kazalarla-ilgili-hazirlanacak-buyuk-kaza-senaryo-dokumani-tebligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tehlikeli madde bulunduran alt ve üst seviyeli kuruluşların hazırlayacağı büyük kaza senaryo dokümanının içeriğini, hazırlanma süresini ve işletmecinin yükümlülüklerini belirler."
+ },
+ "mg-buyuk-endustriyel-kazalarla-ilgili-hazirlanacak-buyuk-kaza-onleme-politika-belgesi-tebligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Alt seviyeli kuruluşların hazırlayacağı büyük kaza önleme politika belgesinin kurallarını belirler. Gizli bölümleri ve mevcut belgelerin güncellenmesini düzenler. 04.08.2015 tarihli tebliği kaldırır."
+ },
+ "mg-buyuk-endustriyel-kazalarla-ilgili-hazirlanacak-guvenlik-raporu-tebligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Üst seviyeli kuruluşların hazırlayacağı güvenlik raporunun kurallarını belirler. Raporun gizli bölümlerini ve mevcut raporların güncellenmesini düzenler. 24.01.2015 tarihli tebliği kaldırır."
+ },
+ "mg-cok-tehlikeli-sinifta-yer-alan-ve-ondan-fazla-calisani-bulunan-isyerlerinde-issizlik-sigor": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Çok tehlikeli sınıfta ondan fazla çalışanı olan ve üç yıl boyunca ölümlü veya sürekli iş göremezlikle sonuçlanan iş kazası yaşanmayan işyerlerine sağlanan işsizlik sigortası primi teşvikini düzenler. Yararlanma, sona erme ve yasaklama koşullarını belirler."
+ },
+ "mg-is-ekipmanlarinin-periyodik-kontrollerini-yapmaya-yetkili-kisilerin-kayit-ve-egitimlerine": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İş ekipmanlarının periyodik kontrolünü yapacak kişilerin kaydını ve eğitimini düzenler. İşverenin yükümlülüğünü, kayıt numarasını ve eğitim verecek kurumları belirler."
+ },
+ "mg-yeralti-maden-isyerlerinde-kurulacak-siginma-odalari-hakkinda-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yeraltı metal maden işyerlerinde sığınma odası kurulmasını düzenler. Odaların teknik özelliklerini, bakımını, çalışanların eğitimini ve mevcut odalar için geçiş sürecini belirler."
+ },
+ "mg-onaylanmis-kurulus-olarak-atanan-turk-standardlari-enstitusunun-kisisel-koruyucu-donanim-y": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türk Standardları Enstitüsünün kişisel koruyucu donanımlar konusunda onaylanmış kuruluş olarak faaliyet alanını yeniden belirler. 2009 ve 2010 tarihli iki görevlendirme tebliğini kaldırır."
+ },
+ "mg-kisisel-koruyucu-donanimlarla-ilgili-uyumlastirilmis-ulusal-standartlara-dair-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kişisel koruyucu donanımlar için uyumlaştırılmış ulusal standartları ve referans numaralarını belirler. 25.07.2012 tarihli tebliği kaldırır."
+ },
+ "mg-tozla-mucadele-ile-ilgili-uygulamalara-iliskin-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tozlu işlerde çalışanların akciğer filmlerinin pnömokonyoz yönünden değerlendirilmesini düzenler. Okuyucu hekimlerin eğitimini, film kalitesini, okuma sürecini ve kayıtların saklanmasını belirler."
+ },
+ "mg-is-sagligi-ve-guvenligi-hizmetlerinin-desteklenmesi-hakkinda-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ondan az çalışanı olan tehlikeli ve çok tehlikeli sınıftaki işyerlerine iş sağlığı ve güvenliği hizmetleri için verilecek desteğin başvuru, kayıt, fatura ve ödeme işlemlerini düzenler."
+ },
+ "mg-is-sagligi-ve-guvenligi-ile-ilgili-calisan-temsilcisinin-nitelikleri-ve-secilme-usul-ve-es": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İş sağlığı ve güvenliği çalışan temsilcisinin niteliklerini, seçilmesini veya atanmasını düzenler. İşyerindeki temsilci sayısını, yetkilerini ve eğitimini belirler."
+ },
+ "mg-kisisel-koruyucu-donanimlar-teknik-komitesinin-olusumu-ve-gorevlerine-dair-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kişisel Koruyucu Donanımlar Teknik Komitesinin (KKDTEK) oluşumunu, görevlerini ve çalışma usulünü belirler."
+ },
+ "mg-asbest-sokumu-ile-ilgili-egitim-programlarina-iliskin-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Asbest söküm uzmanlarının niteliklerini, eğitimini ve sınavını; asbest söküm çalışanlarının eğitimini ve belgelendirilmesini düzenler."
+ },
+ "mg-kisisel-koruyucu-donanimlarin-kategorizasyon-rehberine-dair-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kişisel koruyucu donanımların CE belgelendirmesinde hangi kategoriye girdiğini gösterir. Kategorilere göre uygunluk değerlendirmesini açıklar. 04.05.2004 tarihli tebliği kaldırır."
+ },
+ "mg-universal-sertifikasyon-ve-gozetim-hizmetleri-tic-ltd-sti-nin-kisisel-koruyucu-donanim-yon": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Universal Sertifikasyon ve Gözetim Hizmetleri şirketini, belirli kişisel koruyucu donanımlar için onaylanmış kuruluş olarak görevlendirir."
+ },
+ "mg-piyasa-gozetimi-ve-denetimi-faaliyetlerinde-calisacak-denetim-elemanlarinin-gorevlendirilm": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kişisel koruyucu donanımların piyasa gözetimi ve denetiminde görev alacak denetim elemanlarının seçimini, eğitimini, sınavını ve yetkilendirilmesini düzenler."
+ },
+ "mg-kisisel-koruyucu-donanimlarla-ilgili-onaylanmis-kuruluslarin-gorevlendirilmesine-dair-tebl": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kişisel koruyucu donanımların uygunluk değerlendirmesini yapacak onaylanmış kuruluşların görevlendirme ölçütlerini, başvurusunu, yükümlülüklerini ve görevlendirmenin iptalini düzenler."
+ },
+ "mg-ulusal-is-sagligi-ve-guvenligi-konseyi-calisma-usul-ve-esaslari-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ulusal İş Sağlığı ve Güvenliği Konseyinin çalışma usul ve esaslarını belirler. Toplantıları, sekretaryayı, alt kurulları ile danışma ve çalışma gruplarını düzenler. 05.02.2013 tarihli yönetmeliği kaldırır."
+ },
+ "kaysis-ulusal-is-sagligi-ve-guvenligi-konseyi-yonetmeligi-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ulusal İş Sağlığı ve Güvenliği Konseyinin oluşumunu, görevlerini ve çalışma usulünü düzenliyordu. 21.01.2026 tarihli yönetmelikle yürürlükten kaldırılmıştır."
+ },
+ "kaysis-is-sagligi-ve-guvenligi-yonetmeligi-2003": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İşyerlerinde risklerin önlenmesini, işveren ve işçilerin yükümlülüklerini, koruma ve önleme hizmetlerini, eğitimi ve işçi temsilciliğini düzenler. Dayandığı 4857 sayılı Kanunun 78 inci maddesi, 6331 sayılı Kanunla yürürlükten kaldırılmıştır."
+ },
+ "iskur-6331-sayili-kanunda-6645-sayili-kanunla-yapilan-degisikliklerin-uygulanmasi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İŞKUR il müdürlüklerine, 6331 sayılı Kanunun 26 ncı maddesindeki değişiklikten sonra iş sağlığı ve güvenliği idari para cezalarının nasıl uygulanacağını bildirir. Bildirim yükümlülüğü cezalarını SGK’nın, diğerlerini İŞKUR’un vereceğini ve durdurma kararına uymama cezasının kaldırıldığını açıklar."
+ },
+ "iskur-6331-sayili-kanunda-6645-sayili-kanunla-yapilan-degisikliklere-iliskin-talimatin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "08.06.2015 tarihli talimatın bir paragrafını düzeltir: 23.04.2015’ten önce düzenlenmiş ve tahsili tamamlanmamış bildirim yükümlülüğü cezaları SGK’ya gönderilmeyecek, tahsilatını İŞKUR yapacaktır."
+ },
+ "iskur-6331-sayili-kanunun-26-nci-maddesindeki-degisiklik-nedeniyle-idari-para-cezalari": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İŞKUR avukatlarına, kabahat olmaktan çıkarılan durdurma kararına uymama cezaları için yapılacakları bildirir. İtiraz edilenlerde mahkemeye beyanda bulunulacak, kesinleşenlerde tahsilden ve icra takibinden vazgeçilecektir."
  }
 }

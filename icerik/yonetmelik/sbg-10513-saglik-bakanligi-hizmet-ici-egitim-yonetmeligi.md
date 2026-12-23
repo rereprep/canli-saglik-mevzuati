@@ -5,6 +5,7 @@ tur: "yonetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10513/saglik-bakanligi-hizmet-ici-egitim-yonetmeligi.html"
 durum: "yürürlükte"
+konu_ek: "Yönetmeliğin dayanaklarından 13/12/1983 tarihli ve 181 sayılı KHK, 2/11/2011 tarihli ve 28103 mükerrer sayılı Resmî Gazete’de yayımlanan 663 sayılı KHK ile yürürlükten kaldırılmıştır; 657 ve 3359 sayılı kanunlar yürürlüktedir. Yönetmeliği açıkça kaldıran bir düzenleme bulunamamıştır."
 ---
 
 ## SAĞLIK BAKANLIĞI HİZMET İÇİ EĞİTİM YÖNETMELİĞİ

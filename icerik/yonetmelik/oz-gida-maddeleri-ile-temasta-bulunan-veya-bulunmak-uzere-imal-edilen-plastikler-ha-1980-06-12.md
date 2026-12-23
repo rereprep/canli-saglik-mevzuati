@@ -11,6 +11,8 @@ durum: "yürürlükte"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+konu_ek: "Aynı konu bugün 5/4/2018 tarihli ve 30382 sayılı Resmî Gazete’de yayımlanan Türk Gıda Kodeksi Gıda ile Temas Eden Madde ve Malzemelere Dair Yönetmelik ile 25/12/2019 tarihli 2019/44 sayılı Tebliğde düzenlenmektedir. 1980 tarihli bu yönetmeliği açıkça kaldıran bir hüküm bulunamamıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2018/04/20180405-2.htm", "https://www.resmigazete.gov.tr/eskiler/2019/12/20191225M1-10.htm"]
 ---
 
 Sağlık ve Sosyal Yardım Bakanlığından :

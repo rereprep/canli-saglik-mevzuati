@@ -5,6 +5,7 @@ tur: "yonetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10464/tani-ve-tedavi-protokolleri-etik-kurulu-hakkinda-yonetmelik.html"
 durum: "yürürlükte"
+konu_ek: "Yönetmeliğin dayanaklarından 13/12/1983 tarihli ve 181 sayılı KHK, 2/11/2011 tarihli ve 28103 mükerrer sayılı Resmî Gazete’de yayımlanan 663 sayılı KHK ile yürürlükten kaldırılmıştır; 3359 sayılı Kanun yürürlüktedir. Yönetmeliği açıkça kaldıran bir düzenleme bulunamamıştır."
 ---
 
 **30.07.2000/24125** Sağlık Bakanlığından :
