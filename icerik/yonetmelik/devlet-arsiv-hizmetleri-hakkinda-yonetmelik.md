@@ -6,11 +6,12 @@ rg_tarih: "2019-10-18"
 rg_sayi: "30922"
 konu: "Devlet Arşiv Hizmetleri Hakkında Yönetmelik kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["mevzuat", "birinci-basamak"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 238-246"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin; ekler: Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 238-246"
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=33899&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmî Gazete Tarihi: 18.10.2019 Resmî Gazete Sayısı: 30922

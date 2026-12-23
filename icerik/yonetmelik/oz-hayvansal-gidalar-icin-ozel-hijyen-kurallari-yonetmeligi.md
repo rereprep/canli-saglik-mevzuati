@@ -436,6 +436,12 @@ g) Gübre veya sindirim kanalı içeriği işletmede depolanacak ise bu amaç i�
 
 ğ) Veteriner hizmetlerinin kullanımına ayrılmış, yeterli donanıma sahip, kilitlenebilir imkân veya gerektiğinde odaya sahip olmalıdır.
 
+h) **(Ek:RG-21/7/2026-33316)(5)** Kesimhaneler, kesimi yapılan hayvanların dijital olarak takibinin yapılabilmesi için gerekli alt yapıya sahip olur ve bu konuda Bakanlıkça belirlenen usul ve esaslar dikkate alınır.
+
+ı) **(Ek:RG-21/7/2026-33316)(5)** Kesimhanelerde; canlı hayvanlar, karkaslar, yan ürünler ile personel hareketlerinin izlenmesine yönelik olarak hayvan bekleme ve kesim yeri ile muamelenin yapıldığı alanda geniş açıdan görüntü alma özelliğine sahip, çözünürlüğü yüksek ve en az bir ay süreyle kayıt yapabilen görüntüleme sistemleri kurulur ve bu sistemler il/ilçe tarım ve orman müdürlüğünün erişimine açık olur.
+
+i) **(Ek:RG-21/7/2026-33316)(5)** Kesimhanelerde, sabitleme yöntemi olarak sadece hayvanların ayaklarının mekanik olarak kelepçelenmesi yöntemi kullanılamaz ve hayvanlar bilinçli haldeyken ayaklarından asılamaz veya kaldırılamaz. Kesimhaneler; sabitleme esnasında hayvana aşırı basınç uygulamayan, zemini kaygan olmayan, sessiz çalışan ve ani hareket etmeyen, hayvanlara zarar verebilecek keskin kenarları olmayan, uygun konumlandırılmış sabitleme ve kesimin yapılabildiği ekipmana sahip olur.
+
 #### Parçalama tesisleri için gereklilikler
 
 **MADDE 13 –** (1) Gıda işletmecisi, evcil tırnaklı hayvan etlerinin muamele edildiği parçalama tesisinde aşağıdaki gerekliliklere uyar:
@@ -633,6 +639,10 @@ d) Şüphelenilerek alıkonulan etlerin soğutularak depolanması ile insan tük
 e) Canlı hayvanların nakliyesinde kullanılan kafes gibi nakil ekipmanlarının ve araçlarının temizlenmesi, yıkanması ve dezenfeksiyonu için yeterli imkânlara sahip ayrı bir yer bulunmalıdır. Ancak, Bakanlıkça uygun görülmesi halinde kesimhane yakınında resmi izine sahip olan yerler bu amaç için kullanılabilir. Bu durumda kesimhanenin bu tür yer ve imkânlara sahip olmasına gerek yoktur.
 
 f) Veteriner hizmetlerinin kullanımına ayrılmış, yeterli donanıma sahip, kilitlenebilir imkân veya gerektiğinde odaya sahip olmalıdır.
+
+g) **(Ek:RG-21/7/2026-33316)(5)** Kesimhanelerde; canlı hayvanlar, karkaslar, yan ürünler ile personel hareketlerinin izlenmesine yönelik olarak hayvan bekleme, canlı hayvan askılama, kesimhane, iç organ çıkarma ile soğutma, parçalama ve paketleme alanı dâhil muamelenin yapıldığı tüm alanlarda geniş açıdan görüntü alma özelliğine sahip, çözünürlüğü yüksek ve en az bir ay süreyle kayıt yapabilen görüntüleme sistemleri kurulur ve bu sistemler il/ilçe tarım ve orman müdürlüğünün erişimine açık olur.
+
+ğ) **(Ek:RG-21/7/2026-33316)(5)** Kesilen kanatlı hayvan sayısının takibinin yapılacağı bir sistem kurulur.
 
 #### Parçalama tesisleri için gereklilikler
 
@@ -2132,6 +2142,8 @@ ___________
 
 <i>(4) Bu değişiklik 1/1/2022 tarihinde yürürlüğe girer.</i>
 
+(5) Bu değişiklik 1/1/2027 tarihinde yürürlüğe girer.
+
 Yönetmeliğin eklerini görmek için tıklayınız
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
@@ -2146,3 +2158,4 @@ Yönetmeliğin eklerini görmek için tıklayınız
 | 5. | 31/12/2019 | 30995 |
 | 6. | 2/2/2022 | 31738 |
 | 7. | 31/12/2023 | 32416 |
+| 8. | 21/7/2026 | 33316 |

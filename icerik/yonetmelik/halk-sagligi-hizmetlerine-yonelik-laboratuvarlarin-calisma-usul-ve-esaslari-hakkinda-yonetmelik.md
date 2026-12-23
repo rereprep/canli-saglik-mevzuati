@@ -7,9 +7,10 @@ rg_sayi: "30709"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 konu: "Halk Sağlığı Hizmetlerine Yönelik Laboratuvarların Çalışma Usul ve Esasları Hakkında Yönetmelik kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["halk-sagligi", "laboratuvar"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 289-301"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin; ekler: Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 289-301"
 durum: "yürürlükte"
 kontrol_edildi: true
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=31314&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmî Gazete Tarihi: 09.03.2019 Resmî Gazete Sayısı: 30709

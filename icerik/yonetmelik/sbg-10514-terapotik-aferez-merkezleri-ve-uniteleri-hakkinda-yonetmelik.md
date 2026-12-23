@@ -2,8 +2,8 @@
 id: "sbg-10514-terapotik-aferez-merkezleri-ve-uniteleri-hakkinda-yonetmelik"
 baslik: "Terapötik Aferez Merkezleri ve Üniteleri Hakkında Yönetmelik"
 tur: "yonetmelik"
-kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-10514/terapotik-aferez-merkezleri-ve-uniteleri-hakkinda-yonetmelik.html"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=32693&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
 ---
 

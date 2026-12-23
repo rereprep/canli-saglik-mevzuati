@@ -7,8 +7,9 @@ rg_sayi: "30894"
 birim: "Sağlık Bakanlığı"
 konu: "Kamu Sağlık Tesisleri Ruhsatlandırma Yönetmeliği kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["mevzuat", "birinci-basamak"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 302-310"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 durum: "yürürlükte"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=33805&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmî Gazete Tarihi: 20.09.2019 Resmî Gazete Sayısı: 30894

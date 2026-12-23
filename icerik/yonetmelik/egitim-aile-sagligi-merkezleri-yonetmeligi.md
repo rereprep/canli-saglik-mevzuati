@@ -7,8 +7,9 @@ rg_sayi: "32174"
 birim: "Sağlık Bakanlığı"
 konu: "Eğitim Aile Sağlığı Merkezleri Yönetmeliği kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["mevzuat", "birinci-basamak"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 157-163"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin; ekler: Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 157-163"
 durum: "yürürlükte"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40163&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmi Gazete Tarihi: 28.04.2023 Resmî Gazete Sayısı: 32174

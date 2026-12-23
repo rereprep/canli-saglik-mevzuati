@@ -7,15 +7,16 @@ rg_sayi: "29007"
 birim: "Sağlık Bakanlığı"
 konu: "Sağlık Meslek Mensupları İle Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş ve Görev Tanımlarına Dair Yönetmelik kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["calisan-sagligi", "mevzuat"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 164-179"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 durum: "yürürlükte"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19696&MevzuatTur=7&MevzuatTertip=5"
 ---
-
-Resmi Gazete Tarihi: 22.05.2014 Sayısı: 29007
 
 ### SAĞLIK MESLEK MENSUPLARI İLE SAĞLIK HİZMETLERİNDE ÇALIŞAN DİĞER MESLEK MENSUPLARININ İŞ VE GÖREV TANIMLARINA DAİR YÖNETMELİK
 
-## BİRİNCİ BÖLÜM Amaç, Kapsam, Dayanak, Tanımlar
+### BİRİNCİ BÖLÜM
+
+Amaç, Kapsam, Dayanak, Tanımlar
 
 #### Amaç
 
@@ -41,7 +42,9 @@ c) Sağlık hizmetlerinde çalışan diğer meslek mensupları: Sağlık meslek 
 
 ifade eder.
 
-## İKİNCİ BÖLÜM Temel İlkeler, İş ve Görev Tanımları ile Son Hükümler
+### İKİNCİ BÖLÜM
+
+Temel İlkeler, İş ve Görev Tanımları ile Son Hükümler
 
 #### Temel ilkeler
 
@@ -83,23 +86,21 @@ Yürütme
 
 MADDE 8 ‒ (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-### Yönetmeliğin Yayımlandığı Resmî Gazete’nin
+_____________
 
-Tarihi Sayısı
+(1) Danıştay Onbeşinci Dairesinin 23/03/2016 tarihli ve Esas No:2014/6397; Karar No:2016/1972 sayılı kararı ile Yönetmeliğin Ek-1/B ‘de yer alan “İş ve uğraşı terapisti (Ergoterapist)” başlıklı maddesinin (d) ve (g) bentlerinin iptaline karar verilmiştir.
 
-22/5/2014 29007
-
-### Yönetmelikte Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazetelerin
-
-Tarihi Sayısı
-
-1. 20/11/2021 31665
-
-2. 3/12/2024 32741
+|  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
+| Tarihi | Sayısı |
+| 22/5/2014 | 29007 |
+| Yönetmelikte Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazetelerin |
+| Tarihi | Sayısı |
+| 1. | 20/11/2021 | 31665 |
+| 2. | 3/12/2024 | 32741 |
 
 Ek -1
 
-### Sağlık Meslek Mensuplarının İş ve Görev Tanımları
+Sağlık Meslek Mensuplarının İş ve Görev Tanımları
 
 Tabip ve uzman tabip
 
@@ -153,7 +154,7 @@ h) İlaç etkileşimleri, uyumsuzluk ve kontrendikasyonları, yan etkileri, doz 
 
 Ebe
 
-(Değişik:RG-3/12/2024-32741) 3/12/2024 tarihli ve 32741 sayılı Resmî Gazete’de yayımlanan Ebelik Yönetmeliğinde tanımlanan iş ve görevleri yapar.
+**(Değişik:RG-3/12/2024-32741)** 3/12/2024 tarihli ve 32741 sayılı Resmî Gazete’de yayımlanan Ebelik Yönetmeliğinde tanımlanan iş ve görevleri yapar.
 
 Hemşire
 
@@ -177,7 +178,9 @@ f) Gerekli durumlarda bireyler ya da aileleri için krize müdahale, travma ve a
 
 Ek-1/A
 
-### Klinik psikologların ilgili uzman tabibin teşhisine ve tedavi için yönlendirmesine bağlı olmadan psikoterapi yapabilecekleri hastalık olmayan durumlar
+Klinik psikologların ilgili uzman tabibin teşhisine ve tedavi için yönlendirmesine
+
+bağlı olmadan psikoterapi yapabilecekleri hastalık olmayan durumlar
 
 a) İhmal ve terk (Eş, ebeveyn, tanıdık, arkadaş, diğer kişi veya kişiler tarafından)
 
@@ -341,7 +344,7 @@ b) Hastalık durumlarında;
 
 1)Fiziksel tıp ve rehabilitasyon uzmanı tabibin veya uzmanlık eğitimleri sırasında fiziksel tıp ve rehabilitasyon rotasyonu yapmış veya uzmanlık sonrasında ilgili dalın rotasyon süresi kadar fiziksel tıp ve rehabilitasyon eğitimi almış uzman tabiplerin kendi uzmanlık alanları ile ilgili teşhisine ve tedavi için yönlendirmesine bağlı olarak hastaların hareket ve fiziksel fonksiyon bozukluklarının ortadan kaldırılması veya iyileştirilmesi amacıyla gerekli uygulamaları yapar.
 
-### 2)Fizyoterapi programında belirlenen hedeflere ulaşabilmek için hastanın rol ve görevlerini tanımlar.
+2)Fizyoterapi programında belirlenen hedeflere ulaşabilmek için hastanın rol ve görevlerini tanımlar.
 
 3)Fizyoterapi programı ve iyileşme süreci ile ilgili bilgileri kaydeder.
 
@@ -433,9 +436,7 @@ e) Özel gereksinimi olanlar için bireyselleştirilmiş eğitim programlarında
 
 Ek-1/B
 
-Dil ve konuşma terapistlerinin ilgili uzman tabibin teşhisine ve tedavi için yönlendirmesine bağlı olmadan
-
-### terapi ve rehabilitasyon yapabilecekleri durumlar
+Dil ve konuşma terapistlerinin ilgili uzman tabibin teşhisine ve tedavi için yönlendirmesine bağlı olmadan terapi ve rehabilitasyon yapabilecekleri durumlar
 
 a) Disleksi ve diğer sembolik disfonksiyonlar (Disleksi ve aleksi, Agnozi, Apraksi, diğer sembolik disfonksiyonlar)
 
@@ -535,9 +536,9 @@ g) Hasta ve anestezi işlemine ait takip bilgilerini anesteziyoloji ve reanimasy
 
 ğ) Anestezinin sonlandırılmasından itibaren hastanın derlenme odasına güvenli bir şekilde teslim edilmesine yardımcı olur.
 
-h) (Ek:RG-20/11/2021-31665) Anesteziyoloji ve reanimasyon uzmanı sorumluluğunda ameliyata girecek hastayı entübe eder. Acil durumlarda da tabip sorumluluğunda hastayı entübe edebilir.
+h) **(Ek:RG-20/11/2021-31665)** (Danıştay İdari Dava Daireleri Kurulunun 14/6/2023 tarihli ve YD İtiraz No:2023/505 sayılı kararı ile yürütmesi durdurulan bent) **(Yeniden düzenleme:RG-6/9/2025-33009)** Anesteziyoloji ve reanimasyon uzmanı tabibin gözetimi ve sorumluluğunda; hastanın havayolu açıklığının sağlanması ile uygun enteral ve parenteral girişimlerle ilaç uygulama dahil anestezi işlemlerinin güvenli bir şekilde başlatılması, sürdürülmesi ve sonlandırılması için gerekenleri yapar.
 
-ı) (Ek:RG-20/11/2021-31665) Tabip sorumluluğunda parenteral girişimleri yapar, hastaya gerekli ilaç ve sıvıları uygun parenteral girişim ile uygular.
+ı) **(Ek:RG-20/11/2021-31665)** (Danıştay İdari Dava Daireleri Kurulunun 14/6/2023 tarihli ve YD İtiraz No:2023/505 sayılı kararı ile yürütmesi durdurulan bent) **(Yeniden düzenleme:RG-6/9/2025-33009)** Acil durumlarda yalnızca resüsitasyon amacıyla ilgili tabip sorumluluğunda hastanın havayolu açıklığını sağlar; anestezi amacıyla yapılan sedasyon uygulamaları dışında parenteral girişimleri yapar, hastaya gerekli ilaç ve sıvıları uygun enteral veya parenteral yol ile uygular.
 
 Tıbbi laboratuvar teknisyeni
 
@@ -583,7 +584,7 @@ f) Taze doku ile çalışılan alanda; enfeksiyon kontrolünü yapar, güvenli �
 
 g) Histokimyasal ve immünhistokimyasal boyama sistemleri için boya çözeltilerini ve antikorları hazırlar, uygun yöntemlerle boyama işlemini uygular. Boyama sonunda mikroskobik kontrollerini yapar, hata varsa kaynağını saptar, sorunu çözer ve kayıt altına alır.
 
-ğ) Mikroskop, doku takibi cihazı,boyama cihazı ve mikrotomun günlük ve haftalık bakımı, temizliği ile kalibrasyonunu yapar.
+ğ) Mikroskop, doku takibi cihazı, boyama cihazı ve mikrotomun günlük ve haftalık bakımı, temizliği ile kalibrasyonunu yapar.
 
 Tıbbi görüntüleme teknisyeni/teknikeri
 
@@ -601,9 +602,9 @@ d) Film banyo/baskı işlemleri ve görüntülerin elektronik kayıt işlemlerin
 
 e) Radyoaktif atıkların muhafazasını ve imha edilmesinde görev alır.
 
-f) (Yeniden Düzenleme:RG-20/11/2021-31665) Uzman tabip gözetiminde radyonüklid görüntüleme ve floroskopi yapar.
+f) **(Yeniden Düzenleme:RG-20/11/2021-31665)** (Danıştay Onuncu Dairesinin 17/4/2025 tarihli ve E.:2022/180; K.:2025/2076 sayılı kararı ile iptal bent; Uzman tabip gözetiminde radyonüklid görüntüleme ve floroskopi yapar.)
 
-g) (Yeniden Düzenleme:RG-20/11/2021-31665) Tabip sorumluluğunda radyoopak madde enjeksiyonu yapar.
+g) **(Yeniden Düzenleme:RG-20/11/2021-31665)** (Danıştay Onuncu Dairesinin 17/4/2025 tarihli ve E.:2022/180; K.:2025/2076 sayılı kararı ile iptal bent; Tabip sorumluluğunda radyoopak madde enjeksiyonu yapar.)
 
 Ağız ve diş sağlığı teknikeri
 
@@ -617,17 +618,17 @@ c) Hekimin uygulayacağı tedavi şekline göre gerekli malzemeleri temin eder, 
 
 d) Koruyucu diş hekimliği uygulamalarında diş hekimine yardımcı olur.
 
-Diş protez teknikeri
+Diş protez teknisyeni/teknikeri **(Başlığı ile Birlikte Değişik:RG-6/9/2025-33009)**
 
-a) Laboratuvardaki cihazların ve araçlarının kullanım öncesi kontrollerini yapıp düzenli aralıklar ile kalibrasyonlarını
-
-yaptırır.
+a) Protez iş ve işlemlerinde kullanılacak olan cihazların ve araçların kullanım öncesi kontrollerini yapar, düzenli aralıklar ile kalibrasyonlarının yapılmasını sağlar.
 
 b) Diş hekimince alınan ölçüye göre hastaya özel modelini hazırlar.
 
 c) Diş hekimince alınan ölçüler ile verilen talimatlara göre protezleri, ortodontik apareyleri, porselen işlemlerini ve protezlerin tamirini yapar.
 
-ç) Laboratuvar araç - gereçlerinin temizlik ve dezenfeksiyonunu yapar ve cihazların günlük bakımını sağlar.
+ç) Protez iş ve işlemlerinde kullanılan araç ve gereçlerin temizlik ve dezenfeksiyonunu yapar, cihazların günlük bakımını sağlar.
+
+d) Hekim tarafından alınan ölçünün ve hekim tarafından yapılan provanın ağız dışı işlemleri takibini yapar.
 
 Tıbbi protez ve ortez teknisyeni/teknikeri
 
@@ -749,13 +750,13 @@ c) Hastaların duygusal, psikososyal, gelişimsel ve fiziksel yeterliliklerini m
 
 ç) Günlük yaşam aktivitelerinde bağımsızlığı sağlamaya yönelik yöntemler ile araç-gereçleri belirler ve kullanımını öğretir.
 
-d) Bireysel ve grup olarak mesleki, sosyal, sanatsal ve eğitim aktivitelerinin kullanımıyla ilgili rehabilitasyon programları yapar ve uygular.
+d) Bireysel ve grup olarak mesleki, sosyal, sanatsal ve eğitim aktivitelerinin kullanımıyla ilgili rehabilitasyon programları yapar ve uygular.(1)
 
 e) Duyu algı motor bütünleşme eğitimini ve bu alanlarda iş ve uğraşı terapisi uygular.
 
 f) Kişilerin topluma katılımını etkileyen kişisel çevresel ve aktivite performansına ait engelleri değerlendirir.
 
-g) Dışlanmış bireylerin topluma kazandırılması için gerekli değerlendirme ve rehabilitasyon işlemlerini yürütür.
+g) Dışlanmış bireylerin topluma kazandırılması için gerekli değerlendirme ve rehabilitasyon işlemlerini yürütür. (1)
 
 İş ve uğraşı teknikeri (Ergoterapi teknikeri)
 
@@ -779,19 +780,7 @@ c) İşlemler ve acil durumlar için gerekli cihaz, elektrot, malzeme ve ilaçla
 
 ç) İşlem sonunda kullanılan cihaz ve malzemelerin temizlik ve bakımının yapılmasını sağlar, uygun şekilde muhafaza eder.
 
-Mamografi teknikeri
-
-a) Mamografi ünitesini çekime hazır hale getirir. Cihazın ve tüm ekipmanın kalite standartlarına uygunluğunu, kalibrasyonunu kontrol eder, bakım ve tamirinin zamanında yapılması için ilgililere bilgi verir.
-
-b) Memenin uygun pozisyonlarda grafisini çeker ve film banyo/baskı, elektronik kayıt işlemlerini yapar
-
-c) Mamogramların kanser açısından pozitif ve negatif yönden incelemesini yapar.
-
-ç) Çekilen mamogramları, varsa eski mamogramları ve raporlarını radyoloji uzmanının değerlendirmesine ve raporlamasına hazır hale getirir.
-
-d) Hasta ve çalışan güvenliği açısından radyasyon güvenlik tedbirlerini alır.
-
-e) Meme girişimsel işlemlerinin yapılması sırasında hekime yardımcı olur.
+Mamografi teknikeri **(Mülga:RG-6/9/2025-33009)**
 
 Optisyen
 
@@ -803,15 +792,15 @@ c) Optik gereç kullanıcılarına ve hastalara ait kayıtları tutar ve gerekti
 
 Acil tıp teknikeri
 
-a) (Değişik:RG-20/11/2021-31665) Hastaneye ulaştırıncaya kadar hastaya Bakanlıkça belirlenen acil ilaçları ve sıvıları uygun yollardan herhangi biriyle uygular.
+a) **(Değişik:RG-20/11/2021-31665)** Hastaneye ulaştırıncaya kadar hastaya Bakanlıkça belirlenen acil ilaçları ve sıvıları uygun yollardan herhangi biriyle uygular.
 
-b) (Değişik:RG-20/11/2021-31665) Temel ve ileri hava yolu uygulamaları, endotrakeal entübasyon, gerekli hallerde krikotirotomi, invaziv/noninvaziv mekanik ventilasyon ve oksijen uygulamaları yapar.
+b) **(Değişik:RG-20/11/2021-31665)** Temel ve ileri hava yolu uygulamaları, endotrakeal entübasyon, gerekli hallerde krikotirotomi, invaziv/noninvaziv mekanik ventilasyon ve oksijen uygulamaları yapar.
 
-c) (Değişik:RG-20/11/2021-31665) Travma stabilizasyonu, kırık, çıkık ve burkulmalarda stabilizasyon, yara kapatma ve basit kanama kotrolü ve iğne dekompresyon uygulaması yapar.
+c) **(Değişik:RG-20/11/2021-31665)** Travma stabilizasyonu, kırık, çıkık ve burkulmalarda stabilizasyon, yara kapatma ve basit kanama kotrolü ve iğne dekompresyon uygulaması yapar.
 
 ç) Hastanın nakle hazır hale gelmesini ve uygun taşıma teknikleri ile hastanın naklini sağlar.
 
-d) (Değişik:RG-20/11/2021-31665) EKG ve monitörizasyon ile ritim değerlendirmesi yapar, defibrilasyon, kardiyoversiyon, external pacemaker uygulaması gibi elektriksel tedavileri uygular.
+d) **(Değişik:RG-20/11/2021-31665)** EKG ve monitörizasyon ile ritim değerlendirmesi yapar, defibrilasyon, kardiyoversiyon, external pacemaker uygulaması gibi elektriksel tedavileri uygular.
 
 e) Acil doğum durumunda doğum eylemine yardımcı olur.
 
@@ -821,7 +810,7 @@ g) Ambulansı teknik, tıbbi araç-gereç ve malzeme yönünden kullanıma hazı
 
 Acil tıp teknisyeni
 
-a) (Değişik:RG-20/11/2021-31665) Yetkili sağlık meslek mensubunun sorumluluğunda hastaya uygun paranteral girişim yapar.
+a) **(Değişik:RG-20/11/2021-31665)** Yetkili sağlık meslek mensubunun sorumluluğunda hastaya uygun paranteral girişim yapar.
 
 b) Temel hava yolu uygulamaları, endotrakeal entübasyon ve oksijen uygulaması yapar.
 
@@ -843,77 +832,9 @@ h) Görevinin tüm aşamalarında haberleşme ağını doğru ve hızlı bir bi�
 
 ı) Ambulansı teknik, tıbbi araç-gereç ve malzeme yönünden kullanıma hazır halde bulundurur, gerektiğinde ambulansta sürücülük görevi yapar.
 
-Hemşire yardımcısı
+Hemşire yardımcısı **(Mülga:RG-6/9/2025-33009)**
 
-a) Hasta odasının düzenini ve temizliğinin yapılmasını sağlar.
-
-b)Hastanın yatağını yapar,
-
-c) Hasta güvenliğinin sağlanmasına yardım eder.
-
-ç) Hastanın tedavi planında yer alan ve hemşirenin uygun gördüğü oral ilaçları hastaya verir.
-
-d)Hastanın kişisel bakım ve temizliği ile ilgili gereksinimlerinin karşılanmasına yardım eder.
-
-e)Hastanın deri bütünlüğünü gözlemleyerek hemşireye bilgi verir.
-
-f) Hastaların muayene, tetkik ve tedavi için hazırlanmasına, tıbbi işlem öncesinde elbiselerinin değiştirilmesine ve işlem sonrasında giyinmesine yardım eder.
-
-g) Yatak yarasını önlemeye yönelik koruyucu işlemlerde hemşireye yardım eder.
-
-ğ) Hastanın günlük yaşam aktivitelerinin yerine getirilmesine yardım eder.
-
-h)Yataktan kalkamayan veya kalkması uygun görülmeyen hastanın boşaltımına yardımcı olur, varsa boşaltımla ilgili sorunlarını hemşireye bildirir.
-
-ı) Hastanın idrar torbasını boşaltır veya değiştirir.
-
-i) Hastadan steril olmayan idrar örneği ve dışkı örneği alır.
-
-j) Hastanın beslenme programına uygun olarak beslenmesine yardımcı olur
-
-k) Kilo takibi gereken hastalarda günlük kilo takibini yapar.
-
-l) Hemşirenin uygun gördüğü durumlarda hastanın yürümesine ve hareket etmesine yardım eder.
-
-m) Hareket kısıtlılığı olan hastalarda uygun görülen pozisyonu verir.
-
-n)Hastanın başka bir kliniğe ya da birime transferine yardım ve refakat eder.
-
-o)Hasta için planlanan egzersiz programının hastaya uygulanmasına yardım eder.
-
-ö) İlgilendiği hastaların genel durumunda fark ettiği değişiklikleri hemşireye bildirir.
-
-p)Ölüm sonrası yapılması gereken bakımları uygular.
-
-r) Alınan kan, doku veya diğer örneklerin laboratuvara naklini sağlar.
-
-s) Hasta bakımında kullanılan malzemelerin hazırlanmasını, temizliğini, dezenfeksiyonunu ve uygun şekilde saklanmasına yardım eder.
-
-Ebe yardımcısı
-
-a) Doğurganlık sınırları içerisindeki kadınların üreme sağlığı konusunda kayıtlarının tutulmasına yardım eder.
-
-b)Gebelik öncesi dönemde gebeliğe hazırlık eğitim programı ile anne-babalığa ve doğuma hazırlık programlarının uygulanmasına yardım eder.
-
-c) Gebelik izlemleri süreci dâhil olmak üzere kadının muayeneye hazırlığını yapar.
-
-ç) Gebelik, doğum ve doğum sonrası dönemde gebenin günlük yaşam aktivitelerinin yerine getirilmesi, beslenme programının uygulanması, kişisel bakım ve temizliği ile ilgili gereksinimlerinin karşılanmasına yardımcı olur.
-
-d) Doğum sırasında gebenin doğum ağrısı ve doğum korkusuyla başa çıkmasına yardımcı olur.
-
-e)Doğum sonrası dönemde; anneye bebek bakımı ve emzirme konusunda yardımcı olur, anne ve bebeğin genel sağlık durumunda fark ettiği değişiklikleri ebeye bildirir.
-
-f) Kadının başka bir kliniğe ya da birime transferine yardım eder ve refakat eder.
-
-g) Gebelik, doğum ve doğum sonrası dönemde anne ve bebek sağlığını korumak ve geliştirmek için hizmet sunduğu gruba bilgi verir.
-
-ğ) Aile planlaması hizmetlerinde, kadın ve yenidoğana ait tarama programlarının yürütülmesinde ebeye yardım eder.
-
-h) Kullanılan malzemelerin temizliği, dezenfeksiyonu ve uygun şekilde saklanmasına yardım eder.
-
-ı) Çalıştığı ünitenin kullanıma hazır bulundurulmasında görev alır.
-
-i) Alınan kan, doku veya diğer örneklerin laboratuvara naklini sağlar.
+Ebe yardımcısı **(Mülga:RG-6/9/2025-33009)**
 
 Sağlık bakım teknisyeni
 
@@ -921,17 +842,17 @@ a) Çalıştığı ünitenin kullanıma hazır bulundurulmasında görev alır.
 
 b) Hastaların muayene, tetkik ve tedavi için hazırlanmasına, tıbbi işlem öncesinde elbiselerinin değiştirilmesine ve işlem sonrasında giyinmesine yardım eder.
 
-c) Sağlık meslek mensubunun uygun gördüğü durumlarda hastanın yürümesine ve hareket etmesine yardım eder.
+c) **(Değişik ibare:RG-6/9/2025-33009)** İlgili sağlık meslek mensubunun uygun gördüğü durumlarda hastanın yürümesine ve hareket etmesine yardım eder.
 
 ç) Hareket kısıtlılığı olan hastalar için sağlık meslek mensubunun uygun gördüğü pozisyonu verir.
 
 d) İlgilendiği hastaların genel durumunda fark ettiği değişiklikleri sağlık meslek mensubuna bildirir.
 
-e) Sağlık meslek mensuplarının belirlemiş olduğu günlük yaşam aktivitelerine yönelik plan doğrultusunda hastaya yardım eder.
+e) **(Değişik ibare:RG-6/9/2025-33009)** İlgili sağlık meslek mensuplarının belirlemiş olduğu günlük yaşam aktivitelerine yönelik plan doğrultusunda hastaya yardım eder.
 
-f) Sağlık meslek mensubu tarafından belirlenen beslenme programına uygun olarak hastanın beslenmesine yardımcı olur
+f) **(Değişik ibare:RG-6/9/2025-33009)** İlgili sağlık meslek mensubu tarafından belirlenen beslenme programına uygun olarak hastanın beslenmesine yardımcı olur
 
-g) Sağlık meslek mensubu tarafından belirlenen egzersiz programının hastaya uygulanmasına yardım eder.
+g) **(Değişik ibare:RG-6/9/2025-33009)** İlgili sağlık meslek mensubu tarafından belirlenen egzersiz programının hastaya uygulanmasına yardım eder.
 
 ğ) Kullanılan malzemelerin hazırlanmasına, temizliğine, dezenfeksiyonuna ve uygun şekilde saklanmasına yardım eder.
 
@@ -941,9 +862,69 @@ h) Kullanılan aletlerin sterilize edilmesine, kirlenmiş malzemelerin bertaraf 
 
 i) Hastanın başka bir kliniğe ya da birime transferine yardım ve refakat eder.
 
+j) **(Ek:RG-6/9/2025-33009)** Hastanın yatağını yapar, hasta odasının düzeninin ve temizliğinin yapılmasını sağlar.
+
+k) **(Ek:RG-6/9/2025-33009)** Hastanın kişisel bakım ve temizliği ile ilgili gereksinimlerinin karşılanmasına yardım eder.
+
+l) **(Ek:RG-6/9/2025-33009)** Hasta güvenliğinin sağlanmasına yardım eder.
+
+m) **(Ek:RG-6/9/2025-33009)** Yakını olmayan veya desteğe ihtiyaç duyan hastalara, İdarenin uygun görmesi halinde refakat eder.
+
+n) **(Ek:RG-6/9/2025-33009)** Yatak yarasını önlemeye yönelik koruyucu işlemlere yardım eder.
+
+o) **(Ek:RG-6/9/2025-33009)** Ölüm sonrası yapılması gereken bakımlara uygulanmasında yardım eder.
+
+ö) **(Ek:RG-6/9/2025-33009)** Yataktan kalkamayan veya kalkması uygun görülmeyen hastanın boşaltımına yardımcı olur.
+
+p) **(Ek:RG-6/9/2025-33009)** Hastanın idrar torbasını boşaltır veya değiştirir.
+
+r) **(Ek:RG-6/9/2025-33009)** İlgili sağlık meslek mensubunun talimatıyla hastadan steril olmayan idrar örneği ve dışkı örneği alır.
+
+s) **(Ek:RG-6/9/2025-33009)** Enfeksiyon hastalıklarından korunmak için enfeksiyon etkenleri ve bulaşma yollarını ayırt ederek enfeksiyon kontrol önlemlerini alır.
+
+ş) **(Ek:RG-6/9/2025-33009)** Tarama programlarının yürütülmesinde sağlık meslek mensubuna yardım eder.
+
+t) **(Ek:RG-6/9/2025-33009)** İdarenin ve eczacının uygun gördüğü ilaçları eczaneden teslim alarak birimlere ulaştırır ve yetkili sağlık personeline teslim eder.
+
+u) **(Ek:RG-6/9/2025-33009)** İlgili sağlık meslek mensubunun gözetimi altında ve yönlendirmesi ile bakım ve destek hizmetlerine yardımcı olur.
+
+Nükleer tıp teknikeri **(Ek:RG-6/9/2025-33009)**
+
+a) Çekim öncesi Gama Kamera, SPECT, SPECT/BT, PET/BT, PET/MR, kemik dansitometre gibi nükleer tıp görüntüleme cihazlarının günlük kalite kontrol testlerini yapar.
+
+b) Gama kamerada enerji piki kontrolünü yapar.
+
+c) Doz kalibratörünün günlük kalite kontrolünü yapar.
+
+ç) Radyonüklid jeneratörlerinin [Teknesyum-99m (Tc-99m), Galyum-68 (Ga-68) vb.] süzümünü ve süzülen aktivitenin doz kalibratöründe ölçümünü yapar.
+
+d) Tanı ve tedavi amaçlı radyofarmasötikleri hazırlar, bağlanma verimlerini ölçer.
+
+e) Radyasyon dedektörleri ve alan monitörlerinin fiziksel ve işlevsel kontrollerini yapar.
+
+f) Çekim öncesi ve çekime hazırlık aşamasında yapılacak işlemler hakkında hastayı bilgilendirir ve hasta güvenliği ilkelerine uygun hareket eder.
+
+g) Nükleer tıp uzmanı gözetiminde hastaya radyofarmasötik enjeksiyonu yapar.
+
+ğ) Hastayı çekime hazırlar.
+
+h) Hastaya gama kamera, SPECT, SPECT/BT, PET/BT, PET/MR, kemik dansitometre gibi cihazlarla görüntüleme yapar.
+
+ı) Çekim bitiminde görüntüleri işler ve nükleer tıp uzmanının raporlamasına hazır hale getirir.
+
+i) Radyoaktif atıkları, atık yönetim mevzuatına ve radyasyon güvenliği kriterlerine uygun şekilde kaynağında ayrıştırır, muhafaza eder, denetler ve kayıtlarını tutar.
+
+j) Radyasyon güvenliği mevzuatına uygun çalışır, kişisel dozimetre kullanır ve kayıtlarını tutar.
+
+k) Cihazların rutin bakım, kalibrasyon ve performans kontrollerine katılır, uygunsuzluk durumlarını yetkili kişilere bildirir.
+
+l) Hekim talimatıyla çekim sonrası süreç hakkında hastaya bilgi verir, hastayı yönlendirir; raporun hazır olma süresine ilişkin bilgilendirme yapar.
+
+m) Nükleer tıp teknikeri, radyasyon güvenliği ve kalite kontrol süreçlerinde sağlık fizikçisi tarafından belirlenen plan ve talimatlar doğrultusunda günlük uygulamaları yerine getirir.
+
 Ek- 2
 
-### Diğer Meslek Mensuplarının Sağlık Hizmetlerinde İş ve Görev Tanımları
+Diğer Meslek Mensuplarının Sağlık Hizmetlerinde İş ve Görev Tanımları
 
 Psikolog
 
@@ -1075,7 +1056,9 @@ a) Sağlık kurum ve kuruluşlarında, sağlık hizmet sunumunun devamlılığı
 
 tıbbi iş ve işlemlerin gerektirdiği haberleşme ve yazışma hizmetlerini yürütür.
 
-b)Sağlık kurum ve kuruluşlarında randevu hizmetlerini ve hasta kabul işlemlerini yapar.
+b)Sağlık kurum ve kuruluşlarında randevu hizmetlerini ve hasta kabul işlemlerini
+
+yapar.
 
 c) Hastaya ait tıbbi ve idari kayıtları tutar, elektronik ve/veya sesli ortamlara kayıt edilen tıbbi verileri tıbbi belgelere dönüştürür.
 
@@ -1101,7 +1084,7 @@ c) Tıbbi cihazların kullanımımı hakkında ilgili personele bilgi verir,
 
 ç) Hasta ve çalışanları tıbbi cihazların zararlı etkilerinden korumak için gerekli tedbirleri alır.
 
-Biyomedikal mühendisi (Ek:RG-20/11/2021-31665)
+Biyomedikal mühendisi **(Ek:RG-20/11/2021-31665)**
 
 a) Sağlık hizmet sunumunda kullanılan biyomedikal teknoloji ürünlerinin geliştirilmesinde ve iyileştirilmesinde mühendislik teknik görüş ve yönetim becerilerini uygular.
 
@@ -1119,9 +1102,9 @@ f) Sağlık tesislerinde bulunan biyomedikal teknoloji niteliğindeki tıbbi cih
 
 g) Tıbbi cihazların periyodik bakım, onarım, kalibrasyon, kurulum, söküm ve taşıma gibi teknik işlemleri planlar ve gerçekleştirir veya gerçekleştirilmesini sağlar.
 
-Gerontolog (Ek:RG-20/11/2021-31665)
+Gerontolog **(Ek:RG-20/11/2021-31665)**
 
-a) Yaşlının kendisi, ailesi, bakım vereni ve çevresi ile birincil görüşmeleri yapar, geriatrik hizmeti planlar, takibini yapar ve ilgili birimlerle koordinasyonu sağlar.
+a) Yaşlının kendisi, ailesi, bakım vereni ve çevresi ile birincil görüşmeleri yapar, (Danıştay Onuncu Dairesinin 25/12/2025 tarihli ve E.:2022/258; K.:2025/6642 sayılı kararı ile iptal ibare; geriatrik hizmeti planlar), takibini yapar ve ilgili birimlerle koordinasyonu sağlar.
 
 b) Yaşlının yararlandığı/yararlanacağı hizmetleri tespit eder ve tıbbi, sosyal, hukuki ve diğer hizmet süreçlerini düzenler, ilgili birimlerle iletişime geçer ve hizmet alanları bilgilendirir.
 
@@ -1136,9 +1119,3 @@ e) Gerontolojik hizmet sunumuna dair ergonomik ihtiyaçları tespit eder ve düz
 f) Yaşlının akut sağlık sorunları ve acil bakım ihtiyacında kriz yönetimini sağlar.
 
 g) İlgili birimler ile görüşerek ihtiyaç sahibi yaşlının, bakımevine yerleştirilmesini ve/veya maddi yardım almasını sağlar.
-
----
-
-**Dipnotlar**
-
-<small>___________________ Danıştay Onbeşinci Dairesinin 23/03/2016 tarihli ve Esas No:2014/6397; Karar No:2016/1972 sayılı kararı ile Yönetmeliğin Ek-1/B ‘de yer alan “İş ve uğraşı terapisti (Ergoterapist)” başlıklı maddesinin (d) ve (g) bentlerinin iptaline karar verilmiştir.</small>

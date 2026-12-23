@@ -6,8 +6,9 @@ rg_tarih: "2017-01-25"
 rg_sayi: "29959"
 konu: "Tıbbi Atıkların Kontrolü Yönetmeliği kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["mevzuat", "birinci-basamak"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 184-196"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin; ekler: Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 184-196"
 durum: "yürürlükte"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23273&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmi Gazete Tarihi: 25.01.2017 Sayısı: 29959

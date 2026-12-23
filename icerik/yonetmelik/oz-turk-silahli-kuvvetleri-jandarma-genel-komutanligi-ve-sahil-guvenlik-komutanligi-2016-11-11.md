@@ -44,7 +44,7 @@ Amaç, Kapsam ve Ekler
 
 **MADDE 3 –** (1) Bu Yönetmeliğe bağlı ekler şunlardır:
 
-a) (Değişik: 22/9/2017 - 2017/10844 K.) 17 ve Üzeri Yaş İçin Boy ve Ağırlık Sınırları Tablosu (EK-A).
+a) **(Değişik: 22/9/2017 - 2017/10844 K.)** 17 ve Üzeri Yaş İçin Boy ve Ağırlık Sınırları Tablosu (EK-A).
 
 b) Hastalıklar Listesi ve Sınıflandırma veya Branş Belirleme Çizelgelerinin Kullanımına İlişkin Açıklamalar (EK-B).
 
@@ -52,7 +52,7 @@ c) Hastalıklar Listesi (EK-C).
 
 ç) Sınıflandırma veya Branş Belirleme Çizelgeleri (EK-Ç).
 
-d) (Değişik: 22/9/2017 - 2017/10844 K.) Personel Adaylarının Hastalıklara Göre Değerlendirme Çizelgesi (EK-D).
+d) **(Değişik: 22/9/2017 - 2017/10844 K.)** Personel Adaylarının Hastalıklara Göre Değerlendirme Çizelgesi (EK-D).
 
 ### İKİNCİ BÖLÜM
 
@@ -64,17 +64,17 @@ Yükümlülerin Sağlık Muayeneleri
 
 a) Sağlamlar ile tespit edilen hastalıkları nedeniyle Hastalıklar Listesinin (A) diliminden kod verilenler hakkında “Askerliğe Elverişlidir” kararı verilir.
 
-b) (Değişik: 22/9/2017 - 2017/10844 K.) Hakkında karar verilemeyenler ile beyan ettiği hastalığı ya da fiziki muayene bulguları nedeniyle ileri tetkik yapılarak değerlendirilmesi gereken yükümlüler Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili en yakın sağlık kuruluşunun ilgili birimine doğrudan sevk edilir.
+b) **(Değişik: 22/9/2017 - 2017/10844 K.)** Hakkında karar verilemeyenler ile beyan ettiği hastalığı ya da fiziki muayene bulguları nedeniyle ileri tetkik yapılarak değerlendirilmesi gereken yükümlüler Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili en yakın sağlık kuruluşunun ilgili birimine doğrudan sevk edilir.
 
 (2) Muayene sırasında yükümlünün sağlık durumuna ilişkin ibraz ettiği belge sureti muayene belgesine eklenir. Ayrıca, sınıflandırma bilgi formunda yer alan sağlık bölümündeki bilgiler kontrol edilerek “Aile Hekimi/Tek Tabip Değerlendirmesi” bölümündeki sorgu ve değerlendirmelere ilişkin bilgiler muayeneyi yapan tabip tarafından doldurulur.
 
-(3) (Değişik: 22/9/2017 - 2017/10844 K.) Yükümlüler hakkında “Ertesi Yıla Bırakma”, “Sevk Geciktirmesi” veya “Askerliğe Elverişli Değildir” kararlı sağlık raporlarını tanzim etmeye yetkili makam, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarının sağlık kuruludur. (Mülga ikinci ve üçüncü cümle:RG-10/10/2024-32688-C.K-9015/1 md.)
+(3) **(Değişik: 22/9/2017 - 2017/10844 K.)** Yükümlüler hakkında “Ertesi Yıla Bırakma”, “Sevk Geciktirmesi” veya “Askerliğe Elverişli Değildir” kararlı sağlık raporlarını tanzim etmeye yetkili makam, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarının sağlık kuruludur. **(Mülga ikinci ve üçüncü cümle:RG-10/10/2024-32688-C.K-9015/1 md.)**
 
 (4) Yükümlü tarafından beyan edilmeyen ya da fiziki muayene sırasında belirti ve bulgusuna rastlanmayan çeşitli hastalıkların ortaya konması veya taranması için laboratuvar veya görüntüleme tetkiki gibi ileri tetkikler yapılması gerekmez. Yükümlülerin bu şekilde gerçekleştirilen sağlık muayenelerinde askerliğe elverişli bulunmaları, kendilerinin muayene tarihinde tam sağlıklı olduklarını göstermez ve silâhaltına alındıktan sonra saptanan hastalıklarının askerlik sırasında ortaya çıktığının karinesini oluşturmaz.
 
 (5) Askerlik görevinin bitiminde erbaş ve erler hakkında birliğin bulunduğu yerdeki birlik tabibi veya en yakın sağlık kuruluşundaki tek tabip tarafından, terhis öncesi uygulanacak sağlık durumu hakkında bilgi formu düzenlenir askerlik şubesinde arşiv mevzuatı kapsamında muhafaza edilir.
 
-(6) (Değişik: 22/9/2017 - 2017/10844 K.) 7179 sayılı Kanun kapsamında, aile hekimi, tek tabip veya Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarında yapılan muayene ve düzenlenen raporlar için herhangi bir ücret ve katkı payı alınmaz.[3]
+(6) **(Değişik: 22/9/2017 - 2017/10844 K.)** 7179 sayılı Kanun kapsamında, aile hekimi, tek tabip veya Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarında yapılan muayene ve düzenlenen raporlar için herhangi bir ücret ve katkı payı alınmaz.[3]
 
 #### Gruplandırma
 
@@ -84,11 +84,11 @@ a) Askerliğe elverişli olanlar: Sağlık yetenekleri bakımından hiçbir hast
 
 b) Askerliğe elverişli olmayanlar: Hastalıkları, Hastalıklar Listesinin (B) ve (D) dilimlerine girenlerdir.
 
-c) (Ek:RG-10/10/2024-32688-C.K-9015/2 md.) Geçici rahatsızlığı olanlar: Hastalıkları, Hastalıklar Listesinin (C) dilimlerine girenlerdir.
+c) **(Ek:RG-10/10/2024-32688-C.K-9015/2 md.)** Geçici rahatsızlığı olanlar: Hastalıkları, Hastalıklar Listesinin (C) dilimlerine girenlerdir.
 
 #### Yoklama dışında yapılan sağlık muayeneleri
 
-**MADDE 6 –** (Değişik: 22/9/2017 - 2017/10844 K.)
+**MADDE 6 –** **(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 (1) Yoklamada hastalıkları tespit edilememiş olup sevki sırasında rahatsızlığını beyan edenlerin muayeneleri, askerlik şubesinin bulunduğu yerde öncelikle varsa kayıtlı olduğu aile hekimi tarafından, yoksa en yakın resmi sağlık kuruluşunda tek tabip tarafından yapılır. Askerlik şubelerince, sağlık kuruluşlarına sevkten önce sınıflandırma bilgi formu sağlık bölümünün doldurulması sağlanır. Aile hekimleri veya tek tabip tarafından hakkında karar verilemeyenler ile beyan ettiği hastalığı ya da fiziki muayene bulguları nedeniyle ileri tetkik yapılarak değerlendirilmesi gereken yükümlüler Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili en yakın sağlık kuruluşunun ilgili birimine doğrudan sevk edilir.[5]
 
@@ -96,9 +96,9 @@ c) (Ek:RG-10/10/2024-32688-C.K-9015/2 md.) Geçici rahatsızlığı olanlar: Has
 
 #### Yurtdışında yaşayan yükümlülerin sağlık muayeneleri
 
-**MADDE 7 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) Yurtdışında yaşayan askerlikle yükümlü vatandaşlardan herhangi bir hastalığı olmayanların sağlık muayeneleri, yükümlünün bulunduğu yabancı ülke sağlık mevzuatına uygun şekilde resmi sağlık kuruluşlarında yaptırılır ve düzenlenecek askerlik yoklaması sağlık muayene belgesi doğrudan yükümlünün nüfusa kayıtlı olduğu askerlik şubesine konsolosluklarca gönderilir. Yurtdışında yoklaması yapılanlar için yükümlülere sınıflandırma bilgi formu düzenlenmez. Ancak, bu yükümlülerden dördüncü fıkranın (d) bendi kapsamına girenler ile haklarında Millî Savunma Bakanlığınca verilen kararlara karşı yapılan itirazlar sonucunda yurtiçindeki Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarına sevki gerekenler için sevkten önce sevki yapan askerlik şubesince yükümlülere sınıflandırma bilgi formu düzenlenir.[6]
+**MADDE 7 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Yurtdışında yaşayan askerlikle yükümlü vatandaşlardan herhangi bir hastalığı olmayanların sağlık muayeneleri, yükümlünün bulunduğu yabancı ülke sağlık mevzuatına uygun şekilde resmi sağlık kuruluşlarında yaptırılır ve düzenlenecek askerlik yoklaması sağlık muayene belgesi doğrudan yükümlünün nüfusa kayıtlı olduğu askerlik şubesine konsolosluklarca gönderilir. Yurtdışında yoklaması yapılanlar için yükümlülere sınıflandırma bilgi formu düzenlenmez. Ancak, bu yükümlülerden dördüncü fıkranın (d) bendi kapsamına girenler ile haklarında Millî Savunma Bakanlığınca verilen kararlara karşı yapılan itirazlar sonucunda yurtiçindeki Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarına sevki gerekenler için sevkten önce sevki yapan askerlik şubesince yükümlülere sınıflandırma bilgi formu düzenlenir.[6]
 
-(2) (Değişik:RG-10/10/2024-32688-C.K-9015/4 md.) Askerlik hizmetini yapmakta olanlar ile firar, hava değişimi/izin tecavüzünde veya noksan hizmetli durumunda bulunanların yurt dışında sağlık muayeneleri yapılmaz. Yapılanların bu muayeneleri geçerli kabul edilmez.
+(2) **(Değişik:RG-10/10/2024-32688-C.K-9015/4 md.)** Askerlik hizmetini yapmakta olanlar ile firar, hava değişimi/izin tecavüzünde veya noksan hizmetli durumunda bulunanların yurt dışında sağlık muayeneleri yapılmaz. Yapılanların bu muayeneleri geçerli kabul edilmez.
 
 (3) Askerlik yükümlülüğünü fiilen silâhaltına alınmayı gerektirmeyen askerlik hizmet çeşitlerinden biri ile yerine getirecek olanların yoklamaları yaptırılmaz.
 
@@ -118,15 +118,15 @@ d) Yurtiçinde Rapor Tanzim Etmeye Yetkili Hastanede Muayenesi Uygundur.
 
 #### Muayene sonucunda yapılacak işlemler
 
-**MADDE 8 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) Askerliğe elverişli olmadığı tespit edilen yükümlüler askere alınmazlar. Yoklama veya sevki esnasında Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarınca yükümlüler hakkında düzenlenen “Askerliğe Elverişli Değildir” kararlı raporlar Millî Savunma Bakanlığı onayına gönderilir ve onaylanmasını müteakip kesinleşir. Raporların kaç adet düzenleneceği ve raporlar hakkında yapılacak işlemler yönerge ile düzenlenir.[7]
+**MADDE 8 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Askerliğe elverişli olmadığı tespit edilen yükümlüler askere alınmazlar. Yoklama veya sevki esnasında Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarınca yükümlüler hakkında düzenlenen “Askerliğe Elverişli Değildir” kararlı raporlar Millî Savunma Bakanlığı onayına gönderilir ve onaylanmasını müteakip kesinleşir. Raporların kaç adet düzenleneceği ve raporlar hakkında yapılacak işlemler yönerge ile düzenlenir.[7]
 
 (2) Hastalıklarının tedavi ve nekahet hallerinde olması nedeniyle geçici olarak askerliğe elverişli olmayan yoklamaya tabi yükümlüler hakkında “Ertesi Yıla Bırakma”, sevke tabi olanlar hakkında “Sevk Geciktirmesi” kararı verilir ve düzenlenen rapor ilgili askerlik şubesine gönderilir.
 
-(3) (Ek:RG-10/10/2024-32688-C.K-9015/5 md.) Yoklamaya tabi veya yoklama kaçağı iken haklarında “Sevk Geciktirmesi” kararlı sağlık raporu tanzim edilenlerin raporlarına “Ertesi Yıla Bırakma (EYB)” işlemi, sevki sırasında (bakayalar dâhil) haklarında “EYB” kararlı sağlık raporu tanzim edilenlerin raporlarına “Sevk Geciktirmesi” işlemi yapılır. Raporu tanzim eden yetkili sağlık kuruluşuna rapor kararının düzeltilmesi amacıyla gerekçe ile birlikte sevk edilerek yeni rapor alınması istenir.
+(3) **(Ek:RG-10/10/2024-32688-C.K-9015/5 md.)** Yoklamaya tabi veya yoklama kaçağı iken haklarında “Sevk Geciktirmesi” kararlı sağlık raporu tanzim edilenlerin raporlarına “Ertesi Yıla Bırakma (EYB)” işlemi, sevki sırasında (bakayalar dâhil) haklarında “EYB” kararlı sağlık raporu tanzim edilenlerin raporlarına “Sevk Geciktirmesi” işlemi yapılır. Raporu tanzim eden yetkili sağlık kuruluşuna rapor kararının düzeltilmesi amacıyla gerekçe ile birlikte sevk edilerek yeni rapor alınması istenir.
 
 #### Askerliğe elverişli olmayan erbaş ve erler hakkında yapılacak işlem
 
-**MADDE 9 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) (Değişik birinci cümle:RG-10/10/2024-32688-C.K-9015/6 md.) Askerlik hizmetine alındıktan sonra hakkında “Askerliğe Elverişli Değildir” kararlı rapor düzenlenen yükümlüler, birlik komutanlıkları veya kurum amirliklerince rapor tarihine göre hizmet durum belgesi ile geçici olarak terhis edilir. Terhis işlemleri, raporlar ilgili makamlarca onaylandıktan sonra rapor tarihi esas alınarak askerlik şubesince yapılır. Haklarında “Askerliğe Elverişli Değildir” kararlı raporlar Millî Savunma Bakanlığı onayına gönderilir ve onaylanmasını müteakip kesinleşir. Raporların kaç adet düzenleneceği ve raporlar hakkında yapılacak işlemler yönerge ile düzenlenir.
+**MADDE 9 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** **(Değişik birinci cümle:RG-10/10/2024-32688-C.K-9015/6 md.)** Askerlik hizmetine alındıktan sonra hakkında “Askerliğe Elverişli Değildir” kararlı rapor düzenlenen yükümlüler, birlik komutanlıkları veya kurum amirliklerince rapor tarihine göre hizmet durum belgesi ile geçici olarak terhis edilir. Terhis işlemleri, raporlar ilgili makamlarca onaylandıktan sonra rapor tarihi esas alınarak askerlik şubesince yapılır. Haklarında “Askerliğe Elverişli Değildir” kararlı raporlar Millî Savunma Bakanlığı onayına gönderilir ve onaylanmasını müteakip kesinleşir. Raporların kaç adet düzenleneceği ve raporlar hakkında yapılacak işlemler yönerge ile düzenlenir.
 
 #### Geçici hastalıkları tespit edilen yükümlü, erbaş ve erlere yapılacak işlemler
 
@@ -146,7 +146,7 @@ d) Yurtiçinde Rapor Tanzim Etmeye Yetkili Hastanede Muayenesi Uygundur.
 
 #### Sağlık raporlarına itirazlar
 
-**MADDE 14 –** (Değişik: 22/9/2017 - 2017/10844 K.)
+**MADDE 14 –** **(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 (1) Yoklamada, sevki esnasında ya da silâhaltında yapılan muayeneleri neticesinde haklarında aile hekimi veya tek tabip tarafından verilen sağlık raporlarına itiraz halinde; yükümlü sağlık kurulu raporu aldırılmak üzere Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarına sevk edilir. Muayenesi neticesinde hakkında verilen sağlık kurulu kararına itirazı halinde ise kontrol muayenesi için itiraz edilen raporu tanzim eden sağlık kuruluşunun bulunduğu yerdeki il sağlık müdürlüğünce belirlenecek en yakın başka bir sağlık kuruluna sevk edilir. İlk sağlık kurulu raporundaki karar ile kontrol muayenesi kararı arasında uyumsuzluk bulunmazsa karar kesinlik kazanır. Uyumsuzluk halinde yükümlü ilk raporu tanzim eden sağlık kuruluşunun bulunduğu yerdeki il sağlık müdürlüğünce belirlenecek en yakın başka bir sağlık kuruluna sevk edilir ve bu muayene sonucuna göre hakkında işlem tesis edilir.
 
@@ -162,11 +162,11 @@ d) Yurtiçinde Rapor Tanzim Etmeye Yetkili Hastanede Muayenesi Uygundur.
 
 #### Sınır vakalarda karar yetkisi
 
-**MADDE 17 –** (Mülga: 22/9/2017 - 2017/10844 K.)
+**MADDE 17 –** **(Mülga: 22/9/2017 - 2017/10844 K.)**
 
 #### Yükümlü, erbaş ve erler hakkında yapılacak diğer işlemler
 
-**MADDE 18 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) Geçici hastalıkları olan yükümlü, erbaş ve erler hakkında, hastalıkları geçinceye kadar veya sekel haline gelinceye kadar sevk geciktirmesi, ertesi yıla bırakma veya hava değişimi işlemi yapılır. Ertesi yıla bırakma, sevk geciktirmesi ve hava değişimi süreleri ilk işlem tarihinden itibaren aynı tanı ve kararlı hastalıklar bakımından üç yılı geçemez. Sabitleşmiş hastalıklarda üç yıllık süre beklenmeden Hastalıklar Listesine göre kesin işlem yapılır.
+**MADDE 18 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Geçici hastalıkları olan yükümlü, erbaş ve erler hakkında, hastalıkları geçinceye kadar veya sekel haline gelinceye kadar sevk geciktirmesi, ertesi yıla bırakma veya hava değişimi işlemi yapılır. Ertesi yıla bırakma, sevk geciktirmesi ve hava değişimi süreleri ilk işlem tarihinden itibaren aynı tanı ve kararlı hastalıklar bakımından üç yılı geçemez. Sabitleşmiş hastalıklarda üç yıllık süre beklenmeden Hastalıklar Listesine göre kesin işlem yapılır.
 
 #### Yükümlü, erbaş ve erlerin sağlık yeteneğine göre sınıflandırılmaları veya branşlarının belirlenmesi
 
@@ -200,9 +200,9 @@ c) Deniz Piyadesi: Kıyı birliklerinde görev yapacaklar 160 cm’den uzun olma
 
 d) Topçu, Torpidocu, Mayıncı, Hizmet, Motorcu, Yara Savunmacı, İkmalci, Sıhhiye, Mekanikçi, İstihkâmcı ve Kademeci: Sağlık yetenekleri için özel şartlar aranmaz.
 
-e) (Değişik: 22/9/2017 - 2017/10844 K.) Denizaltı özel ihtisasına seçilecek erbaş ve erlerde bu Yönetmeliğin 54 üncü maddesinde belirtilen sağlık yetenekleri, dalgıç (birinci sınıf dalgıç, ikinci sınıf dalgıç) ve kurbağa adam özel ihtisaslarına (SAT, SAS, mayın harbi dalgıcı ve diğer kurbağa adam ihtisasları) seçilecek erbaş ve erlerde ise 57 nci maddesinde belirtilen sağlık yetenekleri aranır.
+e) **(Değişik: 22/9/2017 - 2017/10844 K.)** Denizaltı özel ihtisasına seçilecek erbaş ve erlerde bu Yönetmeliğin 54 üncü maddesinde belirtilen sağlık yetenekleri, dalgıç (birinci sınıf dalgıç, ikinci sınıf dalgıç) ve kurbağa adam özel ihtisaslarına (SAT, SAS, mayın harbi dalgıcı ve diğer kurbağa adam ihtisasları) seçilecek erbaş ve erlerde ise 57 nci maddesinde belirtilen sağlık yetenekleri aranır.
 
-f) (Ek: 22/9/2017 - 2017/10844 K.) Can kurtarma kursuna tefrik edilecek erbaş ve erlerde bu Yönetmeliğin 24 üncü maddesinde kurtarma yüzücüleri için belirtilen sağlık yetenekleri aranır.
+f) **(Ek: 22/9/2017 - 2017/10844 K.)** Can kurtarma kursuna tefrik edilecek erbaş ve erlerde bu Yönetmeliğin 24 üncü maddesinde kurtarma yüzücüleri için belirtilen sağlık yetenekleri aranır.
 
 (3) Hava Kuvvetleri Komutanlığında, yükümlü, erbaş ve erlerin sınıflandırılmaları aşağıda belirtilen sağlık yeteneklerine göre yapılır.
 
@@ -228,7 +228,7 @@ d) (a), (b), (c) ve (ç) bentlerinde belirtilen sınıfların veya branşların 
 
 #### Yedek subay ve yedek astsubay sağlık işlemleri
 
-**MADDE 22 –** (Başlığı ile Birlikte Değişik:RG-15/4/2020-31100-C.K-2413/3 md.)
+**MADDE 22 –** **(Başlığı ile Birlikte Değişik:RG-15/4/2020-31100-C.K-2413/3 md.)**
 
 (1) Yedek subay aday adayları, yedek subay adayları ve yedek subaylar ile yedek astsubay aday adayları, yedek astsubay adayları ve yedek astsubaylar sağlık yetenekleri bakımından aşağıdaki şekilde gruplandırılır:
 
@@ -250,13 +250,13 @@ Uzman Erbaş, Sözleşmeli Erbaş ve Erler ile Adaylarının Sağlık Yetenekler
 
 #### Uzman erbaş, sözleşmeli erbaş ve er alım muayeneleri
 
-**MADDE 23 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) Uzman erbaş, sözleşmeli erbaş ve er adaylarının sağlık muayeneleri Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarında yapılır.
+**MADDE 23 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Uzman erbaş, sözleşmeli erbaş ve er adaylarının sağlık muayeneleri Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarında yapılır.
 
-(2) (Değişik: 22/9/2017 - 2017/10844 K.) Uzman erbaş, sözleşmeli erbaş ve er adaylarında kronikleşebilecek ya da zamanla artabilecek nitelikte bir hastalık ve diskromatopsi bulunmamalı, görmeleri her iki gözde ayrı ayrı tashihli veya tashihsiz tam olmalı ve bunlar ruh sağlığı ve hastalıkları açısından tam sağlam olmalıdır.
+(2) **(Değişik: 22/9/2017 - 2017/10844 K.)** Uzman erbaş, sözleşmeli erbaş ve er adaylarında kronikleşebilecek ya da zamanla artabilecek nitelikte bir hastalık ve diskromatopsi bulunmamalı, görmeleri her iki gözde ayrı ayrı tashihli veya tashihsiz tam olmalı ve bunlar ruh sağlığı ve hastalıkları açısından tam sağlam olmalıdır.
 
-(3) (Değişik:RG-15/4/2020-31100-C.K-2413/4 md.) İkinci fıkradaki şartları taşıması koşuluyla; tanzim edilen raporlarda sağlam olanlar ile tespit edilen hastalığı Personel Adaylarının Hastalıklara Göre Değerlendirme Çizelgesinin “Uzman Erbaş ve Sözleşmeli Erbaş/Er Adayları Değerlendirme Sütunu”ndaki karşılığı (+) artı işareti olanlar ile tashihle her bir gözde görmeleri tam olmak şartıyla, her bir gözde 1.00 (bir dâhil) diyoptriye kadar olan miyopi, hipermetropi ile 1.00 (bir dâhil) diyoptriyi geçmeyen astigmatizması [Örnek 1) -1.00 (-1.00x90) olabilir. Örnek 2) +1.00(-1.25x180) olamaz. Örnek 3) -1.25x90 olamaz. (Mikst astigmatlarda mutlak değer göz önünde bulundurulur.)] olan adaylar hakkında “Uzman Erbaş veya Sözleşmeli Erbaş/Er Olur” kararı verilir. Söz konusu Çizelgenin “Uzman Erbaş ve Sözleşmeli Erbaş/Er Adayları Değerlendirme Sütunu”ndaki karşılığı (A) diliminde (-) eksi işareti olanlar ile Hastalıklar Listesinin (B) ve (D) dilimlerinde olanlar hakkında “Uzman Erbaş veya Sözleşmeli Erbaş/Er Olamaz” kararı verilir. [Örnek 1) -1.00(-1.00x90) olur. Örnek 2) +1.00(-1.25x180) olamaz. Örnek 3) -1.25x90 olamaz.]
+(3) **(Değişik:RG-15/4/2020-31100-C.K-2413/4 md.)** İkinci fıkradaki şartları taşıması koşuluyla; tanzim edilen raporlarda sağlam olanlar ile tespit edilen hastalığı Personel Adaylarının Hastalıklara Göre Değerlendirme Çizelgesinin “Uzman Erbaş ve Sözleşmeli Erbaş/Er Adayları Değerlendirme Sütunu”ndaki karşılığı (+) artı işareti olanlar ile tashihle her bir gözde görmeleri tam olmak şartıyla, her bir gözde 1.00 (bir dâhil) diyoptriye kadar olan miyopi, hipermetropi ile 1.00 (bir dâhil) diyoptriyi geçmeyen astigmatizması [Örnek 1) -1.00 (-1.00x90) olabilir. Örnek 2) +1.00(-1.25x180) olamaz. Örnek 3) -1.25x90 olamaz. (Mikst astigmatlarda mutlak değer göz önünde bulundurulur.)] olan adaylar hakkında “Uzman Erbaş veya Sözleşmeli Erbaş/Er Olur” kararı verilir. Söz konusu Çizelgenin “Uzman Erbaş ve Sözleşmeli Erbaş/Er Adayları Değerlendirme Sütunu”ndaki karşılığı (A) diliminde (-) eksi işareti olanlar ile Hastalıklar Listesinin (B) ve (D) dilimlerinde olanlar hakkında “Uzman Erbaş veya Sözleşmeli Erbaş/Er Olamaz” kararı verilir. [Örnek 1) -1.00(-1.00x90) olur. Örnek 2) +1.00(-1.25x180) olamaz. Örnek 3) -1.25x90 olamaz.]
 
-(4) (Mülga: 22/9/2017 - 2017/10844 K.)
+(4) **(Mülga: 22/9/2017 - 2017/10844 K.)**
 
 (5) Uzman erbaş, sözleşmeli erbaş ve er alımlarında boy ve ağırlık sınırları ile ilgili değerlendirmeler ek-A’da yer alan tabloya göre yapılır. Alımı yapacak komutanlıklar, ek-A’da yer alan tabloda belirtilen alt sınırların daha aşağısında veya üst sınırların daha yukarısında olmamak kaydıyla, adaylarda arayacakları boy ve ağırlık alt ve üst sınırlarını kendileri tespit edebilir (Sözleşmeli erbaş ve er adaylarında ağırlık üst sınırı ek-A’da yer alan tablodaki üst sınırdan 10 kg fazla olabilir.). Tespit edilen bu sınırlar broşürlerde yayımlanır.[11]
 
@@ -282,13 +282,13 @@ g) EKG, ekokardiografi.
 
 ğ) Lüzum görülen (ilgili uzmanın talep ettiği) diğer laboratuvar tetkikleri.
 
-(7) (Ek: 22/9/2017 - 2017/10844 K.) Dış kaynaktan Özel Kuvvetler Komutanlığı tim kadrolarına görev yapmak üzere temin edilen adaylar tam sağlam olmalı ve bunlarda diskromatopsi bulunmamalıdır.
+(7) **(Ek: 22/9/2017 - 2017/10844 K.)** Dış kaynaktan Özel Kuvvetler Komutanlığı tim kadrolarına görev yapmak üzere temin edilen adaylar tam sağlam olmalı ve bunlarda diskromatopsi bulunmamalıdır.
 
-(8) (Ek:RG-15/4/2020-31100-C.K-2413/4 md.) Adaylardan sağlık kurulu muayeneleri sonucunda “Uzman Erbaş veya Sözleşmeli Erbaş/Er Olur” kararı verilenler, Bu Yönetmeliğin 24 üncü maddesi hükümlerindeki komando ve paraşüt sağlık yeteneklerini karşılar. Bu adaylardan, Yönergede belirtilen süre kadar komando ve paraşüt raporu istenmez.
+(8) **(Ek:RG-15/4/2020-31100-C.K-2413/4 md.)** Adaylardan sağlık kurulu muayeneleri sonucunda “Uzman Erbaş veya Sözleşmeli Erbaş/Er Olur” kararı verilenler, Bu Yönetmeliğin 24 üncü maddesi hükümlerindeki komando ve paraşüt sağlık yeteneklerini karşılar. Bu adaylardan, Yönergede belirtilen süre kadar komando ve paraşüt raporu istenmez.
 
 Keskin nişancı, komando, paraşüt, özel harekât, özel kuvvetler ve arama kurtarma, dalgıç (birinci sınıf dalgıç, SAT, SAS, mayın harbi dalgıcı) ve kurbağa adam özel ihtisasları ve kurtarma yüzücülüğü ile ilgili sağlık yetenekleri[13][14]
 
-**MADDE 24 –** (1) (Değişik:RG-15/4/2020-31100-C.K-2413/5 md.) Dış kaynaktan temin edilecekler ile görevde bulunan uzman erbaş, sözleşmeli erbaş ve erlerden; keskin nişancı, komando, paraşüt, özel harekât, özel kuvvetler ve arama kurtarma özel ihtisasları ile kurtarma yüzücülüğüne seçilecekler tam sağlam olmalı veya hastalıkları, Hastalıklar Listesinin (A) diliminde bulunmalıdır. Ancak bunlardan;
+**MADDE 24 –** (1) **(Değişik:RG-15/4/2020-31100-C.K-2413/5 md.)** Dış kaynaktan temin edilecekler ile görevde bulunan uzman erbaş, sözleşmeli erbaş ve erlerden; keskin nişancı, komando, paraşüt, özel harekât, özel kuvvetler ve arama kurtarma özel ihtisasları ile kurtarma yüzücülüğüne seçilecekler tam sağlam olmalı veya hastalıkları, Hastalıklar Listesinin (A) diliminde bulunmalıdır. Ancak bunlardan;
 
 a) Göz hastalıkları: Hastalıklar Listesinin (A) dilimine giren ve 1.00 diyoptiriyi aşan miyopi, hipermetropi ile astigmatizması olanlar ile diskromatopsisi bulunanlar,
 
@@ -300,21 +300,21 @@ c) Psikiyatrik hastalığı olanlar,
 
 keskin nişancı, komando, paraşüt, özel harekât, özel kuvvetler, arama kurtarma özel ihtisaslarına ve kurtarma yüzücülüğüne seçilemezler. Bu görevlere devam edecekler ise bu fıkraya göre değerlendirilir. Ancak bunlardan, her bir gözde 3.00 diyoptriyi aşan miyopi, hipermetropi ile 2.00 diyoptriyi geçen astigmatizması olanlar; kesin nişancı, komando, paraşüt, özel harekât, özel kuvvetler ve arama kurtarma, dalgıç (birinci sınıf dalgıç, SAT, SAS, mayın harbi dalgıcı) ve kurbağa adam özel ihtisasları ve kurtarma yüzücülüğü görevlerine devam edemezler.
 
-(2) (Ek: 22/9/2017 - 2017/10844 K.) (Mülga:RG-10/10/2024-32688-C.K-9015/9 md.)
+(2) **(Ek: 22/9/2017 - 2017/10844 K.)** **(Mülga:RG-10/10/2024-32688-C.K-9015/9 md.)**
 
-(3) (Değişik: 22/9/2017 - 2017/10844 K.) Denizaltı özel ihtisasına seçilecek uzman erbaşlarda bu Yönetmeliğin 54 üncü, denizaltı özel ihtisaslı uzman erbaşlarda ise 55 inci maddesinde belirtilen sağlık yetenekleri aranır.
+(3) **(Değişik: 22/9/2017 - 2017/10844 K.)** Denizaltı özel ihtisasına seçilecek uzman erbaşlarda bu Yönetmeliğin 54 üncü, denizaltı özel ihtisaslı uzman erbaşlarda ise 55 inci maddesinde belirtilen sağlık yetenekleri aranır.
 
-(4) (Değişik: 22/9/2017 - 2017/10844 K.) Dalgıç ve kurbağa adam özel ihtisaslarına seçilecek uzman erbaşlarda bu Yönetmeliğin 57 nci, dalgıç ve kurbağa adam özel ihtisaslı uzman erbaşlarda ise 58 inci maddesinde belirtilen sağlık yetenekleri aranır.
+(4) **(Değişik: 22/9/2017 - 2017/10844 K.)** Dalgıç ve kurbağa adam özel ihtisaslarına seçilecek uzman erbaşlarda bu Yönetmeliğin 57 nci, dalgıç ve kurbağa adam özel ihtisaslı uzman erbaşlarda ise 58 inci maddesinde belirtilen sağlık yetenekleri aranır.
 
 (5) Kurtarma yüzücüsü uzman erbaşlar üç yılda bir periyodik muayeneye tabi tutulur.
 
-(6) (Ek:RG-15/4/2020-31100-C.K-2413/5 md.) Yıllık zorunlu tazeleme atlayışlarına katılacak paraşütçü uzman erbaşlar ile sözleşmeli erbaş ve erler, yönerge ile belirlenen esaslara göre her yıl birliklerinde, birlik tabibi tarafından muayene ve kontrol edilir.
+(6) **(Ek:RG-15/4/2020-31100-C.K-2413/5 md.)** Yıllık zorunlu tazeleme atlayışlarına katılacak paraşütçü uzman erbaşlar ile sözleşmeli erbaş ve erler, yönerge ile belirlenen esaslara göre her yıl birliklerinde, birlik tabibi tarafından muayene ve kontrol edilir.
 
-(7) (Ek:RG-15/4/2020-31100-C.K-2413/5 md.) Dalgıç ve kurbağa adam özel ihtisaslar dışında görevli özel ihtisaslı uzman erbaşlar ile sözleşmeli erbaş ve erler (dalgıç ve kurbağa adam özel ihtisaslı olanlar hariç) üç yılda bir periyodik muayeneye tabi tutulur.
+(7) **(Ek:RG-15/4/2020-31100-C.K-2413/5 md.)** Dalgıç ve kurbağa adam özel ihtisaslar dışında görevli özel ihtisaslı uzman erbaşlar ile sözleşmeli erbaş ve erler (dalgıç ve kurbağa adam özel ihtisaslı olanlar hariç) üç yılda bir periyodik muayeneye tabi tutulur.
 
 #### Sözleşme yenileme muayeneleri
 
-**MADDE 25 –** (1) (Değişik:RG-10/10/2024-32688-C.K-9015/10 md.) Sözleşme yenileme muayeneleri sırasında Hastalıklar Listesinin (A) dilimlerinde belirtilen (Hastalıklar Listesinin; (A) dilimine girenlerden, Kuvvet Komutanlıkları (1) Numaralı Sınıflandırma Çizelgelerinin piyade sınıfına ve Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığı (1) Numaralı Branş Belirleme Çizelgesinin jandarma ve sahil güvenlik branşlarına ait “TĞM.-YZB.” rütbe sütununda karşılığı (-) işareti olan hastalıklar hariç) rahatsızlıklara sahip olduğu tespit edilen uzman erbaşlar sınıfı veya branşı görevlerine devam eder. Sözleşmeli erbaş ve erler için amirin gerekli gördükleri ile rahatsızlığını beyan edenler hariç, sözleşme yenileme muayenesine gerek yoktur. Muayene edilenlerden Hastalıklar Listesinin (A) dilimlerinde belirtilen (Hastalıklar Listesinin; (A) dilimine girenlerden, Kuvvet Komutanlıkları (1) Numaralı Sınıflandırma Çizelgelerinin piyade sınıfına ve Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığı (1) Numaralı Branş Belirleme Çizelgesinin jandarma ve sahil güvenlik branşlarına ait “TĞM.-YZB.” rütbe sütununda karşılığı (-) işareti olan hastalıklar hariç) rahatsızlıklara sahip olanlar sınıfı veya branşı görevlerine devam eder.
+**MADDE 25 –** (1) **(Değişik:RG-10/10/2024-32688-C.K-9015/10 md.)** Sözleşme yenileme muayeneleri sırasında Hastalıklar Listesinin (A) dilimlerinde belirtilen (Hastalıklar Listesinin; (A) dilimine girenlerden, Kuvvet Komutanlıkları (1) Numaralı Sınıflandırma Çizelgelerinin piyade sınıfına ve Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığı (1) Numaralı Branş Belirleme Çizelgesinin jandarma ve sahil güvenlik branşlarına ait “TĞM.-YZB.” rütbe sütununda karşılığı (-) işareti olan hastalıklar hariç) rahatsızlıklara sahip olduğu tespit edilen uzman erbaşlar sınıfı veya branşı görevlerine devam eder. Sözleşmeli erbaş ve erler için amirin gerekli gördükleri ile rahatsızlığını beyan edenler hariç, sözleşme yenileme muayenesine gerek yoktur. Muayene edilenlerden Hastalıklar Listesinin (A) dilimlerinde belirtilen (Hastalıklar Listesinin; (A) dilimine girenlerden, Kuvvet Komutanlıkları (1) Numaralı Sınıflandırma Çizelgelerinin piyade sınıfına ve Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığı (1) Numaralı Branş Belirleme Çizelgesinin jandarma ve sahil güvenlik branşlarına ait “TĞM.-YZB.” rütbe sütununda karşılığı (-) işareti olan hastalıklar hariç) rahatsızlıklara sahip olanlar sınıfı veya branşı görevlerine devam eder.
 
 #### Görev yapamaz raporları
 
@@ -322,15 +322,15 @@ keskin nişancı, komando, paraşüt, özel harekât, özel kuvvetler, arama kur
 
 (2) Barışta veya savaşta görev sırasında ya da görev dışında görevlerinden dolayı saldırıya veya kazaya uğrayan ya da hastalığa yakalanan uzman erbaş, sözleşmeli erbaş ve erler, haklarında kesin işlem kararlı rapor düzenleninceye kadar sıhhi izinli sayılır.
 
-(3) (Ek: 22/9/2017 - 2017/10844 K.) 3713 sayılı Kanun kapsamında malul olanlardan haklarında “Türk Silahlı Kuvvetlerinde Görev Yapamaz”, “Jandarma Genel Komutanlığında Görev Yapamaz” veya “Sahil Güvenlik Komutanlığında Görev Yapamaz” raporu düzenlenen uzman erbaşların raporları, bağlı bulunduğu Kuvvet Komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı tarafından Sosyal Güvenlik Kurumuna gönderilir. Sosyal Güvenlik Kurumu söz konusu uzman erbaşların malullük durumunu tespit eder.
+(3) **(Ek: 22/9/2017 - 2017/10844 K.)** 3713 sayılı Kanun kapsamında malul olanlardan haklarında “Türk Silahlı Kuvvetlerinde Görev Yapamaz”, “Jandarma Genel Komutanlığında Görev Yapamaz” veya “Sahil Güvenlik Komutanlığında Görev Yapamaz” raporu düzenlenen uzman erbaşların raporları, bağlı bulunduğu Kuvvet Komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı tarafından Sosyal Güvenlik Kurumuna gönderilir. Sosyal Güvenlik Kurumu söz konusu uzman erbaşların malullük durumunu tespit eder.
 
-(4) (Ek: 22/9/2017 - 2017/10844 K.) Uzman erbaşlardan yeniden göreve dönmek isteyenler (ruhsal bozuklukları nedeniyle bu Yönetmeliğin hastalıklar listesinin 15 inci, 16 ncı, 17 nci ve 18 inci maddelerinin (A), (B) ve (D) dilimlerinden, “Türk Silahlı Kuvvetlerinde Görev Yapamaz”, “Jandarma Genel Komutanlığında Görev Yapamaz” veya “Sahil Güvenlik Komutanlığında Görev Yapamaz” kararı alanlar hariç) bağlı bulunduğu Kuvvet Komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığına ilişikleri kesilmeden başvurur. İlgili komutanlıklarca göreve dönmesinin uygun olacağı değerlendirilenler yetkili sağlık kuruluşuna sevk edilir.[16]
+(4) **(Ek: 22/9/2017 - 2017/10844 K.)** Uzman erbaşlardan yeniden göreve dönmek isteyenler (ruhsal bozuklukları nedeniyle bu Yönetmeliğin hastalıklar listesinin 15 inci, 16 ncı, 17 nci ve 18 inci maddelerinin (A), (B) ve (D) dilimlerinden, “Türk Silahlı Kuvvetlerinde Görev Yapamaz”, “Jandarma Genel Komutanlığında Görev Yapamaz” veya “Sahil Güvenlik Komutanlığında Görev Yapamaz” kararı alanlar hariç) bağlı bulunduğu Kuvvet Komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığına ilişikleri kesilmeden başvurur. İlgili komutanlıklarca göreve dönmesinin uygun olacağı değerlendirilenler yetkili sağlık kuruluşuna sevk edilir.[16]
 
-(5) (Ek: 22/9/2017 - 2017/10844 K.) Sevk yazısında kişilerin görevlendirilecekleri yerlerde çalışmaya uygun olup olmadığının tayin edilmesi istenir. Kurul tarafından bu kişiler hakkında “Belirtilen Görevleri Yapar” veya “Belirtilen Görevleri Yapamaz” kararı verilir. Kurul kararında bu personelin kontrol muayenelerinin hangi aralıklarla yapılacağı da belirtilir. “Belirtilen Görevleri Yapar” kararı alanlar, raporları Sosyal Güvenlik Kurumunca onaylandıktan sonra ilgisine göre Millî Savunma Bakanlığı veya İçişleri Bakanlığı onayını müteakip ilgili komutanlık tarafından uygun göreve atanır ve bu durum Sosyal Güvenlik Kurumuna bildirilir.
+(5) **(Ek: 22/9/2017 - 2017/10844 K.)** Sevk yazısında kişilerin görevlendirilecekleri yerlerde çalışmaya uygun olup olmadığının tayin edilmesi istenir. Kurul tarafından bu kişiler hakkında “Belirtilen Görevleri Yapar” veya “Belirtilen Görevleri Yapamaz” kararı verilir. Kurul kararında bu personelin kontrol muayenelerinin hangi aralıklarla yapılacağı da belirtilir. “Belirtilen Görevleri Yapar” kararı alanlar, raporları Sosyal Güvenlik Kurumunca onaylandıktan sonra ilgisine göre Millî Savunma Bakanlığı veya İçişleri Bakanlığı onayını müteakip ilgili komutanlık tarafından uygun göreve atanır ve bu durum Sosyal Güvenlik Kurumuna bildirilir.
 
-(6) (Ek: 22/9/2017 - 2017/10844 K.) Uzman erbaşlar, göreve devam edip etmeyeceğinin belirlenmesi için daha kısa bir süre belirtilmemişse üç yılda bir yetkili sağlık kuruluşuna kontrol muayenesi maksadıyla sevk edilir. Bu durumdaki uzman erbaşlar hakkında yapılacak yaş haddine kadar olan müteakip sözleşme sürelerinin belirlenmesinde yetkili sağlık kuruluşunun vereceği rapor süresi esas alınır.
+(6) **(Ek: 22/9/2017 - 2017/10844 K.)** Uzman erbaşlar, göreve devam edip etmeyeceğinin belirlenmesi için daha kısa bir süre belirtilmemişse üç yılda bir yetkili sağlık kuruluşuna kontrol muayenesi maksadıyla sevk edilir. Bu durumdaki uzman erbaşlar hakkında yapılacak yaş haddine kadar olan müteakip sözleşme sürelerinin belirlenmesinde yetkili sağlık kuruluşunun vereceği rapor süresi esas alınır.
 
-(7) (Ek: 22/9/2017 - 2017/10844 K.) “Türk Silahlı Kuvvetlerinde Görev Yapamaz”, “Jandarma Genel Komutanlığında Görev Yapamaz” veya “Sahil Güvenlik Komutanlığında Görev Yapamaz” kararına neden olan hastalığı nedeniyle, Kurulca yapılan muayenesi sonucunda tekrar göreve başlayan uzman erbaşlardan, Kurul tarafından belirtilen çalışma süresinin dörtte birinden daha fazla süre istirahat alanlar, tekrar kontrol muayenesine gönderilmez ve bunların kurumlarıyla ilişiği kesilir.
+(7) **(Ek: 22/9/2017 - 2017/10844 K.)** “Türk Silahlı Kuvvetlerinde Görev Yapamaz”, “Jandarma Genel Komutanlığında Görev Yapamaz” veya “Sahil Güvenlik Komutanlığında Görev Yapamaz” kararına neden olan hastalığı nedeniyle, Kurulca yapılan muayenesi sonucunda tekrar göreve başlayan uzman erbaşlardan, Kurul tarafından belirtilen çalışma süresinin dörtte birinden daha fazla süre istirahat alanlar, tekrar kontrol muayenesine gönderilmez ve bunların kurumlarıyla ilişiği kesilir.
 
 #### Yurtdışı görev muayeneleri
 
@@ -338,7 +338,7 @@ keskin nişancı, komando, paraşüt, özel harekât, özel kuvvetler, arama kur
 
 #### Astsubaylığa ve uzman erbaşlığa geçiş
 
-**MADDE 28 –** (Başlığı ile Birlikte Değişik:RG-10/10/2024-32688-C.K-9015/11 md.)
+**MADDE 28 –** **(Başlığı ile Birlikte Değişik:RG-10/10/2024-32688-C.K-9015/11 md.)**
 
 (1) Astsubay olmak için başvuranlar hakkında ruh sağlığı ve hastalıkları açısından tam sağlam olmak şartı ile müracaat ettiği sınıfın veya branşın astsubay çavuş ve astsubay üstçavuş rütbelerindeki sağlık yetenekleri aranır. Buna göre sınıfı ve branşı görevini yapacak sağlık yeteneklerine sahip olanlar hakkında “Muvazzaf Astsubay Olur” kararlı sağlık kurulu raporu verilir. “Sınıfının veya Branşının Uygun Kadro Görev Yerlerinde Görev Yapar” veya “Sınıfı veya Branşı Görevini Yapamaz” kararlı rapor verilenler hakkında “Muvazzaf Astsubay Olamaz” kararı verilir. Bu kararlar sağlık kurulu tarafından verilir.
 
@@ -350,7 +350,7 @@ keskin nişancı, komando, paraşüt, özel harekât, özel kuvvetler, arama kur
 
 **MADDE 29 –** (1) Atamaya esas sağlık raporları ile atandıktan sonra rahatsızlanan personel hakkında yapılacak sağlık işlemleri, Kuvvet Komutanlıkları, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığınca belirlenen esaslara göre düzenlenir.
 
-(2) (Ek:RG-10/10/2024-32688-C.K-9015/12 md.) Atamaya esas sağlık işlemleri 51 inci maddeye göre yürütülür.
+(2) **(Ek:RG-10/10/2024-32688-C.K-9015/12 md.)** Atamaya esas sağlık işlemleri 51 inci maddeye göre yürütülür.
 
 ### DÖRDÜNCÜ BÖLÜM
 
@@ -358,7 +358,7 @@ Uzman Jandarmaların Sağlık Yetenekleri
 
 #### Uzman jandarmaların sağlık yetenekleri
 
-**MADDE 30 –** (1) Uzman jandarma çavuş ile uzman jandarma üçüncü kademeli çavuş rütbelerindeki uzman jandarmalarda, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı (1) Numaralı Branş Belirleme Çizelgesinde bulunan Jandarma branşının astsubay çavuş ve astsubay üstçavuş; uzman jandarma dördüncü kademeli çavuş ve daha üst rütbedeki uzman jandarmalarda ise astsubay kıdemli üstçavuş ve astsubay kıdemli başçavuş rütbelerindeki astsubayların sağlık nitelikleri uygulanır. (Mülga cümle:RG-16/10/2020-31276-C.K-3092/2 md.) (…) (Mülga cümle:RG-16/10/2020-31276-C.K-3092/2 md.) (…) (Değişik son cümle: 22/9/2017 - 2017/10844 K.) Maluliyet işlemleri için raporlar Sosyal Güvenlik Kurumuna gönderilir.
+**MADDE 30 –** (1) Uzman jandarma çavuş ile uzman jandarma üçüncü kademeli çavuş rütbelerindeki uzman jandarmalarda, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı (1) Numaralı Branş Belirleme Çizelgesinde bulunan Jandarma branşının astsubay çavuş ve astsubay üstçavuş; uzman jandarma dördüncü kademeli çavuş ve daha üst rütbedeki uzman jandarmalarda ise astsubay kıdemli üstçavuş ve astsubay kıdemli başçavuş rütbelerindeki astsubayların sağlık nitelikleri uygulanır. **(Mülga cümle:RG-16/10/2020-31276-C.K-3092/2 md.)** (…) **(Mülga cümle:RG-16/10/2020-31276-C.K-3092/2 md.)** (…) **(Değişik son cümle: 22/9/2017 - 2017/10844 K.)** Maluliyet işlemleri için raporlar Sosyal Güvenlik Kurumuna gönderilir.
 
 (2) Uzman jandarmalar üç yılda bir periyodik sağlık kurulu muayenesine tabi tutulur.
 
@@ -376,7 +376,7 @@ Vazifenin sebep ve tesiriyle haklarında “Jandarma Genel Komutanlığında Gö
 
 #### Uzman jandarmaların astsubaylığa geçiş muayeneleri
 
-**MADDE 32 –** (1) Astsubay olmak için başvuran uzman jandarmalarda, jandarma astsubay çavuş ve jandarma astsubay üstçavuş rütbelerindeki sağlık yetenekleri aranır. Buna göre “Branşı Görevini Yapar” sağlık yeteneğine sahip olanlar hakkında “Astsubay Olur” kararlı, “Branşının Uygun Kadro Görev Yerlerinde Görev Yapar” veya “Branşı Görevini Yapamaz” sağlık yeteneğine sahip olanlar hakkında “Astsubay Olamaz” kararlı sağlık kurulu raporu verilir. (Ek cümle: 22/9/2017 - 2017/10844 K.) 3713 sayılı Kanun kapsamında malul olup göreve devam eden uzman jandarmaların durumu göreve devam eden vazife malulü astsubayların sağlık yeteneklerine göre değerlendirilir.
+**MADDE 32 –** (1) Astsubay olmak için başvuran uzman jandarmalarda, jandarma astsubay çavuş ve jandarma astsubay üstçavuş rütbelerindeki sağlık yetenekleri aranır. Buna göre “Branşı Görevini Yapar” sağlık yeteneğine sahip olanlar hakkında “Astsubay Olur” kararlı, “Branşının Uygun Kadro Görev Yerlerinde Görev Yapar” veya “Branşı Görevini Yapamaz” sağlık yeteneğine sahip olanlar hakkında “Astsubay Olamaz” kararlı sağlık kurulu raporu verilir. **(Ek cümle: 22/9/2017 - 2017/10844 K.)** 3713 sayılı Kanun kapsamında malul olup göreve devam eden uzman jandarmaların durumu göreve devam eden vazife malulü astsubayların sağlık yeteneklerine göre değerlendirilir.
 
 #### Komando, paraşütçü veya özel harekât ve arama kurtarma özel ihtisaslarına seçileceklerin sağlık yetenekleri
 
@@ -388,7 +388,7 @@ Vazifenin sebep ve tesiriyle haklarında “Jandarma Genel Komutanlığında Gö
 
 #### Sağlık kurulu muayenesinin yapılacağı yerler
 
-**MADDE 34 –** (Değişik: 22/9/2017 - 2017/10844 K.)
+**MADDE 34 –** **(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 (1) Öğrenci ve adaylarının sağlık muayeneleri, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarında yapılır.
 
@@ -398,7 +398,7 @@ Vazifenin sebep ve tesiriyle haklarında “Jandarma Genel Komutanlığında Gö
 
 **MADDE 35 –** (1) Öğrenci adayları, tam sağlam olmalı ve bunlarda diskromatopsi bulunmamalıdır. Kız öğrencilerde genital muayene, anamnez ve inspeksiyonla yapılır (Hymen muayenesi yapılmaz.).
 
-(2) (Değişik:RG-15/4/2020-31100-C.K-2413/7 md.) Öğrenci adaylarının boy ve ağırlık sınırları ile vücut kitle indeks değerleri Ek-A’da yer alan tabloda gösterilmiştir. Boy ve ağırlık sınırları broşürlerde (başvuru kılavuzu) yayımlanır. Ek-A’da yer alan tabloda belirtilen alt sınırdan aşağıda veya üst sınırdan yukarıda olmamak kaydıyla, adaylarda aranacak boy ve ağırlık alt ve üst sınırları, öğrenci alımı yapacak ilgili Bakanlık tarafından tespit edilir. Kız öğrenci adayları için tabip lüzum gördüğünde pelvik ultrasonografi ve laboratuvar muayenesi yapabilir. Hafif cilt lezyonları (depigmente nevüs, becker nevüs, lokalize hipertrikoz, akne vulgaris, hiperhidroz), solunum sıkıntısı yapmayan nasal septum deviasyonları, hafif diş sıra bozuklukları ve hafif kulak şekil bozuklukları sağlam kabul edilir.
+(2) **(Değişik:RG-15/4/2020-31100-C.K-2413/7 md.)** Öğrenci adaylarının boy ve ağırlık sınırları ile vücut kitle indeks değerleri Ek-A’da yer alan tabloda gösterilmiştir. Boy ve ağırlık sınırları broşürlerde (başvuru kılavuzu) yayımlanır. Ek-A’da yer alan tabloda belirtilen alt sınırdan aşağıda veya üst sınırdan yukarıda olmamak kaydıyla, adaylarda aranacak boy ve ağırlık alt ve üst sınırları, öğrenci alımı yapacak ilgili Bakanlık tarafından tespit edilir. Kız öğrenci adayları için tabip lüzum gördüğünde pelvik ultrasonografi ve laboratuvar muayenesi yapabilir. Hafif cilt lezyonları (depigmente nevüs, becker nevüs, lokalize hipertrikoz, akne vulgaris, hiperhidroz), solunum sıkıntısı yapmayan nasal septum deviasyonları, hafif diş sıra bozuklukları ve hafif kulak şekil bozuklukları sağlam kabul edilir.
 
 #### Yapılacak tetkikler
 
@@ -418,13 +418,13 @@ e) Açlık kan şekeri.
 
 f) Ultrasonografi (tüm batın), Hava Harp Okulu Öğrenci Adaylarında Troid USG.
 
-g) (Değişik: 22/9/2017 - 2017/10844 K.) EKG, transtorasik ekokardiografi (lüzum görüldüğü durumlarda).
+g) **(Değişik: 22/9/2017 - 2017/10844 K.)** EKG, transtorasik ekokardiografi (lüzum görüldüğü durumlarda).
 
-ğ) (Ek:RG-24/2/2023-32114-C.K-6861/4 md.) (Değişik:RG-10/10/2024-32688-C.K-9015/13 md.) İlgili klinik uzmanının gerekli gördüğü durumlarda Pes Planusa yönelik ayak grafisi istenir. Klinik görüşü esas alınır.
+ğ) **(Ek:RG-24/2/2023-32114-C.K-6861/4 md.)** **(Değişik:RG-10/10/2024-32688-C.K-9015/13 md.)** İlgili klinik uzmanının gerekli gördüğü durumlarda Pes Planusa yönelik ayak grafisi istenir. Klinik görüşü esas alınır.
 
 h) Lüzum görülen (ilgili uzmanın talep ettiği) diğer laboratuvar tetkikleri.
 
-(2) (Değişik:RG-15/4/2020-31100-C.K-2413/8 md.) Tashihle her bir gözde görmeleri tam olmak şartıyla, her bir gözde 1.00 (bir dâhil) diyoptriye kadar olan miyopi, hipermetropi ile 1.00 (bir dâhil) diyoptriyi geçmeyen astigmatizmalar öğrenciliğe engel değildir. Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı adına eğitim görülen diğer fakültelere ve Milli Savunma Üniversitesi Bando Astsubay Meslek Yüksekokuluna alınacak öğrenci adaylarında düzeltme ile her iki gözde görmeler ayrı ayrı tam olmak şartıyla 3 diyoptriye (3 dâhil) kadar miyopi ve hipermetropi ile 90 derecelik iki eksen arasındaki kırılma kusuru farkı 3 diyoptriyi geçmeyen astigmatizmalar öğrenci adaylığına engel değildir.[19]
+(2) **(Değişik:RG-15/4/2020-31100-C.K-2413/8 md.)** Tashihle her bir gözde görmeleri tam olmak şartıyla, her bir gözde 1.00 (bir dâhil) diyoptriye kadar olan miyopi, hipermetropi ile 1.00 (bir dâhil) diyoptriyi geçmeyen astigmatizmalar öğrenciliğe engel değildir. Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı adına eğitim görülen diğer fakültelere ve Milli Savunma Üniversitesi Bando Astsubay Meslek Yüksekokuluna alınacak öğrenci adaylarında düzeltme ile her iki gözde görmeler ayrı ayrı tam olmak şartıyla 3 diyoptriye (3 dâhil) kadar miyopi ve hipermetropi ile 90 derecelik iki eksen arasındaki kırılma kusuru farkı 3 diyoptriyi geçmeyen astigmatizmalar öğrenci adaylığına engel değildir.[19]
 
 #### Öğrenciler hakkında yapılacak sağlık işlemleri
 
@@ -434,7 +434,7 @@ h) Lüzum görülen (ilgili uzmanın talep ettiği) diğer laboratuvar tetkikler
 
 #### Öğrencilerin sıhhi izin süresi ve diğer sağlık işlemleri
 
-**MADDE 38 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) Öğrencilere aynı ya da farklı hastalıklardan verilen sıhhi izin süresi, okulun normal öğrenim süresinin her üç yılı için toplamda bir yılı geçemez. Bu süre tüberküloz için iki yıldır. Öğrenci, sıhhi izin süresini doldurduğu ayın son haftasında hakkında kesin işlem yapılmak üzere sağlık muayenesine gönderilir ve hastalığı öğrenciliğe devamına engel ise hakkında kesin işlem yapılır. Psikiyatrik ve nörolojik muayenesi neticesinde silahlı görev yapamayacakları ya da tedavisi mümkün olmayan hastalıkları nedeniyle beden eğitimi ile askeri veya mesleki eğitim derslerine devamlı şekilde katılamayacakları (miyopatiler, diabet, kanser, atrofik böbrek ve benzeri) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarınca tespit edilen öğrenciler hakkında “Öğrenciliğe Devam Edemez” kararlı sağlık kurulu raporu verilir. Bu öğrenciler sağlık izin süresi beklenilmeden okuldan çıkarılır.
+**MADDE 38 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Öğrencilere aynı ya da farklı hastalıklardan verilen sıhhi izin süresi, okulun normal öğrenim süresinin her üç yılı için toplamda bir yılı geçemez. Bu süre tüberküloz için iki yıldır. Öğrenci, sıhhi izin süresini doldurduğu ayın son haftasında hakkında kesin işlem yapılmak üzere sağlık muayenesine gönderilir ve hastalığı öğrenciliğe devamına engel ise hakkında kesin işlem yapılır. Psikiyatrik ve nörolojik muayenesi neticesinde silahlı görev yapamayacakları ya da tedavisi mümkün olmayan hastalıkları nedeniyle beden eğitimi ile askeri veya mesleki eğitim derslerine devamlı şekilde katılamayacakları (miyopatiler, diabet, kanser, atrofik böbrek ve benzeri) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarınca tespit edilen öğrenciler hakkında “Öğrenciliğe Devam Edemez” kararlı sağlık kurulu raporu verilir. Bu öğrenciler sağlık izin süresi beklenilmeden okuldan çıkarılır.
 
 (2) Herhangi bir sebeple yapılan muayene sonucunda öğrencinin sağlık yeteneği, Hastalıklar Listesinin (A) ve (B) dilimlerine uyuyorsa ve bunların (1) ve (2) Numaralı Sınıflandırma veya Branş Belirleme Çizelgelerinde bulunan “TĞM./YZB.-ASB.ÇVŞ./ÜÇVŞ.” sütununda (+) işaretli uygun sınıflar veya branşlar varsa öğrenci okuldan çıkarılmaz, bu sınıflardan veya branşlardan birinde yetiştirilmek üzere öğrenimine devam eder. Öğrencinin sağlık yeteneği (A) veya (B) dilimine uyduğu halde (1) ve (2) Numaralı Sınıflandırma veya Branş Belirleme Çizelgelerinde uygun sınıflar veya branşlar yoksa veya üç ve daha fazla (B) dilimine uyan hastalık tespit edilirse veya sağlık yeteneği (D) dilimine uyuyorsa, sıhhi izin süresini doldurmasını beklemeksizin öğrenci hakkında “Öğrenciliğe Devam Edemez” kararı verilir.
 
@@ -458,9 +458,9 @@ c) Hava Kuvvetleri Komutanlığında; Pilot, Seyrüsefer, Silah Sistem, Kontrol 
 
 a) Göz hastalıkları; Hastalıklar Listesinin (A) dilimine giren ve 1.00 diyoptriyi aşan hipermetropi, miyopi ile astigmatizması olanlar ile diskromatopsisi bulunanlar,
 
-b) (Değişik:RG-15/4/2020-31100-C.K-2413/9 md.) Hava yolu hastalıklarını içeren Hastalıklar Listesinin 47 nci madde (A) dilimi kapsamında hastalığı olanlar,
+b) **(Değişik:RG-15/4/2020-31100-C.K-2413/9 md.)** Hava yolu hastalıklarını içeren Hastalıklar Listesinin 47 nci madde (A) dilimi kapsamında hastalığı olanlar,
 
-c) (Ek:RG-24/2/2023-32114-C.K-6861/5 md.) Psikiyatrik hastalığı olanlar,
+c) **(Ek:RG-24/2/2023-32114-C.K-6861/5 md.)** Psikiyatrik hastalığı olanlar,
 
 ç) Hastalıkları, Hastalıklar Listesinin (A) dilimine girenlerden, Kuvvet Komutanlıkları (1) Numaralı Sınıflandırma Çizelgelerinin piyade sınıfına ve Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı (1) Numaralı Branş Belirleme Çizelgesinin Jandarma ve Sahil Güvenlik branşlarına ait “TĞM.-YZB.” rütbe sütununda karşılığı (-) veya (x) işareti bulunanlar,
 
@@ -524,7 +524,7 @@ i) Tıbbi durumunun uzun süreli uçuş görevleri ile uyumlu olması.
 
 Komando, paraşüt, özel kuvvetler veya özel harekât ve arama kurtarma özel ihtisaslı subay ve astsubaylar ile kurtarma yüzücülerinin sağlık yetenekleri[25]
 
-**MADDE 44 –** (1) (Değişik:RG-15/4/2020-31100-C.K-2413/11 md.) Görevde bulunan subay ve astsubaylardan komando, paraşüt, özel harekât, özel kuvvetler ve arama kurtarma özel ihtisasları ile kurtarma yüzücülüğüne seçilecekler tam sağlam olmalı veya hastalıkları, Hastalıklar Listesinin (A) diliminde bulunmalıdır. Ancak bunlardan;[26]
+**MADDE 44 –** (1) **(Değişik:RG-15/4/2020-31100-C.K-2413/11 md.)** Görevde bulunan subay ve astsubaylardan komando, paraşüt, özel harekât, özel kuvvetler ve arama kurtarma özel ihtisasları ile kurtarma yüzücülüğüne seçilecekler tam sağlam olmalı veya hastalıkları, Hastalıklar Listesinin (A) diliminde bulunmalıdır. Ancak bunlardan;[26]
 
 a) Göz hastalıkları: Hastalıklar Listesinin (A) dilimine giren ve 1.00 diyoptiriyi aşan miyopi, hipermetropi ile astigmatizması olanlar ile diskromatopsisi bulunanlar,
 
@@ -536,7 +536,7 @@ c) Psikiyatrik hastalığı olanlar,
 
 bu görevlere seçilemezler. Bu görevlere devam edecekler ise bu fıkraya göre değerlendirilir. Ancak, bunlardan her bir gözde 3.00 diyoptriyi aşan miyopi, hipermetropi ile 2.00 diyoptriyi geçen astigmatizması olanlar bu göreve devam edemezler.
 
-(2) (Ek: 22/9/2017 - 2017/10844 K.) (Mülga:RG-10/10/2024-32688-C.K-9015/16 md.)
+(2) **(Ek: 22/9/2017 - 2017/10844 K.)** **(Mülga:RG-10/10/2024-32688-C.K-9015/16 md.)**
 
 (3) Yıllık zorunlu tazeleme atlayışlarına katılacak paraşütçü subay ve astsubaylar yönerge ile belirlenen esaslara göre her yıl birliklerinde birlik tabibi tarafından muayene ve kontrol edilir.
 
@@ -544,7 +544,7 @@ bu görevlere seçilemezler. Bu görevlere devam edecekler ise bu fıkraya göre
 
 (5) Paraşütçü subay ve astsubaylardan paraşüt atlayışına iki yıl ve daha uzun süre ara vermiş olanlara, hastalık, ameliyat veya kaza geçirenlere ya da birlik tabibinin gerekli gördüğü personele paraşütle atlayışlarından önce yeniden yetkili sağlık kuruluşundan “Paraşütle Atlar” kararlı sağlık kurulu raporu aldırılır. [27][28]
 
-(6) (Ek: 22/9/2017 - 2017/10844 K.) Kurtarma yüzücüsü subay ve astsubaylar üç yılda bir periyodik muayeneye tabi tutulur.
+(6) **(Ek: 22/9/2017 - 2017/10844 K.)** Kurtarma yüzücüsü subay ve astsubaylar üç yılda bir periyodik muayeneye tabi tutulur.
 
 #### Yeniden sınıflandırılma ve branş belirleme
 
@@ -560,11 +560,11 @@ Vazifenin sebep ve tesiriyle haklarında “Türk Silahlı Kuvvetlerinde Görev 
 
 **MADDE 47 –** (1) Vazifenin sebep ve tesiriyle haklarında “Türk Silahlı Kuvvetlerinde Görev Yapamaz”, “Jandarma Genel Komutanlığında Görev Yapamaz” veya “Sahil Güvenlik Komutanlığında Görev Yapamaz” raporu düzenlenen subay ve astsubayların raporları, bağlı bulunduğu Kuvvet Komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı tarafından Sosyal Güvenlik Kurumuna gönderilir. Sosyal Güvenlik Kurumu söz konusu subay ve astsubayların malullük durumunu tespit eder.
 
-(2) (Değişik:RG-15/4/2020-31100-C.K-2413/12 md.) Subay ve astsubaylardan yeniden göreve dönmek isteyenler (ruhsal bozuklukları nedeniyle bu Yönetmeliğin hastalıklar listesinin 15 inci, 16 ncı, 17 nci ve 18 inci maddelerinin (A), (B) ve (D) diliminden, “Türk Silahlı Kuvvetlerinde Görev Yapamaz, Jandarma Genel Komutanlığında Görev Yapamaz veya Sahil Güvenlik Komutanlığında Görev Yapamaz” kararı alanlar hariç) bağlı bulunduğu Kuvvet Komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığına başvurur. İlgili Kuvvet Komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığınca göreve dönmesinin uygun olacağı değerlendirilenlerin dosyaları bu Komutanlıkların ilgili birimleri tarafından yetkili sağlık kuruluşuna sevk edilir. Sevk yazısında bu kişilerin görevlendirilecekleri yerlerde çalışmaya uygun olup olmadığının tayin edilmesi istenir. Yetkili sağlık kuruluşundan bu kişiler hakkında “Belirtilen Görevleri Yapar” veya “Belirtilen Görevleri Yapamaz” şeklinde karar verilmesi ve kontrol muayenelerinin hangi aralıklarla yapılacağının belirtilmesi istenir. “Belirtilen Görevleri Yapar” kararı alanlar, raporları Sosyal Güvenlik Kurumunca onaylandıktan sonra ilgisine göre Millî Savunma Bakanlığı veya İçişleri Bakanlığı onayını müteakip ilgili komutanlık tarafından uygun göreve atanır ve bu durum Sosyal Güvenlik Kurumuna bildirilir.[29]
+(2) **(Değişik:RG-15/4/2020-31100-C.K-2413/12 md.)** Subay ve astsubaylardan yeniden göreve dönmek isteyenler (ruhsal bozuklukları nedeniyle bu Yönetmeliğin hastalıklar listesinin 15 inci, 16 ncı, 17 nci ve 18 inci maddelerinin (A), (B) ve (D) diliminden, “Türk Silahlı Kuvvetlerinde Görev Yapamaz, Jandarma Genel Komutanlığında Görev Yapamaz veya Sahil Güvenlik Komutanlığında Görev Yapamaz” kararı alanlar hariç) bağlı bulunduğu Kuvvet Komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığına başvurur. İlgili Kuvvet Komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığınca göreve dönmesinin uygun olacağı değerlendirilenlerin dosyaları bu Komutanlıkların ilgili birimleri tarafından yetkili sağlık kuruluşuna sevk edilir. Sevk yazısında bu kişilerin görevlendirilecekleri yerlerde çalışmaya uygun olup olmadığının tayin edilmesi istenir. Yetkili sağlık kuruluşundan bu kişiler hakkında “Belirtilen Görevleri Yapar” veya “Belirtilen Görevleri Yapamaz” şeklinde karar verilmesi ve kontrol muayenelerinin hangi aralıklarla yapılacağının belirtilmesi istenir. “Belirtilen Görevleri Yapar” kararı alanlar, raporları Sosyal Güvenlik Kurumunca onaylandıktan sonra ilgisine göre Millî Savunma Bakanlığı veya İçişleri Bakanlığı onayını müteakip ilgili komutanlık tarafından uygun göreve atanır ve bu durum Sosyal Güvenlik Kurumuna bildirilir.[29]
 
 (3) İkinci fıkra uyarınca göreve dönen personelden askeri hakimlik sınavına başvuranlar sınıflandırma veya branş belirleme çizelgeleri dikkate alınmaksızın haklarında “Askeri Hakim Sınıfına İlişkin Görevlerde Çalışır/Çalışamaz” şeklinde rapor düzenlenmesi için yetkili sağlık kuruluşuna sevk edilir.
 
-(4) (Değişik:RG-15/4/2020-31100-C.K-2413/12 md.) Göreve dönen personel göreve devam edip etmeyeceğinin belirlenmesi için daha kısa bir süre belirtilmemişse üç yılda bir birliği tarafından belirtilen görevleri yapıp yapamayacağının belirlenmesi maksadıyla yetkili sağlık kuruluşuna sevk edilir. Yapılan muayenesi sonucunda tekrar göreve başlayan subay ve astsubaylardan, belirtilen çalışma süresinin dörtte birinden daha fazla süre istirahat alanlar, tekrar kontrol muayenesine gönderilmez ve Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı ile ilişiği kesilir.
+(4) **(Değişik:RG-15/4/2020-31100-C.K-2413/12 md.)** Göreve dönen personel göreve devam edip etmeyeceğinin belirlenmesi için daha kısa bir süre belirtilmemişse üç yılda bir birliği tarafından belirtilen görevleri yapıp yapamayacağının belirlenmesi maksadıyla yetkili sağlık kuruluşuna sevk edilir. Yapılan muayenesi sonucunda tekrar göreve başlayan subay ve astsubaylardan, belirtilen çalışma süresinin dörtte birinden daha fazla süre istirahat alanlar, tekrar kontrol muayenesine gönderilmez ve Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı ile ilişiği kesilir.
 
 #### Sağlık kurulu muayeneleri
 
@@ -578,13 +578,13 @@ c) Komando ve dağ kursu gibi ağır şartlı kurslara ayrılması.
 
 ç) Görev, eğitim veya kurs sebebiyle altı aydan fazla süreyle yurtdışına gönderilmesi.
 
-d) Astsubayların subay olmak için başvurması (Bu adaylarda istihdam edileceği subay sınıfının veya branşının teğmen-yüzbaşı rütbelerinin sağlık niteliklerini taşıma şartı aranır.). (Ek cümleler:RG-10/10/2024-32688-C.K-9015/17 md.) Buna göre sınıfı ve branşı görevini yapacak sağlık yeteneklerine sahip olanlar hakkında “Muvazzaf Subay Olur” kararlı sağlık kurulu raporu verilir. “Sınıfının veya Branşının Uygun Kadro Görev Yerlerinde Görev Yapar” veya “Sınıfı veya Branşı Görevini Yapamaz” kararlı rapor verilenler hakkında “Muvazzaf Subay Olamaz” kararı verilir.
+d) Astsubayların subay olmak için başvurması (Bu adaylarda istihdam edileceği subay sınıfının veya branşının teğmen-yüzbaşı rütbelerinin sağlık niteliklerini taşıma şartı aranır.). **(Ek cümleler:RG-10/10/2024-32688-C.K-9015/17 md.)** Buna göre sınıfı ve branşı görevini yapacak sağlık yeteneklerine sahip olanlar hakkında “Muvazzaf Subay Olur” kararlı sağlık kurulu raporu verilir. “Sınıfının veya Branşının Uygun Kadro Görev Yerlerinde Görev Yapar” veya “Sınıfı veya Branşı Görevini Yapamaz” kararlı rapor verilenler hakkında “Muvazzaf Subay Olamaz” kararı verilir.
 
 e) Periyodik muayene zamanının gelmesi.
 
 (2) Tedavi için yurtdışına gönderilecekler hakkında Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinin ilgili hükümleri uygulanır.
 
-(3) (Ek: 22/9/2017 - 2017/10844 K.) 3713 sayılı Kanun kapsamında vazife malulü olup görevine devam etmesi uygun görülen astsubayların subaylık statüsüne geçmek için birinci fıkranın (d) bendine göre başvuruda bulunması durumunda sağlık yetenekleri açısından vazife malulü olan subayların sağlık yeteneklerine göre değerlendirme yapılır.
+(3) **(Ek: 22/9/2017 - 2017/10844 K.)** 3713 sayılı Kanun kapsamında vazife malulü olup görevine devam etmesi uygun görülen astsubayların subaylık statüsüne geçmek için birinci fıkranın (d) bendine göre başvuruda bulunması durumunda sağlık yetenekleri açısından vazife malulü olan subayların sağlık yeteneklerine göre değerlendirme yapılır.
 
 #### Vazife malulleri
 
@@ -594,11 +594,11 @@ e) Periyodik muayene zamanının gelmesi.
 
 **MADDE 50 –** (1) Altı aydan daha uzun süreyle kurs, eğitim, geçici veya sürekli görev sebebiyle yurtdışına gönderilecek subay ve astsubaylar gönderilmeden önce sağlık kurulu muayenesine tabi tutulur. Düzenlenen raporda hastalıklarının sınıflandırma veya branş belirleme çizelgelerinin kendi sınıflarındaki veya branşlarındaki karşılıkları (+) ve (x) işaretli olanlar yurtdışına gönderilir, (-) işaretli olanlar ile kurs veya eğitim süresinden daha kısa süre içinde tıbbi kontrolden geçirilmesi gerekenler bu görevlere gönderilmez.
 
-(2) (Değişik: 22/9/2017 - 2017/10844 K.) Bu Yönetmeliğin 47 nci maddesi gereğince göreve devam edenlerden geçici veya sürekli görev, eğitim, kurs ve staj nedeniyle yurtdışına gönderilmek üzere seçilenler yetkili sağlık kuruluşlarına sevk edilir. Yetkili sağlık kuruluşu tarafından, sevk yazısında özellikleri açıkça belirtilen görevleri yapıp yapamayacağı konusunda rapor verilir. Personel vazife malullüğüne neden olan hastalığı veya rahatsızlığı dışındaki sağlık yeteneklerine göre değerlendirmeye tabi tutulur.
+(2) **(Değişik: 22/9/2017 - 2017/10844 K.)** Bu Yönetmeliğin 47 nci maddesi gereğince göreve devam edenlerden geçici veya sürekli görev, eğitim, kurs ve staj nedeniyle yurtdışına gönderilmek üzere seçilenler yetkili sağlık kuruluşlarına sevk edilir. Yetkili sağlık kuruluşu tarafından, sevk yazısında özellikleri açıkça belirtilen görevleri yapıp yapamayacağı konusunda rapor verilir. Personel vazife malullüğüne neden olan hastalığı veya rahatsızlığı dışındaki sağlık yeteneklerine göre değerlendirmeye tabi tutulur.
 
 #### Atamaya esas sağlık raporları ve atandıktan sonra rahatsızlananların sağlık işlemleri
 
-**MADDE 51 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) Kendisi ve bakmakla yükümlü olduğu aile fertlerinden birisinin tedaviyi gerektiren bir hastalığı tespit edilen subay ve astsubaylar atamaya esas sağlık raporu almak için Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarına müracaat edebilir. Acil durumlar hariç olmak üzere seferberliğe hazırlık döneminde ve seferberlik sırasındaki atamaya esas sağlık raporu müracaatları kabul edilmez.
+**MADDE 51 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Kendisi ve bakmakla yükümlü olduğu aile fertlerinden birisinin tedaviyi gerektiren bir hastalığı tespit edilen subay ve astsubaylar atamaya esas sağlık raporu almak için Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarına müracaat edebilir. Acil durumlar hariç olmak üzere seferberliğe hazırlık döneminde ve seferberlik sırasındaki atamaya esas sağlık raporu müracaatları kabul edilmez.
 
 (2) Bir atama dönemi içerisinde aynı tanı ile ancak bir kez atamaya esas sağlık raporu verilebilir. Ancak, çeşitli nedenlerle atama dönemi içerisinde aynı yetkili sağlık kuruluşu veya bir başka yetkili sağlık kuruluşu tarafından ikinci rapor düzenlenmiş ve iki rapor arasında tanı ve karar bakımından farklılık mevcut ise ilgili mevzuat hükümleri uygulanır.
 
@@ -606,7 +606,7 @@ e) Periyodik muayene zamanının gelmesi.
 
 (4) Atamaya esas sağlık raporunun karar hanesinde “Hayati Öneme Haizdir” ibaresi, ilgili personelin atamasının derhal yapılması gereken durumlarda kullanılır. Ayrıca bu ibarenin rutin olarak kullanıldığı devamlı ilaç raporları, özel eğitim raporları ve benzeri raporlar ile atamaya esas sağlık raporları aynı raporda birlikte düzenlenemez.
 
-(5) (Değişik: 22/9/2017 - 2017/10844 K.) Atamaya esas sağlık raporlarının karar hanesinde “……. Sürede Takip ve Kontrolü Gereklidir” veya “İlgili Uzman ve/veya Sağlık Merkezinin Bulunduğu Yerde İkameti Uygundur” ifadesine yer verilir.
+(5) **(Değişik: 22/9/2017 - 2017/10844 K.)** Atamaya esas sağlık raporlarının karar hanesinde “……. Sürede Takip ve Kontrolü Gereklidir” veya “İlgili Uzman ve/veya Sağlık Merkezinin Bulunduğu Yerde İkameti Uygundur” ifadesine yer verilir.
 
 (6) Atamaya esas sağlık raporlarının karar hanelerinde hastalığın gerektirdiği mevzuata uygun iklim ya da çalışma şartları, branş, özel eğitim merkezi ya da laboratuvar imkânları belirtilir, garnizon ya da hizmet bölgesi veya hastane adı belirtilmez.
 
@@ -620,7 +620,7 @@ Deniz Kuvvetleri Komutanlığı ve Sahil Güvenlik Komutanlığına Ait Özel H�
 
 #### Deniz Kuvvetleri Komutanlığı ve Sahil Güvenlik Komutanlığında görev yapanlar hakkında yapılacak işlemler
 
-**MADDE 52 –** (1) Denizde görev yapmaya engel hastalığı tespit edilen veya hastalığının deniz şartlarından olumsuz etkileneceği değerlendirilen subay ve astsubaylar, sağlık kurulu kararıyla deniz görevlerinden geçici olarak alınır. Düzenlenen raporlarda denizde görev yapmasına engel olan bilimsel gerekçeler belirtilir. Bu personel hakkında, Deniz Kuvvetleri Komutanlığı ve Sahil Güvenlik Komutanlığı birliklerinin kıyı teşkillerinde geçici olarak en çok iki yıl (ruh sağlığı ve hastalıkları için en çok bir yıl) süreyle “Denizin Kıyı Teşkillerinde Görev Yapması Uygundur” kararlı sağlık kurulu raporu düzenlenir. Bunlar süre sonunda yeniden sağlık kurulu muayenesine gönderilir ve alacakları raporlara göre haklarında kesin işlem yapılır. (Ek cümleler: RG-15/4/2020-31100-C.K-2413/13 md.) Bununla birlikte “Hareket Hastalığı”(21(A)/5) kararı, Deniz Kuvvetleri Komutanlığı personelinin sınıfı görevlerini ve Sahil Güvenlik Komutanlığı personelinin sınıfı/branşı görevlerini yüzer birliklerde icra etmelerine engel değildir. Bu tanıyı alan personelin, deniz şartlarından daha az etkileneceği yüzer birliklerde veya denizin kara birliklerinde görevlendirilmesi hususu Deniz Kuvvetleri Komutanlığı veya Sahil Güvenlik Komutanlığı tarafından karar verilir.
+**MADDE 52 –** (1) Denizde görev yapmaya engel hastalığı tespit edilen veya hastalığının deniz şartlarından olumsuz etkileneceği değerlendirilen subay ve astsubaylar, sağlık kurulu kararıyla deniz görevlerinden geçici olarak alınır. Düzenlenen raporlarda denizde görev yapmasına engel olan bilimsel gerekçeler belirtilir. Bu personel hakkında, Deniz Kuvvetleri Komutanlığı ve Sahil Güvenlik Komutanlığı birliklerinin kıyı teşkillerinde geçici olarak en çok iki yıl (ruh sağlığı ve hastalıkları için en çok bir yıl) süreyle “Denizin Kıyı Teşkillerinde Görev Yapması Uygundur” kararlı sağlık kurulu raporu düzenlenir. Bunlar süre sonunda yeniden sağlık kurulu muayenesine gönderilir ve alacakları raporlara göre haklarında kesin işlem yapılır. **(Ek cümleler: RG-15/4/2020-31100-C.K-2413/13 md.)** Bununla birlikte “Hareket Hastalığı”(21(A)/5) kararı, Deniz Kuvvetleri Komutanlığı personelinin sınıfı görevlerini ve Sahil Güvenlik Komutanlığı personelinin sınıfı/branşı görevlerini yüzer birliklerde icra etmelerine engel değildir. Bu tanıyı alan personelin, deniz şartlarından daha az etkileneceği yüzer birliklerde veya denizin kara birliklerinde görevlendirilmesi hususu Deniz Kuvvetleri Komutanlığı veya Sahil Güvenlik Komutanlığı tarafından karar verilir.
 
 #### Deniz Kuvvetleri Komutanlığı ve Sahil Güvenlik Komutanlığında görev yapan astsubayların sağlık yetenekleri
 
@@ -652,11 +652,11 @@ c) Uçak Bakım astsubayları hakkında Hava Kuvvetleri Komutanlığında görev
 
 **MADDE 55 –** (1) Denizaltı özel ihtisaslı subay ve astsubayların periyodik sağlık kurulu muayeneleri iki yılda bir yapılır. Bu muayeneler sonucunda aşağıda belirtilen sağlık nitelikleri dışında, rahatsızlıkları Hastalıklar Listesinin (A) dilimine giren subay ve astsubaylar görevlerine devam eder.
 
-a) (Değişik: 22/9/2017 - 2017/10844 K.) Ruh sağlığı: Ruh sağlığı ve hastalıkları yönünden tam sağlam olmalıdır. Hastalıklar Listesinin 17 nci maddesinin (A) dilimi kapsamında herhangi bir hastalığı bulunanlar denizaltıcılığa devam edemezler. Hastalıklar Listesinin 16 ncı maddesinin (A) dilimi kapsamında idame tedavisi alanlar ise üç ayda bir kontrole gelmek üzere bir yıla kadar denizaltıcılıktan alıkonulabilir. Bu süre içerisinde idame tedavisi tamamlananlar görevlerine döner. Aksi halde bu Yönetmeliğin diğer hükümlerine göre karar verilir.
+a) **(Değişik: 22/9/2017 - 2017/10844 K.)** Ruh sağlığı: Ruh sağlığı ve hastalıkları yönünden tam sağlam olmalıdır. Hastalıklar Listesinin 17 nci maddesinin (A) dilimi kapsamında herhangi bir hastalığı bulunanlar denizaltıcılığa devam edemezler. Hastalıklar Listesinin 16 ncı maddesinin (A) dilimi kapsamında idame tedavisi alanlar ise üç ayda bir kontrole gelmek üzere bir yıla kadar denizaltıcılıktan alıkonulabilir. Bu süre içerisinde idame tedavisi tamamlananlar görevlerine döner. Aksi halde bu Yönetmeliğin diğer hükümlerine göre karar verilir.
 
 b) Göz hastalıkları: Diskromatopsi bulunmamalıdır. Gözlükle düzeltmeden önce her iki gözde görmeler 5/10 ve üzerinde bulunmalıdır. Görme dereceleri her iki gözde 5/10’nun altında olanların gözlükle düzeltme ile görmeleri tam olmalıdır. Keratorefraktif cerrahi geçirip altı aylık takipten sonra görme kaybı veya komplikasyon gelişmemiş olanlar görevlerine devam eder. OCT ve görme alanı testleriyle doğrulanmak şartıyla primer açık açılı glokom veya kronikleşme eğilimi gösteren diğer glokom türleri bulunmamalıdır.
 
-c) (Değişik: 22/9/2017 - 2017/10844 K.) Kulak burun boğaz: Subay ve astsubaylara ön sinüslerin radyografik muayenesi yapılır. Personelde nefes almaya engel olan ve tıbbi veya cerrahi tedavi ile giderilemeyen üst solunum yolu hastalığı bulunmamalıdır. Kronik dış, orta ve iç kulak hastalıkları ve kronikleşmiş kulak zarı perforasyonu bulunmamalıdır. Hastalıklar Listesinin 21 inci maddesinin (A) diliminin (2), (3) ve (4) numaralı fıkraları kapsamında herhangi bir hastalığı bulunanlar denizaltıcılığa devam edemez. Her iki kulağın işitme kuvveti birbirine yakın olmalıdır. Denizaltı özel ihtisaslı subay ve astsubaylar beş yılda bir, daha önceki muayenelerinde işitme kaybı bulunan subay ve astsubaylar ise her periyodik muayenede odiometrik incelemeye tabi tutulur. Denizaltı gemilerinde görevli Sonar astsubaylarında bir kulağın sağlam olması durumunda (0-25 dB arası) diğer kulağın işitme kaybı 40 dB’i aşmamalıdır.
+c) **(Değişik: 22/9/2017 - 2017/10844 K.)** Kulak burun boğaz: Subay ve astsubaylara ön sinüslerin radyografik muayenesi yapılır. Personelde nefes almaya engel olan ve tıbbi veya cerrahi tedavi ile giderilemeyen üst solunum yolu hastalığı bulunmamalıdır. Kronik dış, orta ve iç kulak hastalıkları ve kronikleşmiş kulak zarı perforasyonu bulunmamalıdır. Hastalıklar Listesinin 21 inci maddesinin (A) diliminin (2), (3) ve (4) numaralı fıkraları kapsamında herhangi bir hastalığı bulunanlar denizaltıcılığa devam edemez. Her iki kulağın işitme kuvveti birbirine yakın olmalıdır. Denizaltı özel ihtisaslı subay ve astsubaylar beş yılda bir, daha önceki muayenelerinde işitme kaybı bulunan subay ve astsubaylar ise her periyodik muayenede odiometrik incelemeye tabi tutulur. Denizaltı gemilerinde görevli Sonar astsubaylarında bir kulağın sağlam olması durumunda (0-25 dB arası) diğer kulağın işitme kaybı 40 dB’i aşmamalıdır.
 
 ç) Vücut kokusu: Yanındakileri rahatsız edecek derecede ağız ve solunum kokusu ile bromhidroz ve hiperhidrozu bulunmamalıdır.
 
@@ -670,7 +670,7 @@ g) Sindirim sistemi: Tıbbi ve cerrahi tedavi ile düzeltilmemiş safra kesesi t
 
 ğ) Aktif veya yapılan tedaviye rağmen nüks eden veneryal hastalığı ile sık nüks eden akut belirtili cilt hastalığı bulunmamalıdır.
 
-h) (Değişik:RG-15/4/2020-31100-C.K-2413/14 md.) Boy ve ağırlık: Vücut kitle indeksi 29.9 kg/m2’ den fazla olamaz. Bu durumdaki subay ve astsubaylar için karar bir yıllık istirahatsiz rejimden sonra uygulanır.
+h) **(Değişik:RG-15/4/2020-31100-C.K-2413/14 md.)** Boy ve ağırlık: Vücut kitle indeksi 29.9 kg/m2’ den fazla olamaz. Bu durumdaki subay ve astsubaylar için karar bir yıllık istirahatsiz rejimden sonra uygulanır.
 
 ı) Hematoloji: Hastalıklar Listesinin 35 inci maddesinin (A) dilimine giren ve bir yıllık tedaviye rağmen düzelmeyen kan hastalığı bulunmamalıdır.
 
@@ -698,17 +698,17 @@ b) Göz: Keratorefraktif cerrahi (PRK, LASEK, LASIK ya da iLASIK) yöntemiyle am
 
 c) Psikiyatri: Hastalıklar Listesinin 16 ncı, 17 nci, 18 inci maddelerinin (A) dilimi kapsamında idame tedavisi alanlar üç ayda bir kontrol edilmek üzere iki yıla kadar dalıştan alıkonulabilir. Bu süre içerisinde idame tedavisi ile hastalığı düzelenler dalış görevine döner.
 
-ç) (Değişik:RG-15/4/2020-31100-C.K-2413/16 md.) İç hastalıkları: Hastalıklar Listesinin 35 inci ve 37 nci maddelerinin (A) dilimi kapsamında tedavi görenler iki yıla kadar dalıştan alıkonulabilir. Bu süre içerisinde idame tedavisi tamamlananlar dalış görevine döner. Aksi durumda bu Yönetmeliğin diğer hükümlerine göre karar verilir. Sistolik arteriyel kan basıncı 150 mmHg, diyastolik kan basıncı 90 mmHg’nin üzerinde bulunmamalıdır. Dalgıç ve kurbağa adam özel ihtisaslı subay ve astsubaylara her beş yılda bir transtorasik ekokardiografi yapılır. Hastalıklar Listesinin 42 nci maddesinin (B) ve (D) dilimlerine giren hastalıkların bulunması dalışa engeldir. Aynı maddenin (A) diliminin (2) numaralı fıkrası kapsamında tanı alanlar bir yıla kadar dalıştan alıkonulabilir. Kişinin çalışma gücünü bozmayan tıbbi tedavi ile kontrol altına alınmış endokrin salgılarda herhangi bir belirti vermeyen kronik hipotiroidiler ile kısmi veya total tiroidektomililerin tiroid fonksiyon testleri normal sınırlar içerisinde saptanmış ise sualtı hekimliği ve hiperbarik tıp uzmanının onayı ile dalışa devamı uygun görülür. Bu durumda olan personelin kan, tiroid fonksiyon testleri birlik tabipleri tarafından iki ayda bir takip edilir.
+ç) **(Değişik:RG-15/4/2020-31100-C.K-2413/16 md.)** İç hastalıkları: Hastalıklar Listesinin 35 inci ve 37 nci maddelerinin (A) dilimi kapsamında tedavi görenler iki yıla kadar dalıştan alıkonulabilir. Bu süre içerisinde idame tedavisi tamamlananlar dalış görevine döner. Aksi durumda bu Yönetmeliğin diğer hükümlerine göre karar verilir. Sistolik arteriyel kan basıncı 150 mmHg, diyastolik kan basıncı 90 mmHg’nin üzerinde bulunmamalıdır. Dalgıç ve kurbağa adam özel ihtisaslı subay ve astsubaylara her beş yılda bir transtorasik ekokardiografi yapılır. Hastalıklar Listesinin 42 nci maddesinin (B) ve (D) dilimlerine giren hastalıkların bulunması dalışa engeldir. Aynı maddenin (A) diliminin (2) numaralı fıkrası kapsamında tanı alanlar bir yıla kadar dalıştan alıkonulabilir. Kişinin çalışma gücünü bozmayan tıbbi tedavi ile kontrol altına alınmış endokrin salgılarda herhangi bir belirti vermeyen kronik hipotiroidiler ile kısmi veya total tiroidektomililerin tiroid fonksiyon testleri normal sınırlar içerisinde saptanmış ise sualtı hekimliği ve hiperbarik tıp uzmanının onayı ile dalışa devamı uygun görülür. Bu durumda olan personelin kan, tiroid fonksiyon testleri birlik tabipleri tarafından iki ayda bir takip edilir.
 
-d) (Değişik: 22/9/2017 - 2017/10844 K.) Gastroenteroloji: Hastalıklar Listesinin 45 inci maddesinin (A) diliminin (12) numaralı fıkrası kapsamında tanı alanlar dalıştan alıkonulur. Ancak başka bir hastalıkla ilişkisi gösterilememiş dalakta ve karaciğerdeki komplikasyonsuz 4 cm’den küçük hemanjiomlar, nonspesifik kalsifikasyonlar, karaciğer fonksiyonlarının normal olduğu hepatomegaliler ve kot kenarını geçmeyen splenomegalilerin, mezenter kistlerinin sualtı hekimliği ve hiperbarik tıp uzmanının onayı ile dalışa devamı uygun görülür. Bu madde içerisinde değerlendirilen diğer hastalıklardan tedavileri sonrası durumu düzelenler dalgıç ve kurbağa adam özel ihtisaslarına devam edebilir.
+d) **(Değişik: 22/9/2017 - 2017/10844 K.)** Gastroenteroloji: Hastalıklar Listesinin 45 inci maddesinin (A) diliminin (12) numaralı fıkrası kapsamında tanı alanlar dalıştan alıkonulur. Ancak başka bir hastalıkla ilişkisi gösterilememiş dalakta ve karaciğerdeki komplikasyonsuz 4 cm’den küçük hemanjiomlar, nonspesifik kalsifikasyonlar, karaciğer fonksiyonlarının normal olduğu hepatomegaliler ve kot kenarını geçmeyen splenomegalilerin, mezenter kistlerinin sualtı hekimliği ve hiperbarik tıp uzmanının onayı ile dalışa devamı uygun görülür. Bu madde içerisinde değerlendirilen diğer hastalıklardan tedavileri sonrası durumu düzelenler dalgıç ve kurbağa adam özel ihtisaslarına devam edebilir.
 
 e) Göğüs hastalıkları: Subay ve astsubaylara akciğer radyografisi yapılır. Bunlarda bronşial astım, aktif bir akciğer hastalığı veya geçirilmiş tüberküloz bulunmamalıdır. Tüberküloz dışında tam iyileşen hastalıklarda vital kapasite ve diğer spirometrik parametreler normal sınırlarda olmalıdır. Hastalıklar Listesinin 46 ncı maddesinin (A) diliminin (3) numaralı fıkrası, 47 nci ve 48 inci maddelerinin (A) diliminin (1) numaralı fıkrası ile 49 uncu maddesinin (A) diliminin (2) ve (3) numaralı fıkraları kapsamında tanı alanlar dalgıç ve kurbağa adam özel ihtisaslarına devam edemez.
 
 f) Vücut kitle indeksi 29.9 kg/m2 den fazla olamaz. Bu durumdaki subay ve astsubaylar için karar bir yıllık istirahatsiz rejimden sonra verilir.
 
-(2) (Ek: 22/9/2017 - 2017/10844 K.) Dalış tabibi ve basınç odası operatörleri hakkında da bu madde hükümleri uygulanır.
+(2) **(Ek: 22/9/2017 - 2017/10844 K.)** Dalış tabibi ve basınç odası operatörleri hakkında da bu madde hükümleri uygulanır.
 
-(3) (Ek:RG-24/2/2023-32114-C.K-6861/7 md.) Yapılacak sağlık kurulu muayenelerinde, dalgıç ve kurbağa adamlığa uygun sağlık yeteneklerine sahip olduğu tespit edilen personelin son muayeneleri sualtı hekimliği ve hiperbarik tıp uzmanı tarafından tamamlanır. Dalışlar esnasında yaşanan şikayetler sorgulanır. Genel dalışa uygunluk muayenesi yapılır.
+(3) **(Ek:RG-24/2/2023-32114-C.K-6861/7 md.)** Yapılacak sağlık kurulu muayenelerinde, dalgıç ve kurbağa adamlığa uygun sağlık yeteneklerine sahip olduğu tespit edilen personelin son muayeneleri sualtı hekimliği ve hiperbarik tıp uzmanı tarafından tamamlanır. Dalışlar esnasında yaşanan şikayetler sorgulanır. Genel dalışa uygunluk muayenesi yapılır.
 
 #### Dalgıç ve kurbağa adam özel ihtisaslı personel ile ilgili diğer hükümler
 
@@ -724,7 +724,7 @@ f) Vücut kitle indeksi 29.9 kg/m2 den fazla olamaz. Bu durumdaki subay ve astsu
 
 #### Kırk yaş ve üstü denizaltıcı, dalgıç ve kurbağa adam özel ihtisaslı personelin periyodik muayeneleri[33]
 
-**MADDE 60 –** (Değişik: 22/9/2017 - 2017/10844 K.)
+**MADDE 60 –** **(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 (1) Kırk yaş ve üstü denizaltıcı, dalgıç ve kurbağa adam özel ihtisaslı subay ve astsubaylar dolaşım, solunum, sindirim, göz, kulak burun boğaz ve nörolojik hastalıklar ile ruh sağlığı ve hastalıkları açısından muayene edilir. Yaşa bağlı gelişen fizyolojik değişiklikler göz önüne alınarak mutlak denizaltıdan serbest çıkış veya dalış kontrendikasyonu yaratmayan durumlarda personelin göreve devamı uygun görülebilir.
 
@@ -750,15 +750,15 @@ a) Kategori-1 hava aracı: Akselerasyon (G) kuvvetleri ve manevra kapasitesi iti
 
 b) Kategori-2 hava aracı: Akselerasyon (G) kuvvetleri kapasitesi yüksek olmayan ancak yüksek ve alçak irtifada manevra kapasitesine sahip orta performanslı hava araçlarıdır (Örnek: S-70 Sikorsky, Blackhawk, AS-532 Cougar, SF-260 D, T-129 ATAK ve benzeri).
 
-c) (Değişik: 22/9/2017 - 2017/10844 K.) Kategori-3 Hava Aracı: Akselerasyon (G) kuvvetleri kapasitesi düşük olup, yüksek ve alçak irtifada manevra kapasitesi sınırlı olan düşük performanslı hava araçlarıdır (Örnek: C-130, CN-235, ATR-72, TB-20, S-70 A17 Sikorsky, S-70 A28 Sikorsky, S-70B Seahawk, AB-212, KC-135R, E-7T, Mi-17, AB-205, B-350 ve benzeri).
+c) **(Değişik: 22/9/2017 - 2017/10844 K.)** Kategori-3 Hava Aracı: Akselerasyon (G) kuvvetleri kapasitesi düşük olup, yüksek ve alçak irtifada manevra kapasitesi sınırlı olan düşük performanslı hava araçlarıdır (Örnek: C-130, CN-235, ATR-72, TB-20, S-70 A17 Sikorsky, S-70 A28 Sikorsky, S-70B Seahawk, AB-212, KC-135R, E-7T, Mi-17, AB-205, B-350 ve benzeri).
 
 ç) Kategori-4 uçuş: Bir hava aracı kategorisi olmayıp, yalnızca kategori-3 hava araçlarında her iki pilotun Kategori-4 olmaması şartıyla Yardımcı Pilot/İkinci Pilot olarak veya kategori-4 Uçak Komutanı/Birinci Pilot olarak nitelikleri Kuvvet Komutanlıkları, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığınca belirlenecek tecrübeli bir pilot ile birlikte yapılacak uçuşu ifade eder. Kategori-3 hava aracı sağlık yeteneklerini karşılamayan ancak kategori-4 uçuşa elverişli olan uçucular, nitelikleri Kuvvet Komutanlıkları, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığınca belirlenen tecrübeli bir pilot bulunmaksızın hava aracında uçurulmaz.[35]
 
 #### Uçucu adaylarının sağlık yetenekleri[36]
 
-**MADDE 64 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) Hava Harp Okulu eğitimi sonrasında pilot adaylığına ayrılacaklar ile Hava Kuvvetleri Komutanlığı uçuş okulunda eğitime başlayacak Deniz Kuvvetleri Komutanlığı, Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığı uçucu adayları hakkında başlangıç uçuş eğitimi ve temel uçuş eğitimi birinci safha öncesi bu Yönetmeliğin 67 nci maddesinde kategori-1 hava aracı uçucuları için belirtilen sağlık yeteneği aranır.
+**MADDE 64 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Hava Harp Okulu eğitimi sonrasında pilot adaylığına ayrılacaklar ile Hava Kuvvetleri Komutanlığı uçuş okulunda eğitime başlayacak Deniz Kuvvetleri Komutanlığı, Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığı uçucu adayları hakkında başlangıç uçuş eğitimi ve temel uçuş eğitimi birinci safha öncesi bu Yönetmeliğin 67 nci maddesinde kategori-1 hava aracı uçucuları için belirtilen sağlık yeteneği aranır.
 
-(2) (Ek: 22/9/2017 - 2017/10844 K.) Pilot lisansı (CPL) olan adayın sağlık yeteneklerinin kategori-1 hava aracı uçucularının sağlık yeteneklerini karşılamadığı durumlarda kategori-2 veya kategori-3 hava aracı pilotuna ilişkin sağlık yetenekleri hükümleri uygulanır ve aday uçuşa elverişli kabul edilir.
+(2) **(Ek: 22/9/2017 - 2017/10844 K.)** Pilot lisansı (CPL) olan adayın sağlık yeteneklerinin kategori-1 hava aracı uçucularının sağlık yeteneklerini karşılamadığı durumlarda kategori-2 veya kategori-3 hava aracı pilotuna ilişkin sağlık yetenekleri hükümleri uygulanır ve aday uçuşa elverişli kabul edilir.
 
 (3) Temel uçuş eğitimi ikinci safha ve tekâmül uçuş eğitimi süresince uçuculara, uçulan uçak tipinin, sınıflandırma çizelgesinde karşılığı olan hava aracı kategorisindeki sağlık yetenekleri ile ilgili hükümler uygulanır. Ancak sağlık yeteneklerinin azaldığı durumlarda uçucunun mevcut sağlık durumuna göre (uçtuğu hava aracı kategorisi değiştirilmek üzere) kategori-2 hava aracı veya kategori-3 hava aracı pilotuna ilişkin sağlık yetenekleri hükümleri uygulanır.
 
@@ -776,7 +776,7 @@ a) Uçuşun sebep olacağı muhtemel bozukluklar ile uçuş emniyetini bozacak h
 
 1) Uçucuların yıllık periyodik kontrol muayeneleri uçucu ve dalgıç sınıfı raporları vermeye yetkili hastaneler ile Hava Harp Okulunda bulunan hava sağlık ve muayene merkezinde yapılır.
 
-2) (Değişik: 22/9/2017 - 2017/10844 K.) Uçucu personelin dört yıllık periyodik kontrol muayeneleri Sağlık Bakanlığınca belirlenen uçucu raporları vermeye yetkili hastanelerde, fizyolojik eğitimleri ise Uçucu Sağlığı Araştırma ve Eğitim Merkezinde yönerge ile belirlenen esaslara göre yapılır. Fizyolojik eğitimlerini tamamlamış olanlara fizyolojik eğitim kartı verilir.
+2) **(Değişik: 22/9/2017 - 2017/10844 K.)** Uçucu personelin dört yıllık periyodik kontrol muayeneleri Sağlık Bakanlığınca belirlenen uçucu raporları vermeye yetkili hastanelerde, fizyolojik eğitimleri ise Uçucu Sağlığı Araştırma ve Eğitim Merkezinde yönerge ile belirlenen esaslara göre yapılır. Fizyolojik eğitimlerini tamamlamış olanlara fizyolojik eğitim kartı verilir.
 
 3) Yıllık ve dört yıllık periyodik kontrol muayenesini ve dört yıllık fizyolojik eğitimini tamamlamayan uçuculara uçuş verilmez.
 
@@ -786,7 +786,7 @@ a) Uçuşun sebep olacağı muhtemel bozukluklar ile uçuş emniyetini bozacak h
 
 b) Hava aracı kategorisinin değiştirilmesi ve “Uçuşa Elverişsizdir” kararları aşağıdaki esaslara göre verilir.
 
-1) (Değişik: 22/9/2017 - 2017/10844 K.) Herhangi bir nedenle bulunduğu kategorinin sağlık yeteneğini karşılayamadığı tespit edilen uçucunun “Uçuşa (Pilotaja) Elverişsizdir” veya “Hava Aracı Kategorisi Değişikliği Uygundur” kararları ilgili uzmanlık branşından üç uzman tabibin çoğunluk kararı ile alınır. Hakkında iki kez “Uçuşa (Pilotaja) Elverişsizdir” veya “Hava Aracı Kategorisi Değişikliği Uygundur” kararları verilenlere ilişkin nihai karar uçucunun veya bağlı bulunduğu kuvvetin talebi üzerine Sağlık Bakanlığınca oluşturulan ve Askeri Uçuş Tabipliği eğitimi almış bir hekimin de üyesi olduğu kurul tarafından verilir. Kurulun oluşumu ile çalışma usul ve esasları yönerge ile düzenlenir.[37]
+1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Herhangi bir nedenle bulunduğu kategorinin sağlık yeteneğini karşılayamadığı tespit edilen uçucunun “Uçuşa (Pilotaja) Elverişsizdir” veya “Hava Aracı Kategorisi Değişikliği Uygundur” kararları ilgili uzmanlık branşından üç uzman tabibin çoğunluk kararı ile alınır. Hakkında iki kez “Uçuşa (Pilotaja) Elverişsizdir” veya “Hava Aracı Kategorisi Değişikliği Uygundur” kararları verilenlere ilişkin nihai karar uçucunun veya bağlı bulunduğu kuvvetin talebi üzerine Sağlık Bakanlığınca oluşturulan ve Askeri Uçuş Tabipliği eğitimi almış bir hekimin de üyesi olduğu kurul tarafından verilir. Kurulun oluşumu ile çalışma usul ve esasları yönerge ile düzenlenir.[37]
 
 2) Hastalığının sınıflandırma çizelgesinin bütün kategorilerinde karşılığı (-) işareti bulunan uçucu personel hakkında “Pilotoja Elverişli Değildir, Sınıfı veya Branşı Görevini Yapamaz, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı Sağlık Yeteneği Yönetmeliğinin eki (1) ve (2) Numaralı Sınıflandırma veya Branş Belirleme Çizelgelerine Göre Yeniden Sınıflandırılması veya Branşının Belirlenmesi Uygundur” kararı verilir.
 
@@ -854,19 +854,19 @@ c) Göz:
 
 1) Her iki gözün görme derecesi camlarla düzeltildikten sonra ayrı ayrı 20/20 (10/10)’den aşağı olmayanlar.
 
-2) (Değişik:RG-15/4/2020-31100-C.K-2413/17 md.) Görme fonksiyonunu bozmayan, irritasyon yapmayan, ilerleme göstermeyen, tıbbi ve cerrahi tedavi ile iyileşmiş kirpik ve kapak hastalıkları olanlar.
+2) **(Değişik:RG-15/4/2020-31100-C.K-2413/17 md.)** Görme fonksiyonunu bozmayan, irritasyon yapmayan, ilerleme göstermeyen, tıbbi ve cerrahi tedavi ile iyileşmiş kirpik ve kapak hastalıkları olanlar.
 
-3) (Değişik:RG-15/4/2020-31100-C.K-2413/17 md.) Görme keskinliğini bozmayan, ilerleme göstermeyen kornea, konjonktiva hastalıkları ve sekelleri olanlar.
+3) **(Değişik:RG-15/4/2020-31100-C.K-2413/17 md.)** Görme keskinliğini bozmayan, ilerleme göstermeyen kornea, konjonktiva hastalıkları ve sekelleri olanlar.
 
-4) (Değişik:RG-15/4/2020-31100-C.K-2413/17 md.) Tıbbi ve cerrahi tedavi ile iyileşmiş gözyaşı sistemi hastalıkları olanlar.
+4) **(Değişik:RG-15/4/2020-31100-C.K-2413/17 md.)** Tıbbi ve cerrahi tedavi ile iyileşmiş gözyaşı sistemi hastalıkları olanlar.
 
-5) (Değişik:RG-15/4/2020-31100-C.K-2413/17 md.) Binoküler görmeyi ve derinlik hissini bozmayan, 10 prizma dereceyi geçmeyen esoforyalar, 6 prizma dereceyi geçmeyen ekzoforyalar, 1,5 prizma dereceyi geçmeyen hiperforyalar, mikrotopiya da dâhil olmak üzere heterotropiyası olanlar, ekstraoküler kas cerrahi geçirenlerde rezidüel heteroforya, heterotropi (mikrotopiya dâhil) ve motor duyu problemi olmayanlar.
+5) **(Değişik:RG-15/4/2020-31100-C.K-2413/17 md.)** Binoküler görmeyi ve derinlik hissini bozmayan, 10 prizma dereceyi geçmeyen esoforyalar, 6 prizma dereceyi geçmeyen ekzoforyalar, 1,5 prizma dereceyi geçmeyen hiperforyalar, mikrotopiya da dâhil olmak üzere heterotropiyası olanlar, ekstraoküler kas cerrahi geçirenlerde rezidüel heteroforya, heterotropi (mikrotopiya dâhil) ve motor duyu problemi olmayanlar.
 
 6) 20/20 (10/10) görmeyi bozmayan, çeşitli nedenlerle oluşmuş kornea kesafetleri, parasantral lens kesafetleri, santral lens kesafetleri, vitreus kesafetleri ve dejenerasyonları, göz tabakalarının çeşitli şekil bozuklukları ve sekelleri (Kategori-1 hava aracı uçucularında santral lens kesafetleri uçuşa elverişli kabul edilmez.) olmayanlar. Tashihsiz görmeleri en az 0,7 ve tashihli görmeleri tam olmak şartıyla üç aylık kontrolden sonra komplikasyonsuz katarakt ameliyatları kategori-2 ve kategori-3 hava araçlarında uçuşa uygun olarak kabul edilir.
 
-7) (Değişik: 22/9/2017 - 2017/10844 K.) Kategori-1 uçucuları için her iki gözün görmeleri düzeltmeden sonra ayrı ayrı 20/20 (10/10) olmak şartıyla +3 diyoptri (dahil) hipermetropi, -2 diyoptri (dahil) miyopi ve diyoptrisi en fazla olan eksendeki refraksiyon bozukluğu +2 diyoptri veya -2 diyoptriyi geçmeyen çeşitli astigmatizmalar [Kategori-2 ve kategori-3 hava aracı pilotları ile seyrüsefer sınıfı için -3 diyoptri (dahil) miyopi ve +3 diyoptri veya -3 diyoptriyi geçmeyen çeşitli astigmatizmalar; kategori-4 uçuş için ise -4 diyoptriyi geçmeyen miyopi ve +/-4 çeşitli astigmatizmalar elverişli kabul edilir.].
+7) **(Değişik: 22/9/2017 - 2017/10844 K.)** Kategori-1 uçucuları için her iki gözün görmeleri düzeltmeden sonra ayrı ayrı 20/20 (10/10) olmak şartıyla +3 diyoptri (dahil) hipermetropi, -2 diyoptri (dahil) miyopi ve diyoptrisi en fazla olan eksendeki refraksiyon bozukluğu +2 diyoptri veya -2 diyoptriyi geçmeyen çeşitli astigmatizmalar [Kategori-2 ve kategori-3 hava aracı pilotları ile seyrüsefer sınıfı için -3 diyoptri (dahil) miyopi ve +3 diyoptri veya -3 diyoptriyi geçmeyen çeşitli astigmatizmalar; kategori-4 uçuş için ise -4 diyoptriyi geçmeyen miyopi ve +/-4 çeşitli astigmatizmalar elverişli kabul edilir.].
 
-8) (Değişik: 22/9/2017 - 2017/10844 K.) Kategori-2, kategori-3 ve kategori-4 hava aracı uçucuları için tashihli görmesi 10/10 (20/20)’den aşağı olmayan +/-4 diyoptriyi geçmeyen miyopi, hipermetropi ya da yüksek eksende +/-4 çeşitli astigmatik kusuru olan ve başka bir göz hastalığı olmayan uçucu personelden kendi talebi ve uçucu, denizaltıcı ve dalgıç sınıfı raporları vermeye yetkili hastane kararıyla, bu hastane tarafından uygun görülecek yöntemle (PRK, LASEK veya LASİK) ameliyat olup, yeterli süre (en az üç ay) takipten sonra görme kaybı ve komplikasyon gelişmemiş olanlar.
+8) **(Değişik: 22/9/2017 - 2017/10844 K.)** Kategori-2, kategori-3 ve kategori-4 hava aracı uçucuları için tashihli görmesi 10/10 (20/20)’den aşağı olmayan +/-4 diyoptriyi geçmeyen miyopi, hipermetropi ya da yüksek eksende +/-4 çeşitli astigmatik kusuru olan ve başka bir göz hastalığı olmayan uçucu personelden kendi talebi ve uçucu, denizaltıcı ve dalgıç sınıfı raporları vermeye yetkili hastane kararıyla, bu hastane tarafından uygun görülecek yöntemle (PRK, LASEK veya LASİK) ameliyat olup, yeterli süre (en az üç ay) takipten sonra görme kaybı ve komplikasyon gelişmemiş olanlar.
 
 9) Her iki gözde yakın görme 20/200 (1/10)’den aşağı olmayıp düzeltme ile 20/20 (10/10) olanlar.
 
@@ -988,7 +988,7 @@ g) Ruh sağlığı ve hastalıkları:
 
 4) Komplikasyon yapmamış kontrol altında tutulabilen primer hiperürisemiler.
 
-h) Boy, ağırlık ve vücut yapısı: Uçucu personel ile uçucu olarak yetiştirileceklerin vücut kitle indeksleri 19 kg/m2 ila 29 kg/m2 (19 kg/m2 ve 29 kg/m2 dahil) olmalıdır. Bu personelin boyu ise 165 cm ila 190 cm (165 cm ve 190 cm dahil) olmalıdır. Vücut kitle indeksi 29 kg/m2 ila 33 kg/m2 (29 kg/m2 ve 33 kg/m2 dahil) olanlar kategori-4 uçuşu için elverişlidir. (Ek cümle: 22/9/2017 - 2017/10844 K.) Öğrenci adayları hakkında ek-A’da yer alan tablo kullanılır.
+h) Boy, ağırlık ve vücut yapısı: Uçucu personel ile uçucu olarak yetiştirileceklerin vücut kitle indeksleri 19 kg/m2 ila 29 kg/m2 (19 kg/m2 ve 29 kg/m2 dahil) olmalıdır. Bu personelin boyu ise 165 cm ila 190 cm (165 cm ve 190 cm dahil) olmalıdır. Vücut kitle indeksi 29 kg/m2 ila 33 kg/m2 (29 kg/m2 ve 33 kg/m2 dahil) olanlar kategori-4 uçuşu için elverişlidir. **(Ek cümle: 22/9/2017 - 2017/10844 K.)** Öğrenci adayları hakkında ek-A’da yer alan tablo kullanılır.
 
 ı) Diğer hastalıklar:
 
@@ -1012,13 +1012,13 @@ h) Boy, ağırlık ve vücut yapısı: Uçucu personel ile uçucu olarak yetişt
 
 Hidrazin kullanılan yerlerde ve korozyon kontrol ve benzeri faaliyetlerde çalışan personelin sağlık yetenekleri
 
-**MADDE 70 –** (Değişik: 22/9/2017 - 2017/10844 K.)
+**MADDE 70 –** **(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 (1) Hidrazin, korozyon, akü şarj, yakıt sistemi ve uçak yıkama gibi görevleri yapan personel göreve ilk başladıklarında ve yılda bir kez ilgili yönergelerde belirtilen tetkiklerin yapılabildiği en yakın Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşunda muayeneye tabi tutulur. Bunların sağlık yetenekleri ilgili yönergede gösterilir.
 
 #### İnsansız hava aracı sistemlerinin uçurulmasında görev alan personelin sağlık yetenekleri
 
-**MADDE 70/A –** (Ek:RG-10/10/2024-32688-C.K-9015/19 md.)
+**MADDE 70/A –** **(Ek:RG-10/10/2024-32688-C.K-9015/19 md.)**
 
 (1) İnsansız hava aracı sistemlerinin uçurulmasında görev alan personel; İHA pilotu, İHA görev komutanı, İHA faydalı yük işletmenleri, İHA yer sistem teknisyenleri ve İHA bakım/aviyonik teknisyenidir.
 
@@ -1040,13 +1040,13 @@ Dış Kaynaktan Alınan Subay ve Astsubayların Sağlık Yetenekleri
 
 #### Dış kaynaktan alınan subay ve astsubay adaylarının sağlık yetenekleri
 
-**MADDE 71 –** (Değişik: 22/9/2017 - 2017/10844 K.)
+**MADDE 71 –** **(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 (1) Dış kaynaktan alınan subay ve astsubay adaylarının muayeneleri Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarında yapılır.
 
-(2) (Değişik:RG-15/4/2020-31100-C.K-2413/18 md.) Adaylarda, diskromatopsi bulunmamalı, görmeleri her iki gözde ayrı ayrı tashihli veya tashihsiz tam olmalı, hava yolu hastalıklarını içeren Hastalıklar Listesinin 47 nci madde (A) dilimi kapsamında hastalığı bulunmamalıdır. Ayrıca adaylar ruh sağlığı ve hastalıkları açısından tam sağlam olmalıdır.
+(2) **(Değişik:RG-15/4/2020-31100-C.K-2413/18 md.)** Adaylarda, diskromatopsi bulunmamalı, görmeleri her iki gözde ayrı ayrı tashihli veya tashihsiz tam olmalı, hava yolu hastalıklarını içeren Hastalıklar Listesinin 47 nci madde (A) dilimi kapsamında hastalığı bulunmamalıdır. Ayrıca adaylar ruh sağlığı ve hastalıkları açısından tam sağlam olmalıdır.
 
-(3) (Değişik:RG-15/4/2020-31100-C.K-2413/18 md.) İkinci fıkradaki şartları taşıması koşuluyla; Personel Adaylarının Hastalıklara Göre Değerlendirme Çizelgesinin “(1) Numaralı Subay ve Astsubay Adayları Değerlendirme Sütunu”ndaki karşılığı (+) artı işareti olanlar ile düzeltmeyle her iki gözde görmeler ayrı ayrı tam olmak şartıyla her bir gözde 1.00 (bir dâhil) diyoptriye kadar olan miyopi, hipermetropi ile 1.00 (bir dâhil) diyoptriyi geçmeyen astigmatizması olan adaylar hakkında “Muvazzaf/Sözleşmeli Subay veya Astsubay Olur” kararı verilir. Söz konusu Çizelgenin “(2) Numaralı Subay ve Astsubay Adayları Değerlendirme Sütunu”ndaki karşılığı (+) artı olanlar hakkında “Muvazzaf/Sözleşmeli Subay veya Astsubay Olur” kararı verilir. Subay ve astsubay adaylarından söz konusu Çizelgenin ilgili sütunundaki karşılığı (A) diliminde (-) eksi işareti olanlar ile Hastalıklar Listesinin (B) ve (D) dilimlerinde olanlar hakkında “Muvazzaf/Sözleşmeli Subay veya Astsubay Olamaz” kararı verilir.
+(3) **(Değişik:RG-15/4/2020-31100-C.K-2413/18 md.)** İkinci fıkradaki şartları taşıması koşuluyla; Personel Adaylarının Hastalıklara Göre Değerlendirme Çizelgesinin “(1) Numaralı Subay ve Astsubay Adayları Değerlendirme Sütunu”ndaki karşılığı (+) artı işareti olanlar ile düzeltmeyle her iki gözde görmeler ayrı ayrı tam olmak şartıyla her bir gözde 1.00 (bir dâhil) diyoptriye kadar olan miyopi, hipermetropi ile 1.00 (bir dâhil) diyoptriyi geçmeyen astigmatizması olan adaylar hakkında “Muvazzaf/Sözleşmeli Subay veya Astsubay Olur” kararı verilir. Söz konusu Çizelgenin “(2) Numaralı Subay ve Astsubay Adayları Değerlendirme Sütunu”ndaki karşılığı (+) artı olanlar hakkında “Muvazzaf/Sözleşmeli Subay veya Astsubay Olur” kararı verilir. Subay ve astsubay adaylarından söz konusu Çizelgenin ilgili sütunundaki karşılığı (A) diliminde (-) eksi işareti olanlar ile Hastalıklar Listesinin (B) ve (D) dilimlerinde olanlar hakkında “Muvazzaf/Sözleşmeli Subay veya Astsubay Olamaz” kararı verilir.
 
 (4) Bu maddede belirtilen özellikleri haiz olmakla birlikte hamile olanların muayeneleri, hamilelik sonlandıktan sonra doksan gün içerisinde yapılmak üzere ertelenir.
 
@@ -1054,21 +1054,21 @@ Dış Kaynaktan Alınan Subay ve Astsubayların Sağlık Yetenekleri
 
 (6) Dış kaynaktan Özel Kuvvetler Komutanlığı tim kadrolarına görev yapmak üzere temin edilecek adaylar tam sağlam olmalı ve bunlarda diskromatopsi bulunmamalıdır.
 
-(7) (Ek: RG-15/4/2020-31100-C.K-2413/18 md.) Adaylardan sağlık kurulu muayeneleri sonucunda “Muvazzaf/Sözleşmeli Subay veya Astsubay Olur” kararı verilenler, bu Yönetmeliğin 44 üncü maddesine komando ve paraşüt sağlık yeteneklerine sahip kabul edilir. Bu adaylardan yönergede belirtilen süre kadar komando ve paraşüt raporu istenmez.
+(7) **(Ek: RG-15/4/2020-31100-C.K-2413/18 md.)** Adaylardan sağlık kurulu muayeneleri sonucunda “Muvazzaf/Sözleşmeli Subay veya Astsubay Olur” kararı verilenler, bu Yönetmeliğin 44 üncü maddesine komando ve paraşüt sağlık yeteneklerine sahip kabul edilir. Bu adaylardan yönergede belirtilen süre kadar komando ve paraşüt raporu istenmez.
 
 #### Sözleşmeli subay ve astsubayların sağlık yetenekleri
 
 **MADDE 72 –** (1) Sözleşmeli subay ve astsubayların sağlık yetenekleri, rütbe ve kıdemce emsalleri olan kendi sınıfının veya branşının muvazzaf subay ve astsubaylarına göre değerlendirilir. Buna göre sınıfı veya branşı görevini yapacak sağlık yeteneklerine sahip olanlar görevlerine devam eder. “Sınıfının veya Branşının Uygun Kadro Görev Yerlerinde Görev Yapar” veya “Sınıfı veya Branşı Görevini Yapamaz” kararlı sağlık kurulu raporu verilenlerin durumu bağlı bulunduğu Kuvvet Komutanlıkları, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı tarafından değerlendirilir.
 
-(2) (Ek:RG-10/5/2019-30770-C.K.-1054/1 md.) 3713 sayılı Kanun kapsamında malul olan sözleşmeli subay ve astsubaylardan yeniden göreve dönmek isteyenlerin işlemleri bu Yönetmeliğin 47 nci maddesine göre yapılır.
+(2) **(Ek:RG-10/5/2019-30770-C.K.-1054/1 md.)** 3713 sayılı Kanun kapsamında malul olan sözleşmeli subay ve astsubaylardan yeniden göreve dönmek isteyenlerin işlemleri bu Yönetmeliğin 47 nci maddesine göre yapılır.
 
-(3) (Ek:RG-10/5/2019-30770-C.K.-1054/1 md.) Geçici veya sürekli görev, eğitim, kurs ve staj nedeniyle yurtdışına gönderilmek üzere seçilen vazife malulü sözleşmeli subay ve astsubayların yetkili sağlık kuruluşlarına sevki ve sağlık kurulu raporları bu Yönetmeliğin 50 nci maddesinin ikinci fıkrasına göre düzenlenir.
+(3) **(Ek:RG-10/5/2019-30770-C.K.-1054/1 md.)** Geçici veya sürekli görev, eğitim, kurs ve staj nedeniyle yurtdışına gönderilmek üzere seçilen vazife malulü sözleşmeli subay ve astsubayların yetkili sağlık kuruluşlarına sevki ve sağlık kurulu raporları bu Yönetmeliğin 50 nci maddesinin ikinci fıkrasına göre düzenlenir.
 
 #### Sözleşmeli subay ve astsubayların muvazzaf subay ve astsubaylığa geçişteki sağlık yetenekleri
 
-**MADDE 73 –** (1) Muvazzaf olmak üzere başvuran sözleşmeli subay ve astsubaylarda, ruh sağlığı ve hastalıkları açısından tam sağlam olmaları şartıyla geçmek istedikleri muvazzaf subay ve astsubay rütbelerinin sağlık yetenekleri aranır. Buna göre sınıfı veya branşı görevini yapacak sağlık yeteneklerine sahip olanlar hakkında “Muvazzaf Subay/Astsubay Olur” kararlı sağlık kurulu raporu verilir. “Sınıfının veya Branşının Uygun Kadro Görev Yerlerinde Görev Yapar” veya “Sınıfı veya Branşı Görevini Yapamaz” kararlı rapor verilenler hakkında “Muvazzaf Subay/Astsubay Olamaz” kararı verilir. (Ek cümle:RG-10/5/2019-30770-C.K.-1054/2 md.) Bu Yönetmeliğin 72 nci maddesi gereğince yeniden göreve dönmesi uygun görülen sözleşmeli subay ve astsubaylardan muvazzaf subaylık ve astsubaylık statüsüne geçmek için 72 nci maddenin birinci fıkrasına göre başvuruda bulunanların durumu, yeniden göreve dönen vazife malulü subay ve astsubayların sağlık yeteneklerine göre değerlendirilir.
+**MADDE 73 –** (1) Muvazzaf olmak üzere başvuran sözleşmeli subay ve astsubaylarda, ruh sağlığı ve hastalıkları açısından tam sağlam olmaları şartıyla geçmek istedikleri muvazzaf subay ve astsubay rütbelerinin sağlık yetenekleri aranır. Buna göre sınıfı veya branşı görevini yapacak sağlık yeteneklerine sahip olanlar hakkında “Muvazzaf Subay/Astsubay Olur” kararlı sağlık kurulu raporu verilir. “Sınıfının veya Branşının Uygun Kadro Görev Yerlerinde Görev Yapar” veya “Sınıfı veya Branşı Görevini Yapamaz” kararlı rapor verilenler hakkında “Muvazzaf Subay/Astsubay Olamaz” kararı verilir. **(Ek cümle:RG-10/5/2019-30770-C.K.-1054/2 md.)** Bu Yönetmeliğin 72 nci maddesi gereğince yeniden göreve dönmesi uygun görülen sözleşmeli subay ve astsubaylardan muvazzaf subaylık ve astsubaylık statüsüne geçmek için 72 nci maddenin birinci fıkrasına göre başvuruda bulunanların durumu, yeniden göreve dönen vazife malulü subay ve astsubayların sağlık yeteneklerine göre değerlendirilir.
 
-(2) (Ek:RG-10/10/2024-32688-C.K-9015/20 md.) Muvazzaf olmak üzere başvuran sözleşmeli subay ve astsubayların hamile olmaları durumunda sağlık muayeneleri, hamilelik sonlandıktan sonraki doksan gün içerisinde yapılmak üzere ertelenir.
+(2) **(Ek:RG-10/10/2024-32688-C.K-9015/20 md.)** Muvazzaf olmak üzere başvuran sözleşmeli subay ve astsubayların hamile olmaları durumunda sağlık muayeneleri, hamilelik sonlandıktan sonraki doksan gün içerisinde yapılmak üzere ertelenir.
 
 ### ONUNCU BÖLÜM
 
@@ -1110,7 +1110,7 @@ d) Psikiyatri uzmanına sevk edilen hastaların durumu, psikiyatri uzmanının m
 
 #### Yedekliğe geçenlerin sağlık yeteneği bakımından görecekleri işlemler
 
-**MADDE 75 –** (Değişik:RG-15/4/2020-31100-C.K-2413/19 md.)
+**MADDE 75 –** **(Değişik:RG-15/4/2020-31100-C.K-2413/19 md.)**
 
 (1) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığından ayrılarak yedekliğe geçmiş bulunanlardan sefer görev emri verilenler, sağlık durumlarının tespitini istediklerinde, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşuna görevden ayrıldıkları rütbeleri belirtilerek sevk edilir. Haklarında verilen sağlık kurulu raporlarında, bu Yönetmeliğin ilgili hükümlerine göre Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığından ayrıldıkları sınıf veya branş ve rütbenin sağlık yeteneklerini taşıdıkları tespit edilenlere (“Sınıfı veya Branşı Görevini Yapar” kararı verilenler) sefer görev emri verilir. Sağlık kurulu tarafından haklarında “Sınıfı veya Branşı Görevini Yapamaz”, “Sınıfının veya Branşının Uygun Kadro Görev Yerlerinde Görev Yapar”, “Türk Silahlı Kuvvetlerinde Görev Yapamaz”, “Jandarma Genel Komutanlığında Görev Yapamaz” veya “Sahil Güvenlik Komutanlığında Görev Yapamaz” kararı verilenlere sefer görev emri verilmez.
 
@@ -1120,9 +1120,9 @@ Sivil Personelin Sağlık İşlemleri
 
 #### Sivil personelin sağlık işlemleri
 
-**MADDE 76 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) Açıktan veya naklen atanacak sivil personelde hepatit C, HIV, yaygın sekelle iyileşmiş veya aktif tüberküloz ile kronikleşebilecek ya da zamanla artabilecek nitelikte herhangi bir hastalık bulunmamalı, bunlar ruh sağlığı ve hastalıkları açısından tam sağlam olmalıdır. Bunların refraksiyon değerleri Hastalıklar Listesinin (A) diliminde belirtilen sınırlarını geçmemek şartıyla tashihli görmeleri tam olmalıdır.[40]
+**MADDE 76 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Açıktan veya naklen atanacak sivil personelde hepatit C, HIV, yaygın sekelle iyileşmiş veya aktif tüberküloz ile kronikleşebilecek ya da zamanla artabilecek nitelikte herhangi bir hastalık bulunmamalı, bunlar ruh sağlığı ve hastalıkları açısından tam sağlam olmalıdır. Bunların refraksiyon değerleri Hastalıklar Listesinin (A) diliminde belirtilen sınırlarını geçmemek şartıyla tashihli görmeleri tam olmalıdır.[40]
 
-(2) (Değişik: 22/9/2017 - 2017/10844 K.) Birinci fıkrada belirtilen şartları taşıyan sivil personelin sağlık yetenekleri Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşunca Hastalıklar Listesinin ilgili maddeleri çerçevesinde belirlenir. Sivil personelin rapor kararları; personel fikir ağırlıklı işlerde görev yapacaksa Kara Kuvvetleri Komutanlığı (2) Numaralı Sınıflandırma Çizelgesinde Personel sınıfının “TĞM./YZB.” sütununa göre, beden ağırlıklı işlerde görev yapacaksa aynı Çizelgenin Bakım sınıfının Teknisyen branşının “ASB.ÇVŞ/ÜÇVŞ.” sütununa göre değerlendirilir. Buna göre sağlam olanlar ile hastalığının karşılığı (A) ve (B) dilimlerinde (+) işareti olanlar göreve alınır, (B) diliminde (-) ve (x) işareti olanlar ile (D) dilimine girenler göreve alınmaz.
+(2) **(Değişik: 22/9/2017 - 2017/10844 K.)** Birinci fıkrada belirtilen şartları taşıyan sivil personelin sağlık yetenekleri Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşunca Hastalıklar Listesinin ilgili maddeleri çerçevesinde belirlenir. Sivil personelin rapor kararları; personel fikir ağırlıklı işlerde görev yapacaksa Kara Kuvvetleri Komutanlığı (2) Numaralı Sınıflandırma Çizelgesinde Personel sınıfının “TĞM./YZB.” sütununa göre, beden ağırlıklı işlerde görev yapacaksa aynı Çizelgenin Bakım sınıfının Teknisyen branşının “ASB.ÇVŞ/ÜÇVŞ.” sütununa göre değerlendirilir. Buna göre sağlam olanlar ile hastalığının karşılığı (A) ve (B) dilimlerinde (+) işareti olanlar göreve alınır, (B) diliminde (-) ve (x) işareti olanlar ile (D) dilimine girenler göreve alınmaz.
 
 (3) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığına alınacak engelli sivil personelde, engelli raporu verilmesine esas teşkil eden hastalıklar, ruh sağlığı ve hastalıkları hariç, rapor kararlarında dikkate alınmaz. Bunların dışındaki hastalıklar hakkında birinci ve ikinci fıkra hükümleri uygulanır.
 
@@ -1130,7 +1130,7 @@ Sivil Personelin Sağlık İşlemleri
 
 #### Sıhhi izin süreleri ve sıhhi nedenlerle ayırma
 
-**MADDE 77 –** (1) (Değişik: 22/9/2017 - 2017/10844 K.) Sivil personel, hastalıkları nedeniyle ilgili mevzuatta belirtilen süreler kadar sıhhi izin kullanır. Sıhhi izin süresi sonunda veya sabitleşmiş olan hastalıklarda sıhhi izin süresi bitimini beklemeden muayeneye gönderilir. Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşunca, bu personelin Devlet memurluğuna devam edip etmeyeceğine karar verilir. Rapor kararları, personel fikir ağırlıklı işlerde görev yapıyorsa Kara Kuvvetleri Komutanlığı (2) Numaralı Sınıflandırma Çizelgesinde Personel sınıfının üstsubay sütununa göre, beden ağırlıklı işlerde görev yapıyorsa aynı Çizelgenin Bakım sınıfının teknisyen branşının “KD.ÜÇVŞ/KD.BÇVŞ.” sütununa göre değerlendirilir. Buna göre hastalığı, Hastalıklar Listesinin (B) ve (D) dilimlerine girenlerden sınıflandırma çizelgelerindeki karşılığı (+) işaretli olanlar hakkında “Göreve Devam Eder”, (-) ve (x) işaretli olanlar hakkında ise “Göreve Devam Edemez” kararı verilir.
+**MADDE 77 –** (1) **(Değişik: 22/9/2017 - 2017/10844 K.)** Sivil personel, hastalıkları nedeniyle ilgili mevzuatta belirtilen süreler kadar sıhhi izin kullanır. Sıhhi izin süresi sonunda veya sabitleşmiş olan hastalıklarda sıhhi izin süresi bitimini beklemeden muayeneye gönderilir. Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşunca, bu personelin Devlet memurluğuna devam edip etmeyeceğine karar verilir. Rapor kararları, personel fikir ağırlıklı işlerde görev yapıyorsa Kara Kuvvetleri Komutanlığı (2) Numaralı Sınıflandırma Çizelgesinde Personel sınıfının üstsubay sütununa göre, beden ağırlıklı işlerde görev yapıyorsa aynı Çizelgenin Bakım sınıfının teknisyen branşının “KD.ÜÇVŞ/KD.BÇVŞ.” sütununa göre değerlendirilir. Buna göre hastalığı, Hastalıklar Listesinin (B) ve (D) dilimlerine girenlerden sınıflandırma çizelgelerindeki karşılığı (+) işaretli olanlar hakkında “Göreve Devam Eder”, (-) ve (x) işaretli olanlar hakkında ise “Göreve Devam Edemez” kararı verilir.
 
 (2) İstirahatı sonunda klinik olarak iyileştiği veya tam remisyon içinde olduğu saptanan kanser ya da kötü huylu tümör tanısı almış olan sivil personelden göreve devam etmek isteyenler hakkında, ilgili uzman tabibin gerekli gördüğü aralıklarla kontrol muayenesi yapılmak kaydıyla veya belirli bir süre izlendikten sonra sağlık kurullarınca kendi görevlerinde veya uygun görülecek diğer görevlerde “Göreve Devam Eder” kararı verilir.
 
@@ -1142,7 +1142,7 @@ Sivil Personelin Sağlık İşlemleri
 
 #### Yurtdışına gönderilecek personele ilişkin işlemler
 
-**MADDE 79 –** (Değişik: 22/9/2017 - 2017/10844 K.)
+**MADDE 79 –** **(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 (1) Yurtdışına gönderilecek sivil personel hakkında fikir ağırlıklı işlerde görev yapacaksa Kara Kuvvetleri Komutanlığı (2) Numaralı Sınıflandırma Çizelgesinde Personel sınıfının üstsubay sütununa göre, beden ağırlıklı işlerde görev yapacaksa aynı Çizelgenin Bakım sınıfının teknisyen branşının “KD.ÜÇVŞ/KD.BÇVŞ.” sütununa göre işlem yapılır.
 
@@ -1158,15 +1158,15 @@ Sivil Personelin Sağlık İşlemleri
 
 **MADDE 81 –** (1) Rapor kararlarına yapılacak itirazlar ile ihbar ve kontrol muayenelerine ilişkin işlemler 10/9/1982 tarihli ve 8/5319 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Yataklı Tedavi Kurumları İşletme Yönetmeliği hükümlerine göre yürütülür.
 
-(2) (Değişik: 22/9/2017 - 2017/10844 K.) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarınca verilen raporlara tebliğ tarihinden itibaren otuz gün içinde, bu kuruluşlarca temin sürecinde bulunan adaylara ilişkin verilen raporlara ise tebliğ tarihinden itibaren üç işgünü içinde itiraz edilebilir.
+(2) **(Değişik: 22/9/2017 - 2017/10844 K.)** Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarınca verilen raporlara tebliğ tarihinden itibaren otuz gün içinde, bu kuruluşlarca temin sürecinde bulunan adaylara ilişkin verilen raporlara ise tebliğ tarihinden itibaren üç işgünü içinde itiraz edilebilir.
 
-(3) (Ek: 22/9/2017 - 2017/10844 K.) Hastalıklar Listesinde karşılığı bulunmayan vakalara ilişkin olarak ek 3 üncü madde uyarınca Sağlık Bakanlığınca yetkilendirilen hastaneler bünyesinde oluşturulan komisyon tarafından verilen kararlar kesindir. Bu kararlar hakkında Yataklı Tedavi Kurumları İşletme Yönetmeliğinin 29 uncu maddesi uygulanmaz.
+(3) **(Ek: 22/9/2017 - 2017/10844 K.)** Hastalıklar Listesinde karşılığı bulunmayan vakalara ilişkin olarak ek 3 üncü madde uyarınca Sağlık Bakanlığınca yetkilendirilen hastaneler bünyesinde oluşturulan komisyon tarafından verilen kararlar kesindir. Bu kararlar hakkında Yataklı Tedavi Kurumları İşletme Yönetmeliğinin 29 uncu maddesi uygulanmaz.
 
-(4) (Ek:RG-10/10/2024-32688-C.K-9015/21 md.) Aile hekimi/tek hekim tarafından verilen raporlara itiraz olması hâlinde yetkili sağlık hizmet sunucusuna sevk edilir. Bu sağlık hizmet sunucusu tarafından verilen rapor ilk rapor kabul edilir.
+(4) **(Ek:RG-10/10/2024-32688-C.K-9015/21 md.)** Aile hekimi/tek hekim tarafından verilen raporlara itiraz olması hâlinde yetkili sağlık hizmet sunucusuna sevk edilir. Bu sağlık hizmet sunucusu tarafından verilen rapor ilk rapor kabul edilir.
 
 #### Raporların onayı
 
-**MADDE 82 –** (Değişik: 22/9/2017 - 2017/10844 K.)
+**MADDE 82 –** **(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 (1) Sağlık kurulu raporları, düzenleyen hastanelerin baştabiplikleri tarafından onaylanır. Baştabipliklerce onaylanan raporlar, ikinci ve üçüncü fıkralardaki haller hariç olmak üzere kesinlik kazanır.
 
@@ -1176,7 +1176,7 @@ Sivil Personelin Sağlık İşlemleri
 
 (4) İkinci ve üçüncü fıkralarda belirtilen işlemler tamamlanıncaya kadar, sıhhi izinli sayılma hali hariç herhangi bir işlem tesis edilmez.
 
-(5) (Ek:RG-10/10/2024-32688-C.K-9015/22 md.)[42] Sağlık raporları, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı Sağlık Kurulu Raporu Vermeye Yetkili Sağlık Kuruluşları Listesinde yer alan Sağlık Bakanlığı hastaneleri tarafından ilgili mevzuat hükümleri kapsamında e-rapor formatında düzenlenir. Düzenlenen e-raporlar elektronik ortamda ilgili onay birimine gönderilir. E-raporlar, ilgili rapor inceleme birimlerince e-imza ile imzalanarak onaylanır. Sağlık Bakanlığı tarafından sistemsel arıza ve hatalar gerekçe gösterilmesi durumunda düzenlenen fiziki raporlar ıslak imza ile onaylanır.
+(5) **(Ek:RG-10/10/2024-32688-C.K-9015/22 md.)**[42] Sağlık raporları, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı Sağlık Kurulu Raporu Vermeye Yetkili Sağlık Kuruluşları Listesinde yer alan Sağlık Bakanlığı hastaneleri tarafından ilgili mevzuat hükümleri kapsamında e-rapor formatında düzenlenir. Düzenlenen e-raporlar elektronik ortamda ilgili onay birimine gönderilir. E-raporlar, ilgili rapor inceleme birimlerince e-imza ile imzalanarak onaylanır. Sağlık Bakanlığı tarafından sistemsel arıza ve hatalar gerekçe gösterilmesi durumunda düzenlenen fiziki raporlar ıslak imza ile onaylanır.
 
 (6) Bu madde kapsamında yer almayan raporlara ilişkin onay ve inceleme işlemleri yönerge ile düzenlenir.
 
@@ -1184,7 +1184,7 @@ Sivil Personelin Sağlık İşlemleri
 
 **MADDE 83 –** (1) Bu Yönetmelik kapsamında yer alan Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı personeli ve personel adaylarının sağlık yeteneklerinin Türk Silahlı Kuvvetlerine, Jandarma Genel Komutanlığına ve Sahil Güvenlik Komutanlığına uygunluğu, sadece yetki verilen sağlık kuruluşları tarafından belirlenir.
 
-(2) (Mülga: 22/9/2017 - 2017/10844 K.)
+(2) **(Mülga: 22/9/2017 - 2017/10844 K.)**
 
 Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı personelinin sağlık kurulu muayeneleri
 
@@ -1198,7 +1198,7 @@ b) Amirin veya tabibin gerekli gördüğü hallerde.
 
 **MADDE 85 –** (1) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı personelinin engelli sağlık kurulu raporları, ilgili mevzuat hükümleri uyarınca düzenlenir.
 
-(2) (Ek:RG-10/10/2024-32688-C.K-9015/23 md.) Engel durumunu bildirir geçerli sağlık kurulu raporu bulunan yoklamaya tabi yükümlülerin bu raporları askerliğe elverişli olup olmadıklarının tespiti için Milli Savunma Bakanlığına gönderilir. Bu raporlar Milli Savunma Bakanlığının onayını müteakip kesinleşir.[43]
+(2) **(Ek:RG-10/10/2024-32688-C.K-9015/23 md.)** Engel durumunu bildirir geçerli sağlık kurulu raporu bulunan yoklamaya tabi yükümlülerin bu raporları askerliğe elverişli olup olmadıklarının tespiti için Milli Savunma Bakanlığına gönderilir. Bu raporlar Milli Savunma Bakanlığının onayını müteakip kesinleşir.[43]
 
 #### Yürürlükten kaldırılan mevzuat
 
@@ -1206,7 +1206,7 @@ b) Amirin veya tabibin gerekli gördüğü hallerde.
 
 #### Düzenleme yetkisi
 
-**EK MADDE 1 –** (Ek: 22/9/2017 - 2017/10844 K.)
+**EK MADDE 1 –** **(Ek: 22/9/2017 - 2017/10844 K.)**
 
 (1) Sağlık kurulu raporlarının verilmesi, yapılacak işlemler, tetkik ve tahliller, muayene olunacak branşlar, rapor sayısı, onay ve inceleme makamları, kullanılacak form ve belge örnekleri ile diğer iş ve işlemler İçişleri Bakanlığı, Millî Savunma Bakanlığı ve Sağlık Bakanlığı tarafından müşterek olarak hazırlanan yönerge ile düzenlenir.
 
@@ -1214,13 +1214,13 @@ b) Amirin veya tabibin gerekli gördüğü hallerde.
 
 #### Adayların fiziki değerlendirmesi
 
-**EK MADDE 2 –** (Ek: 22/9/2017 - 2017/10844 K.)
+**EK MADDE 2 –** **(Ek: 22/9/2017 - 2017/10844 K.)**
 
 (1) Türk Silahlı Kuvvetlerine alınacak personel ve öğrenci adayları Millî Savunma Bakanlığınca kurulan komisyonlar marifetiyle boy ve kilo yönünden ek-A’da yer alan tabloya göre ilk olarak fiziki değerlendirmeye tabi tutulabilir. Fiziki değerlendirmeyi geçemeyenler personel ve öğrenci adayı olamaz.
 
 #### Hastalıklar Listesinde karşılığı bulunmayan vakalara ilişkin nihai karar yetkisi
 
-**EK MADDE 3 –** (Ek: 22/9/2017 - 2017/10844 K.)
+**EK MADDE 3 –** **(Ek: 22/9/2017 - 2017/10844 K.)**
 
 (1) Eğitim ve araştırma hastanelerinden sevk edilmek kaydıyla Hastalıklar Listesinde karşılığı bulunmayan vakalar ile bu Yönetmeliğin 47 nci maddesi kapsamında gereken nihai kararları vermek üzere, Sağlık Bakanlığınca yetkilendirilen A-I grubu eğitim ve araştırma hastaneleri bünyesinde komisyonlar oluşturulur. Bu komisyonların çalışma usul ve esasları yönerge ile düzenlenir. Sağlık Bakanlığınca talep edilmesi durumunda bu komisyonlara Millî Savunma Bakanlığı ve İçişleri Bakanlığı tarafından danışman üye görevlendirilebilir.
 
@@ -1238,7 +1238,7 @@ b) Amirin veya tabibin gerekli gördüğü hallerde.
 
 ### EK-A
 
-(Değişik: 22/9/2017 - 2017/10844 K.)
+**(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 17 ve Üzeri Yaş İçin Boy ve Ağırlık Sınırları Tablosu
 
@@ -1313,7 +1313,7 @@ b) Amirin veya tabibin gerekli gördüğü hallerde.
 
 ### ÇİZELGELERİNİN KULLANIMINA İLİŞKİN AÇIKLAMALAR
 
-Hastalıklar Listesi: Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı personeli ve personel adaylarının sağlık yeteneklerini belirlemek amacıyla hazırlanmıştır. Hastalıklar, ağırlık derecesine göre (A), (B) ve (D) dilimleriyle bu dilimlerdeki fıkralara ayrılarak sınıflandırılmıştır. Tedavi ve nekahet halleri ise (C) diliminde belirlenmiştir. (Ek cümle:RG-10/10/2024-32688-C.K-9015/24 md.) (C) dilimi adaylar için kullanılmaz.Sınıflandırma veya Branş Belirleme Çizelgeleri: Sınıflara veya branşlara ve görev niteliklerine göre (1) ve (2) numaralı olmak üzere iki gruptan oluşmaktadır. Bu çizelgelerde Kara, Deniz ve Hava Kuvvetleri Komutanlıkları, Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığındaki bütün sınıflar veya branşlar belirtilmiş ve Hastalıklar Listesindeki (A), (B) ve (D) dilimlerinin sınıf veya branş ve rütbelere göre karşılıkları sıralanmıştır.
+Hastalıklar Listesi: Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı personeli ve personel adaylarının sağlık yeteneklerini belirlemek amacıyla hazırlanmıştır. Hastalıklar, ağırlık derecesine göre (A), (B) ve (D) dilimleriyle bu dilimlerdeki fıkralara ayrılarak sınıflandırılmıştır. Tedavi ve nekahet halleri ise (C) diliminde belirlenmiştir. **(Ek cümle:RG-10/10/2024-32688-C.K-9015/24 md.)** (C) dilimi adaylar için kullanılmaz.Sınıflandırma veya Branş Belirleme Çizelgeleri: Sınıflara veya branşlara ve görev niteliklerine göre (1) ve (2) numaralı olmak üzere iki gruptan oluşmaktadır. Bu çizelgelerde Kara, Deniz ve Hava Kuvvetleri Komutanlıkları, Jandarma Genel Komutanlığı ile Sahil Güvenlik Komutanlığındaki bütün sınıflar veya branşlar belirtilmiş ve Hastalıklar Listesindeki (A), (B) ve (D) dilimlerinin sınıf veya branş ve rütbelere göre karşılıkları sıralanmıştır.
 
 A. General, Amiral, Subay ve Astsubayların Hastalıklarına Göre Sınıflandırma veya Branş Belirleme Çizelgelerinin Kullanımı
 
@@ -1537,7 +1537,7 @@ D) 1. Görme derecesi bu Listenin 1 inci maddesinin (B) diliminden az olan korne
 
 A) 1. Bir veya iki gözde gözyaşı yolları ve kesesinin deformiteleri ve fonksiyon bozukluklarına bağlı göz yaşarmaları.
 
-AÇIKLAMA: (Ek:RG-10/10/2024-32688-C.K-9015/25 md.) Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar ise göreve devam ederler.
+AÇIKLAMA: **(Ek:RG-10/10/2024-32688-C.K-9015/25 md.)** Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar ise göreve devam ederler.
 
 B) 1. Her iki gözde dakrio-sistorinostomi ameliyatından istifade etmemiş göz yaşarması veya her iki gözyaşı kesesinin ameliyatla alınmış olması.
 
@@ -1549,15 +1549,15 @@ D) Bu dilime uyan hastalık yoktur.
 
 A) 1. Görme derecesi bu Listenin 1 inci maddesinin (A) dilimi kadar olan şaşılıklar.
 
-AÇIKLAMA: (Ek:RG-10/10/2024-32688-C.K-9015/26 md.) Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar ise göreve devam ederler.
+AÇIKLAMA: **(Ek:RG-10/10/2024-32688-C.K-9015/26 md.)** Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar ise göreve devam ederler.
 
 2. Bir gözde tek kasın paralizisi.
 
-AÇIKLAMA: (Ek:RG-10/10/2024-32688-C.K-9015/26 md.) Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar ise göreve devam ederler.
+AÇIKLAMA: **(Ek:RG-10/10/2024-32688-C.K-9015/26 md.)** Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar ise göreve devam ederler.
 
 3. Görme derecesi bu Listenin 1 inci maddesinin (A) dilimi kadar olan nistagmuslar.
 
-AÇIKLAMA: (Ek:RG-10/10/2024-32688-C.K-9015/26 md.) Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar ise göreve devam ederler.
+AÇIKLAMA: **(Ek:RG-10/10/2024-32688-C.K-9015/26 md.)** Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar ise göreve devam ederler.
 
 B) 1. Fovea dışı fiksasyonu olan ve görme derecesi bu Listenin 1 inci maddesinin (B) dilimi kadar olan şaşılıklar.
 
@@ -1605,7 +1605,7 @@ D) 1. Camlarla düzeltildikten sonra görme derecesi bu Listenin 1 inci maddesin
 
 5. Camlarla düzeltildikten sonra görme derecesi bu Listenin 1 inci maddesinin (D) dilimi kadar olan bir veya iki gözde vitrektomi ameliyatlıları.
 
-6. (Değişik:RG-15/4/2020-31100-C.K-2413/22 md.) Görme keskinliği bu Listenin 1 inci maddesinin (D) dilimi kadar olan bir ya da iki gözde penetran keratoplasti ameliyatları.
+6. **(Değişik:RG-15/4/2020-31100-C.K-2413/22 md.)** Görme keskinliği bu Listenin 1 inci maddesinin (D) dilimi kadar olan bir ya da iki gözde penetran keratoplasti ameliyatları.
 
 ### MADDE 7
 
@@ -1711,7 +1711,7 @@ D) 1. Görme derecesi bu Listenin 1 inci maddesinin (B) diliminden az olan koroi
 
 A) 1. Santral sinir sisteminin ya da örtülerinin (dura, araknoid ve benzeri) ve vasküler yapılarının (vasküler patolojiler ve tümörler hariç) hafif derecedeki fonksiyon bozuklukları ya da sekelleri (Nörolojik veya psikiyatrik bulgu vermeyen Arnold-Chiari malformasyonu, hidrosefali ve tüm intrakranial araknoid kistler bu madde kapsamında değerlendirilecektir.).
 
-AÇIKLAMA: (Ek:RG-15/4/2020-31100-C.K-2413/23 md.) Fonksiyon bozukluğu yapmamış hafif düzeydeki fizyolojik tremor, dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler ile öğrenci alımına engel teşkil etmez.
+AÇIKLAMA: **(Ek:RG-15/4/2020-31100-C.K-2413/23 md.)** Fonksiyon bozukluğu yapmamış hafif düzeydeki fizyolojik tremor, dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler ile öğrenci alımına engel teşkil etmez.
 
 B) 1. Santral sinir sisteminin, örtülerinin ve vasküler yapılarının orta derecede fonksiyon bozukluğu yapan hastalıkları ya da sekelleri, santral sinir sisteminin tedavi edilmiş veya edilmemiş arteriovenöz malformasyon, kavernöz hemangiom, anevrizma ve iyi huylu tümörleri [Nörolojik ve psikiyatrik bulgu veren tüm intrakranial araknoid kistler, Evan’s oranı (frontal hornlar arasındaki mesafenin maksimum biparyetal çapa oranı) %30’dan fazla olan hidrosefali, nörolojik veya psikiyatrik bulgu veren hidrosefali, şant ameliyatı ile düzeltilmiş hidrosefali, radyolojik olarak gösterilen nörolojik defisit yapmış veya yapmamış siringomyeli, kafatası kemiklerinin santral sinir sistemine bası yapan iyi huylu tümörleri bu madde kapsamında değerlendirilecektir.].
 
@@ -1745,11 +1745,11 @@ A) 1. Epilepsiler dışında kalan sinir sisteminin hafif derecedeki paroksismal
 
 4. Spesifik EEG veya görüntüleme bulgusu olmayan, ancak anamnezinden veya tıbbi belgelerinden nöbetlerinin seyrek olduğu anlaşılan epileptik hastalar.
 
-AÇIKLAMA: (Ek:RG-10/10/2024-32688-C.K-9015/27 md.) Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar da göreve devam edemezler.
+AÇIKLAMA: **(Ek:RG-10/10/2024-32688-C.K-9015/27 md.)** Bu hastalığı olanlar Özel Kuvvetler Tim Kadrolarına seçilemezler. Görevde olanlar da göreve devam edemezler.
 
 B) 1. Nöroloji uzmanı tarafından nöbeti gözlenen veya klinikte yattığı dönemde yapılan video kayıtlarına göre nöroloji uzmanınca epileptik olduğu anlaşılan tüm epileptik nöbetler.
 
-2. (Değişik: 22/9/2017 - 2017/10844 K.) Anamnezi epilepsi ile uyumlu olan ve bu tanıyla takip ve tedavi edildiğini belirten, nöroloji uzmanına kesin fikir veren resmi sağlık kuruluşlarından alınan onaylı rapor ile epilepsi tanısı konulmuş, takip ve tedavi edilmekte olan hastalar.
+2. **(Değişik: 22/9/2017 - 2017/10844 K.)** Anamnezi epilepsi ile uyumlu olan ve bu tanıyla takip ve tedavi edildiğini belirten, nöroloji uzmanına kesin fikir veren resmi sağlık kuruluşlarından alınan onaylı rapor ile epilepsi tanısı konulmuş, takip ve tedavi edilmekte olan hastalar.
 
 AÇIKLAMA: Rapor içeriği ve raporun verildiği sağlık kuruluşu sağlık kurulu raporunda belirtilmelidir.
 
@@ -1811,19 +1811,19 @@ C) Bu maddenin (B) ve (D) dilimlerinde yer alan hastalıkların tedavi, izlem ve
 
 D) 1. Bir hecmeden fazla tekrarlayan veya kronik nitelik kazanmış psikotik bozukluklar, bir hecmeden fazla tekrarlayan bipolar bozukluklar.
 
-AÇIKLAMA: (Ek: 22/9/2017 - 2017/10844 K.) Resmi sağlık kuruluşlarından onaylı raporlar ile kanıtlanabilir tanısı olan hastalar.
+AÇIKLAMA: **(Ek: 22/9/2017 - 2017/10844 K.)** Resmi sağlık kuruluşlarından onaylı raporlar ile kanıtlanabilir tanısı olan hastalar.
 
 2. Psikotik ataklarla seyreden ağır kişilik bozuklukları (şizoid, şizotipal, paranoid ve borderline kişilik bozuklukları ve benzeri).
 
-AÇIKLAMA: (Ek: 22/9/2017 - 2017/10844 K.) Resmi sağlık kuruluşlarından onaylı raporlar ile kanıtlanabilir tanısı olan hastalar.
+AÇIKLAMA: **(Ek: 22/9/2017 - 2017/10844 K.)** Resmi sağlık kuruluşlarından onaylı raporlar ile kanıtlanabilir tanısı olan hastalar.
 
 ### MADDE 16
 
 A) 1. Geçirilmiş nevrotik bozukluklar (anksiyete, depresif, obsesif spektrum, travma ve strese bağlı bozukluklar, somatoform, dissosiyatif, yeme bozuklukları ve bunların alt tipleri).
 
-AÇIKLAMA: (Değişik:RG-13/9/2025-33016-CK-10392/2 md.)
+AÇIKLAMA: **(Değişik:RG-13/9/2025-33016-CK-10392/2 md.)**
 
-AÇIKLAMA-1 (Ek:RG-10/10/2024-32688-C.K-9015/28 md.) Bu fıkra kapsamında ele alınabilecek ruhsal bozukluklarda hastalık öyküsü ve tıbbi kayıtlar dikkate alınarak geçmiş psikiyatrik tanı ile ilgili içerik, seyir ve prognostik faktörler değerlendirilir, gerekirse geçmiş psikiyatrik tanılara ilişkin epikriz talep edilir. Geçmiş psikiyatrik tanı reaktif ve tekrarlamayan bir durum gösteriyorsa ve üç aydan kısa süreli tedavi almışsa, geçmiş tıbbi kayıtlarda bu duruma ilişkin hastane yatışı, psikotik belirtiler, intihar girişimi, madde kullanımı, dürtüsellik, kendine zarar verici davranışlar tanımlanmıyorsa, hâlen ruhsal muayene ve/veya psikometrik inceleme sonuçlarına göre psikopatolojik bir unsur saptanmamışsa psikiyatri uzmanı tarafından “sağlam” kabul edilir.
+AÇIKLAMA-1 **(Ek:RG-10/10/2024-32688-C.K-9015/28 md.)** Bu fıkra kapsamında ele alınabilecek ruhsal bozukluklarda hastalık öyküsü ve tıbbi kayıtlar dikkate alınarak geçmiş psikiyatrik tanı ile ilgili içerik, seyir ve prognostik faktörler değerlendirilir, gerekirse geçmiş psikiyatrik tanılara ilişkin epikriz talep edilir. Geçmiş psikiyatrik tanı reaktif ve tekrarlamayan bir durum gösteriyorsa ve üç aydan kısa süreli tedavi almışsa, geçmiş tıbbi kayıtlarda bu duruma ilişkin hastane yatışı, psikotik belirtiler, intihar girişimi, madde kullanımı, dürtüsellik, kendine zarar verici davranışlar tanımlanmıyorsa, hâlen ruhsal muayene ve/veya psikometrik inceleme sonuçlarına göre psikopatolojik bir unsur saptanmamışsa psikiyatri uzmanı tarafından “sağlam” kabul edilir.
 
 AÇIKLAMA-2: Dış kaynaktan alınacak subay, astsubay, uzman erbaş, sözleşmeli erbaş/er adayları ile öğrenci adayları için AÇIKLAMA-1 de belirtilen şartlara ilaveten son üç yıla ait psikiyatrik bir tanı/tedavi kaydı da yoksa psikiyatri uzmanı tarafından “sağlam” kabul edilir.
 
@@ -1875,11 +1875,11 @@ AÇIKLAMA: Askerlik hizmetinin gerektirdiği uyum becerisini sağlayamadığı, 
 
 2. Madde kullanım bozukluğu.
 
-AÇIKLAMA: (Ek:RG-15/4/2020-31100-C.K-2413/24 md.) Güncel tanı ve sınıflandırma kılavuzlarında tanımlanan kriterleri karşılayan olgular.
+AÇIKLAMA: **(Ek:RG-15/4/2020-31100-C.K-2413/24 md.)** Güncel tanı ve sınıflandırma kılavuzlarında tanımlanan kriterleri karşılayan olgular.
 
 3. Mental retardasyon ve zeka yetersizlikleri.
 
-AÇIKLAMA: (Ek: 22/9/2017 - 2017/10844 K.) IQ ve diğer zeka testleri ile kanıtlanmış durumlar ve/veya vasi belgesi bulunan hastalar.
+AÇIKLAMA: **(Ek: 22/9/2017 - 2017/10844 K.)** IQ ve diğer zeka testleri ile kanıtlanmış durumlar ve/veya vasi belgesi bulunan hastalar.
 
 4. Cinsel kimlik ve davranış bozukluğu.
 
@@ -1909,9 +1909,9 @@ AÇIKLAMA: Bu maddenin (D) diliminde tanımlananlar dışında kalan ve işlevse
 
 4. Geçirilmiş, remisyonda ya da hafif düzeyde dikkat eksikliği, hiperaktivite bozukluğu.[48]
 
-AÇIKLAMA (Değişik:RG-13/9/2025-33016-CK-10392/3 md.)
+AÇIKLAMA **(Değişik:RG-13/9/2025-33016-CK-10392/3 md.)**
 
-AÇIKLAMA-1: (Ek:RG-10/10/2024-32688-C.K-9015/29 md.)
+AÇIKLAMA-1: **(Ek:RG-10/10/2024-32688-C.K-9015/29 md.)**
 
 Bu fıkra kapsamında ele alınabilecek vakalarda geçmiş öykü ve tıbbi kayıtlar dikkate alınarak geçmiş tanı ile ilgili içerik, seyir ve prognostik faktörler değerlendirilir, gerekirse geçmiş psikiyatrik tanılara ilişkin epikriz talep edilir. Bu tanı kapsamında geçmiş tedavinin üç aydan kısa sürmesi ve tekrarlamaması, eşlik eden diğer bir psikiyatrik tanısı olmaması, hastane yatışı olmaması, geçmiş tıbbi kayıtlarda psikotik belirtiler, dürtüsellik, madde kullanımı, intihar girişimi, kendine zarar verici davranışlar tanımlanmaması, hâlen ruhsal muayene ve/veya psikometrik inceleme sonuçlarına göre psikopatolojik bir unsur saptanmamışsa psikiyatri uzmanı tarafından “sağlam’’ kabul edilir.
 
@@ -1943,17 +1943,17 @@ AÇIKLAMA: Bu maddenin (A) diliminin (2) numaralı fıkrası dışında kalan ol
 
 ### MADDE 19[49]
 
-AÇIKLAMA: (Değişik:RG-15/4/2020-31100-C.K-2413/25 md.) Bu maddenin değerlendirilmesinde kullanılan ortalama işitme eşikleri, saf ses ortalamalarını (500 Hz, 1000 Hz, 2000 Hz) ifade etmektedir. Bu maddede belirtilen aralıklarda tam karşılığı bulunmayan işitme seviyelerinde, (A) diliminden daha iyi işitme kayıpları sağlam kabul edilir, (B) diliminden daha iyi işitme kayıpları (A) diliminde kabul edilir.
+AÇIKLAMA: **(Değişik:RG-15/4/2020-31100-C.K-2413/25 md.)** Bu maddenin değerlendirilmesinde kullanılan ortalama işitme eşikleri, saf ses ortalamalarını (500 Hz, 1000 Hz, 2000 Hz) ifade etmektedir. Bu maddede belirtilen aralıklarda tam karşılığı bulunmayan işitme seviyelerinde, (A) diliminden daha iyi işitme kayıpları sağlam kabul edilir, (B) diliminden daha iyi işitme kayıpları (A) diliminde kabul edilir.
 
 A) 1. Bir kulağın sağlam olması durumunda (0-25 dB arası) diğer kulağın total olmayan işitme kayıpları.
 
-2. (Değişik:RG-15/4/2020-31100-C.K-2413/25 md.) Her iki kulağın fısıltı sesini 2 metre ve daha uzak mesafeden [26 dB’den 40 dB (40 dB hariç)’e kadar,] işitecek işitme kayıpları.
+2. **(Değişik:RG-15/4/2020-31100-C.K-2413/25 md.)** Her iki kulağın fısıltı sesini 2 metre ve daha uzak mesafeden [26 dB’den 40 dB (40 dB hariç)’e kadar,] işitecek işitme kayıpları.
 
 3. Bir veya iki kulakta 4000 Hz ve daha yüksek frekanstan itibaren 60 dB’in üstünde nörosensoriyel işitme kayıpları.
 
-4. (Ek:RG-15/4/2020-31100-C.K-2413/25 md.) Bir kulağın işitmesinin 26-40 dB (40 dB hariç), diğer kulağın işitmesinin ise 40-65 dB arasında olduğu işitme kayıpları.
+4. **(Ek:RG-15/4/2020-31100-C.K-2413/25 md.)** Bir kulağın işitmesinin 26-40 dB (40 dB hariç), diğer kulağın işitmesinin ise 40-65 dB arasında olduğu işitme kayıpları.
 
-B) (Değişik:RG-15/4/2020-31100-C.K-2413/25 md.) 1. Bir kulağın işitmesinin 26-65 dB (65 dB hariç) arasında olduğu ve diğer kulağın fısıltı sesini 1 metre ve daha kısa (65 dB ve daha fazla) mesafeden işittiği durumları.
+B) **(Değişik:RG-15/4/2020-31100-C.K-2413/25 md.)** 1. Bir kulağın işitmesinin 26-65 dB (65 dB hariç) arasında olduğu ve diğer kulağın fısıltı sesini 1 metre ve daha kısa (65 dB ve daha fazla) mesafeden işittiği durumları.
 
 2. Her iki kulağın fısıltı sesini 1 ila 2 metre (40 dB(dâhil)-65 dB (hariç) arası) mesafeden işitmesi.
 
@@ -1969,15 +1969,15 @@ D) 1. (Değişik:RG-15/4/2020-31100-C.K-2413/25 md Her iki kulağın fısıltı 
 
 ### MADDE 20
 
-A) 1. (Değişik:RG-15/4/2020-31100-C.K-2413/26 md.) İşitme kuvveti sağlam seviyesinde veya 19 uncu maddenin (A) dilimi kadar olan bir veya iki taraflı, konjenital, enfeksiyöz, enflamatuvar ya da travmatik dış kulak yolları darlıkları ya da hafif derecedeki sayvan şekil bozuklukları.
+A) 1. **(Değişik:RG-15/4/2020-31100-C.K-2413/26 md.)** İşitme kuvveti sağlam seviyesinde veya 19 uncu maddenin (A) dilimi kadar olan bir veya iki taraflı, konjenital, enfeksiyöz, enflamatuvar ya da travmatik dış kulak yolları darlıkları ya da hafif derecedeki sayvan şekil bozuklukları.
 
-2. (Mülga:RG-15/4/2020-31100-C.K-2413/26 md.)
+2. **(Mülga:RG-15/4/2020-31100-C.K-2413/26 md.)**
 
 B) 1. İşitme kuvvetini bu Listenin 19 uncu maddesinin (B) dilimi kadar azaltan dış kulak yollarının (bir veya iki taraflı) travmatik veya civar organların kronik enfeksiyonlarına bağlı ya da konjenital kaynaklı olan tedavisi imkânsız darlıkları, şekil bozuklukları.
 
 2. Dış kulak yolu normal olmak şartıyla bir veya iki tarafta kulak kepçesinin yokluğu, ileri derecede deforme olması veya yok hükmünde olması.
 
-3. (Değişik:RG-15/4/2020-31100-C.K-2413/26 md.) Diğer kulak sağlam seviyesinde veya 19 uncu maddenin (A) dilimi kadar olmakla birlikte hasta kulakta fısıltı sesini 1 metrenin altında (65 dB ve daha fazla) duyacak derecede işitme kaybına neden olan tek taraflı kulak yolunun travmatik veya civar organlarının kronik enfeksiyonlarına bağlı ya da konjenital kaynaklı tedavisi imkânsız darlıkları, ileri derecedeki aurikula deformiteleri.
+3. **(Değişik:RG-15/4/2020-31100-C.K-2413/26 md.)** Diğer kulak sağlam seviyesinde veya 19 uncu maddenin (A) dilimi kadar olmakla birlikte hasta kulakta fısıltı sesini 1 metrenin altında (65 dB ve daha fazla) duyacak derecede işitme kaybına neden olan tek taraflı kulak yolunun travmatik veya civar organlarının kronik enfeksiyonlarına bağlı ya da konjenital kaynaklı tedavisi imkânsız darlıkları, ileri derecedeki aurikula deformiteleri.
 
 C) Bu maddenin (A), (B), (D) dilimlerinde yer alan hastalıkların tedavi ve nekahet halleri.
 
@@ -1993,7 +1993,7 @@ A) 1. Orta kulağın işitme kuvvetini bozmayan veya bu Listenin 19 uncu maddesi
 
 4. İşitme kuvvetini bu Listenin 19 uncu maddesinin (A) dilimi kadar azaltan basit mastoidektomi, osiküloplasti, timpanotomi ve timpanoplastiler.
 
-5. (Ek: 22/9/2017 - 2017/10844 K.) Semptom veren ancak objektif testlerle doğrulanamayan hareket hastalığı ve benzeri, periferik tipte vestibüler hastalıklar (Deniz Kuvvetleri Komutanlığı ve Sahil Güvenlik Komutanlığı personeli için gemi tabibi veya sağlık personeli ve gemi komutanı tarafından imzalanmış seyir gözlem raporunda deniz şartlarındaki semptomların belgelenmesi gerekir.).
+5. **(Ek: 22/9/2017 - 2017/10844 K.)** Semptom veren ancak objektif testlerle doğrulanamayan hareket hastalığı ve benzeri, periferik tipte vestibüler hastalıklar (Deniz Kuvvetleri Komutanlığı ve Sahil Güvenlik Komutanlığı personeli için gemi tabibi veya sağlık personeli ve gemi komutanı tarafından imzalanmış seyir gözlem raporunda deniz şartlarındaki semptomların belgelenmesi gerekir.).
 
 B) 1. Orta kulağın işitme kuvvetini bu Listenin 19 uncu maddesinin (B) dilimi kadar azaltan kataral, sikatrisyel, adeziv ve sklerotik iltihapları, otoskleroz, labirent atrofileri ve labirenter hidropslar.
 
@@ -2001,7 +2001,7 @@ B) 1. Orta kulağın işitme kuvvetini bu Listenin 19 uncu maddesinin (B) dilimi
 
 3. Bir kulağın sağlam veya işitme kuvvetinin bu Listenin 19 uncu maddesinin (A) dilimi kadar olduğu durumlarda, diğer kulağın dış kulak yolu arka duvar bütünlüğünün bozulduğu ameliyatlar (radikal veya modifiye radikal mastoidektomiler).
 
-4. (Ek:RG-15/4/2020-31100-C.K-2413/27 md.) Bilgisayarlı tomografi ve difüzyon MR görüntüleme ile radyolojik olarak kesin tanısı koyulmuş, basit mastoidektomi ile giderilemeyecek derecede yaygın tek taraflı kolesteatomlu kronik otit.
+4. **(Ek:RG-15/4/2020-31100-C.K-2413/27 md.)** Bilgisayarlı tomografi ve difüzyon MR görüntüleme ile radyolojik olarak kesin tanısı koyulmuş, basit mastoidektomi ile giderilemeyecek derecede yaygın tek taraflı kolesteatomlu kronik otit.
 
 C) Bu maddenin (A), (B) ve (D) dilimlerinde yer alan hastalıkların tedavi ve nekahet halleri.
 
@@ -2013,13 +2013,13 @@ D) 1. Orta kulağın işitme kuvvetini bu Listenin 19 uncu maddesinin (D) dilimi
 
 4. İşitme seviyesine bakılmaksızın, en az bir yıl süreyle takibi yapılmış, objektif testlerle doğrulanan ve semptom veren periferik tipte bilateral vestibüler hastalıklar.
 
-5. (Ek:RG-15/4/2020-31100-C.K-2413/27 md.) Bilgisayarlı tomografi ve difüzyon MR görüntüleme ile radyolojik olarak kesin tanısı koyulmuş, basit mastoidektomi ile giderilemeyecek derecede yaygın iki taraflı kolesteatomlu kronik otit.
+5. **(Ek:RG-15/4/2020-31100-C.K-2413/27 md.)** Bilgisayarlı tomografi ve difüzyon MR görüntüleme ile radyolojik olarak kesin tanısı koyulmuş, basit mastoidektomi ile giderilemeyecek derecede yaygın iki taraflı kolesteatomlu kronik otit.
 
 ### MADDE 22
 
 A) 1. Konka hipertrofileri, burun polipleri, nefes alma ve konuşmayı güçleştiren burun boşluklarının septum deviasyonları, 1 cm2’den büyük veya semptomatik nazal septum perforasyonları (Nefes alma ve konuşmayı güçleştirmeyen septum deviasyonları, paranazal sinüslerin havalı boşluklarının yarısından azını oblitere eden iyi huylu kistik lezyonları, mukozal kalınlaşmaları ve akut enfeksiyonları sağlam kabul edilir.).
 
-2. (Değişik:RG-15/4/2020-31100-C.K-2413/28 md.) Tedavi ile düzelebilen, yüzde kalıcı şekil bozukluğu ve komplikasyon yapmamış, burun boşluğunun, paranazal sinüslerin ve nazofarenksin (osteom, anjiofibrom, adenom, inverted papillom fibroösseöz lezyonlar ve benzeri) iyi huylu tümörleri. (Sinüs havalanmasını bozmamış asemptomatik osteomlar sağlam kabul edilir.)
+2. **(Değişik:RG-15/4/2020-31100-C.K-2413/28 md.)** Tedavi ile düzelebilen, yüzde kalıcı şekil bozukluğu ve komplikasyon yapmamış, burun boşluğunun, paranazal sinüslerin ve nazofarenksin (osteom, anjiofibrom, adenom, inverted papillom fibroösseöz lezyonlar ve benzeri) iyi huylu tümörleri. (Sinüs havalanmasını bozmamış asemptomatik osteomlar sağlam kabul edilir.)
 
 B) 1. Burun boşluklarının konuşmayı güçleştiren, ağızdan nefes almayı gerektiren, tedavi ile giderilemeyen şekil bozuklukları.
 
@@ -2085,7 +2085,7 @@ D) 1. Yutmayı önemli derecede bozan, ameliyatla düzeltilmesi imkânsız, fare
 
 ### MADDE 25
 
-A) 1. (Değişik: RG-15/4/2020-31100-C.K-2413/29 md.) Dudağın ameliyatla düzeltilebilen tek ve iki taraflı yarıkları, anomalileri, hastalıkları, yarık sekelleri, iyi ve kötü huylu tümörleri (bir yıl süre ile remisyonda kalmış).
+A) 1. **(Değişik: RG-15/4/2020-31100-C.K-2413/29 md.)** Dudağın ameliyatla düzeltilebilen tek ve iki taraflı yarıkları, anomalileri, hastalıkları, yarık sekelleri, iyi ve kötü huylu tümörleri (bir yıl süre ile remisyonda kalmış).
 
 2. Burnun ameliyatla düzeltilebilen doğuştan büyüklükleri, şekil bozuklukları, anomalileri, sonradan olma kusurları ile çeşitli nedenlerle meydana gelmiş burun ucu şekil bozuklukları, kısa kolumella ve yaygın burun kanadı bozuklukları.
 
@@ -2223,13 +2223,13 @@ D) 1. İleri derecede alveoler kret kayıpları sonucunda protezle ve ameliyatla
 
 ### MADDE 29
 
-A) 1. (Değişik:RG-15/4/2020-31100-C.K-2413/30 md.) Çeşitli nedenlerle oluşmuş, silahlı hizmete engel olmayan, lokalize ve az sayıda iyi huylu deri tümörleri, pigmente veya depigmente nevusler, hemanjiomlar, keloidler, sikatrisler ve yanık sekelleri (yüz bölgesinde 4 cm2’den, diğer vücut bölgelerinde 20 cm2’den büyük olanlar), tatuajlar (yüz bölgesi, baş bölgesi, tüm boyun ve el parmak uçlarından itibaren dirsekler dahil kollarda kısa kollu gömlek ve dizden itibaren etek ile görünen tatuajlar ile bu bölgelerin dışında vücudun görünmeyen bölgelerinde toplamı 20 cm2’den büyük olanlar).
+A) 1. **(Değişik:RG-15/4/2020-31100-C.K-2413/30 md.)** Çeşitli nedenlerle oluşmuş, silahlı hizmete engel olmayan, lokalize ve az sayıda iyi huylu deri tümörleri, pigmente veya depigmente nevusler, hemanjiomlar, keloidler, sikatrisler ve yanık sekelleri (yüz bölgesinde 4 cm2’den, diğer vücut bölgelerinde 20 cm2’den büyük olanlar), tatuajlar (yüz bölgesi, baş bölgesi, tüm boyun ve el parmak uçlarından itibaren dirsekler dahil kollarda kısa kollu gömlek ve dizden itibaren etek ile görünen tatuajlar ile bu bölgelerin dışında vücudun görünmeyen bölgelerinde toplamı 20 cm2’den büyük olanlar).
 
-AÇIKLAMA-1: (Ek:RG-15/4/2020-31100-C.K-2413/30 md.) Alan hesaplanırken bu maddede belirtilen tüm izler ve tatuajlar, alana en yakın sonucu verecek şekilde tek seferde dikdörtgen, üçgen veya daire içine alınarak alan hesaplanacak. Aynı kategorideki izlerin veya tatuajların ayrı ayrı alanı hesaplanıp toplanacak ve çıkan toplam sonuca göre karar verilecektir.
+AÇIKLAMA-1: **(Ek:RG-15/4/2020-31100-C.K-2413/30 md.)** Alan hesaplanırken bu maddede belirtilen tüm izler ve tatuajlar, alana en yakın sonucu verecek şekilde tek seferde dikdörtgen, üçgen veya daire içine alınarak alan hesaplanacak. Aynı kategorideki izlerin veya tatuajların ayrı ayrı alanı hesaplanıp toplanacak ve çıkan toplam sonuca göre karar verilecektir.
 
-AÇIKLAMA-2: (Ek:RG-15/4/2020-31100-C.K-2413/30 md.) Depigmente nevüs ve Becker nevüsü, dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler ile öğrenci alımına engel teşkil etmez.
+AÇIKLAMA-2: **(Ek:RG-15/4/2020-31100-C.K-2413/30 md.)** Depigmente nevüs ve Becker nevüsü, dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler ile öğrenci alımına engel teşkil etmez.
 
-AÇIKLAMA-3: (Ek:RG-10/10/2024-32688-C.K-9015/30 md.) Vücudun görünmeyen bölgelerinde bulunan tatuajlar sözleşmeli erbaş ve er adayları için sağlam kabul edilir.
+AÇIKLAMA-3: **(Ek:RG-10/10/2024-32688-C.K-9015/30 md.)** Vücudun görünmeyen bölgelerinde bulunan tatuajlar sözleşmeli erbaş ve er adayları için sağlam kabul edilir.
 
 2. Hareketlere güçlük vermeyen, tümörlü, pigmentli nörofibromatozis.
 
@@ -2317,7 +2317,7 @@ AÇIKLAMA: Bu fıkra en az bir defa ertesi yıla bırakma ya da bir yıl sevk ge
 
 AÇIKLAMA: Bu fıkra en az bir defa ertesi yıla bırakma ya da bir yıl sevk geciktirmesi işleminden sonra uygulanır.
 
-4. (Ek:RG-10/10/2024-32688-C.K-9015/31 md.) Akondroplazi (Cücelik)
+4. **(Ek:RG-10/10/2024-32688-C.K-9015/31 md.)** Akondroplazi (Cücelik)
 
 ### BOYA GÖRE STANDART AĞIRLIK ÇİZELGESİ
 
@@ -2430,7 +2430,7 @@ A) 1. Klinik ve laboratuvar bulguları tam olarak düzelmiş romatizmal eklem ha
 
 B) 1. Klinik, laboratuvar ve/veya görüntüleme yöntemleri ile aktif olduğu tespit edilen ankilozan spondilit, enteropatik artrit, psöriatik artrit, romatoid artrit, jüvenil idiopatik artrit ve kristal artritler gibi kronik artritler veya bu hastalıklar nedeni ile biyolojik orijinli veya hedefe yönelik ilaç tedavisi almakta olan hastalar (Resmi sağlık kuruluşlarından son altı ay içerisinde alınmış durum bildirir sağlık raporu gerekir.).
 
-AÇIKLAMA: (Ek: 22/9/2017 - 2017/10844 K.) Subay, astsubay ve uzman erbaşlarda en az altı aylık tedaviye rağmen akvitasyonun baskılanmaması durumunda verilir.
+AÇIKLAMA: **(Ek: 22/9/2017 - 2017/10844 K.)** Subay, astsubay ve uzman erbaşlarda en az altı aylık tedaviye rağmen akvitasyonun baskılanmaması durumunda verilir.
 
 2. Klinik ve laboratuvar bulguları kesintisiz olarak altı ay sürmeyen ancak, son bir yıl içinde en az iki kez tekrarladığı sağlık kurulu kararı ile gösterilmiş romatizmal eklem hastalıkları.
 
@@ -2454,9 +2454,9 @@ A) 1. Tedavi ile tam olarak iyileşmiş, organ tutulumu bulgusu göstermeyen oto
 
 5. Doğumsal veya edinsel, metabolik ya da endokrin bozukluklara bağlı olmayan normal değerin altındaki kemik mineral dansite ölçümleri (Öğrenci olmaya engel teşkil etmez.).
 
-6. (Ek: 22/9/2017 - 2017/10844 K.) Otoinflamatuvar hastalık ile uyumlu anamnezi olan, ancak teşhis konulmamış veya teşhisi gösteren sağlık kurulu raporu olmayan muhtemel otoinflamatuvar hastalıklar.
+6. **(Ek: 22/9/2017 - 2017/10844 K.)** Otoinflamatuvar hastalık ile uyumlu anamnezi olan, ancak teşhis konulmamış veya teşhisi gösteren sağlık kurulu raporu olmayan muhtemel otoinflamatuvar hastalıklar.
 
-B) 1. (Değişik: 22/9/2017 - 2017/10844 K.) Klinik ve laboratuvar olarak aktif olduğu tespit edilen veya önceden ya da halihazırda organ tutulum bulgusu saptanan otoimmün hastalıklar veya diğer inflamatuvar (Sarkoidoz, erişkin başlangıçlı Still hastalığı ve relapsing polikondrit ve benzeri.) bağ dokusu hastalıkları.
+B) 1. **(Değişik: 22/9/2017 - 2017/10844 K.)** Klinik ve laboratuvar olarak aktif olduğu tespit edilen veya önceden ya da halihazırda organ tutulum bulgusu saptanan otoimmün hastalıklar veya diğer inflamatuvar (Sarkoidoz, erişkin başlangıçlı Still hastalığı ve relapsing polikondrit ve benzeri.) bağ dokusu hastalıkları.
 
 2. Kemiklerde kırığa neden olmamış doğumsal veya edinsel metabolik veya endokrin bozukluklara bağlı kemik hastalıkları (osteogenezis imperfekta, osteopetrozis, Paget hastalığı) ve/veya patolojik kırığa neden olmuş osteoporoz.
 
@@ -2524,21 +2524,21 @@ AÇIKLAMA: Sekonder tipde glikozürilerde (hipertiroidi, hiperpitüitarizm, tire
 
 B) 1. Önemli şikayete neden olan endokrin veya immün sistem hastalıklarına bağlı hipoglisemiler.
 
-2. (Değişik:RG-15/4/2020-31100-C.K-2413/31 md.) Komplikasyon yapmamış ve kontrol altına alınabilen tip 2 diabetes mellitus.
+2. **(Değişik:RG-15/4/2020-31100-C.K-2413/31 md.)** Komplikasyon yapmamış ve kontrol altına alınabilen tip 2 diabetes mellitus.
 
 C) Bu maddenin (A), (B) ve (D) dilimlerinde yer alan hastalıkların tedavi ve nekahet halleri.
 
 D) 1. Önemli şikayete neden olan ve kontrol edilemeyen hipoglisemik sendromlar.
 
-2. (Değişik:RG-15/4/2020-31100-C.K-2413/31 md.) Komplikasyon yapmamış Tip 1 diabetes mellitus.
+2. **(Değişik:RG-15/4/2020-31100-C.K-2413/31 md.)** Komplikasyon yapmamış Tip 1 diabetes mellitus.
 
-3. (Ek:RG-15/4/2020-31100-C.K-2413/31 md.) Komplikasyon yapmış Tip 1 ve Tip 2 diabetes mellitus.
+3. **(Ek:RG-15/4/2020-31100-C.K-2413/31 md.)** Komplikasyon yapmış Tip 1 ve Tip 2 diabetes mellitus.
 
 ### MADDE 41
 
 A) 1. Kişinin çalışma gücünü bozmayan, şekil bozukluğu yapmamış ve endokrin salgılarda herhangi bir belirti vermeyen iç salgı bezlerinin hastalık veya hafif derecedeki hastalık ve sekelleri (gecikmiş puberte, infertilite, tedavi ile düzelmiş hipogonadizm, kriptorsizm ameliyatlısı, erkek ve kadın menopozu, fonksiyon ve şekil bozukluğu yapmamış basit guatr, ötroit nodüler guatr, jinekomasti, meme şekil bozuklukları ve benzeri).
 
-AÇIKLAMA: (Ek:RG-24/2/2023-32114-C.K-6861/15 md.) Tiroid bezinde saptanan 10 mm’nin altındaki basit kolloidal kistler sağlam kabul edilir.
+AÇIKLAMA: **(Ek:RG-24/2/2023-32114-C.K-6861/15 md.)** Tiroid bezinde saptanan 10 mm’nin altındaki basit kolloidal kistler sağlam kabul edilir.
 
 2. Fonksiyon bozukluğu yapmamış kısmi tiroidektomiler.
 
@@ -2548,11 +2548,11 @@ AÇIKLAMA: (Ek:RG-24/2/2023-32114-C.K-6861/15 md.) Tiroid bezinde saptanan 10 mm
 
 B) 1. Kalıcı hipotiroidi, hipoparatiroidi gibi kişinin çalışma gücünü bozan, şekil ve/veya fonksiyon bozukluğu yapmış, iç salgı bezlerinin kronik hastalıkları ve sekelleri, fenilketonüri hariç aminoasit metabolizma hastalıkları, glikojen depo hastalıkları gibi depo hastalıkları, beslenme ve/veya lipid düşürücü ilaç kullanılmasına rağmen düşmeyen ailesel hiperlipidemiler ve tıbbi tedaviye rağmen klinik ve biyokimyasal remisyonun altı aydan daha uzun süre sağlanamadığı tirotoksikozlar.
 
-AÇIKLAMA-1: (Ek:RG-15/4/2020-31100-C.K-2413/32 md.) Uçucularda 67 nci madde hükümleri uygulanır.[56]
+AÇIKLAMA-1: **(Ek:RG-15/4/2020-31100-C.K-2413/32 md.)** Uçucularda 67 nci madde hükümleri uygulanır.[56]
 
-AÇIKLAMA-2: (Ek:RG-10/10/2024-32688-C.K-9015/33 md.) 6 ay beslenme ve/veya lipid düşürücü ilaç kullanılmasına rağmen, gerilemeyen hiperlipidemiler.
+AÇIKLAMA-2: **(Ek:RG-10/10/2024-32688-C.K-9015/33 md.)** 6 ay beslenme ve/veya lipid düşürücü ilaç kullanılmasına rağmen, gerilemeyen hiperlipidemiler.
 
-AÇIKLAMA-3: (Ek:RG-10/10/2024-32688-C.K-9015/33 md.) 6 ay tedaviye rağmen gerilemeyen hipotroidi.
+AÇIKLAMA-3: **(Ek:RG-10/10/2024-32688-C.K-9015/33 md.)** 6 ay tedaviye rağmen gerilemeyen hipotroidi.
 
 C) Bu maddenin (A), (B) ve (D) dilimlerinde yer alan hastalıkların tedavi ve nekahet halleri.
 
@@ -2562,7 +2562,7 @@ D) 1. Vücut vazifelerini önemli derecede bozan, kişinin çalışma gücünü 
 
 A) 1. Sebebi bulunmayan ve organik kalp hastalığına bağlı olmayan fizyolojik üfürümler.
 
-AÇIKLAMA: (Ek: 22/9/2017 - 2017/10844 K.) Kardiyak fonksiyon bozukluğu yapmamış minimal kalp kapak yetmezlikleri askeri öğrenci adaylarında sağlam kabul edilir.
+AÇIKLAMA: **(Ek: 22/9/2017 - 2017/10844 K.)** Kardiyak fonksiyon bozukluğu yapmamış minimal kalp kapak yetmezlikleri askeri öğrenci adaylarında sağlam kabul edilir.
 
 2. Otonom sinir sistemi bozuklukları (aşırı terleme, labil hipertansiyon, postural hipotansiyon, vazovagal senkop), sinüzal taşikardi, sinüzal bradikardi, nörosirkülatuar asteni (Labil hipertansiyon bu Yönetmeliğin 67 nci maddesi kapsamında değerlendirilir.).
 
@@ -2580,7 +2580,7 @@ AÇIKLAMA: Kategori-1 hava aracı pilotlarında elektrofizyolojik çalışma ile
 
 8. Elektrofizyolojik çalışma ve kateter ablasyonu ile komplikasyonsuz ve nüks görülmeden tedavi edilmiş çeşitli aritmiler.
 
-AÇIKLAMA: (Ek:RG-15/4/2020-31100-C.K-2413/33 md.) Yetişmiş uçuculardan, atriyoventriküler nodal reentrant taşikardi, atriyoventriküler reentrant taşikardi ve sağ atriyal taşikardi tanıları ile ablasyon yapılanlar ile eşlik eden başka kalp hastalığı olmadığı girişimsel olmayan ve/veya girişimsel testlerle gösterilen idiopatik ventriküler erken vuru veya idiopatik ventriküler taşikardi ablasyonu yapılanlarda 3 ay sonra yapılan elektrofizyolojik çalışmayla nüks saptanmayanlar Kategori-1 hava aracı dâhil uçuşa elverişlidir.
+AÇIKLAMA: **(Ek:RG-15/4/2020-31100-C.K-2413/33 md.)** Yetişmiş uçuculardan, atriyoventriküler nodal reentrant taşikardi, atriyoventriküler reentrant taşikardi ve sağ atriyal taşikardi tanıları ile ablasyon yapılanlar ile eşlik eden başka kalp hastalığı olmadığı girişimsel olmayan ve/veya girişimsel testlerle gösterilen idiopatik ventriküler erken vuru veya idiopatik ventriküler taşikardi ablasyonu yapılanlarda 3 ay sonra yapılan elektrofizyolojik çalışmayla nüks saptanmayanlar Kategori-1 hava aracı dâhil uçuşa elverişlidir.
 
 B) 1. Arteriyel kan basıncı bazal şartlarda kırk yaşına kadar (kırk yaş dahil) 150/95 mmHg’den, kırk yaşından sonra 160/100 mmHg’den daha yüksek olan ve belirli bir süre istirahatten sonra yüksek olarak devam eden, komplikasyon yapmamış hipertansiyon olguları ile bu Listenin 42 nci maddesinin (D) diliminin (1) numaralı fıkrasında yer alan komplikasyonlardan başka grade II retinopati ve benzeri komplikasyon yapmış hipertansiyon olguları.
 
@@ -2676,7 +2676,7 @@ A) 1. Hafif yüzeysel varisler, venöz yetmezlikler, yüzeysel venöz flebitler 
 
 4. Komplikasyon yapmamış lenfödem ve diğer lenf sistemi hastalıkları.
 
-5. (Değişik: 22/9/2017 - 2017/10844 K.) Primer sütür ile müdahale yapılmış periferik damar hastalıkları veya yaralanmaları (Silahlı hizmeti etkilemeyecek şekilde olması gerekir.).
+5. **(Değişik: 22/9/2017 - 2017/10844 K.)** Primer sütür ile müdahale yapılmış periferik damar hastalıkları veya yaralanmaları (Silahlı hizmeti etkilemeyecek şekilde olması gerekir.).
 
 6. Stent ve embolizasyonlar dahil küçük cerrahi veya diğer basit yöntemler ile müdahale edilmiş, komplikasyon yapmamış damar hastalıkları.
 
@@ -2760,19 +2760,19 @@ A) 1. Hafif özofajitler (Savary-Miller evre I, II), özefagusun semptomsuz dive
 
 8. Safra kesesi ve yollarının semptomsuz konjenital anomalileri, polipleri, safra kesesi taşları, bilier diskineziler, laparotomi ve laparaskopik yapılmış kolesistektomiler, endoskopik sifinkterotomiler, endoskopik olarak safra yolu taşlarının çıkarılması, safra yollarının Alonso-Lej sınıflamasına göre tip II kistleri.
 
-AÇIKLAMA: (Ek:RG-24/2/2023-32114-C.K-6861/16 md.) Safra kesesi poliplerinin 10 mm’den küçük ve sayısının iki ve daha az olması sağlam kabul edilir (Dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli er ve öğrenci alımına engel değildir.).
+AÇIKLAMA: **(Ek:RG-24/2/2023-32114-C.K-6861/16 md.)** Safra kesesi poliplerinin 10 mm’den küçük ve sayısının iki ve daha az olması sağlam kabul edilir (Dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli er ve öğrenci alımına engel değildir.).
 
 9. Laparotomiler, askerlik görevine engel teşkil etmeyen karnın veya inguinal ya da perineal bölgenin ateşli silahla, travmayla veya delici ve kesici aletlerle yaralanmaları ve bunların komplikasyonsuz ameliyatları, komplikasyonsuz karaciğer, pankreas ve dalak rüptür ameliyatları ile primer sütür ve splenorafiler sekelsiz batın içi abse ameliyatları.
 
-10. (Değişik: 22/9/2017 - 2017/10844 K.) Uyarısız total bilirubin düzeyi normalin üst sınırı ile 3 mg/dl (3 mg/dl dahil) kadar olan ve diğer karaciğer fonksiyon testlerinin normal bulunduğu hiperbilirubinemiler.
+10. **(Değişik: 22/9/2017 - 2017/10844 K.)** Uyarısız total bilirubin düzeyi normalin üst sınırı ile 3 mg/dl (3 mg/dl dahil) kadar olan ve diğer karaciğer fonksiyon testlerinin normal bulunduğu hiperbilirubinemiler.
 
 AÇIKLAMA: Klinik olarak anlamlı olmayan semptomsuz total bilirubin değeri 2 mg/dl (2 mg/dl dahil) kadar olan askeri öğrenci adayları sağlam kabul edilir.
 
 11. Karaciğer transaminaz enzim düzeylerinde normalin üst sınırının iki katına (iki kat dahil) kadar fonksiyon bozukluğuna neden olmuş hepatosteatoz, etiyolojisi bulunamayan ve karaciğer biyopsisinde minimal reaktif değişikliklerin varolduğu normalin üst sınırının iki katına (iki kat dahil) kadar olan karaciğer transaminaz enzim yükseklikleri, etiyolojisi bulunamayan ve karaciğer biyopsi sonucunun tamamen normal bulunduğu tüm karaciğer transaminaz enzim yükseklikleri.
 
-12. (Değişik:RG-15/4/2020-31100-C.K-2413/34 md.) Karaciğer ve dalağın komplikasyonsuz hemanjiomları ve benign tümörleri, her türlü kistleri ile komplikasyonsuz kist ve abse ameliyatları (peruktan, girişimleri dâhil), dalak ve karaciğerde nonspesifik kalsifikasyonlar, karaciğer fonksiyonlarının normal olduğu hepatomegaliler, kot kenarını geçmeyen splenomegaliler, mezenter kistleri ve komplikasyonsuz ameliyatları.
+12. **(Değişik:RG-15/4/2020-31100-C.K-2413/34 md.)** Karaciğer ve dalağın komplikasyonsuz hemanjiomları ve benign tümörleri, her türlü kistleri ile komplikasyonsuz kist ve abse ameliyatları (peruktan, girişimleri dâhil), dalak ve karaciğerde nonspesifik kalsifikasyonlar, karaciğer fonksiyonlarının normal olduğu hepatomegaliler, kot kenarını geçmeyen splenomegaliler, mezenter kistleri ve komplikasyonsuz ameliyatları.
 
-AÇIKLAMA: (Ek:RG-15/4/2020-31100-C.K-2413/34 md.) Karaciğer ve dalağın komplikasyonsuz 1 cm’ye (1 cm dahil) kadar olan hemanjiomları ve 1 cm’ye (1 cm dahil) kadar olan basit kistler ile kot kenarını ve 135 mm’yi (135 mm dahil) geçmeyen idiyopatik splenomegaliler dış kaynaktan alınan subay, astsubay, uzman erbaş ve sözleşmeli erbaş/erler ile öğrenci alımına engel teşkil etmez.
+AÇIKLAMA: **(Ek:RG-15/4/2020-31100-C.K-2413/34 md.)** Karaciğer ve dalağın komplikasyonsuz 1 cm’ye (1 cm dahil) kadar olan hemanjiomları ve 1 cm’ye (1 cm dahil) kadar olan basit kistler ile kot kenarını ve 135 mm’yi (135 mm dahil) geçmeyen idiyopatik splenomegaliler dış kaynaktan alınan subay, astsubay, uzman erbaş ve sözleşmeli erbaş/erler ile öğrenci alımına engel teşkil etmez.
 
 13. Tıbbi tedavi ile iyileşmiş tüberküloz peritonitis veya sindirim sistemi tüberkülozları.
 
@@ -2782,7 +2782,7 @@ B) 1. Komplike veya semptomatik akalazya.
 
 3. Objektif yöntemlerle kanıtlanmış, tıbbi ve/veya endoskopik (dilatasyon ve benzeri) tedaviden istifade etmeyen pilor ve duedenum darlıkları.
 
-4. (Değişik:RG-15/4/2020-31100-C.K-2413/34 md.) Radyolojik ve/veya endoskopik olarak belirlenebilen parsiyel rezeksiyonlu, gastroenterik anastomozlu, kalıcı komplikasyon yapmamış mide ameliyatları (gastrojejunostomi, gastroileostomi ve benzeri), kilo kaybı amacıyla yapılmış gastrointestinal sistem anatomisinin kalıcı değiştirildiği (parsiyel mide rezeksiyonu, gastroenterik anastomoz ve benzeri), vücut kitle endeksinin 33 ve altına indirildiği, kalıcı komplikasyon yapmamış her türlü zayıflama ameliyatları.
+4. **(Değişik:RG-15/4/2020-31100-C.K-2413/34 md.)** Radyolojik ve/veya endoskopik olarak belirlenebilen parsiyel rezeksiyonlu, gastroenterik anastomozlu, kalıcı komplikasyon yapmamış mide ameliyatları (gastrojejunostomi, gastroileostomi ve benzeri), kilo kaybı amacıyla yapılmış gastrointestinal sistem anatomisinin kalıcı değiştirildiği (parsiyel mide rezeksiyonu, gastroenterik anastomoz ve benzeri), vücut kitle endeksinin 33 ve altına indirildiği, kalıcı komplikasyon yapmamış her türlü zayıflama ameliyatları.
 
 5. Gluten enteropatisi (Resmi sağlık kuruluşlarından alınmış sağlık kurulu raporu ile işlem yapılabilir.), hafif seyirli (kronik diyare ile birlikte ağırlığın, bu Listenin 32 nci maddesinde yer alan Boya Göre Standart Ağırlık Çizelgesindeki alt sınırından 11 kg ila 20 kg eksiklik) malabsorbsiyon sendromları.
 
@@ -2850,13 +2850,13 @@ D) 1. Komplike akalazya ameliyatları, özofagusta disfajiye yol açmış, endos
 
 A) 1. Akciğer ve mediastenin, solunum fonksiyon bozukluğu yapmamış ve radyolojik olarak sınırlı interstisyel akciğer hastalıkları, sarkoidozis gibi kronik hastalıkları.[57]
 
-2. (Değişik:RG-15/4/2020-31100-C.K-2413/35 md.) Yeterli süre ve uygun tedavi sonucunda solunum fonksiyon bozukluğu yapmamış ve tedavisi tamamlanmış, geçirilmiş pulmoner tromboemboliler.
+2. **(Değişik:RG-15/4/2020-31100-C.K-2413/35 md.)** Yeterli süre ve uygun tedavi sonucunda solunum fonksiyon bozukluğu yapmamış ve tedavisi tamamlanmış, geçirilmiş pulmoner tromboemboliler.
 
 3. Solunum fonksiyon bozukluğuna yol açmadan iyileşmiş akciğer ve/veya mediasten tüberkülozu olguları.
 
 AÇIKLAMA: Çok ilaca dirençli akciğer ve/veya mediasten tüberkülozu olguları sekel ve fonksiyon bozukluğuna göre bu maddenin (B) veya (D) dilimleri kapsamında değerlendirilir.
 
-4. (Ek:RG-24/2/2023-32114-C.K-6861/17 md.) Akciğerin etiyolojisi belli olmayan, radyolojik olarak saptanan, solunum fonksiyonlarını bozmayan minimal fibröz ya da kalsifiye sekelleri.
+4. **(Ek:RG-24/2/2023-32114-C.K-6861/17 md.)** Akciğerin etiyolojisi belli olmayan, radyolojik olarak saptanan, solunum fonksiyonlarını bozmayan minimal fibröz ya da kalsifiye sekelleri.
 
 B) 1. Yayma pozitif ya da yayma negatif olduğu halde klinik, radyolojik ve diğer laboratuvar yöntemlerle akciğer tüberkülozu tanısı konan ve solunum fonksiyon bozukluğu yaparak iyileşmiş akciğer ve/veya mediasten tüberkülozu olguları.
 
@@ -2868,7 +2868,7 @@ AÇIKLAMA-3: Yükümlülerin eskiden geçirdikleri hastalıkları için tedavi g
 
 AÇIKLAMA-4: Çok ilaca dirençli akciğer ve/veya mediasten tüberkülozu olgularında ileri radyolojik incelemeler dahil tüberkülozla uyumlu sekel saptanamadığında, tüberküloz ile uyumlu bulgular içeren hastalıklı döneme ait akciğer grafisinin ibraz edilmesi gerekir.
 
-2. (Değişik:RG-15/4/2020-31100-C.K-2413/35 md.) Solunum fonksiyon bozukluğu yapmış veya akciğerler ve mediastende yaygın tutulumla seyreden ya da ilerleyici nitelikte olan tüberküloz dışı interstisyel akciğer hastalıkları, pnömokonyozis, sarkoidozis gibi primer ya da sekonder kronik akciğer ve mediasten hastalıkları ya da bu hastalıkların sekelleri ile yeterli süre ve uygun tedaviye rağmen solunum fonksiyon bozukluğu yapmış veya on iki aydan daha uzun süreli antikogülan tedavi gerektiren veya en az iki defa tekrarlayan nedeni belirsiz pulmoner tromboemboliler.[58]
+2. **(Değişik:RG-15/4/2020-31100-C.K-2413/35 md.)** Solunum fonksiyon bozukluğu yapmış veya akciğerler ve mediastende yaygın tutulumla seyreden ya da ilerleyici nitelikte olan tüberküloz dışı interstisyel akciğer hastalıkları, pnömokonyozis, sarkoidozis gibi primer ya da sekonder kronik akciğer ve mediasten hastalıkları ya da bu hastalıkların sekelleri ile yeterli süre ve uygun tedaviye rağmen solunum fonksiyon bozukluğu yapmış veya on iki aydan daha uzun süreli antikogülan tedavi gerektiren veya en az iki defa tekrarlayan nedeni belirsiz pulmoner tromboemboliler.[58]
 
 AÇIKLAMA-1: Endikasyon olmaksızın altı aydan uzun süreli antikoagülan tedavi alan olgular bu fıkra kapsamında değerlendirilmez.
 
@@ -2902,7 +2902,7 @@ D) 1. İleri derecede solunum fonksiyon bozukluğu yapmış ya da arter kan gazl
 
 A) 1. Akciğer ve mediastenin, hiçbir klinik belirti vermeyen, fonksiyon bozukluğu yapmamış yabancı cisimleri, lokalize hava kistleri, azygos lob anomalisi hariç konjenital anomalileri, tam tedavi edilmiş iyi huylu tümörleri ve kist hidatikleri.
 
-B) 1. (Değişik:RG-15/4/2020-31100-C.K-2413/36 md.) Akciğerlerin, objektif klinik belirtilerle birlikte bulunan veya laboratuvar yöntemleri ile tespit edilen, fonksiyon bozukluğu yapmış yabancı cisimleri, konjenital anomalileri, hava kistleri ve kist hidatikleri ya da solunum fonksiyon bozukluğu yapmamış olsa da akciğerin dört veya daha fazla sayıda olan kist hidatikleri, solunum fonksiyon bozukluğu yapmasa dahi yaygın parankimal hava kistleri, ileri tetkik ve tedaviyi kabul etmeyen 3 cm’den büyük kist hidatik veya hava kisti olguları, pulmoner arter aplazisi veya hipoplazi olguları.
+B) 1. **(Değişik:RG-15/4/2020-31100-C.K-2413/36 md.)** Akciğerlerin, objektif klinik belirtilerle birlikte bulunan veya laboratuvar yöntemleri ile tespit edilen, fonksiyon bozukluğu yapmış yabancı cisimleri, konjenital anomalileri, hava kistleri ve kist hidatikleri ya da solunum fonksiyon bozukluğu yapmamış olsa da akciğerin dört veya daha fazla sayıda olan kist hidatikleri, solunum fonksiyon bozukluğu yapmasa dahi yaygın parankimal hava kistleri, ileri tetkik ve tedaviyi kabul etmeyen 3 cm’den büyük kist hidatik veya hava kisti olguları, pulmoner arter aplazisi veya hipoplazi olguları.
 
 2. Akciğer ve mediastenin tıbbi ve cerrahi olarak tedavi edilmiş ancak fonksiyon bozukluğuna neden olmuş iyi huylu tümörleri.
 
@@ -2952,7 +2952,7 @@ AÇIKLAMA: Solunum fonksiyonlarının değerlendirilmesinde hastanın spirometri
 
 C) Bu maddenin (A), (B) ve (D) dilimlerinde yer alan hastalıkların tedavi ve nekahet halleri.
 
-D) 1. (Değişik:RG-15/4/2020-31100-C.K-2413/37 md.) Çift taraflı diyafragma paralizileri ile tedavisi mümkün olmayan çift taraflı diyafragma yükseklikleri ve hernileri.
+D) 1. **(Değişik:RG-15/4/2020-31100-C.K-2413/37 md.)** Çift taraflı diyafragma paralizileri ile tedavisi mümkün olmayan çift taraflı diyafragma yükseklikleri ve hernileri.
 
 ### MADDE 51
 
@@ -2984,7 +2984,7 @@ A) 1. Komplikasyon yapmadan tamamen iyileşmiş bakteri, virüs, fungus, protozo
 
 B) 1. Komplikasyonla seyretmiş, sekel bırakarak iyileşmiş bakteriyel, viral, paraziter ve mikotik enfeksiyonlar; tedaviden sonra laboratuvar ve klinik olarak iyileşmiş, hiçbir sekel kalmadığı teyid edilen tüberküloz menenjit.
 
-2. (Değişik: 22/9/2017 - 2017/10844 K.) Hepatit B veya hepatit C virüsleri ile kronikleşme özelliğindeki diğer primer ve sekonder hepatotrop virüslerin neden olduğu serolojik olarak kanıtlanmış, biyokimyasal bozukluk yapmış, histopatolojik olarak aktivitesi ileri derecede olmayan kronik hepatitler (Histopatolojik olarak kronik hepatit B tanısı konmuş olanlardan biyopsi raporu ile başvuranlarda veya Hepatit C hastalarında biyokimyasal bozukluk şartı aranmaz.).
+2. **(Değişik: 22/9/2017 - 2017/10844 K.)** Hepatit B veya hepatit C virüsleri ile kronikleşme özelliğindeki diğer primer ve sekonder hepatotrop virüslerin neden olduğu serolojik olarak kanıtlanmış, biyokimyasal bozukluk yapmış, histopatolojik olarak aktivitesi ileri derecede olmayan kronik hepatitler (Histopatolojik olarak kronik hepatit B tanısı konmuş olanlardan biyopsi raporu ile başvuranlarda veya Hepatit C hastalarında biyokimyasal bozukluk şartı aranmaz.).
 
 3. Altı aydan uzun sürdüğü kanıtlanmış; HBsAg (+), Anti-HBc Total (+), HBV DNA PCR (+), ALT’nin yüksek olduğu, yapılan karaciğer iğne biyopsisinde kronik hepatit saptanmayan hepatit B virüs enfeksiyonu.
 
@@ -3004,19 +3004,19 @@ D) 1. Sekel bırakarak iyileşmiş menenjit, meningo-ensefalit, ensefalit ve tü
 
 A) 1. Genel vücut ve böbrek fonksiyonlarını bozmayan böbrek, pelvis renalis, üreter ve mesanenin şekil bozuklukları, iyi huylu tümörleri, konjenital anomalileri, nedeni bilinmeyen izole mikroskobik hematürileri.
 
-AÇIKLAMA: (Ek:RG-24/2/2023-32114-C.K-6861/20 md.) Klinik belirti vermeyen, radyolojik görüntüleme ile saptanan fonksiyon ve işlev bozukluğu yapmayan basit böbrek kistleri öğrenci adaylarında sağlam kabul edilir.
+AÇIKLAMA: **(Ek:RG-24/2/2023-32114-C.K-6861/20 md.)** Klinik belirti vermeyen, radyolojik görüntüleme ile saptanan fonksiyon ve işlev bozukluğu yapmayan basit böbrek kistleri öğrenci adaylarında sağlam kabul edilir.
 
 2. Genel vücut ve böbrek fonksiyonlarını bozmayan, komplikasyon yapmamış böbrek, üreter ve mesanenin taşları ve ameliyatları ve bunların nüks eden taşları.
 
-3. (Değişik:RG-15/4/2020-31100-C.K-2413/38 md.) Genel vücut ve böbrek fonksiyonlarını bozmayan, tıbbi ya da konservatif tedavilerle düzeltilebilir olduğu ortaya konmuş idiyopatik ya da nörojenik işeme fonksiyon bozukluğu (gece işemeleri dâhil).
+3. **(Değişik:RG-15/4/2020-31100-C.K-2413/38 md.)** Genel vücut ve böbrek fonksiyonlarını bozmayan, tıbbi ya da konservatif tedavilerle düzeltilebilir olduğu ortaya konmuş idiyopatik ya da nörojenik işeme fonksiyon bozukluğu (gece işemeleri dâhil).
 
 4. Genel vücut ve böbrek fonksiyonlarını bozmayan, kadınlarda çalışma gücünü bozmayacak ve tedavi edilebilir nitelikteki pelvik organ prolapsları, alt üriner sistem fonksiyon bozuklukları ve genitoüriner ağrı sendromları; erkek ya da kadında üriner sistemle ilişkili tedavi edilebilir nitelikteki fistüller.
 
 5. Genel vücut ve böbrek fonksiyonlarını bozmayan, laboratuvar bulguları ile saptanmış, tedavi ve istirahat ile tamamen iyileşmiş, fonksiyonel bozukluk ya da komplikasyona neden olmamış üriner sistem tüberkülozu.
 
-B) 1. (Değişik:RG-15/4/2020-31100-C.K-2413/38 md.) Görüntüleme yöntemleriyle varlığı saptanan, böbrek sintigrafisinde tek böbrekte fonksiyon bozukluğuna yol açmış üriner sistemin doğmalık ya da edinsel patolojileri ya da ameliyatları; her iki böbrekte ileri derecede kalisyel deformasyon, skar dokusu, çoğul taş oluşumu gibi komplikasyonlara yol açmış üriner sistemin doğmalık ya da edinsel patolojileri ya da ameliyatları; fonksiyon bozukluğuna bakılmaksızın renal ptozis hariç her türlü renal ektopi ve ototransplantasyon.
+B) 1. **(Değişik:RG-15/4/2020-31100-C.K-2413/38 md.)** Görüntüleme yöntemleriyle varlığı saptanan, böbrek sintigrafisinde tek böbrekte fonksiyon bozukluğuna yol açmış üriner sistemin doğmalık ya da edinsel patolojileri ya da ameliyatları; her iki böbrekte ileri derecede kalisyel deformasyon, skar dokusu, çoğul taş oluşumu gibi komplikasyonlara yol açmış üriner sistemin doğmalık ya da edinsel patolojileri ya da ameliyatları; fonksiyon bozukluğuna bakılmaksızın renal ptozis hariç her türlü renal ektopi ve ototransplantasyon.
 
-2. (Değişik:RG-15/4/2020-31100-C.K-2413/38 md.) En az altı aylık tıbbi ya da konservatif tedavilerle düzeltilebilir olmadığı ortaya konmuş idiyopatik ya da nörojenik işeme fonksiyon bozukluğu (gece işemeleri dâhil), bu tanılarla ve genitoüriner ağrı sendromları ağrı tanısı ile tekrarlayan botilinum toksin enjeksiyonlusu veya mesane pili (sakral nöromodülasyon) implantasyonlusu.
+2. **(Değişik:RG-15/4/2020-31100-C.K-2413/38 md.)** En az altı aylık tıbbi ya da konservatif tedavilerle düzeltilebilir olmadığı ortaya konmuş idiyopatik ya da nörojenik işeme fonksiyon bozukluğu (gece işemeleri dâhil), bu tanılarla ve genitoüriner ağrı sendromları ağrı tanısı ile tekrarlayan botilinum toksin enjeksiyonlusu veya mesane pili (sakral nöromodülasyon) implantasyonlusu.
 
 3. Laboratuvar bulguları ile saptanmış, çok ilaca dirençli olduğu bakteriyolojik olarak gösterilmiş ya da tedavi ve istirahat sonucunda fonksiyonel bozukluk veya komplikasyona neden olduğu anlaşılan üriner sistem tüberkülozu.
 
@@ -3040,7 +3040,7 @@ D) 1. Laboratuvar bulguları ile saptanmış, istirahat ve tedavi ile iyileşmey
 
 A) 1. Prostat, üretra ve penisin fonksiyon bozukluğu yapmamış, tedavi ile iyileşen, hastalıkları ve şekil bozuklukları.
 
-AÇIKLAMA: (Ek:RG-10/10/2024-32688-C.K-9015/34 md.) Basit prostat kistleri dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve er ile askeri öğrenci alımına engel değildir.
+AÇIKLAMA: **(Ek:RG-10/10/2024-32688-C.K-9015/34 md.)** Basit prostat kistleri dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve er ile askeri öğrenci alımına engel değildir.
 
 B) 1. Üretrotomi intern veya üretroplasti ekstern ameliyatına rağmen tekrarlayan üretra darlıkları, üretral stent uygulamaları, penil protezler, parsiyel penektomiler.
 
@@ -3050,13 +3050,13 @@ D) 1. Enkontinansla birlikte olan üretra anomalileri ve ameliyatları, devamlı
 
 2. Kötü huylu prostat tümörleri ve ameliyatları.
 
-3. (Ek:RG-15/4/2020-31100-C.K-2413/39 md.) Kötü huylu penis kanserleri, bunların ameliyatları ve total penektomililer.
+3. **(Ek:RG-15/4/2020-31100-C.K-2413/39 md.)** Kötü huylu penis kanserleri, bunların ameliyatları ve total penektomililer.
 
 ### MADDE 55
 
-A) 1. (Değişik:RG-15/4/2020-31100-C.K-2413/40 md.) Bir ya da iki testisin iç salgı bozukluğu yapmamış ve kişinin erkeklik niteliklerini bozmamış inmemiş testis, hidrosel, grade III ve alt derecedeki varikosel hastalıkları ile bunların sekel ve ameliyatları (Testiste atrofiye neden olmamış hidrosel, varikosel ve ameliyatları ile inmemiş testis ameliyatları, dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler ile öğrenci alımına engel teşkil etmez).
+A) 1. **(Değişik:RG-15/4/2020-31100-C.K-2413/40 md.)** Bir ya da iki testisin iç salgı bozukluğu yapmamış ve kişinin erkeklik niteliklerini bozmamış inmemiş testis, hidrosel, grade III ve alt derecedeki varikosel hastalıkları ile bunların sekel ve ameliyatları (Testiste atrofiye neden olmamış hidrosel, varikosel ve ameliyatları ile inmemiş testis ameliyatları, dış kaynaktan alınan subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler ile öğrenci alımına engel teşkil etmez).
 
-2. (Değişik:RG-15/4/2020-31100-C.K-2413/40 md.) Tek ya da iki taraflı testis ve eklerinin sekonder seks karakterlerini bozmamış ve testiküler hormonal fonksiyon bozukluğu yapmamış, doğumsal ya da edinsel bozuklukları, sekelleri, ameliyatları (Benign özellikteki komplikasyon yapmamış epididim kistleri ve bunların ameliyatları dış kaynaktan alınan subay, astsubay, uzman erbaş ve sözleşmeli erbaş/erler ile öğrenci alımına engel teşkil etmez).
+2. **(Değişik:RG-15/4/2020-31100-C.K-2413/40 md.)** Tek ya da iki taraflı testis ve eklerinin sekonder seks karakterlerini bozmamış ve testiküler hormonal fonksiyon bozukluğu yapmamış, doğumsal ya da edinsel bozuklukları, sekelleri, ameliyatları (Benign özellikteki komplikasyon yapmamış epididim kistleri ve bunların ameliyatları dış kaynaktan alınan subay, astsubay, uzman erbaş ve sözleşmeli erbaş/erler ile öğrenci alımına engel teşkil etmez).
 
 B) 1. Tek ya da iki taraflı testis ve eklerinin sekonder seks karakterlerini bozmamış ancak testiküler hormonal fonksiyon bozukluğu yapmış, doğumsal ya da edinsel bozuklukları, ameliyatları.
 
@@ -3278,13 +3278,13 @@ D) 1. Baş ve boyun hareketlerini bozan ya da yüzde asimetri yapan tedavi ile d
 
 A) 1. Omurganın hafif derecedeki eğrilik veya şekil bozuklukları.
 
-AÇIKLAMA-1: (Ek:RG-15/4/2020-31100-C.K-2413/41 md.) (Değişik:RG-24/2/2023-32114-C.K-6861/21 md.) Omurganın A/P planda ayakta çekilen grafilerinde 5 dereceye (5 derece dâhil) kadar olan eğrilikler Hava Harp Okulu öğrenci adayları hariç, tüm öğrenci adaylarında sağlam kabul edilir.
+AÇIKLAMA-1: **(Ek:RG-15/4/2020-31100-C.K-2413/41 md.)** **(Değişik:RG-24/2/2023-32114-C.K-6861/21 md.)** Omurganın A/P planda ayakta çekilen grafilerinde 5 dereceye (5 derece dâhil) kadar olan eğrilikler Hava Harp Okulu öğrenci adayları hariç, tüm öğrenci adaylarında sağlam kabul edilir.
 
-AÇIKLAMA-2: (Ek:RG-24/2/2023-32114-C.K-6861/21 md.) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı adına eğitim görülen diğer fakültelere ve Milli Savunma Üniversitesi Bando Astsubay Meslek Yüksekokuluna alınacak öğrenci adaylarında, omurganın A/P planda ayakta çekilen grafilerinde 10 dereceye (10 derece hariç) kadar olan eğrilikler öğrenci adaylığına engel teşkil etmez.[62] [63]
+AÇIKLAMA-2: **(Ek:RG-24/2/2023-32114-C.K-6861/21 md.)** Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı adına eğitim görülen diğer fakültelere ve Milli Savunma Üniversitesi Bando Astsubay Meslek Yüksekokuluna alınacak öğrenci adaylarında, omurganın A/P planda ayakta çekilen grafilerinde 10 dereceye (10 derece hariç) kadar olan eğrilikler öğrenci adaylığına engel teşkil etmez.[62] [63]
 
-AÇIKLAMA-3: (Ek:RG-24/2/2023-32114-C.K-6861/21 md.) Dış kaynaktan alınan subay, astsubay, uzman erbaş ve sözleşmeli erbaş/er alımında omurganın A/P planda ayakta çekilen grafilerinde 10 dereceye (10 derece hariç) kadar olan eğrilikler engel teşkil etmez.
+AÇIKLAMA-3: **(Ek:RG-24/2/2023-32114-C.K-6861/21 md.)** Dış kaynaktan alınan subay, astsubay, uzman erbaş ve sözleşmeli erbaş/er alımında omurganın A/P planda ayakta çekilen grafilerinde 10 dereceye (10 derece hariç) kadar olan eğrilikler engel teşkil etmez.
 
-2. (Mülga:RG-24/2/2023-32114-C.K-6861/21 md.)
+2. **(Mülga:RG-24/2/2023-32114-C.K-6861/21 md.)**
 
 3. Hareket, his ve stabilite bozukluğu yapmayan, paravertebral kas spazmı göstermeyen, uzun süre ayakta durma ve yürüyüşte bel ve bacak ağrısı meydana getirmeyen spina bifida occulta, hiatus sakralis, birinci derecede spondilolistesiz (Bu Listenin 67 nci maddesinde yer alan şekil-1’de gösterilmiştir.), iyileşmiş soliter ve multipl vertebra kırıkları, tek ve çift taraflı sakralizasyon, lumbalizasyon, tropizm.
 
@@ -3310,7 +3310,7 @@ b) Kifoz ve lordoz deformiteleri için yan planda servikal bölgede (-1)-(-10) d
 
 4. Nedeni ne olursa olsun bir vertebrada total laminektomi, vertebral kolonda iki seviyeli (3 vertebrayı içine alan) ankiloz ya da cerrahi artrodez.
 
-5. (Mülga:RG-24/2/2023-32114-C.K-6861/21 md.)
+5. **(Mülga:RG-24/2/2023-32114-C.K-6861/21 md.)**
 
 6. Radyolojik olarak kanıtlanmış, aynı seviyeden bilateral veya iki ayrı seviyeden tek taraflı açılarak yapılmış disk hernisi ameliyatları, semptomatik, nörolojik defisit yapmış veya ameliyat sonrası nörolojik defisitleri düzelmiş veya devam eden en az iki seviyeli hemilaminektomi ile tedavi edilmiş (diskektomi yapılmamış olsa bile), radyolojik olarak kanıtlanmış spinal stenozlar, reoperasyona rağmen düzelme göstermeyen yetersiz spinal cerrahi.
 
@@ -3404,15 +3404,15 @@ D) 1. Kullanılan ya da kullanılmayan elde başparmağın metekarpı ile birlik
 
 A) 1. Ayakların yürüyüşü güçleştirmeyecek derecede şekil bozuklukları ve kalkaneal yükseklik açısı 10 ila 19 derece (10 ve 19 dahil) düztabanlıklar.
 
-AÇIKLAMA-1: (Ek:RG-15/4/2020-31100-C.K-2413/42 md.) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı adına eğitim görülen diğer fakültelere ve Milli Savunma Üniversitesi Bando Astsubay Meslek Yüksekokuluna alınacak öğrenci adaylarında, ayakların yürüyüşü güçleştirmeyecek derecede şekil bozuklukları ve kalkaneal yükseklik açısı 10 ila 19 derece (10 derece hariç, 19 derece dâhil) düztabanlıklar, öğrenci adaylığına engel değildir.[65]
+AÇIKLAMA-1: **(Ek:RG-15/4/2020-31100-C.K-2413/42 md.)** Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı adına eğitim görülen diğer fakültelere ve Milli Savunma Üniversitesi Bando Astsubay Meslek Yüksekokuluna alınacak öğrenci adaylarında, ayakların yürüyüşü güçleştirmeyecek derecede şekil bozuklukları ve kalkaneal yükseklik açısı 10 ila 19 derece (10 derece hariç, 19 derece dâhil) düztabanlıklar, öğrenci adaylığına engel değildir.[65]
 
-AÇIKLAMA-2: (Ek:RG-10/10/2024-32688-C.K-9015/36 md.) 10 ilâ 19 derece (10 derece hariç, 19 derece dâhil) düztabanlıklar, sözleşmeli erbaş ve er adayları için sağlam kabul edilir.
+AÇIKLAMA-2: **(Ek:RG-10/10/2024-32688-C.K-9015/36 md.)** 10 ilâ 19 derece (10 derece hariç, 19 derece dâhil) düztabanlıklar, sözleşmeli erbaş ve er adayları için sağlam kabul edilir.
 
 2. Yürüyüşe engel olmayan kalkaneus epinleri.
 
 3. Bir ayağın diğer ayağa oranla 3 cm (3 cm dahil) küçük ya da büyük olması.
 
-B) 1. (Değişik: 22/9/2017 - 2017/10844 K.) Yürüyüşü bozan ve ayağın basarken çekilen ön arka grafilerinde talus ve kalkaneus arasında ayrılma, yan grafilerde talusnaviküler ve birinci metatarstan geçen düz çizginin talonaviküler veya navikulokuneiform eklemde açılanması, tarsal kemiklerde dejenerasyon olması ve kalkaneal yükseklik açısının 10 dereceden (Bu Listenin 67 nci maddesinde yer alan şekil-1’de gösterilmiştir.) daha az olması ile karakterize flask, spastik düz tabanlık (Bu fıkrada yer alan tüm özelliklerin bir arada bulunması gereklidir.).
+B) 1. **(Değişik: 22/9/2017 - 2017/10844 K.)** Yürüyüşü bozan ve ayağın basarken çekilen ön arka grafilerinde talus ve kalkaneus arasında ayrılma, yan grafilerde talusnaviküler ve birinci metatarstan geçen düz çizginin talonaviküler veya navikulokuneiform eklemde açılanması, tarsal kemiklerde dejenerasyon olması ve kalkaneal yükseklik açısının 10 dereceden (Bu Listenin 67 nci maddesinde yer alan şekil-1’de gösterilmiştir.) daha az olması ile karakterize flask, spastik düz tabanlık (Bu fıkrada yer alan tüm özelliklerin bir arada bulunması gereklidir.).
 
 2. Yürüyüşü bozan çukur tabanlık.
 
@@ -3500,7 +3500,7 @@ D) 1. Her iki ayak başparmağının noksanlığı ya da yok hükmünde olması.
 
 ### MADDE 68
 
-A) 1. (Değişik:RG-15/4/2020-31100-C.K-2413/43 md.) Anüs ve rektumun fonksiyonel bozukluklara yol açmamış şekil bozuklukları, hemoroidleri, anal fissür ve perianal fistülleri, cerrahi tedavi ile düzeltilmiş mukoza prolapsusları (prolapsus ani), anal sifinkter darlık ve yetmezlikleri (Cerrahi tedavi ile tamamen düzeltilmiş anal fissür ve hemoroidler, dış kaynaktan alınan subay, astsubay, uzman erbaş ve sözleşmeli erbaş erler ile öğrenci alımına engel teşkil etmez).
+A) 1. **(Değişik:RG-15/4/2020-31100-C.K-2413/43 md.)** Anüs ve rektumun fonksiyonel bozukluklara yol açmamış şekil bozuklukları, hemoroidleri, anal fissür ve perianal fistülleri, cerrahi tedavi ile düzeltilmiş mukoza prolapsusları (prolapsus ani), anal sifinkter darlık ve yetmezlikleri (Cerrahi tedavi ile tamamen düzeltilmiş anal fissür ve hemoroidler, dış kaynaktan alınan subay, astsubay, uzman erbaş ve sözleşmeli erbaş erler ile öğrenci alımına engel teşkil etmez).
 
 2. Sinüs pilonidalis (Basit eksizyon-sütür tekniği ile tedavi edilebilecek olanlar ile bu yöntemle tedavi edilmiş olanlar sağlam kabul edilir.).
 
@@ -3809,7 +3809,7 @@ D) 1. Cerrahi yöntemlerle tedavisi imkânsız olan karın duvarı fıtıkları,
 | 68 | B | 1 | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + |
 | 69 | B | 1 | + | + | - | + | + | + | + | + | + | + | + | + | + | + | + | + | + | + | - | - | + | + | + | + | + | + | + | + | + |
 
-| DENİZ KUVVETLERİ KOMUTANLIĞI AMİRAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ SINIFLARI GÖSTEREN (1) NUMARALI SINIFLANDIRMA ÇİZELGESİ (Değişik: 22/9/2017 - 2017/10844 K.) |
+| DENİZ KUVVETLERİ KOMUTANLIĞI AMİRAL, SUBAY VE ASTSUBAYLARIN HASTALIKLARINA GÖRE GÖREVLENDİRİLECEKLERİ SINIFLARI GÖSTEREN (1) NUMARALI SINIFLANDIRMA ÇİZELGESİ **(Değişik: 22/9/2017 - 2017/10844 K.)** |
 | HASTALIKLAR LİSTESİ | SINIFLAR |
 | GÜVERTE | MAKİNE | DENİZ PİYADE | DENİZ İSTİHKÂM | İSTİHBARAT |
 | MADDE NUMARASI | DİLİM | FIKRA NUMARASI | AMİRAL | KD.YZB.-KD.ALB. KD.ÜÇVŞ.-KD.BÇVŞ. | TĞM.-YZB. ASB.ÇVŞ.-ÜÇVŞ. | AMİRAL | KD.YZB.-KD.ALB. KD.ÜÇVŞ.-KD.BÇVŞ. | TĞM.-YZB. ASB.ÇVŞ.-ÜÇVŞ. | AMİRAL | KD.YZB.-KD.ALB. KD.ÜÇVŞ.-KD.BÇVŞ. | TĞM.-YZB. ASB.ÇVŞ.-ÜÇVŞ. | AMİRAL | KD.YZB.-KD.ALB. KD.ÜÇVŞ.-KD.BÇVŞ. | TĞM.-YZB. ASB.ÇVŞ.-ÜÇVŞ. | AMİRAL | KD.YZB.-KD.ALB. KD.ÜÇVŞ.-KD.BÇVŞ. | TĞM.-YZB. ASB.ÇVŞ.-ÜÇVŞ. |
@@ -3843,7 +3843,7 @@ D) 1. Cerrahi yöntemlerle tedavisi imkânsız olan karın duvarı fıtıkları,
 
 ### (1) NUMARALI SINIFLANDIRMA ÇİZELGESİ
 
-(Değişik: 22/9/2017 - 2017/10844 K.)
+**(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 | 12 | A | 4 | x | x | - | x | x | - | + | + | + | + | + | + | + | + | + |
 | 12 | B | 1, 2, 3 | x | x | - | x | x | - | x | x | - | x | x | - | + | + | + |
@@ -3887,7 +3887,7 @@ D) 1. Cerrahi yöntemlerle tedavisi imkânsız olan karın duvarı fıtıkları,
 
 ### (1) NUMARALI SINIFLANDIRMA ÇİZELGESİ
 
-(Değişik: 22/9/2017 - 2017/10844 K.)
+**(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 | 35 | B | 1 | + | + | - | + | + | - | + | + | - | + | + | - | + | + | + |
 | 35 | B | 2, 3 | + | - | - | + | - | - | + | - | - | + | - | - | + | + | + |
@@ -3928,7 +3928,7 @@ D) 1. Cerrahi yöntemlerle tedavisi imkânsız olan karın duvarı fıtıkları,
 
 ### (1) NUMARALI SINIFLANDIRMA ÇİZELGESİ
 
-(Değişik: 22/9/2017 - 2017/10844 K.)
+**(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 | ENFEKSİYON HASTALIKLARI |
 | 52 | B | 1, 2, 3 | + | x | - | + | x | - | + | x | - | + | x | - | + | x | - |
@@ -4734,7 +4734,7 @@ D) 1. Cerrahi yöntemlerle tedavisi imkânsız olan karın duvarı fıtıkları,
 
 ### EK-D
 
-(Değişik: 22/9/2017 - 2017/10844 K.)
+**(Değişik: 22/9/2017 - 2017/10844 K.)**
 
 ### PERSONEL ADAYLARININ HASTALIKLARA GÖRE
 

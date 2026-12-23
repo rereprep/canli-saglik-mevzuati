@@ -7,8 +7,9 @@ rg_sayi: "26537"
 birim: "Sağlık Bakanlığı"
 konu: "Bulaşıcı Hastalıklar Sürveyans ve Kontrol Esasları Yönetmeliği kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["asi", "mevzuat"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 220-227"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin; ekler: Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 220-227"
 durum: "yürürlükte"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11347&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmi Gazete Tarihi: 30.05.2007 Resmi Gazete Sayısı: 26537
@@ -309,26 +310,6 @@ _____________
 
 (2) 4/5/2019 tarihli ve 30764 sayılı Resmi Gazete’de yayımlanan değişiklik ile Yönetmeliğin İkinci Bölüm başlığı “Bulaşıcı Hastalıkların Sürveyansı ve Kontrolü ile İlgili Komite ve Danışma Komisyonları“ iken Yönetmeliğe işlendiği şekilde değiştirilmiştir.
 
-Yönetmeliğin Yayımlandığı Resmî Gazete’nin
-
-Tarihi Sayısı
-
-30/5/2007 26537
-
-Yönetmelikte Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazetelerin
-
-Tarihi Sayısı
-
-1. 2/4/2011 27893
-
-2.
-
-4/5/2019 30764
-
-3.
-
-22/4/2020 31107
-
 ### EK–I (Değişik:RG-4/5/2019-30764) BİLDİRİME ESAS BULAŞICI HASTALIKLAR LİSTESİ
 
 1. Akut barsak enfeksiyonu
@@ -508,3 +489,12 @@ Tarihi Sayısı
 5. Etkili koruyucu önlemleri bulunan hastalıklar.
 
 6. Uluslararası kuruluşlar ve Topluluk ağı ile bilgi paylaşımı sonucu bir karşılaştırma yapıldığı zaman elde edilen sonuçların ulusal veya uluslararası programların değerlendirilmesine katkı sağlayacak hastalıklar.
+
+## DEĞİŞİKLİK LİSTESİ
+
+| Resmî Gazete tarihi | Resmî Gazete sayısı | Değişen maddeler |
+| --- | --- | --- |
+| 30/5/2007 | 26537 | İlk yayım |
+| 2/4/2011 | 27893 | – |
+| 4/5/2019 | 30764 | 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 17, 19, 20, 21, 22, 23, 25, 29, 30/A, Ek-I |
+| 22/4/2020 | 31107 | Ek-I |

@@ -2,8 +2,8 @@
 id: "sbg-102340-nukleer-tip-hizmetleri-yonetmeligi"
 baslik: "Nükleer Tıp Hizmetleri Yönetmeliği"
 tur: "yonetmelik"
-kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-102340/nukleer-tip-hizmetleri-yonetmeligi.html"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40158&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true

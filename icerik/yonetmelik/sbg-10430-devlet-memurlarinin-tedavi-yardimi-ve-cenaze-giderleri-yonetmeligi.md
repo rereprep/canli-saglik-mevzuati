@@ -2,8 +2,8 @@
 id: "sbg-10430-devlet-memurlarinin-tedavi-yardimi-ve-cenaze-giderleri-yonetmeligi"
 baslik: "Devlet Memurlarının Tedavi Yardımı ve Cenaze Giderleri Yönetmeliği"
 tur: "yonetmelik"
-kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-10430/devlet-memurlarinin-tedavi-yardimi-ve-cenaze-giderleri-yonetmeligi.html"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=76913&MevzuatTur=3&MevzuatTertip=5"
 durum: "yürürlükte"
 ---
 

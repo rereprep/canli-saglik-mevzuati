@@ -2,22 +2,26 @@
 id: "sbg-10421-mal-bildiriminde-bulunulmasi-hakkinda-yonetmelik"
 baslik: "Mal Bildiriminde Bulunulması Hakkında Yönetmelik"
 tur: "yonetmelik"
-kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-10421/mal-bildiriminde-bulunulmasi-hakkinda-yonetmelik.html"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=90748&MevzuatTur=3&MevzuatTertip=5"
 durum: "yürürlükte"
 ---
 
-## MAL BİLDİRİMİNDE BULUNULMASI HAKKINDA YÖNETMELİK
+### MAL BİLDİRİMİNDE BULUNULMASI HAKKINDA
 
-**Bakanlar Kurulu Kararının Tarihi : 10.8.1990 No : 90/748**
+### YÖNETMELİK
 
-**Dayandığı Kanunun Tarihi : 19.4.1990 No : 3628**
+Bakanlar Kurulu Kararının Tarihi : 10.8.1990 No : 90/748
 
-**Yayımlandığı Resmî Gazetenin Tarihi : 15.11.1990 No : 20696**
+Dayandığı Kanunun Tarihi : 19.4.1990 No : 3628
 
-**Yayımlandığı Düsturun Tertibi : 5 Cildi : 30 Sayfa : 1396**
+Yayımlandığı Resmî Gazetenin Tarihi : 15.11.1990 No : 20696
 
-## BİRİNCİ BÖLÜM Genel Hükümler
+Yayımlandığı Düsturun Tertibi : 5 Cildi : 30 Sayfa : 1396
+
+### BİRİNCİ BÖLÜM
+
+Genel Hükümler
 
 #### Amaç
 
@@ -27,7 +31,9 @@ durum: "yürürlükte"
 
 **Madde 2 –** Mevzuata veya genel ahlaka uygun olarak sağlandığı ispat edilemeyen mallar veya ilgilinin sosyal yaşantısı bakımından geliriyle uygun olduğu kabul edilemeyecek harcamalar şeklinde ortaya çıkan artışlar, bu Yönetmeliğin uygulanmasında haksız mal edinme sayılır.
 
-## İKİNCİ BÖLÜM Mal Bildiriminde Bulunacaklar ve Verileceği Merciler
+### İKİNCİ BÖLÜM
+
+Mal Bildiriminde Bulunacaklar ve Verileceği Merciler
 
 #### Mal bildiriminde bulunacaklar
 
@@ -103,7 +109,9 @@ r) Vakıfların idare organlarında görev alanlar için, Vakıflar Genel Müdü
 
 **(Ek: 25/4/2000 - 2000/660 K.)** Ayrıca, müsteşarlar, merkez teşkilatları ile varsa bağlı ve ilgili kuruluşlarında görevli her düzeydeki kamu personelinin mal bildirimlerinin verilmesi, verilen mal bildirimlerine ilişkin olarak 18 nci madde uyarınca gerekli inceleme ve karşılaştırmaların yapılmasını sağlamak ve bu çerçevede yapılacak çalışmalar sonucunda, gerekli görülen hallerde personelin mal bildirimleri hakkında ilgili denetim birimlerince inceleme yapılması için girişimde bulunmak veya konuyu Cumhuriyet başsavcılıklarına bildirmekle görevli ve sorumludur.
 
-## ÜÇÜNCÜ BÖLÜM Mal Bildirimleri
+### ÜÇÜNCÜ BÖLÜM
+
+Mal Bildirimleri
 
 #### Mal bildiriminin konusu
 
@@ -167,11 +175,13 @@ verilmesi zorunludur.
 
 #### Mal bildirim formunun doldurulması
 
-**Madde 12 –** (Değişik: 17/1/2000 - 2000/K.)
+**Madde 12 –** **(Değişik: 17/1/2000 - 2000/K.)**
 
 Ekli "Mal Bildirimi Formu" tek nüsha olarak doldurulur ve tarih belirtilmek suretiyle imzalanır.
 
-## DÖRDÜNCÜ BÖLÜM Hediye ve Hibeler
+### DÖRDÜNCÜ BÖLÜM
+
+Hediye ve Hibeler
 
 #### Hediye ve hibe
 
@@ -189,7 +199,9 @@ Kıymet takdirini müteakip, takdir komisyonu tarafından ilgilisine geri verile
 
 Bu eşyalar, kurumca sergilenmek veya başka bir şekilde muhafaza edilmek suretiyle değerlendirilir veya ilgisi sebebiyle diğer bir kuruma tevdi edilebilir.
 
-## BEŞİNCİ BÖLÜM Çeşitli Hükümler
+### BEŞİNCİ BÖLÜM
+
+Çeşitli Hükümler
 
 #### Mal bildirimlerinin gizliliği
 
@@ -221,50 +233,126 @@ Yapılan karşılaştırma sonucunda gerçeğe aykırı bildirimde bulundukları
 
 #### Yürürlük
 
-**Madde 20 –** Bu Yönetmelik yayımı tarihinde yürürlüğe girer. **Yürütme**
+**Madde 20 –** Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
+
+#### Yürütme
 
 **Madde 21 –** Bu Yönetmelik hükümlerini Bakanlar Kurulu yürütür.
 
-MAL BİLDİRİMİ (Değişik: 7/12/1999 - 99/13770 K.)
+MAL BİLDİRİMİ **(Değişik: 7/12/1999 - 99/13770 K.)**[1]
 
-### MALBİLDİRİMİ KURUMU GÖREVİ SİCİLNO
+### MAL BİLDİRİMİ
+
+| Kurumu | Görevi | Sicil no |
+| --- | --- | --- |
+|  |  |  |
 
 3628 sayılı Kanunun 2 nci ve Mal Bildiriminde Bulunulması Hakkında Yönetmeliğin 8 inci maddesine göre mal bildiriminde bulunacak olanlar kendileri ile eşleri ve velayetleri altındaki çocuklarının taşınır ve taşınmaz malları ile arsa ve yapı kooperatifi gibi kooperatiflerde bulunan hisselerini değerleri ne olursa olsun formun 2 nci ve 3 üncü bölümlerine kaydetmek zorundadırlar. Formun 4-8 inci bölümlerine kaydedilmesi gereken her türlü kara, deniz ve hava taşıt araçları traktör, biçer döver, harman makinası ve diğer ziraat makinaları, inşaat ve iş makinaları, hayvanlar, kolleksiyon ve antika ev eşyaları ile haklar, alacaklar, borçlar ve gelirlerden, kendilerine ödeme yapılanlara aylık net ödemenin, ödeme yapılmayanlara ise GİH sınıfındaki 1. derece şube müdürüne yapılan aylık net ödemenin, beş katından fazla tutardaki kısmı beyan edilir.
 
-### BÖLÜM-1KİMLİKBİLGİLERİ TÜRKİYE SİRA DOĞUM DOĞUM ADI VE SOYADI YAKINLIĞI(1) CUMHURİYETİ NO TARİHİ YERİ KİMLİK NUMARASI BÖLÜM-2TAŞINMAZMALBİLGİLERİ ADRESİ(MAHAL, MALİKİN TÜRKİYE SIRA TAŞINMAZIN HİSSE EDİNME DEĞERİ ADA,PARSELNOSU CUMHURİYETİ NO CİNSİ(2) MİKTARI TARİHİ DAHİL) KİMLİK NUMARASI BÖLÜM-3KOOPERATİFBİLGİLERİ HİSSEDARIN SIRA KOOPERATİFİNADI ÜYELİK TÜRKİYE HİSSE DEĞERİ NO VEYERİ TARİHİ CUMHURİYETİ KİMLİK NUMARASI
+### BÖLÜM - 1 KİMLİK BİLGİLERİ
 
-### BÖLÜM-4TAŞINIRMALBİLGİLERİ A-TAŞITBİLGİLERİ SAHİBİNİN SIRA PLAKA TAŞITIN TAŞITIN EDİNME MODEL EDİNME TÜRKİYE NO NO CİNSİ(3) MARKASI DEĞERİ YILI TARİHİ CUMHURİYETİ KİMLİK NUMARASI B-DİĞERTAŞINIRMALLAR SAHİBİNİN SIRA EDİNME MODEL EDİNME TÜRKİYE TAŞINIRMALINCİNSİ(4) NO DEĞERİ YILI TARİHİ CUMHURİYETİ KİMLİK NUMARASI BÖLÜM-5BANKAVEMENKULDEĞERLEREAİTBİLGİLER SAHİBİNİN SIRA PARA VEYA MENKUL DEĞERİN TÜRKİYE MİKTARI CİNSİ NO NİTELİĞİ (5) CUMHURİYETİ KİMLİK NUMARASI BÖLÜM-6ALTINVEMÜCEVHERATBİLGİLERİ SAHİBİNİN SIRA TÜRKİYE CİNSİ DEĞERİ MİKTARI NO CUMHURİYETİ KİMLİK NUMARASI
+| Sıra no | Adı ve soyadı | Doğum tarihi | Doğum yeri | Yakınlığı (1) | Türkiye Cumhuriyeti kimlik numarası |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
 
-### BÖLÜM-7BORÇVEALACAKBİLGİLERİ SIRA ALACAKLININ ADI VE BORÇ/ALACAK BORÇLUNUN ADI VE SOYADİ (6) NO SOYADI {6} TUTARI BÖLÜM-8HAKLARVEBEYANIGEREKLİGÖRÜLENDİĞERSERVETUNSURLARİ SAHİBİNİN SIRA HAK (7) VEYA BEYANI GEREKLİ TÜRKİYE EDİNME ŞEKLİ NO GÖRÜLEN DİĞER SERVET UNSURLARI CUMHURİYETİ KİMLİK NUMARASI AÇIKLAMALAR BİLDİRİM SAHİBİNİN
+### BÖLÜM - 2 TAŞINMAZ MAL BİLGİLERİ
 
-1) Yakınlığı sütununa 'kendi", "eşi" veya "çocuğu" ADI : ibaresi yazılacaktır, SOYADI :
+| Sıra no | Değeri | Taşınmazın cinsi (2) | Adresi (mahal, ada, parsel nosu dahil) | Hisse miktarı | Edinme tarihi | Malikin Türkiye Cumhuriyeti kimlik numarası |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
 
-2) Bu bolüme "bina", 'arsa" veya "arazi" yazılacaktır. TARIH :
+### BÖLÜM - 3 KOOPERATİF BİLGİLERİ
 
-3) Bu bölüme, kara, deniz veya hava ulaşım araçları İMZA yazılacaktır.
+| Sıra no | Kooperatifin adı ve yeri | Hisse değeri | Üyelik tarihi | Hissedarın Türkiye Cumhuriyeti kimlik numarası |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+### BÖLÜM - 4 TAŞINIR MAL BİLGİLERİ
+
+**A - TAŞIT BİLGİLERİ**
+
+| Sıra no | Plaka no | Taşıtın cinsi (3) | Taşıtın markası | Edinme değeri | Model yılı | Edinme tarihi | Sahibinin Türkiye Cumhuriyeti kimlik numarası |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+
+**B - DİĞER TAŞINIR MALLAR**
+
+| Sıra no | Taşınır malın cinsi (4) | Edinme değeri | Model yılı | Edinme tarihi | Sahibinin Türkiye Cumhuriyeti kimlik numarası |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+
+### BÖLÜM - 5 BANKA VE MENKUL DEĞERLERE AİT BİLGİLER
+
+| Sıra no | Para veya menkul değerin niteliği (5) | Miktarı | Cinsi | Sahibinin Türkiye Cumhuriyeti kimlik numarası |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+### BÖLÜM - 6 ALTIN VE MÜCEVHERAT BİLGİLERİ
+
+| Sıra no | Cinsi | Değeri | Miktarı | Sahibinin Türkiye Cumhuriyeti kimlik numarası |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+### BÖLÜM - 7 BORÇ VE ALACAK BİLGİLERİ
+
+| Sıra no | Borçlunun adı ve soyadı (6) | Alacaklının adı ve soyadı (6) | Borç/alacak | Tutarı |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+### BÖLÜM - 8 HAKLAR VE BEYANI GEREKLİ GÖRÜLEN DİĞER SERVET UNSURLARI
+
+| Sıra no | Hak (7) veya beyanı gerekli görülen diğer servet unsurları | Edinme şekli | Sahibinin Türkiye Cumhuriyeti kimlik numarası |
+| --- | --- | --- | --- |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+### AÇIKLAMALAR
+
+1) Yakınlığı sütununa 'kendi", "eşi" veya "çocuğu" ibaresi yazılacaktır,
+
+2) Bu bolüme "bina", 'arsa" veya "arazi" yazılacaktır.
+
+3) Bu bölüme, kara, deniz veya hava ulaşım araçları yazılacaktır.
 
 4) Silah. pul, diğer kolleksityonlar, antikalar, kıymetli tablolar, hayvanlar vs.
 
-5) Yurtiçindeki veya yurt dışındaki bankalar ile özet
+5) Yurtiçindeki veya yurt dışındaki bankalar ile özet finans kuruluşlarında bulunan para veya menkul değerler yazılacaktır.
 
-PUL finans kuruluşlarında bulunan para veya menkul değerler yazılacaktır.
+6) Tüzel kişilerde unvan yazılacaktır.
 
-6) Tüzelkişilerde unvan yazılacaktır. 7} Menkul mallara ait ihtira beratı, alameti farika ve telif hakkıgibi haklar yazılacaktır.
+7} Menkul mallara ait ihtira beratı, alameti farika ve telif hakkı gibi haklar yazılacaktır.
 
-### 10/8/1990 TARİH VE 90/748 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE Ek ve Değişiklik Getiren Yönetmeliği Yürürlüğe Koyan Kararnamenin
+### BİLDİRİM SAHİBİNİN
 
-**Tarihi Numarası Değişen Maddeler Yürürlüğe Giriş Tarihi**
+| Adı | Soyadı | Tarih | İmza | Pul |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
 
-7/12/1999 99/1377 - 31/12/1999
+<small>[1] 4/1/2010 tarihli ve 2010/2 sayılı Bakanlar Kurulu Kararı Eki Yönetmeliğin 1 inci maddesiyle, bu formda yer alan “NÜFUS CÜZDAN SERİ NO” ibareleri “TÜRKİYE CUMHURİYETİ KİMLİK NUMARASI” olarak değiştirilmiş ve metne işlenmiştir.</small>
 
-17/1/2000 2000/4 - 21/1/2000
+## DEĞİŞİKLİK LİSTESİ
 
-25/4/2000 2000/660 - 15/5/2000
-
-4/1/2010 2010/2 Mal Bildirim Formu 5/2/2010
-
----
-
-**Dipnotlar**
-
-<small>4/1/2010 tarihli ve 2010/2 sayılı Bakanlar Kurulu Kararı Eki Yönetmeliğin 1 inci maddesiyle, bu formda yer alan <i>“NÜFUS CÜZDAN SERİ NO” ibareleri “TÜRKİYE CUMHURİYETİ KİMLİK NUMARASI” olarak değiştirilmiş ve</i> <i>metne işlenmiştir.</i></small>
+| Karar tarihi | Karar numarası | Değişen maddeler | Yürürlüğe giriş tarihi |
+| --- | --- | --- | --- |
+| 10/8/1990 | 90/748 | İlk yayım (RG 15/11/1990, 20696) | |
+| 7/12/1999 | 99/1377 | – | 31/12/1999 |
+| 17/1/2000 | 2000/4 | – | 21/1/2000 |
+| 25/4/2000 | 2000/660 | – | 15/5/2000 |
+| 4/1/2010 | 2010/2 | Mal Bildirim Formu | 5/2/2010 |

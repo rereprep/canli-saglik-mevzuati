@@ -7,15 +7,18 @@ rg_sayi: "31746"
 birim: "Sağlık Bakanlığı"
 konu: "Sağlık Hizmet Sunucularının Basamaklandırılmasına Dair Yönetmelik kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["mevzuat", "birinci-basamak"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 324-328"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 durum: "yürürlükte"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39362&MevzuatTur=7&MevzuatTertip=5"
 ---
 
-Resmî Gazete Tarihi: 10.02.2022 Resmî Gazete Sayısı: 31746
+### SAĞLIK HİZMET SUNUCULARININ BASAMAKLANDIRILMASINA
 
-### SAĞLIK HİZMET SUNUCULARININ BASAMAKLANDIRILMASINA DAİR YÖNETMELİK
+### DAİR YÖNETMELİK
 
-## BİRİNCİ BÖLÜM Amaç, Kapsam, Dayanak ve Tanımlar
+### BİRİNCİ BÖLÜM
+
+Amaç, Kapsam, Dayanak ve Tanımlar
 
 #### Amaç
 
@@ -49,7 +52,9 @@ f) TÜSEB: Türkiye Sağlık Enstitüleri Başkanlığını,
 
 ifade eder.
 
-## İKİNCİ BÖLÜM Sağlık Hizmet Sunucularının Basamaklandırılması
+### İKİNCİ BÖLÜM
+
+Sağlık Hizmet Sunucularının Basamaklandırılması
 
 #### Birinci basamak sağlık hizmet sunucuları
 
@@ -113,17 +118,17 @@ f) Ağız ve diş sağlığı hastaneleri.
 
 g) Diyaliz merkezleri, üremeye yardımcı tedavi merkezleri, hiperbarik oksijen tedavi merkezleri, tıbbi laboratuvarlar gibi müstakil olarak ruhsatlandırılan tanı ve tedavi merkezleri.
 
-(3) İkinci basamak sağlık hizmet sunucularına ait faaliyet izin belgelerine; ilgili birimtarafından açılış onayı alınmış, alkol ve madde bağımlılığı tedavi ve eğitim merkezi, çocuk ergen madde bağımlılığı tedavi merkezi, diyaliz merkezi, gebe okulu, geleneksel ve tamamlayıcı tıp uygulama birimi, obezite merkezi, toplum ruh sağlığı merkezi, üremeye yardımcı tedavi merkezi, semt poliklinikleri, ek hizmet binaları ve benzeri birimler bağlı birim olarak eklenir.
+(3) İkinci basamak sağlık hizmet sunucularına ait faaliyet izin belgelerine; ilgili birim tarafından açılış onayı alınmış, alkol ve madde bağımlılığı tedavi ve eğitim merkezi, çocuk ergen madde bağımlılığı tedavi merkezi, diyaliz merkezi, gebe okulu, geleneksel ve tamamlayıcı tıp uygulama birimi, obezite merkezi, toplum ruh sağlığı merkezi, üremeye yardımcı tedavi merkezi, semt poliklinikleri, ek hizmet binaları ve benzeri birimler bağlı birim olarak eklenir.
 
 #### Üçüncü basamak sağlık hizmet sunucuları
 
-**MADDE 7 –** (1) Üçüncü basamak sağlık hizmet sunucuları, ilgili mevzuatında tanımlanan ileri tetkik ve özel tedavi gerektiren hastalıklar için yüksek teknoloji içeren ve/veya eğitim ve araştırma hizmetlerinin verilebileceği altyapıya sahip üst düzey (Değişik ibare:RG-30/7/2022-31908) sağlık hizmet sunucularıdır.
+**MADDE 7 –** (1) Üçüncü basamak sağlık hizmet sunucuları, ilgili mevzuatında tanımlanan ileri tetkik ve özel tedavi gerektiren hastalıklar için yüksek teknoloji içeren ve/veya eğitim ve araştırma hizmetlerinin verilebileceği altyapıya sahip üst düzey **(Değişik ibare:RG-30/7/2022-31908)** sağlık hizmet sunucularıdır.
 
 (2) Üçüncü basamak sağlık hizmet sunucuları, kurum harici veya il dışından üçüncü basamak sağlık hizmeti ihtiyacı için sevkle gelen hastaların kabulünü yapar ve sağlık hizmeti ihtiyaçlarını karşılar.
 
 (3) Üçüncü basamak sağlık hizmet sunucularına ait faaliyet izin belgelerine; ilgili mevzuatı ve Bakanlık planlama ilkeleri çerçevesinde açılış onayı alınmış, bağımlılık arındırma merkezi, bağımlılık rehabilitasyon merkezi, çocuk izlem merkezi, toplum ruh sağlığı merkezi, diyaliz merkezi, gebe okulu, geleneksel ve tamamlayıcı tıp uygulama merkezi, obezite merkezi, üremeye yardımcı tedavi merkezi, semt poliklinikleri, ek hizmet binaları ve benzeri birimler ilgili mevzuat çerçevesinde bağlı birim olarak eklenebilir.
 
-(4) (Değişik ibare:RG-30/7/2022-31908) Bakanlığa bağlı eğitim ve araştırma hastaneleri, Türkiye Kök Hücre Koordinasyon Merkezi (TÜRKÖK) ile devlet ve vakıf üniversitelerine ait hastaneler doğrudan üçüncü basamak olarak basamaklandırılır. Bunlar dışında üçüncü basamak olmak isteyen hastaneler; bu Yönetmelikte belirtilen koşul ve şartları karşıladıklarına dair hazırladıkları müracaat dosyası ile Bakanlığa başvurur. Başvurular Bakanlıkça koşul ve standartlar açısından değerlendirilerek uygun görülenler üçüncü basamak hastane olarak basamaklandırılır.
+(4) **(Değişik ibare:RG-30/7/2022-31908)** Bakanlığa bağlı eğitim ve araştırma hastaneleri, Türkiye Kök Hücre Koordinasyon Merkezi (TÜRKÖK) ile devlet ve vakıf üniversitelerine ait hastaneler doğrudan üçüncü basamak olarak basamaklandırılır. Bunlar dışında üçüncü basamak olmak isteyen hastaneler; bu Yönetmelikte belirtilen koşul ve şartları karşıladıklarına dair hazırladıkları müracaat dosyası ile Bakanlığa başvurur. Başvurular Bakanlıkça koşul ve standartlar açısından değerlendirilerek uygun görülenler üçüncü basamak hastane olarak basamaklandırılır.
 
 (5) Üçüncü basamak hastane olarak basamaklandırılmış özel hastanelere talepleri halinde mevcut yatak sayısının %20’si kadar ek yatak verilebilir.
 
@@ -131,7 +136,11 @@ g) Diyaliz merkezleri, üremeye yardımcı tedavi merkezleri, hiperbarik oksijen
 
 (7) Üçüncü basamak hastane olarak basamaklandırılma kriterlerinin kalp merkezi dışında tamamını karşılayan ve hastane ruhsatında 3 tane kalp ve damar cerrahisi, 2 tane kardiyoloji uzman hekim kadrosu bulunan özel hastanelere üçüncü basamak olarak basamaklandırıldıktan sonra planlamadan istisna olarak Kalp Merkezi ön izni verilebilir.
 
-## ÜÇÜNCÜ BÖLÜM Üçüncü Basamak Sağlık Hizmet Sunucularının Koşul ve Standartları ile İzleme ve Değerlendirme Kriterleri
+### ÜÇÜNCÜ BÖLÜM
+
+Üçüncü Basamak Sağlık Hizmet Sunucularının Koşul ve
+
+Standartları ile İzleme ve Değerlendirme Kriterleri
 
 #### Üçüncü basamak sağlık hizmet sunucularının koşul ve standartları
 
@@ -141,9 +150,9 @@ a) Bakanlığın planlama kurallarına tabi olup ön izin, kadro, ruhsat ve faal
 
 b) Hastanenin yapı kullanım izin belgesinde veya yapı kayıt belgesinde kayıtlı toplam kapalı alanı en az 30.000 m2 olur.
 
-c) (Değişik:RG-14/4/2022-31809) Hastanenin en az 250 yatak veya üzerinde fiili yatak kapasitesi bulunur. Yatak kapasitesi 250’den az olan özel hastaneler aynı il içerisinde planlamadan istisna, farklı iller arasında planlama kriterleri çerçevesinde başka bir özel hastaneden yatak devralabilir. Yatak devretmek isteyen özel hastane yüz yatağın altına düşmemek şartıyla toplam yatak sayısının %30’una kadarını devredebilir.
+c) **(Değişik:RG-14/4/2022-31809)** Hastanenin en az 250 yatak veya üzerinde fiili yatak kapasitesi bulunur. Yatak kapasitesi 250’den az olan özel hastaneler aynı il içerisinde planlamadan istisna, farklı iller arasında planlama kriterleri çerçevesinde başka bir özel hastaneden yatak devralabilir. Yatak devretmek isteyen özel hastane yüz yatağın altına düşmemek şartıyla toplam yatak sayısının %30’una kadarını devredebilir.
 
-ç) Hastanenin (Ek ibare:RG-14/4/2022-31809) ruhsatında kayıtlı uzman hekim sayısı en az 100 olur.
+ç) Hastanenin **(Ek ibare:RG-14/4/2022-31809)** ruhsatında kayıtlı uzman hekim sayısı en az 100 olur.
 
 d) Hastane, tıpta uzmanlık ana dallarından; iç hastalıkları, genel cerrahi, kadın-doğum, çocuk sağlığı ve hastalıkları, beyin cerrahi, ortopedi ve travmatoloji, kardiyoloji, anesteziyoloji ve reanimasyon, göğüs hastalıkları, nöroloji, enfeksiyon hastalıkları, göz hastalıkları, kulak burun boğaz hastalıkları, fiziksel tıp ve rehabilitasyon, kalp ve damar cerrahisi, üroloji, deri ve zührevi hastalıkları ile biyokimya ve mikrobiyoloji laboratuvar branşlarında hizmet verir.
 
@@ -155,7 +164,7 @@ e) Hastane, tıpta uzmanlık yan dallarından;
 
 hizmet verir.
 
-f) Hastanede uzman hekim sayısının en az 2 katı hemşire; kadın hastalıkları ve doğum uzmanı sayısının (Değişik ibare:RG-14/4/2022-31809) en az 2 katı ebe bulunur.
+f) Hastanede uzman hekim sayısının en az 2 katı hemşire; kadın hastalıkları ve doğum uzmanı sayısının **(Değişik ibare:RG-14/4/2022-31809)** en az 2 katı ebe bulunur.
 
 g) Hastane bünyesinde, erişkin, çocuk ve/veya yeni doğan yoğun bakım hizmetlerinin sunulduğu, üçüncü basamak yoğun bakım ünitesi asgari şartlarını taşıyan yoğun bakım servisleri bulunur. Hastanenin toplam yoğun bakım yatak sayısı, toplam yatak sayısının %15’i veya üzerinde olur.
 
@@ -167,7 +176,7 @@ h) Hastane bünyesinde tüm kardiyolojik girişimsel işlemler ile açık kalp c
 
 #### Belli bir uzmanlık dalında faaliyet gösteren üçüncü basamak sağlık hizmet sunucuları
 
-**MADDE 8/A –** (Ek:RG-30/7/2022-31908)
+**MADDE 8/A –** **(Ek:RG-30/7/2022-31908)**
 
 (1) Belli bir uzmanlık dalında faaliyet gösteren kamu ve özel sektöre ait hastanelerden aşağıdaki koşul ve standartları sağlayanlar üçüncü basamak sağlık hizmet sunucusu olarak basamaklandırılır:
 
@@ -195,11 +204,13 @@ b) Hastane, uluslararası kabul edilen akreditasyon kuruluşları veya TÜSEB ha
 
 c) Hastanede gerçekleştirilen yıllık A, B, C grubu toplam ameliyat sayısı en az 4.000 ve A grubu ameliyat sayısının toplamının A, B, C grubu ameliyat sayısına oranı en az %15 olur.
 
-ç) (Ek:RG-30/7/2022-31908) Belli bir uzmanlık dalında sağlık hizmeti üreten hastanelerde gerçekleştirilen yıllık toplam ameliyat sayısı en az 4.000 ve A-B-C grubu ameliyat sayısının toplamının tüm ameliyat sayısına oranı en az % 15 olmalıdır.
+ç) **(Ek:RG-30/7/2022-31908)** Belli bir uzmanlık dalında sağlık hizmeti üreten hastanelerde gerçekleştirilen yıllık toplam ameliyat sayısı en az 4.000 ve A-B-C grubu ameliyat sayısının toplamının tüm ameliyat sayısına oranı en az % 15 olmalıdır.
 
 (2) Bakanlıkça üçüncü basamak olarak basamaklandırılmış hastaneler bu Yönetmelikteki koşul ve standartlar ile izleme ve değerlendirme kriterleri açısından üç yılda bir değerlendirilir. Yapılan değerlendirme sonucunda eksiklik tespit edilen sağlık kurumlarına eksikliklerini gidermeleri için bir yıl süre verilir. Bu süre sonunda söz konusu eksikliklerin giderilmemesi halinde sağlık kurumunun durumuna uygun basamaklandırma yapılır.
 
-## DÖRDÜNCÜ BÖLÜM Çeşitli ve Son Hükümler
+### DÖRDÜNCÜ BÖLÜM
+
+Çeşitli ve Son Hükümler
 
 #### Basamaklandırılamayan sağlık hizmet sunucuları
 
@@ -207,9 +218,7 @@ c) Hastanede gerçekleştirilen yıllık A, B, C grubu toplam ameliyat sayısı 
 
 #### İşbirliği protokolü bulunan özel hastaneler
 
-**GEÇİCİ MADDE 1 –** (Değişik:RG-30/7/2022-31908)
-
-(1) Bu Yönetmeliğin yürürlüğe girdiği tarihten önce vakıf yükseköğretim kurumlarıyla işbirliği protokolü bulunan özel hastaneler, bu protokollerde belirlenen sürelerin sona ermesi ve yükseköğretim kurumuyla eğitimöğretim faaliyetine ilişkin işbirliği ile eğitim-öğretim faaliyetinin bitiminde bu Yönetmelik hükümlerine göre basamaklandırılır.
+**GEÇİCİ MADDE 1 –** **(Değişik:RG-30/7/2022-31908)** (Danıştay Onuncu Dairesinin 23/10/2025 tarihli ve E.:2022/4105; K.:2025/4730 sayılı kararı ile iptal madde; (1) Bu Yönetmeliğin yürürlüğe girdiği tarihten önce vakıf yükseköğretim kurumlarıyla işbirliği protokolü bulunan özel hastaneler, bu protokollerde belirlenen sürelerin sona ermesi ve yükseköğretim kurumuyla eğitim-öğretim faaliyetine ilişkin işbirliği ile eğitim-öğretim faaliyetinin bitiminde bu Yönetmelik hükümlerine göre basamaklandırılır.)
 
 #### Yürürlük
 
@@ -219,12 +228,10 @@ c) Hastanede gerçekleştirilen yıllık A, B, C grubu toplam ameliyat sayısı 
 
 **MADDE 12 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
----
-
-**Dipnotlar**
-
-<small>Yönetmeliğin Yayımlandığı Resmî Gazete’nin Tarihi Sayısı 10/2/2022 31746 Yönetmelikte Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazetelerin Tarihi Sayısı</small>
-
-<small>1 14/4/2022 31809</small>
-
-<small>2 30/7/2022 31908 3</small>
+|  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
+| Tarihi | Sayısı |
+| 10/2/2022 | 31746 |
+| Yönetmelikte Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazetelerin |
+| Tarihi | Sayısı |
+| 1. | 14/4/2022 | 31809 |
+| 2. | 30/7/2022 | 31908 |

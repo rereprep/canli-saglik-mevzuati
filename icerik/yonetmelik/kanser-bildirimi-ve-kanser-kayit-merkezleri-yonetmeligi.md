@@ -7,11 +7,12 @@ rg_sayi: "29375"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 konu: "Kanser Bildirimi ve Kanser Kayıt Merkezleri Yönetmeliği kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["kanser", "mevzuat"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 234-237"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin; ekler: Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 234-237"
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20808&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmî Gazete Tarihi: 03.06.2015 Resmî Gazete Sayısı: 29375

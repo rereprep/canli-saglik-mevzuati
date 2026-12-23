@@ -7,8 +7,9 @@ rg_sayi: "31725"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 konu: "Çalışanların Sağlık Gözetimine Yönelik Tıbbi Tetkiklerin Usul ve Esasları Hakkında Yönetmelik kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["calisan-sagligi", "mevzuat"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 311-323"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 durum: "yürürlükte"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39291&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmî Gazete Tarihi: 20.01.2022 Resmî Gazete Sayısı: 31725

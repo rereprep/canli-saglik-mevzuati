@@ -7,8 +7,9 @@ rg_sayi: "24916"
 birim: "Sağlık Bakanlığı"
 konu: "Kalıtsal Kan Hastalıklarından Hemoglobinopati Kontrol Programı İle Tanı ve Tedavi Merkezleri Yönetmeliği kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["mevzuat", "birinci-basamak"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 228-233"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 durum: "yürürlükte"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4936&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmi Gazete Tarihi: 24.10.2002 Resmi Gazete Sayısı: 24916

@@ -5,8 +5,8 @@ tur: "yonetmelik"
 rg_tarih: "1927-12-28"
 not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler. Bakanlar Kurulu / Cumhurbaşkanlığı kararıyla yürürlüğe konulmuştur."
 durum: "yürürlükte"
-kaynak: "lexpera.com.tr (resmî yayın değildir; metnin aktarıldığı ikincil kaynak)"
-kaynak_url: "https://www.lexpera.com.tr/mevzuat/yonetmelikler/sanayi-ve-ziraatte-kullanilan-zehirli-maddelerin-eczanelerde-sureti-hifiz-ve-alim-satimi-hakkinda-1"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6000&MevzuatTur=3&MevzuatTertip=3"
 ---
 
 6000 Sanayi ve Ziraatte Kullanılan Zehirli Maddelerin Eczanelerde Sureti Hıfız ve Alım Satımı Hakkında Talimatname

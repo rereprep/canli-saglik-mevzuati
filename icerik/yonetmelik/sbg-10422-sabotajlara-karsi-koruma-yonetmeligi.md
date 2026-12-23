@@ -2,8 +2,8 @@
 id: "sbg-10422-sabotajlara-karsi-koruma-yonetmeligi"
 baslik: "Sabotajlara Karşı Koruma Yönetmeliği"
 tur: "yonetmelik"
-kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-10422/sabotajlara-karsi-koruma-yonetmeligi.html"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8813543&MevzuatTur=3&MevzuatTertip=5"
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true

@@ -2,8 +2,8 @@
 id: "sbg-10434-doner-sermayeli-kuruluslar-ihale-yonetmeligi"
 baslik: "Döner Sermayeli Kuruluşlar İhale Yönetmeliği"
 tur: "yonetmelik"
-kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
-kaynak_url: "https://www.saglik.gov.tr/TR-10434/doner-sermayeli-kuruluslar-ihale-yonetmeligi.html"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=848213&MevzuatTur=3&MevzuatTertip=5"
 durum: "yürürlükte"
 ---
 

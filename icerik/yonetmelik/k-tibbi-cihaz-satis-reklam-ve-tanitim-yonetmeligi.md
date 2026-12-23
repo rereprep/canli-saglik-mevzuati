@@ -149,6 +149,8 @@ c) Türkiye Ticaret Sicil Gazetesi, vergi levhası ve **(Değişik ibare:RG-10/9
 
 d) **(Değişik:RG-2/9/2020-31232)** Satış merkezi olarak Müdürlükçe yetkilendirilecek yere ait ilgili merciden alınan iş yeri açma ve çalıştırma ruhsatı veya yetkilendirilecek yerin serbest bölge, teknokent veya organize sanayi bölgesinde olması durumunda ilgili yerin yönetiminden alınan ve başvuru sahibi gerçek veya tüzel kişiliğin ilgili teknokentte veya organize sanayi bölgesinde faaliyet gösterdiğine dair alınan belge veya başvuru sahibi gerçek veya tüzel kişiliğinin ecza deposu olması durumunda Kurum tarafından düzenlenmiş ecza deposu ruhsatnamesi,
 
+e) **(Ek:RG-26/5/2023-32202)(4)** Yurt içinde tıbbi cihaz imalatı yapan başvuru sahipleri için, ürünlerin pazarlanmasıyla ilgili akreditasyon ve piyasa gözetimi için gereklilikleri belirleyen 765/2008/AT sayılı Avrupa Parlamentosu ve Konsey Tüzüğü kapsamında yetkilendirilmiş bir akreditasyon kuruluşu tarafından akredite edilmiş bir uygunluk değerlendirme kuruluşunca düzenlenmiş “EN ISO 13485 Tıbbi Cihazlarda Kalite Yönetim Sistemi” standardı kapsamında kalite yönetim sistemini kurduğunu ve uyguladığını gösterir belge.
+
 (3) Bu Yönetmelik kapsamında mevcut bir satış merkezi açanlar ve işletenlerce, şube niteliğinde ikinci bir satış merkezi açılması durumunda, bu maddenin birinci fıkrasına göre başvurularak, ikinci fıkrasında sayılan belgelerin sunulması gerekir. Ancak aynı ilçe sınırları içerisinde açılacak şubeler için sorumlu müdür şartı aranmaz. Şubelerin faaliyetlerinden şube ile birlikte satış merkezi sorumludur.
 
 #### Başvurunun değerlendirilmesi
@@ -717,7 +719,7 @@ c) Satış merkezinin kapatıldığına dair bilgi, çalışma ve işkur il müd
 
 (3) Satış merkezleri, tedarik zincirinde yer alan bir önceki ve varsa bir sonraki iktisadi işletmenin ismi, ticari unvanı veya markası ve irtibat bilgileri ile cihazların takibini kolaylaştıracak diğer bilgilerin kaydını parti, seri, lot, marka, model gibi parametreler bazında düzenli bir şekilde tutar, bu kayıtları cihazı piyasada bulundurmaya başladıkları tarihten itibaren en az on yıl boyunca muhafaza eder ve talebi hâlinde Kuruma sunarlar.
 
-(4 ) **(Değişik:RG-26/5/2023-32202)** Kurum, cihazların kayıt ve bilgi yönetim sistemine kaydedilmesi ile ilgili kılavuzlar çıkarır. Satış merkezleri bu kılavuzlara uygun altyapıyı belirtilen sürelerde kurar ve cihazları sisteme kaydeder. Sisteme kaydedilen cihazlara ilişkin bilgilerin doğruluğu ürün kaydını yapan satış merkezi sorumluluğundadır.
+(4) **(Değişik:RG-26/5/2023-32202)** Kurum, cihazların kayıt ve bilgi yönetim sistemine kaydedilmesi ile ilgili kılavuzlar çıkarır. Satış merkezleri bu kılavuzlara uygun altyapıyı belirtilen sürelerde kurar ve cihazları sisteme kaydeder. Sisteme kaydedilen cihazlara ilişkin bilgilerin doğruluğu ürün kaydını yapan satış merkezi sorumluluğundadır.
 
 #### Satış merkezlerinin nakli ve devri
 
@@ -813,6 +815,8 @@ ________________
 
 <i>(3) Bu değişiklik 1/1/2025 tarihinde yürürlüğe girer.</i>
 
+(4) Bu değişiklik 1/1/2027 tarihinde yürürlüğe girer.
+
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |
 | 15/5/2014 | 29001 |
@@ -869,7 +873,6 @@ Saat :
 | 5-Denetim esnasında denetim ekibinin istediği bilgi ve belgelerin verilmesinden imtina edilmesi durumu mevcut mu? | Evet | --- | Uyarılır ve 15 gün süre verilir. | Eksikliğin giderilmediğinin tespitinde 15 gün süreyle geçici faaliyet durdurma müeyyidesi uygulanır. |
 | 6- Formda belirtilmeyen ancak bu Yönetmelik hükümlerine aykırı bir durum var mı? | Evet | --- | Uyarılır ve eksikliğin giderilmesi için 15 gün süre verilir. | Eksikliğin giderilmediğinin tespitinde 15 gün süreyle geçici faaliyet durdurma müeyyidesi uygulanır. |
 | DİĞER TESPİTLER: |
-
 | DENETİM EKİBİ |
 | Denetim görevlisi Adı, Soyadı İmza | Denetim görevlisi Adı, Soyadı İmza | Denetim görevlisi Adı, Soyadı İmza | Sorumlu Müdür Adı, Soyadı İmza |
 

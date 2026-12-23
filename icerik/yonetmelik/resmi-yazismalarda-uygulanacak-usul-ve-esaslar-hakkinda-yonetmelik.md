@@ -8,13 +8,14 @@ rg_tarih: "2020-06-10"
 rg_sayi: "31151"
 konu: "Kamu kurum ve kuruluşlarının resmî yazışma kurallarını ve belge yönetimini düzenler."
 etiketler: ["mevzuat", "birinci-basamak"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 247-288"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin; ekler: Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 247-288"
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
 birim: "Cumhurbaşkanı"
 kaynak_pdf_sayfa: "253"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2646&MevzuatTur=21&MevzuatTertip=5"
 ---
 
 Resmî Gazete Tarihi: 10.06.2020 Resmî Gazete Sayısı: 31151

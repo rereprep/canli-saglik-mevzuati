@@ -620,9 +620,9 @@
   "not": "Sözleşmeli aile hekimleri ve aile sağlığı elemanlarının sözleşme koşullarını; sözleşmeli veya görevlendirilen personelin ödeme usullerini belirler."
  },
  "aile-hekimligi-sozlesme-ve-odeme-yonetmeligi": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "Aile hekimliği kapsamında çalışan aile hekimleri ve aile sağlığı çalışanlarının ödemelerini, izinlerini, sözleşme ve disiplin işlemlerini düzenler. Sözleşmeli aile hekimliği uzmanlık eğitimine ilişkin ödeme esaslarını da kapsar."
+  "tur": "degisiklik",
+  "tarih": "2025-09-06",
+  "not": "Danıştayın yürütmesini durdurduğu hükümler yeniden düzenlendi. Valinin sözleşme yetkisini il sağlık müdürüne devretmesi Bakanlık onayına bağlandı. Sözleşme yenilemede kullanılacak göstergeler ve puan tablosu Ek 5 olarak yönetmeliğe eklendi. Ödemelere ilişkin 18 ve 21. maddelerde de değişiklik yapıldı."
  },
  "hsgm-liste-276-aile-hekimligi-sozlesme-ve-odeme-yonetmeligi-duzenlemeleri": {
   "tur": "ozet",
@@ -660,9 +660,9 @@
   "not": "Aile hekimliğinde ücretli hizmetlerden elde edilen gelirin kullanımını düzenler. Personel ödemelerinin izleyen ayın en geç 20’sine kadar yapılmasını, kalan tutarın onayla aile sağlığı merkezlerine yönelik belirli harcamalarda kullanılmasını öngörür."
  },
  "aile-hekimligi-uygulama-yonetmeligi": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "Aile hekimleri, aile sağlığı çalışanları ve eğitim birimlerindeki personelin çalışma esaslarını düzenler. Merkezlerin koşulları, görevlendirme ve nakiller, hizmet kalitesi, kayıtlar ve denetim de kapsamındadır."
+  "tur": "degisiklik",
+  "tarih": "2026-04-09",
+  "not": "Aile hekimlerinin görevlerine uzaktan sağlık hizmeti ve vekâlet edilen birimin işlerini yapma eklendi. Bakanlığın bilgi yönetim sistemini kullanmak zorunlu oldu. Sağlık çalışanına şiddet uygulayan kişinin kaydının başka hekime alınması yeniden düzenlendi. Merkezlere güvenlik kamerası ölçütü ve pulse oksimetre eklendi, ortak kullanılan malzemenin kaydı kurala bağlandı."
  },
  "eski-aile-hekimligi-uygulama-yonetmeligi-2010": {
   "tur": "ozet",
@@ -2400,9 +2400,9 @@
   "not": "Geçici koruma altındaki yabancılara sağlık hizmetlerinin yürütülmesini düzenler. Kayıt yaptırmayanların acil ve bulaşıcı hastalıklardan korunma hizmetleri dışındaki hizmetlerden yararlanamayacağını ve hizmetin kural olarak izin verilen ilde alınacağını belirtir."
  },
  "gecici-koruma-yonetmeligi": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "Kitlesel olarak gelen ve uluslararası koruma talebi bireysel değerlendirilemeyen yabancılara geçici koruma sağlanmasını düzenler. Türkiye’ye kabul, kalış, hak ve yükümlülükler, çıkış işlemleri ve kurumlar arası iş birliğini kapsar."
+  "tur": "degisiklik",
+  "tarih": "2025-11-28",
+  "not": "Sağlık hizmetlerine ilişkin 27. madde değişti. Geçici korunanlardan genel sağlık sigortalılarıyla aynı kurallara göre katılım payı alınır. Ödeme gücü bulunmadığı tespit edilenlerin sağlık gideri Sosyal Yardımlaşma ve Dayanışmayı Teşvik Fonundan karşılanır, ödedikleri katılım payı istekleri üzerine geri verilir. Değişiklik 1 Ocak 2026’da yürürlüğe girdi."
  },
  "oz-gecici-veya-belirli-sureli-islerde-is-sagligi-ve-guvenligi-hakkinda-yonetmelik-2013-08-23": {
   "tur": "ozet",
@@ -2830,9 +2830,9 @@
   "not": "Hayvan sağlık memuru yetiştiren okulların açılması, yönetimi ve eğitimini düzenler. Öğrenim süresini üç yıl olarak belirler; okula kabul şartları ile teorik ve uygulamalı öğretime ilişkin esaslar getirir."
  },
  "oz-hayvansal-gidalar-icin-ozel-hijyen-kurallari-yonetmeligi": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "İşlenmiş ve işlenmemiş hayvansal gıda üreten işletmecilerin genel gıda hijyeni kurallarına ek olarak uyacağı özel hijyen gereklerini, sorumluluklarını ve otokontrol esaslarını düzenler."
+  "tur": "degisiklik",
+  "tarih": "2026-07-21",
+  "not": "Kesimhanelere dijital hayvan takibi için altyapı ile hayvan, karkas, yan ürün ve personel hareketlerini izleme zorunluluğu getirildi. Hayvanların yalnız ayaklarından mekanik kelepçeyle sabitlenmesi yasaklandı. Kanatlı kesimhanelerinde kesilen hayvan sayısını izleyen sistem kurulacak. Hükümler 1 Ocak 2027’de yürürlüğe girer."
  },
  "hsgm-1037-hemodiyaliz-cozeltilerinin-dilusyonunda-kullanilan-sularin-analizleri": {
   "tur": "ozet",
@@ -5420,9 +5420,9 @@
   "not": "Belirli askerî ve güvenlik birimlerinde görevli, gerekli eğitimi tamamlamış sağlık meslek mensubu olmayan personelin acil müdahale yetkilerini düzenler. Yetki, görev süresi ve göreviyle sınırlı olarak sağlık personeli yokluğunda sağlık hizmetine ulaşıncaya kadar geçerlidir."
  },
  "saglik-meslek-mensuplari-ile-saglik-hizmetlerinde-calisan-diger-meslek-mensuplarinin-is-ve-gorev-tanimlarina-dair-yonetmelik": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "Sağlık meslek mensupları ve sağlık hizmetlerinde çalışan diğer meslek mensuplarının iş ve görev tanımlarını belirler. Ekip çalışması, etik, hasta hakları, güvenlik ve kayıt tutma gibi temel ilkeleri düzenler."
+  "tur": "degisiklik",
+  "tarih": "2025-09-06",
+  "not": "Mamografi teknikeri, hemşire yardımcısı ve ebe yardımcısı tanımları kaldırıldı, nükleer tıp teknikeri tanımı eklendi. Diş protez teknisyeni/teknikerinin görevleri yeniden yazıldı. Hasta bakımına yardımcı olan personelin görevleri genişletildi. Hastanın hava yolu açıklığını sağlamaya ilişkin iki bent Danıştay kararı sonrası yeniden düzenlendi."
  },
  "k-saglik-meslek-mensuplarinin-serbest-meslek-icrasi-hakkinda-yonetmelik": {
   "tur": "ozet",
@@ -5862,7 +5862,7 @@
  "k-sosyal-guvenlik-kurumu-saglik-uygulama-tebligi-sut": {
   "tur": "degisiklik",
   "tarih": "2026-12-12",
-  "not": "12 Aralık 2026’da yayımlanan değişiklik, sağlık hizmeti sunucularını birinci, ikinci ve üçüncü basamak ile basamaklandırılamayan sunucular olarak yeniden düzenler. Önceki metindeki resmî/özel alt başlıkları ayrı kullanılmaz. Yeni sınıflandırma 1 Ocak 2027’de yürürlüğe girer; önceki 1.4 metni bu tarihe kadar uygulanır."
+  "not": "Sağlık hizmeti sunucularının basamakları yeniden düzenlendi. Bu bölüm 1 Ocak 2027’de yürürlüğe girer. Diğer hükümler 5 iş günü sonra yürürlüğe girdi. Marstacimab, crovalimab, asciminib ve safinamid gibi ilaçlar için kullanım koşulu eklendi, bazı kanser ilaçları ile kan sulandırıcıların koşulları değişti. Solunum cihazı raporlarında çocuk hastalar için ayrı kural getirildi."
  },
  "sbg-103620-sosyal-guvenlik-kurumu-sgk-terkin-edilecek-alacaklar-genelgesi-2012-33": {
   "tur": "ozet",
@@ -7604,7 +7604,11 @@
   "tarih": "2026",
   "not": "Bakanlığın merkez ve taşra teşkilatındaki işçiler için yıllık, analık, süt, mazeret, hastalık, refakat ve ücretsiz izinleri; izin vermeye yetkili amirleri ve izin kayıtlarını düzenler. Yönergeden farklı hükümler içeren yeni toplu iş sözleşmesinin uygulanacağını belirtir."
  },
-  "k-saglikta-performans-ve-kalite-yonergesi-2011": {"tur": "degisiklik", "tarih": "2012-01-31", "not": "31 Ocak 2012 tarihli ve 4565 sayılı değişiklik, hizmet kalite katsayısı ve kurumsal performans katsayısı hükümlerini ve veri izleme seti ekini değiştirdi; ruh sağlığı ve hastalıkları hastanelerinin 2012 dönemi için Geçici Madde 2’yi ekledi. Yönergenin 15. maddesi, 2008 tarihli yönergeyi 1 Temmuz 2011 itibarıyla kaldırdı."},
+ "k-saglikta-performans-ve-kalite-yonergesi-2011": {
+  "tur": "degisiklik",
+  "tarih": "2012-01-31",
+  "not": "31 Ocak 2012 tarihli ve 4565 sayılı değişiklik, hizmet kalite katsayısı ve kurumsal performans katsayısı hükümlerini ve veri izleme seti ekini değiştirdi; ruh sağlığı ve hastalıkları hastanelerinin 2012 dönemi için Geçici Madde 2’yi ekledi. Yönergenin 15. maddesi, 2008 tarihli yönergeyi 1 Temmuz 2011 itibarıyla kaldırdı."
+ },
  "rg-20110409-992-sayili-kanuna-muteferri-talimatnamenin-yururlukten-kaldirilmasi": {
   "tur": "ozet",
   "tarih": "2011-04-09",

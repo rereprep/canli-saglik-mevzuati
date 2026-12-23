@@ -7,8 +7,9 @@ rg_sayi: "29258"
 birim: "Sağlık Bakanlığı"
 konu: "Toplum Sağlığı Merkezi ve Bağlı Birimler Yönetmeliği kapsamında yürütülen hizmetlerin usul ve esasları."
 etiketler: ["toplum-sagligi", "mevzuat"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 140-156"
+kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 durum: "yürürlükte"
+kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20507&MevzuatTur=7&MevzuatTertip=5"
 ---
 
 Resmi Gazete Tarihi: 05.02.2015 Sayısı: 29258

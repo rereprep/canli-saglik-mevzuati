@@ -13,7 +13,7 @@ kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=17229&MevzuatTur=9&Mev
 durum: "yürürlükte"
 son_degisiklik: "2026-12-12"
 ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf"]
-not: "12.12.2026 tarihli değişiklikten, bu aktarımda yalnız 1.4 numaralı sağlık hizmeti sunucuları maddesi işlendi. Bu değişiklik 01.01.2027’de yürürlüğe girer; değişiklik tebliğinin diğer hükümleri ve ekleri için Resmî Gazete nüshasına bakınız."
+not: "12.12.2026 tarihli ve 33458 sayılı değişiklik metne işlendi. (161) işaretli hükümler 1/1/2027’de yürürlüğe girer, o tarihe kadar önceki hükümler uygulanır. Bu maddelerden 1.4’ün 31.12.2026’ya kadar geçerli metni de sayfada yer alır. Değişen ekler için Resmî Gazete nüshasına bakınız."
 ---
 
 ### SOSYAL GÜVENLİK KURUMU SAĞLIK UYGULAMA TEBLİĞİ
@@ -139,8 +139,6 @@ not: "12.12.2026 tarihli değişiklikten, bu aktarımda yalnız 1.4 numaralı sa
 #### 01.01.2027’den itibaren uygulanacak 1.4 metni
 
 **1.4 - Sağlık hizmeti sunucuları** (Değişik:RG-12/12/2026-33458)
-
-
 
 **1.4.1- Birinci basamak sağlık hizmeti sunucuları**
 
@@ -844,7 +842,7 @@ f) Genel anestezi ve sedasyon ile gerçekleştirilen dişhekimliği uygulamalar�
 
 (19) **(Değişik:RG-25/8/2022-31934 Mükerrer ) (94)** Kurumca finansmanı sağlanan sağlık hizmetlerinde geri ödeme kural ve/veya kriterleri belirlenmemiş sağlık hizmetleri için güncel bilimsel klinik uygunluğun bulunması gerekir.
 
-(20) **(Değişik:RG-25/8/2022-31934 Mükerrer ) (94)** SUT eki EK-2/C-1 Listesinde yer alan işlemlerin SUT eki EK-2/A-1 Listesinde Sınıf-3 grubunda tanımlanan sağlık hizmeti sunucularınca yapılması halinde işlem puanlarına Listede belirtilen oranlar ilave edilerek faturalandırılır ve bu şekilde faturalandırılan işlemler için “2.2.2.B- Tanıya dayalı işlem üzerinden ödeme yöntemi” başlıklı maddenin beşinci fıkrasında yer alan hüküm uygulanmaz.
+(20) **(Değişik:RG-12/12/2026-33458)(161)** SUT eki EK-2/C-1 listesinde yer alan işlemlerin Sağlık Bakanlığı üçüncü basamak hastaneleri, tıp fakülteleri bulunan devlet ve vakıf üniversitelerine ait hastaneler, Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel hastaneler tarafından yapılması halinde işlem puanlarına listede belirtilen oranlar ilave edilerek faturalandırılır ve bu şekilde faturalandırılan işlemler için “2.2.2.B- Tanıya dayalı işlem üzerinden ödeme yöntemi” başlıklı maddenin beşinci fıkrasında yer alan hüküm uygulanmaz.
 
 **2.2.1 - Ayakta tedavilerde ödeme**
 
@@ -880,7 +878,7 @@ a) İşlemin SUT eki EK-2/C Listesinde yer alması halinde bedelleri “tanıya 
 
 b) İşlemin sadece SUT eki EK-2/B Listesinde yer alması halinde, SUT eki EK-2/A Listesinde yer alan tutarlara ilave olarak işlem bedeli ve bu işlemle ilgili ilaç ve tıbbi malzeme bedelleri ayrıca faturalandırılabilir.
 
-c) Sağlık Bakanlığına bağlı eğitim ve araştırma hastaneler, Tıp Fakülteleri Bulunan Devlet Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri, Tıp Fakülteleri Bulunan Vakıf Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri tarafından SUT eki EK-2/A-2 Listesinde yer alan işlemler, işlem puanlarına %10 oranında ilave edilerek faturalandırılır.
+c) **(Değişik:RG-12/12/2026-33458)(161)** Sağlık Bakanlığı üçüncü basamak hastaneleri, tıp fakülteleri bulunan devlet ve vakıf üniversitelerine ait hastaneler, Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel hastaneler tarafından yapılan SUT eki EK-2/A-2 listesinde yer alan işlemler, işlem puanlarına %10 oranında ilave edilerek faturalandırılır.
 
 (11) **(Değişik:RG-17/1/2026-33140) (147)** Ayaktan başvurularda özel sağlık hizmeti sunucuları için günlük muayene sınırı acil servis/polikliniğe başvurular hariç olmak üzere, sağlık hizmeti sunucusundaki sözleşme kapsamında çalışan hekimlerin çalışma saatlerinin 6 ile çarpılması ile bulunur. Her bir hekim için günlük muayene sayısı her halükârda 60’ı geçemez. Acil servis/polikliniğine başvurularda ise özel sağlık hizmeti sunucularında bir acil servis doktoru için günlük muayene sayısı 90’ı geçemez. Sağlık Bakanlığının “Yataklı Sağlık Tesislerinde Acil Servis Hizmetlerinin Uygulama Usul ve Esasları Hakkında Tebliğ” ine göre triyaj uygulamasında Kırmızı Alan tarifine giren acil servis/polikliniğine başvurular olması halinde günlük muayene sayısı 90’ı geçebilir, bununla birlikte bu durum dahil günlük toplam sayı 120’yi geçemez. Ancak hasta başvurusunun 112 Acil Sağlık Hizmetleri Komuta Kontrol Merkezi aracılığıyla yapıldığını gösteren belge ile günlük muayene sayısı 120’yi geçebilir. Özel sağlık hizmeti sunucularında SUT eki EK-2/B listesindeki 700610 kodlu “Transözefajiyal ekokardiyografi” ve 700611 kodlu “Transözefajiyal ekokardiyografi, çocuk” işlemlerinin yapılması durumunda her bir işlem için muayene sayısından bir muayene sayısı düşülerek yeni günlük muayene sayısı hesaplanır. Özel sağlık hizmeti sunucuları her bir hekim için ayrı ayrı olmak üzere bu sınırlarda muayene fatura edebilir. Bu sınırlar aşıldıktan sonra kabul edilen hastalar için yapılan işlemler Kuruma faturalandırılamaz.
 
@@ -922,7 +920,7 @@ g) Enjeksiyon/pansuman (sadece enjeksiyon/pansuman amacıyla gelen hasta için s
 
 (3) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Hizmet başına ödeme yöntemi kapsamında ayaktan muayene sonrasında aynı sağlık hizmeti sunucusunda, söz konusu muayene ile ilgili olarak yapılması gerekli görülen tanı ve/veya tedaviye yönelik işlemler için muayene girişi yapılmayacaktır.
 
-(4) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Sağlık Bakanlığına bağlı eğitim ve araştırma hastaneler, Tıp Fakülteleri Bulunan Devlet Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri, Tıp Fakülteleri Bulunan Vakıf Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri tarafından SUT eki EK-2/A-2 Listesinde yer alan işlemler, işlem puanlarına %10 oranında ilave edilerek faturalandırılır.
+(4) **(Değişik:RG-12/12/2026-33458)(161)** Sağlık Bakanlığı üçüncü basamak hastaneleri, tıp fakülteleri bulunan devlet ve vakıf üniversitelerine ait hastaneler, Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel hastaneler tarafından yapılan SUT eki EK-2/A-2 listesinde yer alan işlemler, işlem puanlarına %10 oranında ilave edilerek faturalandırılır.
 
 **2.2.1.B-3 - Evde sağlık hizmetlerinde ödeme (Değişik:RG-25/11/2025-33088) (141)**
 
@@ -978,7 +976,7 @@ b) Ayrı kesiden yapılan işlemlerde puanı yüksek olan işlemin puanı tam, s
 
 faturalandırılır. Yukarıdaki işlemler farklı uzmanlık dallarında yapılmışsa yüzdelik oranlar 25 puan artırılarak uygulanır.
 
-(6) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Sağlık Bakanlığına bağlı eğitim ve araştırma hastaneler, Tıp Fakülteleri Bulunan Devlet Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri, Tıp Fakülteleri Bulunan Vakıf Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri tarafından yapılan SUT eki EK-2/B Listesi “8. Radyolojik Görüntüleme ve Tedavi” ile “9. Laboratuvar İşlemleri” bölümlerinde yer alan işlemler, listede belirtilen puanlara %10 ilave edilerek faturalandırılır.
+(6) **(Değişik:RG-12/12/2026-33458)(161)** Sağlık Bakanlığı üçüncü basamak hastaneleri, tıp fakülteleri bulunan devlet ve vakıf üniversitelerine ait hastaneler, Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel hastaneler tarafından yapılan SUT eki EK-2/B listesi “8. Radyolojik Görüntüleme ve Tedavi” ile “9. Laboratuvar İşlemleri” bölümlerinde yer alan işlemler, listede belirtilen puanlara %10 ilave edilerek faturalandırılır.
 
 **2.2.2.B - Tanıya dayalı işlem üzerinden ödeme yöntemi**
 
@@ -1000,7 +998,7 @@ faturalandırılır. Yukarıdaki işlemler farklı uzmanlık dallarında yapılm
 
 (4) Anatomik olarak göğüs bölgesinde yapılacak planlı ameliyatlarda, kapalı göğüs drenajı veya göğüs tüpü takılması ayrıca faturalandırılmayacaktır.
 
-(5) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Sağlık Bakanlığına bağlı eğitim ve araştırma hastaneler, Tıp Fakülteleri Bulunan Devlet Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri, Tıp Fakülteleri Bulunan Vakıf Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri tarafından yapılan SUT eki EK-2/C Listesinde yanında (*) işareti olan işlemler, listede belirtilen puanlara %30 ilave edilerek faturalandırılır.
+(5) **(Değişik:RG-12/12/2026-33458)(161)** Sağlık Bakanlığı üçüncü basamak hastaneleri, tıp fakülteleri bulunan devlet ve vakıf üniversitelerine ait hastaneler, Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel hastaneler tarafından yapılan SUT eki EK-2/C listesinde yanında (*) işareti olan işlemler, listede belirtilen puanlara %30 ilave edilerek faturalandırılır.
 
 (6) **(Ek:RG-18/3/2014-28945) (Mülga:RG-10/4/2014-28968)**
 
@@ -1160,7 +1158,7 @@ c) Sınıf I, II, III ve ortognatik cerrahide uygulanan sabit ortodontik tedavil
 
 (4) Özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucuları diş ünitelerinde %40 ve üzeri **(Değişik ibare:RG-25/8/2016-29812) (67)** engelli **(Ek ibare:RG-21/4/2024-32524) (104)** kişilere veya hafif düzeyde ve üstü özel gereksinimi var olan çocuk hastalara verilen ağız ve diş sağlığı hizmetleri kapsamında uygulanan protez tedavileri için malzeme dahil döküm ve işçilik ücreti ödenmez.
 
-(5) **(Değişik:RG-11/1/2020-31005) (** 125) Ortodontik tedavi uygulanan kişilere ait faturaların ödemeleri SUT eki EK-2/Ç-3 Listesinde yer alan formlar üzerinden her bir aşama tamamlandığında bedelleri ödenir.
+(5) **(Değişik:RG-11/1/2020-31005)(125)** Ortodontik tedavi uygulanan kişilere ait faturaların ödemeleri SUT eki EK-2/Ç-3 Listesinde yer alan formlar üzerinden her bir aşama tamamlandığında bedelleri ödenir.
 
 **2.4.1.B-3- Diğer hükümler**
 
@@ -2359,7 +2357,7 @@ e) SUT eki EK-3/C-2 ve EK-3/C-5 listelerinde yer alan tıbbi malzemelerin garant
 
 f) SUT eki EK-3/C-2 ve EK-3/C-5 listelerinde yer alan tıbbi malzemeleri temin etmeleri halinde hakem olarak tayin edilen sağlık hizmeti sunucusu onay şartı aranmaz.
 
-g) Tetrapleji veya parapleji tanılı hastalarda manuel tekerlekli sandalye ile akülü tekerlekli sandalyenin aynı anda reçete edildiği durumlarda, her iki malzeme bedeli de Kurumumuzca karşılanır.
+g) **(Değişik:RG-12/12/2026-33458)(160)** Tetrapleji, parapleji veya bilateral alt ekstremite amputasyonu tanılı hastalarda manuel tekerlekli sandalye ile akülü tekerlekli sandalyenin aynı anda reçete edildiği durumlarda, her iki malzeme bedeli de Kurumumuzca karşılanır.
 
 (15) Genel sağlık sigortalısı veya bakmakla yükümlü olunan kişilerin 3713 sayılı Kanunun 21 inci maddesinde sayılan olaylara maruz kalınması nedeniyle yaralandıklarını gösterir ilgili mülki amirlik tarafından düzenlenen belgeye istinaden kişilerin tedavileri sonuçlanıncaya veya maluliyetleri kesinleşinceye kadar geçen süre içerisinde sağlık kurulu raporuyla ihtiyaç duydukları her türlü ortez/protez ve diğer iyileştirici araç ve gereçlerin bedellerinin ödenmesinde SUT’un 3.1.2 inci maddesinin on dördüncü fıkrası gibi yararlandırılır. Fatura eki belgelere ilgili mülki amirlik tarafından düzenlenen belgenin de eklenmesi gereklidir. Ancak, bu kişilerin maluliyetleri ile ilgili durum kesinleştikten sonra, 5510 sayılı Kanuna göre hangi kapsamda sağlık yardımlarından yararlandırıldığına bakılarak ortez/protez ve diğer iyileştirici araç ve gereçlerin bedelleri karşılanır.
 
@@ -2829,7 +2827,9 @@ d) Kompleks uyku apnesi.
 
 (2) **(Değişik:RG-21/4/2024-32524) (104)** NİMV cihazları verilmesine ilişkin sağlık kurulu raporlarının (tanı-titrasyon uyku testleri), bünyesinde uyku merkezi bulunan sağlık hizmeti sunucuları sağlık kurullarınca düzenlenmesi gerekmektedir. Bu testlerin (tanı-titrasyon uyku testleri) aynı sağlık hizmeti sunucusunda yapılma şartı aranmaksızın, sağlık kurulu raporunun titrasyon uyku testinin yapıldığı sağlık hizmeti sunucularınca düzenlenmesi gerekmektedir.
 
-(3) **(Değişik:RG-21/4/2024-32524) (104)** Sağlık kurulu raporunda; göğüs hastalıkları, psikiyatri veya nöroloji uzman hekimlerinden herhangi üç uzman hekimin (aynı branştan üçünün veya farklı branştan birer kişinin veya bir branştan iki, diğer branştan bir olmak üzere toplam üç uzman hekimin) yer aldığı; hastanın çocuk olması halinde ise sağlık kurulu raporunda çocuk göğüs hastalıkları veya çocuk nöroloji uzmanlarından en az birinin yer alması ve bu hekimler tarafından reçete edilmesi zorunludur.
+(3) **(Değişik:RG-12/12/2026-33458)(160)** Erişkinler için düzenlenecek sağlık kurulu raporunda; göğüs hastalıkları, psikiyatri veya nöroloji uzman hekimlerinden herhangi üç uzman hekimin (aynı branştan üçünün veya farklı branştan birer kişinin veya bir branştan iki, diğer branştan bir olmak üzere toplam üç uzman hekimin) yer alması ve bu hekimler tarafından reçete edilmesi zorunludur.
+
+Hastanın çocuk olması halinde ise sağlık kurulu raporunda çocuk hastalıkları, çocuk göğüs hastalıkları veya çocuk nöroloji uzman hekimlerinden (aynı branştan üçünün veya farklı branştan birer kişinin veya bir branştan iki, diğer branştan bir olmak üzere toplam üç uzman hekimin) en az birinin yer alması ve bu hekimler tarafından reçete edilmesi zorunludur.
 
 (4) Tüm gece boyunca, en az 16 kanallı polisomnografi cihazı (en az 3 kanallı olmak üzere elektroensefalografi, elektromyografi, elektrokardiyografi, elektrookülografi, oksimetre, hava akımı, karın ve göğüs solunum efor bantlarını ve horlama mikrofonu kaydını içermesi) ile yapılan tetkike ait raporda;
 
@@ -2861,7 +2861,9 @@ bilgilerinin yer alması gerekmektedir.
 
 **3.3.6.A-2 - Kronik solunum yetmezliğinde NİMV cihazları verilme ilkeleri**
 
-(1) Kronik solunum yetmezliğinde yalnızca BPAP-S **(Değişik ibare:RG-21/4/2024-32524) (104)** , BPAP S/T ve BPAP S/T AVAPS cihaz bedelleri Kurumca karşılanacak olup, teminine ilişkin düzenlenecek sağlık kurulu raporunda göğüs hastalıkları, nöroloji, anestezi ve reanimasyon, yoğun bakım sorumlu uzmanı ile çocuk göğüs hastalıkları hekimlerinden en az birinin yer alması ve bu hekimler tarafından reçete edilmesi gerekmektedir.
+(1) **(Değişik:RG-12/12/2026-33458)(160)** Kronik solunum yetmezliğinde yalnızca BPAP-S, BPAP-S/T ve BPAP S/T AVAPS cihaz bedelleri Kurumca karşılanacak olup, erişkinler için düzenlenecek sağlık kurulu raporunda göğüs hastalıkları, nöroloji, anestezi ve reanimasyon, yoğun bakım sorumlu uzman hekiminin (aynı branştan üçünün veya farklı branştan birer kişinin veya bir branştan iki, diğer branştan bir olmak üzere toplam üç uzman hekimin) yer alması ve bu hekimler tarafından reçete edilmesi zorunludur.
+
+Hastanın çocuk olması halinde ise sağlık kurulu raporunda anestezi ve reanimasyon, yoğun bakım sorumlu uzman hekimi, çocuk hastalıkları, çocuk göğüs hastalıkları veya çocuk nöroloji uzman hekimlerinden (aynı branştan üçünün veya farklı branştan birer kişinin veya bir branştan iki, diğer branştan bir olmak üzere toplam üç uzman hekimin) en az birinin yer alması ve bu hekimler tarafından reçete edilmesi zorunludur.
 
 (2) Kronik stabil ya da yavaş ilerleyen solunum yetmezliği (gündüz ya da gece karbondioksit retansiyonuna bağlı semptom varlığı, noktürnal hipoventilasyon) varlığında hastanın ilaç ve oksijen tedavisi alıyorken stabil dönemde solunum yetmezliğinin önlenemiyor olması BPAP-S **(Değişik ibare:RG-21/4/2024-32524) (104)** , BPAP S/T veya BPAP S/T AVAPS cihazı verilme endikasyonu olarak kabul edilir.
 
@@ -2975,31 +2977,7 @@ c) Manyetik/Mekanik olarak uzatılabilen tümör rezeksiyon protezleri,
 
 ç) Kıkırdak hücre kültürleri.
 
-**3.3.9 - Kronik venöz hastalıklar için bası giysileri**
-
-(1) Genel cerrahi, dermatoloji, plastik, rekonstrüktif ve estetik cerrahi, kalp damar cerrahi, fizik tedavi ve rehabilitasyon uzman hekimlerden birinin bulunduğu sağlık kurulu raporlarına istinaden tüm hekimlerce reçete edilmesi halinde; tüm evrelerde bedelleri Kurumca karşılanır.
-
-(2) Sağlık kurulu raporu ekinde; venöz sistem doppler ultrasonografi raporu ekte olmalıdır.
-
-(3) Standart bedenler üzerinden bedeli Kurumca karşılanır.
-
-(4) Rapor geçerlilik süresi 2 (iki) yıldır.
-
-(5) İlgili hekimce uygun görülmesi halinde 6 (altı) ay arayla olmak şartıyla yılda en fazla 2 (iki) kez reçete edilebilir.
-
-(6) Hastaya alerjik veya toksik etki göstermemelidir.
-
-(7) Hastalığın evresine göre ortalama 15 mmHg ve üzeri basınç uygulamalı, kullanım süresinin sonuna kadar bu basıncı en az yarısını sağlayabilmelidir.
-
-(8) İç yüzeyi hastada bası yaralarına yol açmayacak tarzda dikişsiz, pürüzsüz olmalıdır. Hava geçirgen özelliği olan kumaştan imal edilmelidir.
-
-(9) Alt ekstremite bası giysilerinde üst kısmının iç yüzeyinde kaymayı önleyecek silikon bant vb. olmalıdır.
-
-(10) Fermuar vb. aksesuarlar kullanılacaksa, hastaya zarar vermeyecek şekilde yerleştirilmeli ve kullanım süresi boyunca bozulmayacak yapıda olmalıdır.
-
-(11) Sık yıkanabilir kumaştan imal edilmelidir. Giysi yıkanma ile deforme olmamalı, boyutları değişmemeli ve yıkama talimatı hastaya verilmelidir.
-
-(12) Alt ekstremite bası giysisi ödeme göre çorap tarzı dize kadar, kasığa kadar veya külotlu olabilir.
+3.3.9 - Kronik venöz hastalıklar için bası giysileri **(Mülga:RG-12/12/2026-33458)(160)**
 
 **3.3.10 - Sakral sinir stimülatörleri**
 
@@ -3507,7 +3485,7 @@ ve idrar/gaita inkontinansına neden olan primer tanının belirtilmesi kaydı i
 
 (1) İlaç bedellerinin Kurum tarafından ödenebilmesi için, reçete yazımında ve rapor düzenlenmesinde aşağıda belirtilen hususlar uygulanacaktır.
 
-(2) **(Ek:RG-25/8/2022-31934 Mükerrer) (94)** Tebliğde yer alan herhangi bir etkin maddenin kullanım koşulunda; başka bir etkin madde/maddelerin kullanılmış olması şartı belirtilen ilaçların, ilgili SUT hükmü kapsamında kullanıldığına yönelik MEDULA kaydının yer alması gerekmektedir. Bu ilaç/ilaçların kullanımının MEDULA sisteminde yer almaması halinde Kurumca bedeli karşılanmaz (Bu fıkranın yürürlük tarihi öncesi tedavisi başlamış ve belirtilen kapsamdaki ilacı kullanmış veya kullanmakta olan hastalar açısından bu koşul aranmaz). Sevkli olarak yurtdışı tedavi ve/veya ikili güvenlik sözleşmesi gibi istisnai durumlarda Genel Sağlık Sigortası Genel Müdürlüğü onayı alınması halinde bu ilaçların kullanımı mümkün bulunmakta olup onay için yapılacak başvuruda ilacın temini ve kullanımına yönelik belge ibrazı şarttır.
+(2) **(Ek:RG-25/8/2022-31934 Mükerrer)(94)** **(Mülga:RG-12/12/2026-33458)(160)**
 
 **4.1.1 - Ayakta tedavilerde reçetelerin düzenlenmesi**
 
@@ -3719,7 +3697,7 @@ g) Resmi ve özel sağlık kuruluşlarından; kamu idareleri bünyesindeki kurum
 
 a) **(Değişik:RG-25/7/2014-29071) (16)** Romatoid artritli erişkin hastalarda; **(Ek ibare:RG-21/4/2022-31816) (89)** anti-TNF ilaçlar, biri methotrexat olmak üzere en az 3 farklı hastalık modifiye edici antiromatizmal ilacı, en az üçer ay kullanmış olmasına rağmen hastalık aktivitesinin kontrol altına alınamadığı (Hastalık Aktivite Skoru (DAS) 28 > 5,1) hallerde, 3 ay süreli sağlık kurulu raporuna dayanılarak ilaca başlanır. İlaca başlandıktan 3 ay sonra yapılan değerlendirmede DAS 28 skorunda 0,6 **(Mülga ibare:RG-23/5/2026-33262) (153)** puandan fazla düşme olması halinde, bu durumun yeni düzenlenecek 3 ay (sertolizumab için 6 ay) süreli sağlık kurulu raporunda belirtilmesi koşulu ile 3 ay **(Mülga ibare:RG-23/5/2026-33262) (153)** daha tedaviye devam edilir. Bu raporun süresi sonunda DAS 28 skorunda toplam 1,2 puandan fazla düşme olması halinde bu durumun yeni düzenlenecek 6 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile hastaların tedavisine devam edilebilir. Tedavinin devamında DAS 28 kriterine 6 ayda bir bakılır, başlangıç ve yeni DAS 28 skorları her sağlık kurulu raporunda belirtilir. Tedaviye rağmen hastanın DAS 28 skorunda, başlangıç DAS 28 skoruna göre, 1,2 puandan fazla düşme olmaması halinde tedavi sonlandırılır.
 
-1) **(Ek:RG-21/4/2022-31816) (89) (Değişik:RG-23/5/2026-33262)** (153) İnfliksimab, sertolizumab ve golimumab etkin maddeli ilaçlara, yukarıda belirtilen koşullarda ve sürelerde diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış hastalarda, bu durumun belirtildiği 3 ay süreli sağlık kurulu raporu ile başlanır. İlaca başlandıktan 3 ay sonra yapılan değerlendirmede DAS 28 skorunda 0,6 (sertolizumab için 1,2) puandan fazla düşme olması halinde , bu durumun yeni düzenlenecek 3 ay (sertolizumab için 6 ay) süreli sağlık kurulu raporunda belirtilmesi koşulu ile 3 ay (sertolizumab için 6 ay) daha tedaviye devam edilir. Bu rapor süresi sonunda DAS 28 skorunda toplam 1,2 puandan fazla düşme olması halinde bu durumun yeni düzenlenecek 6 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile hastaların tedavisine devam edilebilir. Tedavinin devamında DAS 28 kriterine 6 ayda bir bakılır, başlangıç ve yeni DAS 28 skorları her sağlık kurulu raporunda belirtilir. Tedaviye rağmen hastanın DAS 28 skorunda, başlangıç DAS 28 skoruna göre 1,2 puandan fazla düşme olmaması halinde tedavi sonlandırılır. Bu hastaların ayrıca dirençli gastrointestinal tutulumunun veya Beden Kitle İndeksinin 35 ve üzerinde olduğunun raporda belirtilmesi halinde infliksimab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olma kriteri aranmayacaktır. Gebelik varlığının raporda belirtilmesi halinde sertolizumab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olması kriteri aranmayacaktır. Bu düzenlemenin yürürlük tarihi öncesi ilaca başlamış hastaların yukarıdaki devam şartlarını sağlaması durumunda bedelleri Kurumca karşılanır.
+1) **(Ek:RG-21/4/2022-31816)(89)** **(Değişik:RG-23/5/2026-33262)(153)** İnfliksimab, sertolizumab **(Ek ibare:RG-12/12/2026-33458)(160)** (metotreksat ile kombine olarak, intolerans gelişmesi veya kontrendike olması durumunda monoterapi olarak) ve golimumab etkin maddeli ilaçlara, yukarıda belirtilen koşullarda ve sürelerde diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış hastalarda, bu durumun belirtildiği 3 ay süreli sağlık kurulu raporu ile başlanır. İlaca başlandıktan 3 ay sonra yapılan değerlendirmede DAS 28 skorunda 0,6 (sertolizumab için 1,2) puandan fazla düşme olması halinde, bu durumun yeni düzenlenecek 3 ay (sertolizumab için 6 ay) süreli sağlık kurulu raporunda belirtilmesi koşulu ile 3 ay (sertolizumab için 6 ay) daha tedaviye devam edilir. Bu rapor süresi sonunda DAS 28 skorunda toplam 1,2 puandan fazla düşme olması halinde bu durumun yeni düzenlenecek 6 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile hastaların tedavisine devam edilebilir. Tedavinin devamında DAS 28 kriterine 6 ayda bir bakılır, başlangıç ve yeni DAS 28 skorları her sağlık kurulu raporunda belirtilir. Tedaviye rağmen hastanın DAS 28 skorunda, başlangıç DAS 28 skoruna göre 1,2 puandan fazla düşme olmaması halinde tedavi sonlandırılır. Bu hastaların ayrıca dirençli gastrointestinal tutulumunun veya Beden Kitle İndeksinin 35 ve üzerinde olduğunun raporda belirtilmesi halinde infliksimab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olma kriteri aranmayacaktır. Gebelik varlığının raporda belirtilmesi halinde sertolizumab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olması kriteri aranmayacaktır. Bu düzenlemenin yürürlük tarihi öncesi ilaca başlamış hastaların yukarıdaki devam şartlarını sağlaması durumunda bedelleri Kurumca karşılanır.
 
 b) **(Değişik:RG-19/10/2023-32344) (100)** Juvenil romatoid artritli (poliartiküler-idiyopatik-kronik) hastalarda;
 
@@ -3735,7 +3713,7 @@ a) **(Ek:RG-21/4/2022-31816) (89) (Değişik:RG-23/5/2026-33262) (153)** İnflik
 
 (3) Periferik eklem tutulumlu ankilozan spondilitli hastalarda; maksimum dozda NSAİ ile birlikte sulfasalazin veya methotrexattan birinin kullanılmasına rağmen yeterli cevap alınamayan (BASDAİ >5) ve bununla birlikte eritrosit sedimentasyon hızı >28 mm/s veya normalin üst sınırını aşan CRP değeri olan durumlarda, bu durumun 3 ay süreli sağlık kurulu raporunda belirtilmesi koşuluyla ilaca başlanır. **(Ek cümle:RG-21/4/2022-31816) (89)** İlacın etkinliği, ilaca başlandıktan 3 ay sonra değerlendirilir. Yeterli cevap alınamamışsa (BASDAİ’de 2 birimden daha az düzelme olması), ilaca devam edilmesi durumunda ilaç bedeli ödenmez. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum 6 ay süreli yeni düzenlenecek sağlık kurulu raporunda belirtilir.
 
-a) **(Ek:RG-21/4/2022-31816) (89) (Değişik:RG-23/5/2026-33262) (153 )** İnfliksimab, sertolizumab ve golimumab etkin maddeli ilaçlara, yukarıda belirtilen koşullarda ve sürelerde diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış hastalarda, bu durumun 3 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile başlanır. İlacın etkinliği, ilaca başlandıktan 3 ay sonra değerlendirilir. Yeterli cevap alınamamışsa (BASDAİ’de 2 birimden daha az düzelme olması), ilaca devam edilmesi durumunda ilaç bedeli ödenmez. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum 6 ay süreli yeni düzenlenecek sağlık kurulu raporunda belirtilir. Bu hastaların ayrıca dirençli gastrointestinal tutulumunun veya Beden Kitle İndeksinin 35 ve üzerinde olduğunun raporda belirtilmesi halinde infliksimab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olma kriteri aranmayacaktır. Gebelik varlığının raporda belirtilmesi halinde sertolizumab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olması kriteri aranmayacaktır. Bu düzenlemenin yürürlük tarihi öncesi ilaca başlamış hastaların yukarıdaki devam şartlarını sağlaması durumunda bedelleri Kurumca karşılanır.
+a) **(Ek:RG-21/4/2022-31816)(89)** **(Değişik:RG-23/5/2026-33262)(153)** İnfliksimab, sertolizumab ve golimumab etkin maddeli ilaçlara, yukarıda belirtilen koşullarda ve sürelerde diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış hastalarda, bu durumun 3 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile başlanır. İlacın etkinliği, ilaca başlandıktan 3 ay sonra değerlendirilir. Yeterli cevap alınamamışsa (BASDAİ’de 2 birimden daha az düzelme olması), ilaca devam edilmesi durumunda ilaç bedeli ödenmez. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum 6 ay süreli yeni düzenlenecek sağlık kurulu raporunda belirtilir. Bu hastaların ayrıca dirençli gastrointestinal tutulumunun veya Beden Kitle İndeksinin 35 ve üzerinde olduğunun raporda belirtilmesi halinde infliksimab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olma kriteri aranmayacaktır. Gebelik varlığının raporda belirtilmesi halinde sertolizumab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olması kriteri aranmayacaktır. Bu düzenlemenin yürürlük tarihi öncesi ilaca başlamış hastaların yukarıdaki devam şartlarını sağlaması durumunda bedelleri Kurumca karşılanır.
 
 (4) **(Mülga:RG-21/4/2022-31816) (89)**
 
@@ -4137,6 +4115,20 @@ b) 16 haftalık ilaç kullanım süresi sonunda başlangıç PASI değerine gör
 
 c) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı başlangıçta 4 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
 
+(2) **(Ek:RG-12/12/2026-33458)(160)** Orta ilâ şiddetli aktif Crohn hastalığında 360 mg ve 600 mg formları;
+
+a) En az bir biyolojik ajanı 3 ay süreyle kullanmış olmasına rağmen hastalık aktivitesinin kontrol altına alınamadığı erişkin hastalarda (Crohn Hastalık Aktivite İndeksi'nde başlangıca göre en az 70 puanlık düşüşün olmaması) bu durumun ve ilacın günlük kullanım dozu ve kullanım süresinin belirtildiği 3 ay süreli sağlık kurulu raporuna dayanılarak tedaviye başlanır.
+
+b) Tedavinin 3 üncü ayında tedaviye cevap alınamaması (Crohn Hastalık Aktivite İndeksi’nde başlangıca göre en az 70 puanlık düşüşün olmaması) durumunda tedavi kesilir. Crohn Hastalık Aktivite İndeksi’nde başlangıca göre en az 70 puan ve üzerinde düşüş olması halinde, bu durum ile ilacın kullanılacak dozu ve süresinin belirtildiği 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir.
+
+c) Üçüncü basamak resmi sağlık hizmeti sunucularında en az bir gastroenteroloji uzman hekiminin yer aldığı başlangıçta 3 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak gastroenteroloji, iç hastalıkları veya genel cerrahi uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
+
+(3) **(Ek:RG-12/12/2026-33458)(160)** Orta ilâ şiddetli aktif ülseratif kolit hastalığında 180 mg, 360 mg ve 600 mg formları;
+
+a) En az bir biyolojik ajanı 3 ay süreyle kullanmış olmasına rağmen hastalık aktivitesi kontrol altına alınamayan erişkin hastalarda, bu durumun belirtildiği 3 ay süreli sağlık kurulu raporuna dayanılarak tedaviye başlanır. Yanıt alınması halinde bu durumun belirtildiği 6 ay süreli sağlık kurulu raporuyla tedaviye devam edilir.
+
+b) Üçüncü basamak resmi sağlık hizmeti sunucularında en az bir gastroenteroloji uzman hekiminin yer aldığı başlangıçta 3 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak gastroenteroloji, iç hastalıkları veya genel cerrahi uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Tedaviye cevap alınmış ve ilaca devam edilecek hastalarda bu durum her yeni düzenlenecek raporda belirtilmelidir.
+
 **4.2.1.C-13 - Apremilast (Ek:RG-19/10/2023-32344) (100)**
 
 (1) Psöriyatik artritli hastalarda; en az 3 farklı hastalık modifiye edici antiromatizmal ilacı uygun dozunda en az üçer ay olmak üzere kullanmış olmasına rağmen hastalık aktivitesinin kontrol altına alınamadığı (bir ay arayla yapılmış iki ayrı muayenede en az üç hassas eklem ve en az üç şiş eklem olması) durumlarda, bu durumun sağlık kurulu raporunda belirtilmesi koşuluyla ilaca başlanır. İlacın etkinliği, ilaca başlandıktan 16 hafta sonra değerlendirilir. Yeterli cevap alınamamışsa (psöriyatik artrit yanıt kriterlerine (PSARC) göre yanıt alınamaması) ilaca devam edilmesi durumunda Kurumca bedeli ödenmez. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum 6 ay süreli yeni düzenlenecek sağlık kurulu raporunda belirtilir. Apremilast, tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak, bu uzman hekimlerden biri veya iç hastalıkları uzman hekimleri tarafından reçete edilebilir.
@@ -4173,7 +4165,7 @@ c) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağl
 
 (8) **(Değişik:RG-2/11/2024-32710) (115)** Lamotrijin bipolar bozukluk endikasyonunda psikiyatri uzman hekimleri tarafından veya bu hekimlerce düzenlenen uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilebilir.
 
-(9) **(Ek:RG-2/11/2024-32710) (115)** Antidepresanlar ve antipsikotikler için düzenlenecek uzman hekim raporunda ilacın kullanılacağı süre belirtilir.
+(9) **(Ek:RG-2/11/2024-32710)(115)** **(Mülga:RG-12/12/2026-33458)(160)**
 
 **4.2.3 - Enjektabl alerji aşılarının kullanım ilkeleri**
 
@@ -4373,7 +4365,7 @@ sonlandırılacaktır.
 
 **4.2.7 - Düşük molekül ağırlıklı heparinlerin kullanım ilkeleri**
 
-(1) **(Değişik:RG-25/11/2025-33088) (140)** Uzman hekim tarafından düzenlenen en fazla 6 ay süreli kullanılacak ilacın dozunu gösteren uzman hekim raporuna dayanılarak tedaviye başlanır ve bu rapora istinaden tüm hekimler tarafından reçete edilebilir. Düşük molekül ağırlıklı heparinlerin 6 aydan daha uzun sürede kullanımı gerektiğinde; onkoloji, hematoloji, kalp damar cerrahisi, kardiyoloji, göğüs hastalıkları, iç hastalıkları, genel cerrahi veya nöroloji uzman hekimlerinden herhangi birinin bulunduğu sağlık kurulu raporuna istinaden tüm hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır. Gebelerde ise kadın hastalıkları ve doğum uzman hekimince düzenlenen 10 ay süreli uzman hekim raporuna istinaden tüm hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
+(1) **(Değişik:RG-25/11/2025-33088)(140)** Uzman hekim tarafından düzenlenen en fazla 6 ay süreli kullanılacak ilacın dozunu gösteren uzman hekim raporuna dayanılarak tedaviye başlanır ve bu rapora istinaden tüm hekimler tarafından reçete edilebilir. Düşük molekül ağırlıklı heparinlerin 6 aydan daha uzun sürede kullanımı gerektiğinde; onkoloji, hematoloji, kalp damar cerrahisi, kardiyoloji, göğüs hastalıkları, iç hastalıkları, genel cerrahi **(Ek ibare:RG-12/12/2026-33458)(160)** , girişimsel radyoloji işlemi yapan radyoloji uzman hekimi veya nöroloji uzman hekimlerinden herhangi birinin bulunduğu sağlık kurulu raporuna istinaden tüm hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır. **(Değişik cümle:RG-12/12/2026-33458)(160)** Gebelik dönemi boyunca ve lohusalık döneminde 12 hafta süre ile kadın hastalıkları ve doğum uzman hekimince raporsuz reçete edilmesi halinde veya gebelerde kadın hastalıkları ve doğum uzman hekimince düzenlenen 10 ay süreli uzman hekim raporuna istinaden tüm hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 (2) Yatan hastalarda veya acil müdahale gerektiren durumlarda acil servislerde rapor aranmaksızın tüm hekimler tarafından reçete edilebilir.
 
@@ -4411,7 +4403,7 @@ a) Malnütrisyon gelişmesi halinde enteral beslenme ürünleri verilir. Malnüt
 
 3) Besin alımında azalma (1 hafta süreyle enerji ihtiyacının %50’sinden az alım veya 2 hafta süreyle alımda herhangi bir azalma veya besin sindirimini/emilimini bozan herhangi bir gastrointestinal sistem hastalığı)
 
-olmasıdır. Diyetetik tedaviler ve/veya obezite cerrahisi sonucu oluşan kilo kayıpları malnütrisyon olarak değerlendirilmez. Bu durumların belirtildiği 3 ay süreli sağlık kurulu raporuna dayanılarak tüm hekimlerce günlük en fazla 1200 kcal dozda reçete edilmesi halinde Kurumca bedelleri ödenir.
+olmasıdır. Diyetetik tedaviler ve/veya obezite cerrahisi sonucu oluşan kilo kayıpları malnütrisyon olarak değerlendirilmez. Bu durumların belirtildiği 3 ay **(Ek ibare:RG-12/12/2026-33458)(160)** (nörolojik hastalıklarda 1 yıl) süreli sağlık kurulu raporuna dayanılarak tüm hekimlerce günlük en fazla 1200 kcal dozda reçete edilmesi halinde Kurumca bedelleri ödenir.
 
 b) Yatan hastalar, kanser hastaları veya tüp ile beslenen hastalarda (orogastrik sonda/nazogastrik sonda/nazoenterik sonda veya gastrostomi/jejunostomi/gastrojejunostomi) yukarıdaki malnütrisyon koşulları aranmaz. Yatan hastalar dışında bu durumların belirtildiği 6 ay **(Ek ibare:RG-29/8/2026-33355) (157)** (nörolojik hastalıklarda 1 yıl) süreli sağlık kurulu raporuna dayanılarak tüm hekimlerce reçete edilmesi halinde Kurumca bedeli ödenir.
 
@@ -4845,7 +4837,7 @@ c) Düşük ve yüksek risk grubundaki hastalara karaciğer naklinden sonra;
 
 2) **(Değişik:RG-26/10/2021-31640) (148)** Düşük risk grubu hastalarda her halukarda karaciğer naklinden 1 yıl, yüksek risk grubu hastalardan karaciğer nakli öncesi hepatoselüler kanseri bulunan hastalarda karaciğer naklinden 10 yıl, diğer yüksek risk grubu hastalarda karaciğer naklinden 5 yıl sonra HBIg tedavisi sonlandırılır. Delta virüs veya HIV ile ko-enfekte olan hastalarda ise karaciğer naklinden sonra ömür boyu HBIg tedavisi devam eder.
 
-(3) **(Ek fıkra:RG-25/8/2022-31934 Mükerrer) (94)** Sitomegalavirüs immunglobulini; yalnızca kalp ve/veya akciğer nakli alıcılarında, donör CMV-IgG pozitif, alıcı negatif olan yüksek riskli ve immünosupresif tedaviye maruz kalan hastalarda, sitomegalovirüs enfeksiyonunun klinik belirtilerinin profilaksisinde; bu durumların belirtildiği kalp naklinde kardiyovasküler cerrahi, kardiyoloji ve enfeksiyon hastalıkları, akciğer naklinde göğüs cerrahisi, göğüs hastalıkları ve enfeksiyon hastalıkları uzman hekimlerinden oluşan sağlık kurulu raporuna dayanılarak tabela/reçetelerin uzman hekimlerce düzenlenmesi halinde bedelleri Kurumca ödenir.
+(3) **(Ek fıkra:RG-25/8/2022-31934 Mükerrer)(94)** Sitomegalavirüs immunglobulini; yalnızca kalp ve/veya akciğer nakli alıcılarında, donör CMV-IgG pozitif, alıcı negatif olan yüksek riskli ve immünosupresif tedaviye maruz kalan hastalarda, sitomegalovirüs enfeksiyonunun klinik belirtilerinin profilaksisinde; bu durumların belirtildiği kalp naklinde kardiyovasküler cerrahi, kardiyoloji ve enfeksiyon hastalıkları, akciğer naklinde göğüs cerrahisi, göğüs hastalıkları ve enfeksiyon hastalıkları uzman hekimlerinden oluşan sağlık kurulu raporuna dayanılarak tabela/reçetelerin uzman hekimlerce düzenlenmesi halinde bedelleri Kurumca ödenir. **(Ek cümle:RG-12/12/2026-33458)(160)** Ayrıca kanıtlanmış ve hayatı tehdit eden CMV hastalığı olup primer immün yetmezlik nedeniyle kemik iliği nakli yapılan ve mevcut tedavilere (gansiklovir, foskarnet, sidofovir vb.) direnç gelişen ya da bu tedavilerin ciddi yan etkileri nedeniyle (Grade 3-4 toksisitesi) tedaviye devam edemeyen hastalarda bu durumların belirtildiği hematoloji, immünoloji, immünoloji ve alerji, alerji ve enfeksiyon hastalıkları uzman hekimlerinden oluşan sağlık kurulu raporuna dayanılarak tabela/reçetelerin yine bu uzman hekimlerce düzenlenmesi halinde bedelleri Kurumca karşılanır.
 
 **4.2.12.B – Spesifik olmayan/gamma/polivalan immünglobulinler (Başlığı ile Birlikte Değişik:RG-2/11/2024-32710) (115)**
 
@@ -4899,7 +4891,7 @@ a) Akut hepatit B nedeniyle izlenen hastalarda ciddi akut HBV kliniği ve labora
 
 (1) **(Değişik:RG-2/11/2024-32710) (115)** İlk tedaviye başlamak için;
 
-a) HBV DNA seviyesi 10.000 (10 4 ) kopya/ml (2.000 IU/ml) veya üzerinde olan hastalarda, bu durumun belirtildiği rapor ve eki tetkik sonuçlarına göre;
+a) HBV DNA seviyesi 10.000 (104) kopya/ml (2.000 IU/ml) veya üzerinde olan hastalarda, bu durumun belirtildiği rapor ve eki tetkik sonuçlarına göre;
 
 1- Erişkin hastalarda; karaciğer biyopsisinde Histolojik Aktivite İndeksi (HAI) ≥6 veya fibrozis ≥2 olanlar ile 2-18 yaş grubu hastalarda; “ALT normalin üst sınırının 2 katından daha yüksek ve karaciğer biyopsisinde HAI ≥4” veya “ALT düzeyine bakılmaksızın fibrozis ≥ 2” olan hastalarda veya,
 
@@ -4969,13 +4961,13 @@ b) Oral antiviral tedavi, HBsAg negatif hastalarda Anti-HBs pozitifleştikten so
 
 (1) **(Değişik:RG-26/9/2013-28777) (6)** Karaciğer sirozunda HBV DNA (+) olan hastalarda tedaviye başlanılabilir ve bu durum raporda belirtilir. Tedavi süreleri; HBV DNA (+) olanlar için kronik hepatit B tedavisinde olduğu gibidir. **(Ek cümle:RG-2/11/2024-32710) (115)** Kronik Hepatit B’ye bağlı karaciğer sirozu tanısı için, biyopsi kanıtı olmayan hastalarda, trombosit sayısının 150.000/mm³’ün altında veya protrombin zamanının 3 saniye ve/veya üzerinde olması koşulu aranır.
 
-**4.2.13.1.2 - İmmünsupresif ilaç tedavisi, sitotoksik kemoterapi, monoklonal antikor tedavisi uygulanmakta olan hastalarda tedavi (Değişik Başlık:RG-18/6/2016-29746)**
+4.2.13.1.2 - İmmünsupresif ilaç tedavisi, sitotoksik kemoterapi, monoklonal antikor **(Ek ibare:RG-12/12/2026-33458)(160)** , bruton tirozin kinaz inhibitörü tedavisi uygulanmakta olan hastalarda tedavi **(Değişik Başlık:RG-18/6/2016-29746)**
 
-(1) İmmünsupresif ilaç tedavisi veya sitotoksik kemoterapi veya monoklonal antikor tedavisi uygulanmakta olan HBsAg (+) hastalarda, ALT yüksekliği, HBV DNA pozitifliği ve karaciğer biyopsisi koşulu aranmaksızın uygulanmakta olan diğer tedavisi süresince ve bu tedavisinden sonraki en fazla 12 ay boyunca **(Değişik ibare :RG-25/7/2014-29071) (16 )** günde 100 mg lamivudin veya 600 mg telbivudin veya 245 mg tenofovir **(Ek ibare:RG-28/12/2018-30639 Mükerrer) (110)** disoproksil fumarat veya 25 mg tenofovir alafenamid fumarat veya 0,5 mg entekavir kullanılabilir. İmmünsupresif, sitotoksik kemoterapi ve monoklonal antikor tedavisine ilişkin ilaç raporunun tarih ve sayısı reçetede belirtilir.
+(1) İmmünsupresif ilaç tedavisi veya sitotoksik kemoterapi veya monoklonal antikor **(Ek ibare:RG-12/12/2026-33458)(160)** veya bruton tirozin kinaz inhibitörü tedavisi uygulanmakta olan HBsAg (+) hastalarda, ALT yüksekliği, HBV DNA pozitifliği ve karaciğer biyopsisi koşulu aranmaksızın uygulanmakta olan diğer tedavisi süresince ve bu tedavisinden sonraki en fazla 12 ay boyunca **(Değişik ibare :RG-25/7/2014-29071)(16)** günde 100 mg lamivudin veya 600 mg telbivudin veya 245 mg tenofovir **(Ek ibare:RG-28/12/2018-30639 Mükerrer)(110)** disoproksil fumarat veya 25 mg tenofovir alafenamid fumarat veya 0,5 mg entekavir kullanılabilir. İmmünsupresif, sitotoksik kemoterapi **(Ek ibare:RG-12/12/2026-33458)(160)** , bruton tirozin kinaz inhibitörü ve monoklonal antikor tedavisine ilişkin ilaç raporunun tarih ve sayısı reçetede belirtilir.
 
-(2) İmmünsupresif ilaç tedavisi veya sitotoksik kemoterapi veya monoklonal antikor tedavisi uygulanmakta olan kronik hepatit B hastalarında ise tedavi süreleri ve ilaç seçimi kronik hepatit tedavi prensiplerinde belirlendiği şekildedir.
+(2) İmmünsupresif ilaç tedavisi veya sitotoksik kemoterapi veya monoklonal antikor **(Ek ibare:RG-12/12/2026-33458)(160)** veya bruton tirozin kinaz inhibitörü tedavisi uygulanmakta olan kronik hepatit B hastalarında ise tedavi süreleri ve ilaç seçimi kronik hepatit tedavi prensiplerinde belirlendiği şekildedir.
 
-(3) HBsAg negatif olduğu durumlarda HBV DNA pozitifliği ve/veya Anti HBc pozitifliği durumlarında immünsupresif ilaç tedavisi veya sitotoksik kemoterapi veya monoklonal antikor tedavisi uygulanmakta olan hastalara ALT yüksekliği ve karaciğer biyopsisi koşulu aranmaksızın lamivudin **(Ek ibare :RG-25/7/2014-29071) (16 )** veya telbivudin veya tenofovir **(Ek ibare:RG-28/12/2018-30639 Mükerrer) (110)** disoproksil fumarat veya tenofovir alafenamid fumarat veya entekavir kullanılabilir. Söz konusu tedavilerin bitiminden sonraki en fazla 12 ay boyunca da **(Değişik ibare :RG-25/7/2014-29071) (16 )** antiviral tedavi kullanılabilir.
+(3) HBsAg negatif olduğu durumlarda HBV DNA pozitifliği ve/veya Anti HBc pozitifliği durumlarında immünsupresif ilaç tedavisi veya sitotoksik kemoterapi veya monoklonal antikor **(Ek ibare:RG-12/12/2026-33458)(160)** veya bruton tirozin kinaz inhibitörü tedavisi uygulanmakta olan hastalara ALT yüksekliği ve karaciğer biyopsisi koşulu aranmaksızın lamivudin **(Ek ibare:RG-25/7/2014-29071)(16)** veya telbivudin veya tenofovir **(Ek ibare:RG-28/12/2018-30639 Mükerrer)(110)** disoproksil fumarat veya tenofovir alafenamid fumarat veya entekavir kullanılabilir. Söz konusu tedavilerin bitiminden sonraki en fazla 12 ay boyunca da **(Değişik ibare:RG-25/7/2014-29071)(16)** antiviral tedavi kullanılabilir.
 
 **4.2.13.1.3 - HBV’ye bağlı karaciğer hastalığından dolayı karaciğer transplantasyonu yapılan hastalar veya Anti-Hbc(+) kişiden karaciğer alan hastalarda tedavi (Değişik başlık:RG-18/6/2016-29746)**
 
@@ -5099,7 +5091,7 @@ a) **(Değişik:RG-18/2/2015-29271) 32 Trastuzumab;**
 
 b) **(Mülga:RG-9/5/2020-31122) (131)**
 
-c) **(Değişik:RG-4/2/2018-30322) (102) BCG canlı intravezikal;** Tıbbi onkoloji veya üroloji uzman hekimlerinden birinin yer aldığı, tedavi protokolü ve teşhise esas teşkil eden radyoloji, patoloji veya sitoloji raporu ile hastalığın evresi veya risk grubunu gösterir en fazla bir yıl süreli sağlık kurulu raporuna dayanılarak üroloji uzman hekimleri tarafından reçete edilmesi halinde bedeli ödenir.
+c) **(Değişik:RG-12/12/2026-33458)(160)** Mycobacterium bovis BCG; mesanenin in situ yassı ürotelyal hücre karsinoma tedavisinde ve mesane mukozası ile sınırlı (Ta veya T1 evresi) primer veya nüks eden yüzeyel noninvaziv papiller tümörlerinin transüretral rezeksiyonu sonrasında adjunctiv tedavisinde bu durumların belirtildiği ikinci ve üçüncü basamak sağlık hizmeti sunucularında, tıbbi onkoloji veya üroloji uzman hekimlerinden birinin yer aldığı, tedavi protokolü ve patoloji veya sitoloji raporu ile hastalığın evresi veya risk grubunu gösterir en fazla bir yıl süreli sağlık kurulu raporuna dayanılarak üroloji uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 ç) **(Değişik:RG-28/4/2021-31468 Mükerrer) (140) Fulvestrant;**
 
@@ -5183,7 +5175,7 @@ b) **(Değişik:RG-5/8/2015-29436) 39** Decitabin, kemik iliğinde blast oranı 
 
 c) **(Ek:RG-5/8/2015-29436) 39** Azasitidin ve decitabin birlikte kullanılamaz.
 
-ı) **(Değişik:RG-18/2/2015-29271) (32) Dasatinib (Ek ibare:RG-4/9/2019-30878 Mükerrer) (123) , bosutinib ve nilotinib;**
+ı) **(Değişik:RG-18/2/2015-29271)(32)** Dasatinib **(Ek ibare:RG-4/9/2019-30878 Mükerrer)(123)** , bosutinib **(Değişik ibare:RG-12/12/2026-33458)(160)** , nilotinib ve asciminib;
 
 a) Kronik miyeloid lösemi tanılı yetişkin hastaların tedavisinde;
 
@@ -5217,9 +5209,11 @@ d) Philadelphia kromozomu pozitifliği ile birlikte klonal karyotipik anormallik
 
 Yan etkinin ne olduğu ve derecesinin nasıl saptandığı raporda belirtilmek koşulu ile grade (derece) 3-4 yan etki oluşması.
 
-6) Dasatinib **(Ek ibare:RG-4/9/2019-30878 Mükerrer) (123)** , bosutinib ve nilotinib kombine olarak kullanılamayacaktır.
+6) Dasatinib **(Ek ibare:RG-4/9/2019-30878 Mükerrer)(123)** , bosutinib **(Değişik ibare:RG-12/12/2026-33458)(160)** , nilotinib ve asciminib kombine olarak kullanılamayacaktır.
 
 7) **(Ek:RG-4/9/2019-30878 Mükerrer) (123) (Değişik:RG-28/4/2021-31468 Mükerrer) (140)** Bosutinib; imatinib dahil önceki tedavilere dirençli veya intolere (yukarıdaki 4. ve 5. maddede belirtilen koşullarda) kronik faz (KF), akselere faz (AF) veya blastik faz (BF) Philadelphia kromozomu pozitif (PH+) kronik miyeloid lösemisi olan yetişkin hastaların tedavisinde; bu durumların belirtildiği en az bir hematoloji uzman hekiminin yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak tıbbi onkoloji veya hematoloji uzman hekimleri tarafından reçete edilmesi halinde Kurumca bedelleri karşılanır.
+
+8) **(Ek:RG-12/12/2026-33458)(160)** Asciminib yalnızca; daha önce birinci sıra tedavi (imatinib) ve ikinci sıra tedavilerden en az birini kullanmış (dasatinib veya nilotinib veya bosutinib) ancak bu tedavilere direnç veya intolerasyon saptanmış (yukarıdaki 4. ve 5. maddede belirtilen koşullarda) olan Philadelphia kromozomu pozitif kronik fazdaki kronik miyeloid lösemi tanılı (Ph+KML-KF) erişkin hastaların tedavisinde en az bir hematoloji uzman hekiminin yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak tıbbi onkoloji veya hematoloji uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 b) ALL (akut lenfoblastik lösemili) yetişkin hastaların tedavisinde;
 
@@ -5265,11 +5259,19 @@ b. Temsirolimus, sunitinib, sorafenib ve pazopanib metastatik renal hücreli kar
 
 3) **(Ek:RG-5/8/2015-29436) 39** Tiroid kanseri endikasyonunda; daha önce VEGF-TKİ gibi hedefe yönelik bir tedavi almamış cerrahi ve radyoterapi gibi lokal tedavilere uygun olmayan veya bu tedaviler sonrası progresyon gösteren, son 14 ay içerisinde RECIST kriterlerine göre progresyon göstermiş radyoaktif iyot tedavisine dirençli lokal relaps veya metastatik diferansiye tiroid kanserlerinde monoterapi olarak progresyona kadar kullanılabilir. Progresyon sonrası kombinasyon veya monoterapi olarak kullanılamaz. Sorafenib bu durumların belirtildiği en az bir tıbbi onkoloji uzmanının bulunduğu, 6 ay süreli sağlık kurulu raporuna dayanılarak tıbbi onkoloji uzman hekimleri tarafından reçetelenir.
 
-m) **Pemetrekset;**
+m) **(Değişik:RG-12/12/2026-33458)(160)** Pemetrekset;
 
-1) Lokal ileri evre ya da metastatik küçük hücreli dışı akciğer kanserli hastalardan nonskuamöz (adenokarsinom ya da büyük hücreli karsinom) histolojik alt grubunda birinci basamak kemoterapi sonrası progresyon gelişen hastalarda tıbbi onkoloji uzmanının yer aldığı 6 ay süreli sağlık kurulu raporuna dayanılarak tıbbi onkoloji veya göğüs hastalıkları uzman hekimlerince reçete edilir.
+1) Nonskuamöz Küçük Hücreli Dışı Akciğer Kanseri (KHDAK):
 
-2) Malign plevral mezotelyomada; üç uzman hekim tarafından düzenlenen ve tedavi protokolünü gösterir sağlık kurulu raporuna dayanılarak uzman hekimlerce reçete edilir.
+a) Lokal ileri hastalık ya da metastatik evredeki küçük hücreli dışı akciğer kanserli hastaların, sadece nonskuamöz histolojik alt gruplarında olanlarında sisplatinle kombine olarak başlangıç tedavisinde,
+
+b) Birinci seri platin bazlı kemoterapiden sonra hastalığı progrese olmamış relaps veya metastatik küçük hücreli dışı akciğer kanserinin sadece nonskuamöz histolojik alt tiplerinde idame tedavisinde tek başına,
+
+c) Daha önce pemetrekset bazlı tedavi kullanmamış relaps veya metastatik nonskuamöz küçük hücreli dışı akciğer kanseri hastalarının ikinci basamak tedavisinde,
+
+tıbbi onkoloji uzman hekiminin yer aldığı 6 ay süreli sağlık kurulu raporuna dayanılarak, tıbbi onkoloji veya göğüs hastalıkları uzman hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır.
+
+2) Malign plevral mezotelyomada, daha önce kemoterapi almamış, rezeke edilemeyen malign plevral mezotelyoması olan hastaların tedavisinde platin ile kombine olarak; üç uzman hekim tarafından düzenlenen ve tedavi protokolünü gösterir sağlık kurulu raporuna dayanılarak, uzman hekimlerce reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 n) **(Değişik:RG-18/2/2015-29271) 32 Lenalidomid;**
 
@@ -5573,19 +5575,21 @@ b) Birinci basamak tedavide oxaliplatin bazlı tedavi almış ve sonrasında pro
 
 **jj) (Ek:RG-9/9/2017-30175) (96) Arsenik trioksit:** Pro-miyelositik lösemi /retinoik asit reseptör alfa (PML/RAR-alfa) geni varlığı ve/veya t(15;17) translokasyon varlığı ile karakterize relapslı/refrakter akut promiyelositik lösemili (APL) yetişkin hastalarda, remisyon indüksiyonu ve konsolidasyon (kurtarma tedavisi) için kullanılır. Önceki tedavi retinoid (ATRA) ve kemoterapi içermelidir. Diğer lösemi tiplerinde kullanılmaz. Bu durumların belirtildiği hematoloji uzman hekiminin yer aldığı tedavi protokolünü gösteren sağlık kurulu raporuna dayanılarak, yine bu uzman hekimlerce reçete edilebilir.
 
-**kk) (Ek:RG-4/2/2018-30322) (102) (Değişik:RG-16/3/2023-32134 Mükerrer) (95) Blinatumomab;** prekürsor B hücreli ALL tanısı konulan ve CD19 pozitifliği histopatolojik veya akım sitometrik olarak gösterilen Philadelphia kromozomu negatif olan ve aşağıdaki kriterlerin tümünü karşılayan relaps/refrakter veya MRD pozitif (uluslararası sertifikalı bir laboratuvarda valide edilmiş bir yöntemle %0,1 ve üzerinde minimal rezidüel hastalık belirlenmiş) olan erişkinler ve 1 yaşın üzerindeki allojenik kök hücre transplantasyonu yapılacak çocuklarda;
+kk) **(Ek:RG-4/2/2018-30322)(102)** **(Değişik:RG-12/12/2026-33458)(160)** Blinatumomab;
 
-1) En az bir kurtarma tedavisi (FLAG+antrasiklin, yüksek doz sitozin arabinozid tabanlı kombine tedaviyi; yüksek doz metotreksat tabanlı kombine tedaviyi; klofarabin tabanlı kombine tedaviyi tam süre ve dozda) almış ve yanıt alınmamış kemik iliği blast oranı maksimum %50 olan,
+1) CD19 pozitifliği olan, izole ekstramedüller hastalık ve MSS (Merkezi Sinir Sistemi) tutulumu olmayan, allojenik kök hücre nakil adayı olan B prekürsör Akut Lenfoblastik Lösemi (ALL) tanılı erişkin ve 1 yaşın üzerindeki çocuklarda:
 
-2) Sistemik mantar enfeksiyonu olmayan,
+a) CD19 pozitifliği gösterilmiş olan relaps veya refrakter B prekürsör Akut Lenfoblastik Lösemi (ALL) tanılı erişkin hastaların tedavisinde monoterapi olarak,
 
-3) Merkezi sinir sistemi tutulumu olmayan,
+b) Philadelphia kromozomu pozitif olgularda en az 2 Tirozin Kinaz İnhibitörü (TKI) kullanılmasına rağmen yanıtsız ve alternatif tedavi seçeneği kalmayan erişkin hastaların tedavisinde, (Bu grupta allojenik kök hücre nakil adayı olması şart değildir. Hasta özelinde değerlendirilmelidir.)
 
-4) Karaciğer ve böbrek fonksiyonları normal olan,
+c) Philadelphia kromozomu negatif, CD19 pozitifliği gösterilmiş olan B prekürsör ALL tanılı birinci veya ikinci tam remisyonda ve %0,1 ve üzerinde Minimal Rezidüel Hastalık (MRH) belirlenmiş olan erişkin hastaların tedavisinde monoterapi olarak,
 
-5) HLA doku grubu uyumlu vericisi olan ve kök hücre nakline uygun olan,
+ç) Philadelphia kromozomu negatif, CD19 pozitifliği gösterilmiş olan daha önce en az iki sıra tedavi almış relaps veya refrakter ya da allojenik kök hücre transplantasyonu uygulanmış olmasına rağmen hematolojik relaps gelişmiş B prekürsör ALL tanılı 1 yaş ve üzerindeki pediyatrik hastaların tedavisinde monoterapi olarak,
 
-hastalarda, Sağlık Bakanlığınca ruhsatlandırılmış ve çalışma izni almış kemik iliği nakli merkezlerinde, en az bir erişkin hematoloji veya çocuk hematoloji veya çocuk hematoloji ve onkoloji uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak, allojenik kök hücre nakli öncesi blast klirensinin sağlanması için maksimum 2 siklus kullanılması halinde bedeli ödenir.
+d) Philadelphia kromozomu negatif, CD19 pozitifliği gösterilmiş olan B prekürsör ALL tanılı 1 yaş ve üzerindeki pediyatrik hastalarda yüksek riskli ilk relaps durumunda konsolidasyon tedavisinin bir parçası olarak,
+
+HLA doku grubu uyumlu vericisi olan ve kök hücre nakline uygun olan hastalarda, Sağlık Bakanlığınca ruhsatlandırılmış ve çalışma izni almış kemik iliği nakli merkezlerinde, en az bir erişkin hematoloji veya çocuk hematoloji veya çocuk hematoloji ve onkoloji uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak, allojenik kök hücre nakli öncesi blast klirensinin sağlanması için en fazla 2 siklus kullanılması halinde bedeli Kurumca karşılanır.
 
 **ll) (Ek:RG-4/2/2018-30322) (102) Brentuksimab vedotin;**
 
@@ -6043,7 +6047,7 @@ En az bir hematoloji veya onkoloji uzman hekiminin yer aldığı sağlık kurulu
 
 **ttt) (Ek:RG-25/3/2025-32852) (125) (Değişik:RG-25/11/2025-33088) (140) Selineksor;**
 
-1) Daha önce en az 1-3 sıra multiple myelom tedavisini uygun dozda ve yeterli sürede kullanmış ve önceki tedavilerle Proteazom İnhibitörüne (PI) dirençli olmayan (önceki PI ile en az kısmi yanıt elde edilmiş ve en son PI maruziyetinin üzerinden en az 6 ay geçmiş olan) relaps/refrakter multiple myelom tanılı yetişkin hastaların tedavisinde bortezomib ve deksametazon ile kombine olarak progresyona kadar kullanılması halinde bedelleri Kurumca karşılanır.
+1) Daha önce en az **(Değişik ibare:RG-12/12/2026-33458)(160)** 1 sıra multiple myelom tedavisini uygun dozda ve yeterli sürede kullanmış ve **(Değişik ibare:RG-12/12/2026-33458)(160)** bortezomibe dirençli olmayan **(Mülga ibare:RG-12/12/2026-33458)(160)** relaps/refrakter multiple myelom tanılı yetişkin hastaların tedavisinde bortezomib ve deksametazon ile kombine olarak progresyona kadar kullanılması halinde bedelleri Kurumca karşılanır.
 
 2) Daha önce en az dört sıra multiple miyelom tedavisini uygun dozda ve yeterli sürede kullanmış ve hastalığı en az iki proteazom inhibitörüne, iki immünomodülatör ajana ve bir anti-CD38 monoklonal antikoruna refrakter olan ve aldığı son tedavi sırasında progresyon görülen multipl miyelom tanılı yetişkin hastaların tedavisinde deksametazon ile kombine olarak kullanılması halinde bedelleri Kurumca karşılanır.
 
@@ -6055,7 +6059,7 @@ En az bir hematoloji veya onkoloji uzman hekiminin yer aldığı sağlık kurulu
 
 1) Daha önce bir immünomodülatör ajan, bir proteazom inhibitörü ve bir anti-CD38 antikoru dahil olmak üzere en az dört sıra tedaviyi uygun dozda ve yeterli sürede kullanmış ve son tedavisi sırasında progresyon görülmüş olan, relaps veya refrakter multipl miyelomu bulunan erişkin hastaların tedavisinde monoterapi olarak progresyona kadar kullanılması halinde bedelleri Kurumca karşılanır.
 
-2) 3 üncü kür sonunda en az minör yanıt, 6 ncı kür sonunda ve devam eden her 6 kür sonunda ise en az kısmi yanıt olduğunun belirtildiği, hematoloji veya tıbbi onkoloji uzman hekiminin yer aldığı, en fazla 3 ay süreli sağlık kurulu raporuna istinaden hematoloji veya tıbbi onkoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır.
+2) **(Değişik ibare:RG-12/12/2026-33458)(160)** 12 nci hafta sonunda en az minör yanıt, **(Değişik ibare:RG-12/12/2026-33458)(160)** 24 üncü hafta sonunda ve devam eden her **(Değişik ibare:RG-12/12/2026-33458)(160)** 24 hafta sonunda ise en az kısmi yanıt olduğunun belirtildiği, hematoloji veya tıbbi onkoloji uzman hekiminin yer aldığı, en fazla 3 ay süreli sağlık kurulu raporuna istinaden hematoloji veya tıbbi onkoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 3) **(Ek:RG-25/11/2025-33088) (140)** İksazomib, karfilzomib, daratumumab, isatuksimab, elranatamab, selineksor ve pomalidomid etkin maddeli ilaçların özel hükümleri dışında birbirleri ile kombine olarak kullanılması halinde bedelleri Kurumca karşılanmaz.
 
@@ -6141,6 +6145,90 @@ a) Aşağıda yer alan kriterleri birlikte sağlayan hastalarda tedaviye monoter
 
 b) NMOSB hastalarında 6 aylık ilaç kullanım süresi sonunda; EDSS 8 ve üzerinde ise tedavi sonlandırılır. EDSS her sağlık kurulu raporunda belirtilmelidir.
 
+bbbb) **(Ek:RG-12/12/2026-33458)(160)** Crovalimab yalnızca;
+
+1) Paroksismal Noktürnal Hemoglobinüri (PNH) tedavisinde;
+
+a) Vücut ağırlığı 40 kg ve üzerinde olan 12 yaş ve üzeri hastalarda, aşağıdaki kriterlerden en az birinin karşılanması halinde tedaviye başlanılması ve üçüncü basamak sağlık hizmeti sunucularında en az bir hematoloji uzman hekiminin yer aldığı en fazla 6 ay süreli aşağıdaki durumların belirtildiği sağlık kurulu raporuna istinaden hematoloji uzman hekimleri tarafından en fazla birer aylık sürelerde reçete edilmesi halinde bedelleri Kurumca karşılanır. Her düzenlenen reçetede hastanın güncel vücut ağırlığı belirtilmelidir.
+
+1- Kemik iliği normoselüler veya hiperselüler iken granülosit klonunun akım sitometrik olarak (FLAER testi) %1’in üzerinde olduğu gösterilen ve LDH seviyesinin normalin 2 kat üstünde olduğu kronik hemoliz ve buna eşlik eden PNH bulgusu olan olgularda.
+
+2- Kemik iliği hipoplastik veya aplastik iken granülosit klonunun akım sitometrik olarak (FLAER testi) %1’in üzerinde olduğu gösterilen ve LDH seviyesinin normalin 2 kat üstünde olduğu kronik hemoliz ve buna eşlik eden PNH bulgusu olan olgularda.
+
+3- Transplantasyon öncesi dönemde transfüzyon gereksinimini azaltmak ve kronik hemolize bağlı komplikasyonları önlemek amacıyla granülosit klonunun akım sitometrik olarak (FLAER testi) %1’in üzerinde olduğu gösterilen allojenik kemik iliği nakline hazırlanan PNH ile ilişkili en az bir bulgunun eşlik ettiği olgularda Sağlık Bakanlığınca endikasyon dışı ilaç kullanım onayı verilmesi halinde.
+
+4- Kök hücre nakli yapılamayan ve immünsupresif tedaviye uygun olmayan/yanıt alınamayan granülosit klonunun akım sitometrik olarak (FLAER testi) %1’in üzerinde olduğunun gösterildiği kronik hemoliz ve buna eşlik eden PNH bulgusu olan olgularda Sağlık Bakanlığınca endikasyon dışı ilaç kullanım onayı verilmesi halinde.
+
+5- Allojenik kök hücre nakli sonrası yeterli yanıt elde edilemeyen (hemolizi düzelmeyen ve granülosit klonu varlığı devam eden) olgularda Sağlık Bakanlığınca endikasyon dışı ilaç kullanım onayı verilmesi halinde.
+
+6- Tromboembolik olay, renal yetersizlik, pulmoner hipertansiyon vb. kanıtlanmış PNH komplikasyonlarından biri veya birkaçı bulunan granülosit klonunun akım sitometrik olarak %1’in üzerinde olduğu gösterilen olgularda Sağlık Bakanlığınca endikasyon dışı ilaç kullanım onayı verilmesi halinde.
+
+7- Kemik iliği normoselüler/hiperselüler iken granülosit klonunun akım sitometrik olarak %1’in üzerinde olduğu gösterilen gebelerde; gebelik döneminde ve post-partum dönemde en az üç ay süresince Sağlık Bakanlığınca endikasyon dışı ilaç kullanım onayı verilmesi halinde.
+
+b) PNH tanısı nedeniyle en az son 6 aydır ekulizumab ile tedavi edilmiş ve tedavi süresince stabil (LDH ≤1,5 x NÜS) olan hastalarda crovalimab tedavisine geçilebilir.
+
+c) PNH hastalarında 6 aylık crovalimab kullanım süresi sonunda; klinik fayda gören, granülosit klonu pozitifliğinin devam ettiği akım sitometrik olarak gösterilmiş ve transfüzyon bağımsız olgularda tedaviye devam edilir. Tetkik sonuçları rapor ekinde yer almalıdır.
+
+2) Tedaviye başlamadan iki hafta önce meningokok bağışıklaması tamamlanmış ve “Crovalimab Kullanımı İçin Bilgilendirilmiş Hasta Olur Formu” tedaviyi yürüten hekim tarafından düzenlenerek reçete ekine konmuş olmalıdır. Bağışıklamayı takiben iki hafta geçmeden crovalimab başlanması zorunlu olan olgularda antibiyotik profilaksisi uygulanmış olduğu reçetede belirtilmelidir.
+
+cccc) **(Ek:RG-12/12/2026-33458)(160)** Rozanoliksizumab yalnızca;
+
+1) Vücut ağırlığı 35 kg ve üzeri olan jeneralize miyastenia gravis tanılı yetişkin hastaların tedavisinde aşağıda yer alan kriterleri birlikte sağlayan hastalarda tedaviye başlanılması ve üçüncü basamak resmi sağlık hizmeti sunucularında 3 nöroloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 3 ay süreli sağlık kurulu raporuna istinaden nöroloji uzman hekimleri tarafından standart tedaviye ek tedavi olarak en fazla 6 ’şar haftalık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır. Her düzenlenen reçetede hastanın güncel vücut ağırlığı belirtilmelidir.
+
+a) Asetilkolin Reseptör (AChR) antikorları veya kas spesifik tirozin kinaz (MuSK) antikorları serolojik olarak pozitif,
+
+b) Amerika Miyastenia Gravis Vakfı (MGFA) klinik sınıflandırma derecesi II ila IVa olan,
+
+c) Myasthenia Gravis Activities of Daily Living (MG-ADL) toplam skoru ≥ 3 olan (oküler olmayan semptomlardan ≥3 puan olacak şekilde),
+
+ç) Asetilkolin Reseptör (AChR) antikorları pozitif olan hastalar ile kas spesifik tirozin kinaz (MuSK) antikorları serolojik olarak pozitif olan hastalarda iki ya da daha fazla immünosupresan tedavi (ya kombinasyon halinde ya da monoterapi olarak) ile en az bir yıl başarısız tedavi veya son bir yılda en az bir immünosupresif tedavi ile başarısız olmuş ve semptom kontrolü için kronik plazma değişimi veya IVIg gerektirmiş (Önceki 12 ay içerisinde en az 3 ayda bir kas güçsüzlüğü kontrolü için düzenli plazma değişimi veya IVIg tedavisi almış.).
+
+2) Tedaviye başlayan hastalarda ilk altı haftalık tedavi kürünün sonunda yapılan değerlendirmede, MG-ADL toplam skorunda başlangıca göre iyileşmenin 2 veya üstünde olduğunun yeni düzenlenecek rapor ile gösterilmesi halinde tedaviye devam edilir. İyileşmenin 2 puanın altında olması durumunda tedavi sonlandırılır.
+
+3) Tedavide daha önce monoklonal antikor kullanan hastalarda son dozdan itibaren en az 3 ay sonra tedaviye başlanabilir. PLEX ve IVIg almış olan hastalarda son uygulamadan 1 ay sonra tedaviye başlanabilir.
+
+çççç) **(Ek:RG-12/12/2026-33458)(160)** Zilukoplan yalnızca;
+
+1) Jeneralize miyastenia gravis tedavisinde; aşağıda yer alan kriterleri birlikte sağlayan yetişkin hastalarda tedaviye başlanılması ve üçüncü basamak sağlık hizmeti sunucularında 3 nöroloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 3 ay süreli sağlık kurulu raporuna istinaden nöroloji uzman hekimleri tarafından birer aylık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır. Her düzenlenen reçetede hastanın güncel vücut ağırlığı belirtilmelidir.
+
+a) Asetilkolin Reseptör (AChR) antikorları serolojik olarak pozitif,
+
+b) Amerika Miyastenia Gravis Vakfı (MGFA) klinik sınıflandırma derecesi II ila IV olan,
+
+c) Myasthenia Gravis Activities of Daily Living (MG-ADL) toplam skoru ≥ 6 olan,
+
+ç) İki ya da daha fazla immünosupresan tedavi (ya kombinasyon halinde ya da monoterapi olarak) ile en az bir yıl başarısız tedavi veya en az bir immünosupresif tedavi ile başarısız olmuş ve semptom kontrolü için kronik plazma değişimi veya IVIg gerektirmiş (Önceki 12 ay içerisinde en az 3 ayda bir kas güçsüzlüğü kontrolü için düzenli plazma değişimi veya IVIg tedavisi almış.).
+
+2) Jeneralize miyastenia gravis hastalarında 12 haftalık ilaç kullanım süresi sonunda MG-ADL toplam skorunda iyileşmenin 2 veya üstünde olduğunun yeni düzenlenecek rapor ile gösterilmesi halinde tedaviye devam edilir. İyileşmenin 2 puanın altında olması durumunda tedavi sonlandırılır.
+
+3) Tedaviye başlamadan iki hafta önce meningokok bağışıklaması tamamlanmış ve “Zilukoplan Reçete Onay Formu” tedaviyi yürüten hekim tarafından düzenlenerek reçete ekine konmuş olmalıdır. Bağışıklamayı takiben iki hafta geçmeden zilukoplan başlanması gereken olgularda antibiyotik profilaksisi uygulanmış olduğu reçetede belirtilmelidir.”
+
+dddd) **(Ek:RG-12/12/2026-33458)(160)** Eribulin mesilat;
+
+1) Rekürren ya da metastatik hastalık için en az iki basamak kemoterapi rejiminden sonra progresyon göstermiş (Önceki tedaviler kontrendikasyon olmadığı sürece adjuvan veya metastatik dönemde antrasiklin ve taksan içermiş olmalıdır.) meme kanseri olan yetişkin hastaların tedavisinde,
+
+2) Adjuvan dönemde kullanılan tedaviler dahil kontrendike olmadığı sürece antrasiklin de almak şartıyla en az 2 basamak kemoterapi almış ve progresyon göstermiş cerrahi uygun olmayan ya da metastatik liposarkomlu erişkin hastaların tedavisinde,
+
+bu durumların belirtildiği en az bir tıbbi onkoloji uzman hekiminin bulunduğu tedavi protokolünü gösterir 6 ay süreli sağlık kurulu raporuna dayanılarak tıbbi onkoloji uzman hekimi tarafından reçete edilmesi halinde progresyona kadar bedelleri Kurumca karşılanır.
+
+eeee) **(Ek:RG-12/12/2026-33458)(160)** Lenvatinib mesilat;
+
+1) Diferansiye Tiroid Karsinomu (DTC); Radyoaktif İyota (RAI) refrakter olup, RAI sonrası radyolojik progresyon gösteren lokal ileri veya metastatik evre, Diferensiye (papiller/foliküler/hürthle hücreli) Tiroid Karsinomu (DTC) tedavisinde monoterapi olarak kullanılır. Progresyon sonrası kombinasyon veya monoterapi olarak kullanılamaz.
+
+2) Hepatosellüler Karsinom (HSK); daha önce sistemik tedavi almamış, lokal tedavi yöntemlerinin uygun olmadığı ve fonksiyonel karaciğer rezervinin Child Pugh A evresinde olduğu klinik ve laboratuvar bulgularıyla belirtilen, lokal ileri veya metastatik hepatosellüler kanserli hastaların tedavisinde progresyona kadar kullanılır.
+
+3) Bu durumların belirtildiği en az bir tıbbi onkoloji uzman hekiminin bulunduğu tedavi protokolünü de gösterir 6 ay süreli sağlık kurulu raporuna dayanılarak tıbbi onkoloji uzman hekimi tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
+
+ffff) **(Ek:RG-12/12/2026-33458)(160)** Selperkatinib;
+
+1) RET Füzyon Pozitif Küçük Hücreli Olmayan Akciğer Kanseri; RET gen füzyonu pozitif, daha önce RET inhibitörleri kullanmamış, lokal ileri veya metastatik Küçük Hücreli Dışı Akciğer Kanseri (KHDAK) olan yetişkin hastaların tedavisi için monoterapi olarak kullanılır.
+
+2) RET Füzyon Pozitif Tiroid Kanseri; RET gen füzyonu pozitif lokal ileri (cerrahi ve radyoterapi gibi lokal tedavilere uygun olmayan) veya metastatik diferansiye tiroid karsinomu olan, önceki sistemik Vasküler Endotelyal Büyüme Faktörü (VEGF)-hedefli tedavi (sorafenib ve/veya lenvatinib) sırasında veya sonrasında ilerlemiş ve Radyoaktif İyot (RAI) tedavisine refrakter yetişkin ve 12 yaş üzeri pediyatrik hastaların tedavisinde monoterapi olarak kullanılır. RET gen füzyonu pozitif anaplastik tiroid kanseri erişkin hastaların en az bir basamak sistemik tedavi sonrası kullanımı uygundur.
+
+3) RET-Mutant Medüller Tiroid Kanseri; sistemik tedavi gerektiren ilerlemiş veya metastatik RET mutasyonlu Medüller Tiroid Kanseri (MTK) olan yetişkin ve 12 yaş ve üzeri pediyatrik hastaların tedavisinde monoterapi olarak kullanılır. Selperkatinibe başlamadan önceki son görüntülemede, 14 ay içinde yapılan görüntülemeye göre kıyaslandığında radyolojik progresyon mevcut olmalıdır.
+
+4) Bu durumların belirtildiği en az bir tıbbi onkoloji uzman hekiminin bulunduğu tedavi protokolünü de gösterir 6 ay süreli sağlık kurulu raporuna dayanılarak tıbbi onkoloji uzman hekimi tarafından reçete edilmesi halinde progresyona kadar bedelleri Kurumca karşılanır.
+
 (4) **(Değişik:RG-30/8/2014-29104) (21)** SUT’un 4.2.14.C maddesinde yer alan ilaçlardan jinekolojik malignite tedavisinde endikasyonu bulunanlar, ilgili maddelerinde tanımlı uzman hekimlerin yanı sıra yalnızca üçüncü basamak sağlık kurumlarında olmak üzere jinekolojik malignite tedavisinde ayrıca kadın hastalıkları ve doğum uzmanı hekiminin yer aldığı sağlık kurulu raporuna dayanılarak bu uzman hekimlerce de reçete edilebilir.
 
 (5) **(Ek:RG-10/7/2025-32952) (134)** Bu fıkrada belirtilen etkin maddeleri içeren ilaçlar yalnızca aşağıdaki endikasyonlarda belirlenen koşullarda yatarak tedavide hastanelerce temin edilerek kullanılması ve en fazla üçer ay süreli tıbbi onkoloji uzman hekiminin yer aldığı tedavi protokolünü de gösterir sağlık kurulu raporuna dayanılarak tıbbi onkoloji uzman hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır (Raporda başka bir uzmanlık dalı gereken durumlar aşağıda ayrıca belirtilecektir.). Sağlık kurulu raporlarında, aşağıdaki maddelerde belirtilen özel durumlar ile teşhise esas teşkil eden radyoloji, patoloji veya sitoloji raporunun merkezi, tarihi ve numarası veya teşhise esas teşkil eden bilgiler, evre veya risk grubu, varsa daha önce uygulanan kanser tedavi planı yer almalıdır. Tedavinin devamı için düzenlenecek sağlık kurulu raporlarında hastalıkta progresyon olmadığı belirtilmelidir. Bu fıkrada yer alan ilaçların dozu belirtilmemiş ise Sağlık Bakanlığınca onaylı kısa ürün bilgisinde yer alan dozlarda kullanılmalıdır. Sağlık Uygulama Tebliği değişikliği ile tedavi basamaklarında değişiklik yapılması halinde tedavinin başlandığı tarihteki Sağlık Uygulama Tebliğinde yer alan başlangıç kriterleri geçerlidir.
@@ -6203,6 +6291,8 @@ b) NMOSB hastalarında 6 aylık ilaç kullanım süresi sonunda; EDSS 8 ve üzer
 
 5) Atezolizumab, bevacizumab ile kombine olarak, daha önce sistemik tedavi görmemiş, ECOG performans durumu 0 ve 1 olan, Child-Pugh skoru A olan, metastatik veya lokorejyonel tedaviye uygun olmayan rezeke edilemeyen hepatoselüler karsinomlu yetişkin hastaların tedavisinde progresyona kadar kullanılması halinde bedeli Kurumca karşılanır. Atezolizumab tedavisi sırasında veya sonrasında progresyon gelişen hastaların tedavisinde hastalığın sonraki basamaklarında immünoterapi kullanılması halinde bedeli Kurumca karşılanmaz.
 
+6) **(Ek:RG-12/12/2026-33458)(160)** PD-L1 ekspresyonu %1 ila %49 arasında olan, ECOG performans skoru 0-1 olan, aktif beyin metastazı olmayan, EGFR, ALK, ROS mutasyonları bulunmayan metastatik yassı hücreli olmayan (nonskuamöz) küçük hücreli dışı akciğer kanseri hastalarının birinci basamak tedavisinde bevacizumab, paklitaksel ve karboplatin ile kombinasyon halinde kullanılması halinde bedeli Kurumca karşılanır. Adjuvan veya neoadjuvan tedavi uygulandıysa tedavi bitiminden sonra en az 6 ay geçmiş olmalıdır. Doku yetersizliği nedeniyle PD-L1 düzeyinin çalışılamadığı ilaç kullanım raporunda belirtilen hastalarda PD-L1 düzeyi şartı aranmaz. Hastalık progresyonuna, kabul edilemez toksisiteye veya hastalık progresyonu olmayan hastalarda en fazla 35 küre kadar kullanılması halinde bedeli Kurumca karşılanır. Adjuvan tedavide immünoterapi kullanan hastalarda metastatik dönemde tekrar immünoterapi kullanılması halinde bedeli Kurumca karşılanmaz. Metastatik dönemde immünoterapi tedavisi sırasında veya sonrasında progresyon gelişen hastalarda diğer immünoterapi ajanları kullanılması halinde bedeli Kurumca karşılanmaz.
+
 **ç) Durvalumab;**
 
 1) Durvalumab; rezeke edilemeyen veya metastatik, PD-L1 ≥ %1 (tümörde ve/veya infiltre eden immün hücrelerde) pozitif safra yolu kanserli yetişkinlerin birinci basamak tedavisinde gemsitabin ve sisplatin ile kombinasyon halinde ve ardından idame monoterapi olarak progresyona kadar kullanılması halinde bedeli Kurumca karşılanır. Kemoterapi ile birlikte kullanıldığında 3 haftada bir en fazla 8 kür, idame dönemde monoterapi olarak 4 haftada bir en fazla 1500 mg olarak kullanılır. Durvalumab tedavisi sırasında veya sonrasında progresyon gelişen hastaların tedavisinde hastalığın sonraki basamaklarında immünoterapi kullanılması halinde bedeli Kurumca karşılanmaz.
@@ -6223,7 +6313,7 @@ b) NMOSB hastalarında 6 aylık ilaç kullanım süresi sonunda; EDSS 8 ve üzer
 
 (3) **(Değişik:RG-30/8/2014-29104) (21)** Kalp kapak biyoprotezi bulunan veya anjiografik olarak belgelenmiş koroner arter hastalığı olan veya tıkayıcı periferik arter hastalığı olan veya serebral iskemik olay (iskemik inme) saptanmış olan hastalarda; kardiyoloji, iç hastalıkları, nöroloji, kalp damar cerrahisi veya acil tıp uzman hekimlerinden biri tarafından düzenlenen ve 12 ayı geçmemek üzere kullanım süresinin belirtildiği uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilebilir. Raporun yenilenmesi halinde yukarıda belirtilen hususlar geçerlidir. **(Ek cümle:RG-25/3/2025-32852)** (125) İlk iki rapor süresi sonunda (toplam 24 ay), sonraki raporlar en fazla 12 ay sürelerle aile hekimliği uzman hekimlerince de düzenlenebilir.
 
-(4) Girişimsel periferik veya serebral işlemler sonucu, intrakraniyal de dahil olmak üzere tüm intravasküler (intraarteriyel veya intravenöz) stent, stentgraft, kaplı stent veya tüm intravasküler cihaz (koil, trispan, onyx veya benzeri) yerleştirilen hastalarda; kardiyoloji, iç hastalıkları, nöroloji, kalp damar cerrahisi **(Ek ibare:RG-7/10/2016-29850) (71)** , beyin cerrahi uzman hekimleri veya girişimsel radyoloji işlemini yapan radyoloji uzman hekimi tarafından rapor aranmaksızın 24 saat öncesinden başlanabilir. Bu işlemler ile stent takılan hastanın taburcu olmasından itibaren rapor aranmaksızın 4 haftalık doz bu hekimler tarafından reçete edilebilir.
+(4) Girişimsel periferik veya serebral işlemler sonucu, intrakraniyal de dahil olmak üzere tüm intravasküler (intraarteriyel veya intravenöz) stent, stentgraft, kaplı stent veya tüm intravasküler cihaz (koil, trispan, onyx veya benzeri) yerleştirilen hastalarda; kardiyoloji, iç hastalıkları, nöroloji, kalp damar cerrahisi **(Ek ibare:RG-7/10/2016-29850)(71)** , beyin cerrahi uzman hekimleri veya girişimsel radyoloji işlemini yapan radyoloji uzman hekimi tarafından rapor aranmaksızın **(Değişik ibare:RG-12/12/2026-33458)(160)** 5 gün öncesine kadar başlanabilir. **(Değişik cümle:RG-12/12/2026-33458)(160)** Bu durumlarda hasta taburcu olduktan sonra 4 haftayı geçmemek üzere bu hekimlerden biri tarafından raporsuz veya bu uzman hekimlerce düzenlenen ve en fazla 12 ay süreli uzman hekim raporu ile tüm hekimler tarafından reçete edilebilir.
 
 **4.2.15.B - Silostazol;**
 
@@ -6261,33 +6351,15 @@ b) Perkütan koroner girişim kararı alınan ST yükselmeli miyokard enfarktüs
 
 **4.2.15.D-Dabigatran, rivaroksaban (Ek ibare:RG-9/9/2017-30175) (96)** , edoksaban ve apiksaban; **(Ek:RG-4/5/2013-28637) (3) (Değişik:RG-25/7/2014-29071) (16)**
 
-**4.2.15.D-1- Dabigatran, rivaroksaban (Ek ibare:RG-9/9/2017-30175) (96)** , edoksaban ve apiksaban;
+4.2.15.D-1- Dabigatran, rivaroksaban **(Ek ibare:RG-9/9/2017-30175)(96)** , edoksaban ve apiksaban; **(Değişik:RG-12/12/2026-33458)(160)**
 
-(1) **(Değişik ibare:RG-16/6/2020-31157 Mükerrer) (134)** Sağlık kurulu raporunda belirtilmek kaydıyla; inme veya geçici iskemik atak öyküsü, ≥ 75 yaş, kalp yetmezliği NYHA Sınıf ≥II, diabetes mellitus veya hipertansiyon durumlarından bir ya da daha fazlasına sahip olan orta-ciddi mitral darlık veya mekanik protez kapağı olmayan nonvalvuler atriyal fibrilasyonlu hastalarda;
+(1) Sağlık kurulu raporunda belirtilmek kaydıyla; inme veya geçici iskemik atak öyküsü, ≥ 75 yaş, kalp yetmezliği NYHA Sınıf ≥II, diabetes mellitus veya hipertansiyon durumlarından bir ya da daha fazlasına sahip olan orta-ciddi mitral darlık veya mekanik protez kapağı olmayan nonvalvuler atriyal fibrilasyonlu hastalarda; en az birinin kardiyoloji veya nöroloji uzman hekimi olması koşuluyla, kardiyoloji, iç hastalıkları, göğüs hastalıkları, kalp damar cerrahisi, girişimsel radyoloji işlemi yapan radyoloji, beyin ve sinir cerrahisi ve nöroloji uzman hekimlerinden herhangi üçünün bulunduğu 1 yıl süreli sağlık kurulu raporuna dayanılarak bu uzman hekimlerce reçete edilmesi halinde bedeli Kurumca karşılanır. İlk iki rapor süresi (toplam 24 ay) sonunda, sonraki raporlar kardiyoloji, iç hastalıkları, göğüs hastalıkları, kalp damar cerrahisi, girişimsel radyoloji işlemi yapan radyoloji, beyin ve sinir cerrahisi ve nöroloji uzman hekimlerince düzenlenen uzman hekim raporuna istinaden bu hekimlerce ve aile hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır.
 
-a) En az 2 ay süre ile varfarin kullanılmasından sonra en az birer hafta ara ile yapılan son 5 ölçümün en az üçünde varfarin ile hedeflenen INR değerinin 2-3 arasında tutulamadığı durumlarda varfarin kesilerek dabigatran veya rivaroksaban veya apiksaban **(Ek ibare:RG-9/9/2017-30175) (96)** veya edoksaban tedavisine geçilebilir.
+(2) Dabigatran, rivaroksaban, edoksaban ve apiksaban etkin maddeli ilaçların kombine olarak kullanılması halinde bedelleri Kurumca karşılanmaz.
 
-b) Varfarin tedavisi altında iken serebrovasküler olay geçirenlerde doğrudan dabigatran veya rivaroksaban veya apiksaban **(Ek ibare:RG-9/9/2017-30175) (96)** veya edoksaban tedavisine geçilebilir.
+4.2.15.D-2-Rivaroksaban, Dabigatran, Apiksaban; **(Ek ibare:RG-10/5/2018-30417 Mükerrer)(110)** ve Edoksaban **(Başlığı ile Birlikte Değişik:RG-18/6/2016-29746)** (52) **(Değişik:RG-12/12/2026-33458)(160)**
 
-(2) Yukarıda tanımlanan durumların belirtildiği; **(Ek ibare:RG-30/8/2014-29104) (21) (Mülga ibare:RG-16/6/2020-31157 Mükerrer) (134)** (…) en az birinin kardiyoloji **(Ek ibare:RG-16/6/2020-31157 Mükerrer) (134)** veya nöroloji uzman hekimi olması koşuluyla, kardiyoloji, iç hastalıkları, göğüs hastalıkları, kalp damar cerrahisi **(Ek ibare:RG-29/8/2026-33355) (157)** , girişimsel radyoloji işlemi yapan radyoloji, beyin ve sinir cerrahisi ve nöroloji uzman hekimlerinden en az üçünün bulunduğu **(Değişik ibare:RG-25/3/2025-32852)** (125) 1 yıl süreli sağlık kurulu raporuna dayanılarak bu uzman hekimlerince reçete edilmesi halinde bedeli ödenir. **(Ek cümle:RG-25/3/2025-32852)** (125) İlk iki rapor süresi (toplam 24 ay) sonunda, sonraki raporlar kardiyoloji, iç hastalıkları, göğüs hastalıkları, kalp damar cerrahisi **(Ek ibare:RG-29/8/2026-33355) (157)** , girişimsel radyoloji işlemi yapan radyoloji, beyin ve sinir cerrahisi ve nöroloji uzman hekimlerince düzenlenen uzman hekim raporuna istinaden bu hekimlerce ve aile hekimlerince reçete edilmesi halinde bedeli ödenir.
-
-(3) **(Mülga:RG-18/6/2016-29746) (52)**
-
-(4) **(Ek:RG-4/9/2019-30878 Mükerrer) (123)** Dabigatran, rivaroksaban, edoksaban ve apiksaban etken maddeli ilaçların kombine olarak kullanılması halinde bedelleri Kurumca karşılanmaz.
-
-**4.2.15.D-2-Rivaroksaban, Dabigatran, Apiksaban; (Ek ibare:RG-10/5/2018-30417 Mükerrer) (110) ve Edoksaban (Başlığı ile Birlikte Değişik:RG-18/6/2016-29746) (52)**
-
-(1) Yetişkin hastalarda;
-
-a) **(Değişik:RG-7/10/2016-29850) (71)** Rivaroksaban, dabigatran **(Ek ibare:RG-10/5/2018-30417 Mükerrer) (110)** , edoksaban ve apiksaban; Derin Ven Trombozu (DVT) tedavisi ile akut DVT sonrası tekrarlayan DVT ve Pulmoner Embolizmin (PE) önlenmesinde veya Pulmoner Embolizm (PE) tedavisi ile tekrarlayan PE ve DVT’nin önlenmesinde kullanılır.
-
-b) Yukarıdaki durumlarda; öncesinde en az 2 ay süre ile varfarin kullanılmasından sonra en az birer hafta ara ile yapılan son 5 ölçümün en az üçünde varfarin ile hedeflenen INR değerinin 2-3 arasında tutulamaması halinde varfarin kesilerek rivaroksaban veya dabigatran veya apiksaban **(Ek ibare:RG-10/5/2018-30417 Mükerrer) (110)** veya edoksaban tedavisine geçilebilir.
-
-(2) Tekrarlayan idiopatik pulmoner embolisi olan veya homozigot trombofilisi olan veya daha önce venöz tromboemboli (VTE) geçiren aktif kanser hastaları veya immobil (raporda nedeni belirtilmek koşuluyla) hastalarda varfarin kullanımı koşulu aranmaz.
-
-(3) Yukarıda tanımlanan durumların belirtildiği kardiyoloji, iç hastalıkları, göğüs hastalıkları, kalp damar cerrahisi **(Ek ibare:RG-29/8/2026-33355) (157)** , girişimsel radyoloji işlemi yapan radyoloji uzman hekimlerinden **(Değişik ibare:RG-10/5/2018-30417 Mükerrer) (110)** ; aynı uzmanlık dalından üçünün veya bu uzmanlık dallarından herhangi üçünün bulunduğu **(Değişik ibare:RG-25/3/2025-32852)** (125) 1 yıl süreli sağlık kurulu raporuna dayanılarak bu uzman hekimlerince reçete edilmesi halinde bedeli ödenir. **(Ek cümle:RG-25/3/2025-32852)** (125) İlk iki rapor süresi (toplam 24 ay) sonunda, sonraki raporlar kardiyoloji, iç hastalıkları, göğüs hastalıkları, kalp damar cerrahisi **(Ek ibare:RG-29/8/2026-33355) (157)** , girişimsel radyoloji işlemi yapan radyoloji ve nöroloji uzman hekimlerince düzenlenen uzman hekim raporuna istinaden bu hekimlerce ve aile hekimlerince reçete edilmesi halinde bedeli ödenir.
-
-(4) Rapor süresinin bitiminde ilaç tedavisinin devamına karar verilmesi halinde, bu durumun belirtildiği yeni **(Değişik ibare:RG-26/4/2025-32882) (127)** rapor düzenlenerek tedaviye devam edilebilir.
+(1) Yetişkin hastalarda; Derin Ven Trombozu (DVT) tedavisi ile akut DVT sonrası tekrarlayan DVT ve Pulmoner Embolizmin (PE) önlenmesinde veya Pulmoner Embolizm (PE) tedavisi ile tekrarlayan PE ve DVT’nin önlenmesinde; kardiyoloji, iç hastalıkları, göğüs hastalıkları, kalp damar cerrahisi, girişimsel radyoloji işlemi yapan radyoloji uzman hekimlerinden; aynı uzmanlık dalından üçünün veya bu uzmanlık dallarından herhangi üçünün bulunduğu 1 yıl süreli sağlık kurulu raporuna dayanılarak bu uzman hekimlerce reçete edilmesi halinde bedeli Kurumca karşılanır. İlk iki rapor süresi (toplam 24 ay) sonunda, sonraki raporlar kardiyoloji, iç hastalıkları, göğüs hastalıkları, kalp damar cerrahisi, girişimsel radyoloji işlemi yapan radyoloji ve nöroloji uzman hekimlerince düzenlenen uzman hekim raporuna istinaden bu hekimlerce ve aile hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 **4.2.15.E-Tikagrelor; (Ek:RG-25/7/2014-29071) (16)**
 
@@ -6371,7 +6443,7 @@ b) Patolojik kırığı olmayan 65 yaş ve üzeri hastalarda, lomber bölgeden p
 
 c) Patolojik kırığı olmayan 65 yaş altı hastalarda; lomber bölgeden posteroanterior yapılan kemik mineral yoğunluk (KMY) ölçümünde lomber total (L1-4 veya L2-4) veya femur total veya femur boynu KMY ölçümünde “T” değerlerinden herhangi birinin -3 veya daha düşük olması durumunda,
 
-ç) Romatoid artrit, çölyak hastalığı, kronik inflamatuar barsak hastalığı (crohn hastalığı veya ülseratif kolit), ankilozan spondilit, hipertiroidi, hipogonadizm, hipopituitarizm, anoreksia nevroza, kronik obstrüktif akciğer hastalığı, tip I diyabet, cushing sendromu ve primer hiperparatiroidizmde, uzun süreli (en az 3 ay) ve > 5mg/gün sistemik kortikosteroid kullanımı olan, kanser tedavisi alan veya organ nakli uygulanmış hastalarda; sekonder gelişen osteoporozda KMY ölçümünde lomber total (L1-4 veya L2-4) veya femur total veya femur boynu KMY ölçümünde “T” değerlerinden herhangi birinin -1 veya daha düşük olması durumunda, (primer hastalığını da belirtir sağlık raporu ile birlikte) reçetelenir.
+ç) Romatoid artrit, çölyak hastalığı, kronik inflamatuar barsak hastalığı (crohn hastalığı veya ülseratif kolit), ankilozan spondilit, hipertiroidi, hipogonadizm, hipopituitarizm, anoreksia nevroza, kronik obstrüktif akciğer hastalığı, tip I diyabet, cushing sendromu ve primer hiperparatiroidizmde, **(Ek ibare:RG-12/12/2026-33458)(160)** antiretroviral ilaç kullanımı bulunan HIV hastalığında, uzun süreli (en az 3 ay) ve > 5mg/gün sistemik kortikosteroid kullanımı olan, kanser tedavisi alan veya organ nakli uygulanmış hastalarda; sekonder gelişen osteoporozda KMY ölçümünde lomber total (L1-4 veya L2-4) veya femur total veya femur boynu KMY ölçümünde “T” değerlerinden herhangi birinin -1 veya daha düşük olması durumunda, (primer hastalığını da belirtir sağlık raporu ile birlikte) reçetelenir.
 
 d) Bifosfanatların, kalça çıkığı veya bel kemiği zedelenmesine bağlı heterotopik ossifikasyon (HO) endikasyonu olan formları, bu endikasyonda prospektüsünde belirtilen dozlar ve sürelerde KMY ölçüm sonucu aranmaksızın kullanılabilir.
 
@@ -6519,13 +6591,13 @@ b) Tedavi amaçlı olarak aşağıda tanımlanan durumlarda kullanılır.
 
 (2) Montelukast, zafirlukast; iç hastalıkları, çocuk sağlığı ve hastalıkları, göğüs hastalıkları ve alerji uzman hekimleri tarafından veya bu uzman hekimlerden biri tarafından düzenlenen uzman hekim raporuna dayanılarak diğer hekimlerce de reçete edilebilir.
 
-(3) **(Ek:RG-4/2/2018-30322) (102)** Mepolizumab **(Ek ibare:RG-19/10/2023-32344) (100)** ve benralizumab ;
+(3) **(Ek:RG-4/2/2018-30322)(102)** Mepolizumab **(Ek ibare:RG-12/12/2026-33458)(160)** , tezepelumab **(Ek ibare:RG-19/10/2023-32344)(100)** ve benralizumab;
 
-a) Aşağıdaki kriterlerin tümünü karşılayan “ **(Değişik ibare:RG-21/4/2022-31816) (89)** Eozinofilik **(Ek ibare:RG-4/9/2019-30878 Mükerrer) (123)** Ağır Persistan Astım” tanılı hastalarda;
+a) Aşağıdaki kriterlerin tümünü karşılayan **(Ek ibare:RG-12/12/2026-33458)(160)** mepolizumab ve benralizumab için “**(Değişik ibare:RG-21/4/2022-31816)(89)** Eozinofilik **(Ek ibare:RG-4/9/2019-30878 Mükerrer)(123)** Ağır Persistan Astım” **(Ek ibare:RG-12/12/2026-33458)(160)** , tezepelumab için “Ağır (Şiddetli) Astım” tanılı hastalarda;
 
-1) **(Değişik:RG-19/10/2023-32344) (100)** Mepolizumab 6 yaş ve üzeri çocuklar ile adölesanlar ve yetişkinlerde, benralizumab **(Değişik ibare:RG-29/8/2026-33355) (157)** 12 yaş ve üzeri hastalarda ,
+1) **(Değişik:RG-19/10/2023-32344)(100)** Mepolizumab 6 yaş ve üzeri çocuklar ile adölesanlar ve yetişkinlerde, benralizumab **(Ek ibare:RG-12/12/2026-33458)(160)** ve tezepelumab **(Değişik ibare:RG-29/8/2026-33355)(157)** 12 yaş ve üzeri hastalarda,
 
-2) **(Değişik:RG-19/10/2023-32344) (100)** Mepolizumab kullanımında kan eozinofil sayımının ≥300 hücre/µl olması (uzun süredir düzenli sistemik steroid kullanan hastalarda ise tedavi altında ≥150 hücre/µl olması), benralizumab kullanımında ise kan eozinofil sayımının ≥300 hücre/µl olması,
+2) **(Değişik:RG-19/10/2023-32344)(100)** Mepolizumab kullanımında kan eozinofil sayımının ≥300 hücre/µl olması (uzun süredir düzenli sistemik steroid kullanan hastalarda ise tedavi altında ≥150 hücre/µl olması), benralizumab kullanımında ise kan eozinofil sayımının ≥300 hücre/µl olması, **(Ek ibare:RG-12/12/2026-33458)(160)** tezepelumab için kan eozinofil sayımının ≥300 hücre/µL ve en az 1 perennial aero allerjene karşı spesifik IgE pozitifliği olması,
 
 3) En az 6 aydır düzenli sistemik steroid altında kontrollü veya kontrolsüz astımı olması ve/veya yüksek doz inhaler kortikosteroid (>800 mcg/gün budesonid veya eşdeğeri **(Ek ibare:RG-21/4/2022-31816) (89)** , 6-11 yaş için >400 mcg/gün budesonid veya eşdeğeri ) ve inhaler uzun etkili beta iki agonist **(Değişik ibare:RG-30/12/2020-31350 2. Mükerrer) (136)** kombinasyonunu en az 1 (bir) yıldır kullanmakta olmasına rağmen kontrolsüz astımı olması (en az 3 gün sistemik kortikosteroid kullanımını gerektiren yılda en az 2 atağı olması).
 
@@ -6685,6 +6757,18 @@ b) Faktör VIII’e karşı 5 Bethesda Ünitesi (BU)'nin üzerinde inhibitör ge
 
 3) Her düzenlenen reçetede hastanın güncel vücut ağırlığı belirtilmelidir. Emicizumab tedavisine ilk 4 hafta boyunca haftada 1 kez 3 mg/kg yükleme dozu ile başlanır. Bunu takiben 5. haftadan itibaren idame dozu olarak haftada 1 kez 1,5 mg/kg, 2 haftada 1 kez 3 mg/kg veya 4 haftada 1 kez 6 mg/kg reçete edilmesi halinde bedeli Kurumca karşılanır.
 
+4.2.27.A.3- Marstacimab kullanım ilkeleri **(Ek:RG-12/12/2026-33458)(160)**
+
+(1) Konjenital Faktör VIII eksikliği olan inhibitörsüz hemofili A hastalarının veya konjenital Faktör IX eksikliği olan inhibitörsüz hemofili B hastalarının rutin profilaksi tedavisinde aşağıdaki koşullarda kullanılır.
+
+a) Faktör düzeyi % l veya altında ve/veya ayda üçten fazla kanaması olan 35 kg üzeri; konjenital faktör VIII eksikliği olan 18 yaş üzeri hemofili A veya 12 yaş üzeri konjenital faktör IX eksikliği olan hemofili B hastalarının rutin profilaksi tedavisinde kullanılması halinde bedeli Kurumca karşılanır.
+
+b) Konjenital faktör VIII eksikliği olan hemofili A hastaları daha önce emicizumab kullanmış ise marstacimaba geçmek için emicizumabın son kullanım tarihi itibariyle 150 gün geçmiş olması gerekmektedir.
+
+(2) Marstacimabın 300 mg yükleme dozu sonrası haftada bir kez en fazla 150 mg dozda reçete edilmesi halinde bedeli Kurumca karşılanır.
+
+(3) Üçüncü basamak resmi sağlık hizmeti sunucularında en az bir hematoloji uzman hekiminin yer aldığı, hastanın tanısını, faktör düzeyini, inhibitör düzeyini belirten 3 ay süreli sağlık kurulu raporuna dayanılarak, hematoloji uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır. İlk 3 aylık tedavi en fazla birer aylık dozda olacak şekilde reçetelenir.
+
 **4.2.27.B - Anti Rh kullanım ilkeleri**
 
 (1) Doğum sonu, düşük veya küretaj sonrası ve antenatal kullanımda uzman hekimlerce reçete edilir.
@@ -6765,6 +6849,8 @@ b) Ailede erken kardiyovasküler hastalık öyküsü,
 
 c) 65 yaş ve üstü hastalar.
 
+ç) **(Ek:RG-12/12/2026-33458)(160)** Antiretroviral ilaç kullanımı bulunan HIV enfeksiyonu tanılı hastalar.
+
 (3) Tedaviye başlamaya esas olan ilk uzman hekim raporunda, bu rapor öncesi son 6 ay içinde, birinci fıkranın a, b ve c bentleri için en az bir hafta ara ile iki defa olmak üzere, yapılmış kan lipid düzeylerinin her ikisinde de yüksek olduğunu gösteren tetkik sonuçları belirtilir. Rapor süresi boyunca tetkik sonuçları değerlendirmeye alınmaz. Raporun yenilenmesinde lipid düzeyini gösteren yeni bir tetkik sonucu istenmez. **(Ek: RG- 07/10/2016- 29850/ 33-a md. Yürürlük: 15/10/2016)** Tedaviye uzun süre ara veren (6 ay ve daha uzun süre) hastalarda yeniden başlangıç kriterleri aranır. Bu ilaçlar uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilir.
 
 (4) **(Değişik: RG- 04/05/2013- 28637/ 15-a md. Yürürlük: 11/05/2013)** Statinlerin 40 mg ve üzeri etken madde içeren dozları (kombinasyonları dahil) kardiyoloji, kalp ve damar cerrahisi, endokrinoloji uzman hekimlerince düzenlenecek uzman hekim raporuna dayanılarak bu hekimlerce reçete edilir. Rosuvastatinin 20 mg ve üzeri etken madde içeren dozları, atorvastatin, simvastatin ve pravastatinin 40 mg ve üzeri etken madde içeren dozları, fluvastatinin 80mg ve üzeri etken madde içeren dozları (kombinasyonları dahil) kardiyoloji, kalp ve damar cerrahisi, endokrinoloji **(Ek: RG- 07/10/2016- 29850/ 33-b md. Yürürlük: 15/10/2016)** , geriatri **(Ek ibare:RG-16/6/2020-31157 Mükerrer) (134)** , nöroloji **(Ek ibare:RG-25/3/2025-32852)** (125) veya iç hastalıkları uzman hekimlerince düzenlenecek uzman hekim raporuna dayanılarak **(Değişik ibare:RG-16/6/2020-31157 Mükerrer) (134)** tüm hekimlerce reçete edilir. **(Ek cümle:RG-25/3/2025-32852)** (125) Tedavinin devamında ilk rapor süresi (24 ay) sonunda devam raporlarının aile hekimliği uzman hekimlerince de düzenlenmesi halinde bedelleri Kurumca karşılanır.
@@ -6833,7 +6919,7 @@ iç hastalıkları veya kardiyoloji uzman hekimleri tarafından düzenlenen uzma
 
 **4.2.29 - Kadın cinsiyet hormonları kullanım ilkeleri**
 
-(1) Bu grup ilaçların **(Ek ibare:RG-21/3/2018-30367) (106)** (aşağıda belirtilenler hariç) bütün formlarından; östrojenler ve hormon replasman tedavisinde kullanılanlar (östradiol ya da konjüge östrojen ve progestojen kombinasyonları, yalnız östrojen içerenler ve tibolon içerenler) ile progestojenler; endokrinoloji, kadın hastalıkları ve doğum, iç hastalıkları, ortopedi ve travmatoloji, fiziksel tıp ve rehabilitasyon ve aile hekimliği uzman hekimlerince veya bu uzman hekimler tarafından düzenlenen uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilebilir.
+(1) Bu grup ilaçların **(Ek ibare:RG-21/3/2018-30367)(106)** (aşağıda belirtilenler hariç) bütün formlarından; östrojenler ve hormon replasman tedavisinde kullanılanlar (östradiol ya da konjüge östrojen ve progestojen kombinasyonları, yalnız östrojen içerenler ve tibolon içerenler) ile progestojenler; endokrinoloji, kadın hastalıkları ve doğum, iç hastalıkları **(Mülga ibare:RG-12/12/2026-33458)(160)** ve aile hekimliği uzman hekimlerince veya bu uzman hekimler tarafından düzenlenen uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilebilir.
 
 (2) **(Ek:RG-21/3/2018-30367) (106)** Tek başına dienogest etkin maddesi içeren ilaçlar kadın hastalıkları ve doğum uzman hekimlerince veya bu uzman hekimler tarafından düzenlenen uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilmesi halinde bedeli Kurumca karşılanır.
 
@@ -6955,7 +7041,7 @@ b) Tedaviye cevabın yetersiz olduğunun belirlenmesi açısından;
 
 (10) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Deksametazon intravitreal implant etkin maddeli ilacın, anti-VEGF ilaçların uygulamasını takiben en erken 1 ay sonra kullanılmak kaydıyla yılda en fazla 4 defa kullanılması halinde bedelleri Kurumca karşılanır. Aynı göze ardışık uygulanacak deksametazon intravitreal implant etkin maddeli ilaç için iki uygulama arasındaki süre en az 3 ay olmalıdır. İki doz arasındaki süre tedaviyi yürüten hekim tarafından belirlenir. Deksametazon intravitreal implant etkin maddeli ilaç ile tedaviye yanıt alınan durumlarda anti-VEGF ilaçlar kullanılırken veya kullanılmaksızın tedaviye devam edilmesi mümkündür. **(Değişik cümleler:RG-19/10/2023-32344) (100)** Üç doz yükleme dozu şeklinde uygulanan başlangıç bevacizumab uygulaması sonrası deksametazon implant yapılan hastanın üç ay sonraki kontrolünde hekim uygun gördüğü taktirde aynı etkin maddeyle (deksametazon implant) tedaviye devam edilebilir veya tekrar yükleme dozu zorunluluğu gerekmeksizin idame tedavi olarak bevacizumab veya ranibizumab veya aflibersept tedavisine geçilebilir. Yeniden deksametazon implant uygulaması gerektiği takdirde bu maddede belirtilen etkin maddelerden idame tedavi olarak seçilen etkin maddeyle tedaviye devam edilecektir. **(Ek cümle:RG-19/10/2023-32344) (100)** İlaç değişim durumlarında 4.2.33 üncü maddede belirtilen genel hükümler geçerlidir.
 
-(11) Retinal ven tıkanıklığı ( **Mülga ibare:RG-16/6/2020-31157 Mükerrer) (134)** (…) tanılı glokomun eşlik ettiği hastalarda bevacizumab ile yükleme dozu sonrası yetersiz cevap alınması durumunda, bu durumun sağlık raporunda belirtilmesi kaydı ile deksametazon intravitreal implant etkin maddeli ilaç kullanılmaksızın ranibizumab veya aflibercept ile tedaviye devam edilebilir.
+(11) Retinal ven tıkanıklığı **(Mülga ibare:RG-16/6/2020-31157 Mükerrer)(134)** (…) tanılı **(Mülga ibare:RG-12/12/2026-33458)(160)** hastalarda bevacizumab ile yükleme dozu sonrası yetersiz cevap alınması durumunda, bu durumun sağlık raporunda belirtilmesi kaydı ile deksametazon intravitreal implant etkin maddeli ilaç kullanılmaksızın ranibizumab veya aflibercept ile tedaviye devam edilebilir.
 
 (12) Anti-VEGF ilaçlarla yükleme dozu sonrası, anti-VEGF ilaçların idame tedavisi sırasında ve anti-VEGF ilaç kullanımının kontrendike olduğu durumlarının herhangi birinde deksametazon intravitreal implant etkin maddeli ilacın kullanılması halinde bedelleri Kurumca karşılanır. Retinal ven tıkanıklığı ve diyabetik maküla ödemi tanılarında önceden deksametazon implant ile tedavi edilmiş, cevap alınmış ve ilaç kullanımına ara verilmiş hastalarda, hastalığın yeniden aktivasyonu ile tekrar ilaç gereksinimi durumunda son ilaç kullanım tarihine bakılmaksızın aynı etkin maddeli ilaç ile tedaviye devam edilir.
 
@@ -6971,7 +7057,7 @@ b) Tedaviye cevabın yetersiz olduğunun belirlenmesi açısından;
 
 (1) Bevacizumab etkin maddeli ilaç ile tedaviye başlanır. Bevacizumab kullanımının kontrendike olduğu durumlarda 1 defaya mahsus olmak üzere deksametazon intravitreal implant etkin maddeli ilaç kullanılması ve sonunda bevacizumab etkin maddeli ilaç kullanılması halinde bedelleri Kurumca karşılanır.
 
-(2) Bevacizumab etkin maddeli ilaçla tedaviye cevapsızlık/yetersiz cevap alınması durumunda **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** (Bevacizumab tedavisinden yanıt alınamaması durumu uygulama tarihinden 4 veya **(Değişik ibare:RG-16/3/2023-32134 Mükerrer) (95)** 12 hafta sonra OKT görüntüsünün eklenerek dokümante edilmesi zorunludur.); 1 yıl içinde **(Değişik ibare:RG-4/9/2019-30878 Mükerrer) (123)** 4 dozu geçmemek şartıyla deksametazon intravitreal implant etkin maddeli ilaç uygulanarak tedaviye devam edilecektir. Deksametazon intravitreal implant etkin maddeli ilaçla tedaviye cevapsızlık/yetersiz cevap alınması durumunda **(Ek ibare:RG-4/9/2019-30878 Mükerrer) (123)** veya glokomun eşlik ettiği hastalarda ranibizumab veya aflibersept etkin maddeli ilaçların gerekli görüldüğü hallerde tedavilerin 4.2.33 üncü madde hükümleri çerçevesinde sağlanması gerekmektedir.
+(2) Bevacizumab etkin maddeli ilaçla tedaviye cevapsızlık/yetersiz cevap alınması durumunda **(Ek ibare:RG-25/8/2022-31934 Mükerrer)(94)** (Bevacizumab tedavisinden yanıt alınamaması durumu uygulama tarihinden 4 veya **(Değişik ibare:RG-16/3/2023-32134 Mükerrer)(95)** 12 hafta sonra OKT görüntüsünün eklenerek dokümante edilmesi zorunludur.); **(Değişik ibare:RG-12/12/2026-33458)(160)** deksametazon intravitreal implant (1 yıl içinde en fazla 4 doz), ranibizumab veya aflibersept etkin maddeli ilaçlardan hekim tarafından uygun görülen ilaç ile tedaviye devam edilebilir. Tedavilerin sürdürülmesi ve ilaç değişimleri 4.2.33 üncü madde hükümleri çerçevesinde sağlanması gerekmektedir.
 
 **4.2.33.C-(Değişik:RG-28/12/2018-30639 Mükerrer) (115) Patolojik Miyopiye (PM) bağlı Koroidal Neovaskülarizasyondan (KNV) kaynaklanan görme bozukluğunun tedavisinde ilaç kullanım ilkeleri**
 
@@ -7109,7 +7195,7 @@ b) Güncel Multipl Skleroz (MS) tanı kriterlerini karşılayan EDSS skoru 7 ve 
 
 a) Diyabetik nöropatik ağrı ve periferal diabetik polinöropati semptomlarının tedavisinde; nöroloji, beyin cerrahisi, fiziksel tıp ve rehabilitasyon, anestezi ve reanimasyon, immünoloji, romatoloji, iç hastalıkları veya endokrinoloji ve metabolizma hastalıkları uzman hekimi tarafından veya bu uzman hekimlerden birinin düzenlediği uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilebilir.
 
-b) Nöropatik ağrıda; nöroloji, beyin cerrahisi, fiziksel tıp ve rehabilitasyon, anestezi ve reanimasyon, immünoloji, cilt hastalıkları, romatoloji, ortopedi veya endokrinoloji ve metabolizma hastalıkları uzman hekimi tarafından veya bu uzman hekimlerden birinin düzenlediği uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilebilir.
+b) **(Mülga:RG-12/12/2026-33458)(160)**
 
 (5) **(Ek:RG-4/9/2019-30878 Mükerrer) (123)** Kapsaisin etken maddesini mono olarak krem formunda içeren ürünlerin yalnızca açık deri lezyonlarının iyileşmesinden sonra herpes zoster enfeksiyonlarına eşlik veya takip eden nevraljinin (postherpetik nevralji) veya ağrılı diyabetik periferik polinöropatinin semptomatik tedavisinde; nöroloji, beyin cerrahisi, fiziksel tıp ve rehabilitasyon, anestezi ve reanimasyon, immünoloji, cilt hastalıkları, romatoloji, ortopedi ve travmatoloji, geriatri **(Ek ibare:RG-28/4/2021-31468 Mükerrer) (140)** , iç hastalıkları veya endokrinoloji ve metabolizma hastalıkları uzman hekimi tarafından veya bu uzman hekimlerden birinin düzenlediği uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır. Artrit, osteoartrit, kas ve eklem ağrılarının semptomatik tedavisinde reçete edilmesi halinde bedelleri Kurumca karşılanmaz.
 
@@ -7128,6 +7214,8 @@ b) Nöropatik ağrıda; nöroloji, beyin cerrahisi, fiziksel tıp ve rehabilitas
 (3) Amantadin sülfat; parkinson hastalığının tedavisi ile ilaçlara bağlı oluşmuş ekstrapiramidal reaksiyonların tedavisinde (tremor, rijidite, hipo veya akinezi), nöroloji **(Ek ibare:RG-7/10/2016-29850) (71)** veya geriatri uzmanı tarafından veya bu uzman hekimin düzenlediği uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilir.
 
 (4) **(Ek:RG-16/3/2023-32134 Mükerrer) (95)** Amantadin hidroklorür; yalnızca parkinson hastalığının tedavisinde; nöroloji veya geriatri uzmanı tarafından veya bu uzman hekimlerin düzenlediği uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilir.
+
+(5) **(Ek:RG-12/12/2026-33458)(160)** Safinamid metansülfonat; İdiyopatik Parkinson hastalığı (PD) görülen yetişkin hastaların tedavisinde orta veya ileri evre dalgalanma yaşayan (motor fluktuasyonları ve/veya non motor semptomları olan) hastalarda kullanılan diğer PD ilaçlarıyla kombinasyon halinde uygulanan stabil bir levodopa (L-dopa) dozuna ek tedavi olarak nöroloji uzman hekimi tarafından düzenlenen uzman hekim raporuna dayanılarak nöroloji veya iç hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 **4.2.37 - Akromegalide ilaç kullanım ilkeleri**
 
@@ -7301,9 +7389,9 @@ c) **(Mülga:RG-16/6/2020-31157 Mükerrer) (134)**
 
 a) HRCT ile tanı konuldu ise görüntüleme raporunun tarih ve sayısı veya
 
-b) Akciğer biyopsisi ile tanı konuldu ise patoloji raporunun tarih ve sayısı **(Mülga ibare:RG-30/12/2020-31350 2. Mükerrer) (136 ) (…)**
+b) Akciğer biyopsisi ile tanı konuldu ise patoloji raporunun tarih ve sayısı **(Mülga ibare:RG-30/12/2020-31350 2. Mükerrer)(136)** (…)
 
-c) **(Mülga:RG-30/12/2020-31350 2. Mükerrer) (136 )**
+c) **(Mülga:RG-30/12/2020-31350 2. Mükerrer)(136)**
 
 ile birlikte bağ dokusu belirteçleri negatif olan hastalarda bu durumun belirtilmesi, bağ dokusu belirteçleri pozitif olan hastalarda romatolojik açıdan değerlendirilerek bağ dokusu hastalığı-akciğer tutulumunun olmadığının belirtilmesi gerekmektedir.
 
@@ -8867,8 +8955,6 @@ Tebliğ olunur.
 
 <i>(159) Bu değişiklik yayımı tarihinden 30 gün sonra yürürlüğe girer.</i>
 
-## 12.12.2026 tarihli değişiklik
+(160) Bu değişiklik yayımı tarihinden 5 iş günü sonra yürürlüğe girer.
 
-| Resmî Gazete tarihi | Sayısı | İşlenen hüküm | Yürürlüğe giriş |
-| --- | --- | --- | --- |
-| 12/12/2026 | 33458 | 1.4 (değişiklik tebliği md. 1) | 01/01/2027 (değişiklik tebliği md. 35/a) |
+(161) Bu değişiklik 1/1/2027 tarihinde yürürlüğe girer.

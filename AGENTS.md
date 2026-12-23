@@ -18,6 +18,8 @@ Bu dosyayı ve handoff.md'nin son bölümlerini işe başlamadan oku. Başka bir
 - Sondaki değişiklik tablosu bütün türlerde (tebliğler dahil) aynı: başlık "## DEĞİŞİKLİK LİSTESİ", sütunlar "Resmî Gazete tarihi | Resmî Gazete sayısı | Değişen maddeler", ilk satır "İlk yayım". Metinde RG notları varsa tablo kendiliğinden üretilir; elle yazarken de bu biçimi kullan, "Değişiklik çizelgesi" gibi başka başlık açma.
 - Künyede tek ana kaynak olsun: mevzuat.gov.tr'de güncel metin varsa kaynak_url odur (kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"). İlk yayım ve değişiklik RG bağlantılarını tablodaki sayı hücresine koy, ek_kaynaklar'da yineleme.
 - Değişikliği elle işlemeden önce metni mevzuat.gov.tr'deki güncel metinle karşılaştır; orada listelenen bütün değişikliklerin ve metin içindeki tabloların bizde de bulunduğunu doğrula.
+- Bütün yönetmelik ve tebliğleri bir arada denetlemek için: python3 araclar/mevzuat_karsilastir.py (ayda bir; dosya değiştirmez, eksik satırları ve işlenmemiş değişiklikleri yazar). Kitaptan ya da eski Bakanlık sayfasından alınmış metinlerin asıl kaynağı mevzuat.gov.tr olarak bağlandı; ekler kitaptan geliyorsa kaynakta "; ekler: …" yazar.
+- Yürürlüğü ileri tarihli değişikliklerde resmî metindeki "(5) Bu değişiklik 1/1/2027 tarihinde yürürlüğe girer." dipnotunu koru.
 
 ## Birleştirilen kopyalar: önceki metin mi, aynı metin mi?
 Aynı belge birden çok kaynaktan (ör. saglik.gov.tr, yönerge-genelge kitapları, mevzuat.gov.tr) gelip birleştirildiğinde, esas alınmayan kopyanın metni için karar ver ve kaynak-isleme/onceki-metin-kararlari.json'a yaz (kullanıcı kuralı):
