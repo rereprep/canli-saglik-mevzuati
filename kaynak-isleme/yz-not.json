@@ -7628,5 +7628,35 @@
   "tur": "degisiklik",
   "tarih": "2025-01-30",
   "not": "2002 tarihli Özel Hastaneler Yönetmeliği, 30.01.2025’te yayımlanan yeni yönetmeliğin 52. maddesiyle kaldırıldı. Yeni metnin Geçici 6. maddesi kapsamındaki başlamış işlemler, mülga yönetmelik hükümleri uyarınca tamamlanır."
+ },
+ "sggm-hizmet-birimleri-ve-gorevleri-hakkinda-yonerge-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Genel Müdürlüğün beş daire başkanlığını (Sağlığın Teşviki, Sağlık İletişimi, Halkla İlişkiler, İdari ve Mali İşler, İzleme ve Değerlendirme) ve görevlerini belirler. İki daireyi birleştirip İzleme ve Değerlendirme Daire Başkanlığını kurar, 2018 tarihli yönergeyi kaldırır."
+ },
+ "sggm-saglikli-cocuk-saglikli-gelecek-okul-sagligi-hizmetleri-is-birligi-protokolu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığı ile Millî Eğitim Bakanlığının okul sağlığı hizmetlerindeki iş birliğini düzenler. Öğrenci muayene ve taramaları, aşılama, ağız ve diş sağlığı, sağlıklı beslenme ve çalışan sağlığı konularında iki Bakanlığın yükümlülüklerini sayar. Üç yıl geçerlidir, fesih bildirilmezse üç yıl uzar."
+ },
+ "sggm-saglikli-cocuk-saglikli-gelecek-programi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Okul öncesi ve ilkokul öğrencilerine sağlık bilinci kazandırmayı amaçlayan programın illerde uygulanmasını ister. İl millî eğitim ve sağlık müdürlüklerinin birlikte plan yapmasını, planı 02.05.2025’e kadar ve etkinlik raporunu on beş gün içinde Genel Müdürlüğe göndermesini bildirir."
+ },
+ "sggm-saglik-okuryazarligi-ulusal-eylem-plani-2025-2028": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık okuryazarlığı düzeyinin ölçülmesini, doğru ve anlaşılır sağlık bilgisinin hazırlanıp topluma ulaştırılmasını ve hedef gruplara yönelik çalışmaları planlar. Faaliyetleri, sorumlu kurumları ve paydaşları gösterir."
+ },
+ "sggm-antimikrobiyal-direnc-ile-mucadele-ulusal-eylem-plani-2026-2030": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kurumlar arası koordinasyon, direnç ve antibiyotik tüketimi izlemi, enfeksiyonların önlenmesi, hayvan ve bitki sağlığında antimikrobiyal kullanımının kontrolü, yeni ilaç, aşı ve tanı kiti araştırmaları için hedefler belirler."
+ },
+ "sggm-normal-dogum-eylem-plani": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Normal doğumu desteklemek ve tıbben gerekli olmayan sezaryenleri azaltmak için hazırlanmıştır. Halkın bilinçlendirilmesi, sağlık çalışanlarının eğitimi, ebelerin rolünün güçlendirilmesi ve doğumhanelerin anne dostu hâle getirilmesi gibi faaliyetleri kapsar."
  }
 }
