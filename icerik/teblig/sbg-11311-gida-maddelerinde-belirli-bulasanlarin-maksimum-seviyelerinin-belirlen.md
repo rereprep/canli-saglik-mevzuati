@@ -5,7 +5,9 @@ baslik: "Gıda Maddelerinde Belirli Bulaşanların Maksimum Seviyelerinin Belirl
 birim: "İlaç ve Eczacılık Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11311/gida-maddelerinde-belirli-bulasanlarin-maksimum-seviyelerinin-belirlenmesi-hakkinda-teblig.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "17/5/2008 tarihli ve 26879 sayılı Resmî Gazete’de yayımlanan Gıda Maddelerindeki Bulaşanların Maksimum Limitleri Hakkında Tebliğ (No: 2008/26) ile yürürlükten kaldırılmıştır."
+kaldiran: "sbg-11314-gida-maddelerindeki-bulasanlarin-maksimum-limitleri-hakkinda-teblig-20"
 ---
 
 #### Gıda Maddelerinde Belirli Bulaşanların Maksimum Seviyelerinin Belirlenmesi Hakkında Tebliğ

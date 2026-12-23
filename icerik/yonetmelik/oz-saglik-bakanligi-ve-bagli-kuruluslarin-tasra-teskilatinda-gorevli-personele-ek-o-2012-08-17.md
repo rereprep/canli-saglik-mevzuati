@@ -5,9 +5,11 @@ tur: "yonetmelik"
 rg_tarih: "2012-08-17"
 rg_sayi: "28387"
 not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 kaynak: "Resmî Gazete (ilk yayımlanan metin; sonraki değişiklikler işlenmemiş olabilir)"
 kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2012/08/20120817-5.htm"
+konu_ek: "28/11/2014 tarihli ve 29189 sayılı Resmî Gazete’de yayımlanan Sağlık Bakanlığı ve Bağlı Kuruluşları Personeline Ek Ödeme Yapılmasına Dair Yönetmeliğin 26 ncı maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2014/11/20141128-1.htm"]
 ---
 
 17 Ağustos 2012 CUMA

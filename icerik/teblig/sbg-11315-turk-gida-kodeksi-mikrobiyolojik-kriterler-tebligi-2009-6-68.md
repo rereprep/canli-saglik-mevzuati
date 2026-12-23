@@ -5,7 +5,9 @@ baslik: "Türk Gıda Kodeksi Mikrobiyolojik Kriterler Tebliği 2009/6 - 68"
 birim: "İlaç ve Eczacılık Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11315/turk-gida-kodeksi-mikrobiyolojik-kriterler-tebligi-20096---68.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "8/3/2012 tarihli ve 28227 sayılı Resmî Gazete’de yayımlanan Türk Gıda Kodeksi Mikrobiyolojik Kriterler Tebliğinin Yürürlükten Kaldırılmasına Dair Tebliğ (No: 2012/22) ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2012/03/20120308-37.htm"]
 ---
 
 ### MİKROBİYOLOJİK KRİTERLER TEBLİĞİ

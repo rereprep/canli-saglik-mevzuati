@@ -5,7 +5,9 @@ tur: "yonetmelik"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "Resmî Gazete (resmigazete.gov.tr)"
 kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2014/09/20140926-3.htm"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "28/4/2023 tarihli ve 32174 sayılı Resmî Gazete’de yayımlanan Eğitim Aile Sağlığı Merkezleri Yönetmeliğinin 11 inci maddesiyle yürürlükten kaldırılmıştır."
+kaldiran: "egitim-aile-sagligi-merkezleri-yonetmeligi"
 ---
 
 26 Eylül 2014 CUMA

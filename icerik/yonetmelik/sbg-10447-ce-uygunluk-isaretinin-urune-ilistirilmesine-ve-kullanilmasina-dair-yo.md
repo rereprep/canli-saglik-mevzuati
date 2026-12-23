@@ -4,7 +4,9 @@ id: "sbg-10447-ce-uygunluk-isaretinin-urune-ilistirilmesine-ve-kullanilmasina-da
 baslik: "“CE” Uygunluk İşaretinin Ürüne İliştirilmesine ve Kullanılmasına Dair Yönetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10447/ce-uygunluk-isaretinin-urune-ilistirilmesine-ve-kullanilmasina-dair-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "23/2/2012 tarihli ve 28213 sayılı Resmî Gazete’de yayımlanan “CE” İşareti Yönetmeliğinin 15 inci maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2012/02/20120223-3.htm"]
 ---
 
 **BİRİNCİ BÖLÜM Amaç ve Kapsam, Hukuki Dayanak ve Tanımlar Amaç ve kapsam Madde 1-** Bu Yönetmelik; ürüne "CE" uygunluk işareti iliştirilmesini öngören teknik düzenlemeler kapsamındaki sanayi ürünlerine bu işaretin iliştirilmesi amacıyla takip edilecek uygunluk değerlendirme modülleri ile bu işaretin kullanılmasına dair usul ve esasları kapsar. **Hukuki dayanak Madde 2-** Bu Yönetmelik, 4703 sayılı Ürünlere İlişkin Teknik Mevzuatın Hazırlanması ve Uygulanmasına Dair Kanunun 14 üncü maddesi uyarınca hazırlanmıştır. **Tanımlar Madde 3-** Bu Yönetmelikte geçen;

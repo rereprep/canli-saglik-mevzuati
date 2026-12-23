@@ -5,10 +5,12 @@ tur: "teblig"
 birim: "Tedavi Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (dosyasb.saglik.gov.tr)"
 kaynak_url: "https://dosyasb.saglik.gov.tr/Eklenti/1392/0/tebligdocx.docx"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+konu_ek: "18/6/2010 tarihli ve 27615 sayılı Resmî Gazete’de yayımlanan Diyaliz Merkezleri Hakkında Yönetmelik ile yürürlükten kaldırılmıştır."
+kaldiran: "eski-diyaliz-merkezleri-hakkinda-yonetmelik-2010"
 ---
 
 28 Şubat 2009 CUMARTESİ Resmî Gazete Sayı : 27155

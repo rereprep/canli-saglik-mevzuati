@@ -10,7 +10,9 @@ birim: "Sağlık Bakanlığı"
 konu: "Sağlık kurumlarında hasta ve çalışan güvenliği için güvenli hizmet sunumu ve güvenli ortam sağlanmasına ilişkin usul ve esasları düzenler."
 kaynak: "Mevzuat Kitabı: Halk Sağlığı Hizmetleri İzleme ve Değerlendirme Personeli İçin (HSGM, 2020), s. 299-300"
 kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2011/04/20110406-3.htm"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "6/8/2013 tarihli ve 28730 sayılı Resmî Gazete’de yayımlanan Sağlık Hizmeti Kalitesinin Geliştirilmesi ve Değerlendirilmesine Dair Yönetmeliğin 8 inci maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/08/20130806-8.htm"]
 ---
 
 ## HASTA VE ÇALIŞAN GÜVENLİĞİNİN SAĞLANMASINA DAİR YÖNETMELİK

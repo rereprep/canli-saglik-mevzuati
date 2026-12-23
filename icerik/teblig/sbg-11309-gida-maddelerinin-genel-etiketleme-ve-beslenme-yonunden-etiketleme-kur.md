@@ -5,7 +5,9 @@ baslik: "Gıda Maddelerinin Genel Etiketleme ve Beslenme Yönünden Etiketleme K
 birim: "İlaç ve Eczacılık Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11309/gida-maddelerinin-genel-etiketleme-ve-beslenme-yonunden-etiketleme-kurallari-tebligi.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "8/3/2012 tarihli ve 28227 sayılı Resmî Gazete’de yayımlanan Türk Gıda Kodeksi Gıda Maddelerinin Genel Etiketleme ve Beslenme Yönünden Etiketleme Kuralları Tebliğinin Yürürlükten Kaldırılmasına Dair Tebliğ (No: 2012/23) ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2012/03/20120308-38.htm"]
 ---
 
 #### Gıda Maddelerinin Genel Etiketleme ve Beslenme Yönünden Etiketleme Kuralları Tebliği

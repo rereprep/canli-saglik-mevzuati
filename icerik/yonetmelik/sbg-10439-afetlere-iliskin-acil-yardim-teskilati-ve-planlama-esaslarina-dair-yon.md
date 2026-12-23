@@ -4,7 +4,9 @@ id: "sbg-10439-afetlere-iliskin-acil-yardim-teskilati-ve-planlama-esaslarina-dai
 baslik: "Afetlere İlişkin Acil Yardım Teşkilatı ve Planlama Esaslarına Dair Yönetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10439/afetlere-iliskin-acil-yardim-teskilati-ve-planlama-esaslarina-dair-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "18/12/2013 tarihli ve 28855 sayılı Resmî Gazete’de yayımlanan Afet ve Acil Durum Müdahale Hizmetleri Yönetmeliğinin 37 nci maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/12/20131218-13.htm"]
 ---
 
 R.G. Tarihi:08.05.1988 R.G. Sayısı:19808

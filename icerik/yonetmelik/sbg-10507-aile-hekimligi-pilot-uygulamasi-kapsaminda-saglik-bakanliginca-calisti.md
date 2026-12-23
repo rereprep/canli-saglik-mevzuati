@@ -5,7 +5,9 @@ id: "sbg-10507-aile-hekimligi-pilot-uygulamasi-kapsaminda-saglik-bakanliginca-ca
 baslik: "Aile Hekimliği Pilot Uygulaması Kapsamında Sağlık Bakanlığınca Çalıştırılan Personele Yapılacak Ödemeler"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10507/aile-hekimligi-pilot-uygulamasi-kapsaminda-saglik-bakanliginca-calistirilan-personele-yapilacak-odemeler-ve-sozlesme-sartlari-hakkinda-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "30/12/2010 tarihli ve 27801 sayılı Resmî Gazete’de yayımlanan Aile Hekimliği Uygulaması Kapsamında Sağlık Bakanlığınca Çalıştırılan Personele Yapılacak Ödemeler ile Sözleşme Usul ve Esasları Hakkında Yönetmeliğin 25 inci maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2010/12/20101230-12.htm"]
 ---
 
 **Aile Hekimliği Pilot Uygulaması Kapsamında Sağlık Bakanlığınca Çalıştırılan Personele Yapılacak Ödemeler Ve Sözleşme Şartları Hakkında Yönetmelik**

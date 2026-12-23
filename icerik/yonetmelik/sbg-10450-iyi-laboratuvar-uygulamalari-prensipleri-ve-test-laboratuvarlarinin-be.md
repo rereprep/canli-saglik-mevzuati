@@ -5,7 +5,9 @@ id: "sbg-10450-iyi-laboratuvar-uygulamalari-prensipleri-ve-test-laboratuvarlarin
 baslik: "İyi Laboratuvar Uygulamaları Prensipleri ve Test Laboratuvarlarının Belgelendirilmesine Dair Yönetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10450/iyi-laboratuvar-uygulamalari-prensipleri-ve-test-laboratuvarlarinin-belgelendirilmesine-dair-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "9/3/2010 tarihli ve 27516 sayılı Resmî Gazete’de yayımlanan İyi Laboratuvar Uygulamaları Prensipleri, Test Birimlerinin Uyumlaştırılması, İyi Laboratuvar Uygulamalarının ve Çalışmaların Denetlenmesi Hakkında Yönetmeliğin 18 inci maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2010/03/20100309-10.htm"]
 ---
 
 R.G. Tarihi:25.06.2002 R.G. Sayısı:24796

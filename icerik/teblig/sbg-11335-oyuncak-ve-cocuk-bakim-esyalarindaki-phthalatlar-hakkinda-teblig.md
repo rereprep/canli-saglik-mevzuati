@@ -5,7 +5,9 @@ baslik: "Oyuncak ve Çocuk Bakım Eşyalarındaki Phthalatlar Hakkında Tebliğ"
 birim: "Temel Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11335/oyuncak-ve-cocuk-bakim-esyalarindaki-phthalatlar-hakkinda-teblig.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "15/9/2011 tarihli ve 28055 sayılı Resmî Gazete’de yayımlanan Oyuncak ve Çocuk Bakım Eşyalarındaki Phthalatlar Hakkında Tebliğin Yürürlükten Kaldırılmasına Dair Tebliğ ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2011/09/20110915-26.htm"]
 ---
 
 20.10.2005 tarih ve 25972 sayılı Resmi Gazete’de yayımlanan Oyuncak ve Çocuk Bakım Eşyalarındaki Phthalatlar Hakkında Tebliğ

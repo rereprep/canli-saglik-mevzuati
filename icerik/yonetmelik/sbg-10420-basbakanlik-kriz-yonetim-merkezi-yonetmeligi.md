@@ -4,7 +4,7 @@ baslik: "Başbakanlık Kriz Yönetim Merkezi Yönetmeliği"
 tur: "yonetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10420/basbakanlik-kriz-yonetim-merkezi-yonetmeligi.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
@@ -12,6 +12,8 @@ konu: "Başbakanlık Kriz Yönetim Merkezinin teşkilatını, çalışma usuller
 birim: "Bakanlar Kurulu"
 sayi: "96/8716"
 tarih: "1996-09-30"
+konu_ek: "19/2/2011 tarihli ve 27851 sayılı Resmî Gazete’de yayımlanan Afet ve Acil Durum Yönetim Merkezleri Yönetmeliğinin 9 uncu maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2011/02/20110219-12.htm"]
 ---
 
 ## BAŞBAKANLIK KRİZ YÖNETİM MERKEZİ YÖNETMELİĞİ

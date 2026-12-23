@@ -7,10 +7,12 @@ rg_sayi: "21634"
 kaynak: "Resmî Gazete arşivi (ilk yayımlanan metin; sonraki değişiklikler işlenmemiş olabilir)"
 kaynak_url: "https://www.resmigazete.gov.tr/arsiv/21634.pdf"
 not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+konu_ek: "26/12/2008 tarihli ve 27092 mükerrer sayılı Resmî Gazete’de yayımlanan Tehlikeli Maddelerin ve Müstahzarların Sınıflandırılması, Ambalajlanması ve Etiketlenmesi Hakkında Yönetmeliğin 40 ıncı maddesiyle yürürlükten kaldırılmıştır. Zararlı Kimyasal Madde ve Ürünlerin Kontrolü Yönetmeliğinin adı, kaldırıldığında Tehlikeli Kimyasallar Yönetmeliği idi."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2008/12/20081226M1-4.htm"]
 ---
 
 Yönetmelik

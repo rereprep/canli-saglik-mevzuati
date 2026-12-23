@@ -10,6 +10,13 @@ Bu dosyayı ve handoff.md'nin son bölümlerini işe başlamadan oku. Başka bir
 
 - Kitap kaynaklarında yalnız şu adları kullan (sonuna ", s. X" eklenebilir): "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (YYYY)", "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026, İkinci Güncelleme)", "Halk Sağlığı Genel Müdürlüğü Mevzuat Kitabı (YYYY)", "Özcan C. Halk Sağlığı, 2. baskı", "Özcan C., Temizer M. Sağlık Mevzuatında 2020 Yılından Sonra Yapılan Değişiklikler". Yeni kitap eklenirse site_uret.py'deki KAYNAK_ADLARI ve KAYNAK_GRUPLARI'na da ekle.
 
+## Düzenli tarama (yalnız Resmî Gazete değil)
+- **Her gün:** Resmî Gazete (mükerrerler dahil).
+- **Haftada en az iki kez** (örneğin pazartesi ve perşembe): Sağlık Bakanlığının mevzuat sayfaları. Hepsini tek komut tarar: `python3 -I araclar/gunluk_bak.py --gun 4`. Kapsam: saglik.gov.tr mevzuat sayfaları ve genel müdürlük listeleri, hsgm.saglik.gov.tr/tr/mevzuat.html, sggm.saglik.gov.tr. Bu belgelerin çoğu (yönerge, genelge, resmî yazı) Resmî Gazete'de yayımlanmaz.
+- **sggm.saglik.gov.tr'nin mevzuat sayfası yoktur:** belgeler program ve eylem planı sayfalarının eklerindedir (örnek: TR-108378 Sağlıklı Çocuk Sağlıklı Gelecek Programı, TR-110010 Sağlık Okuryazarlığı Eylem Planı). Protokol, resmî yazı, yönerge ve eylem planı alınır; broşür, afiş, form, sunum ve boyama kitabı alınmaz.
+- Çıkan her adayı aç, sitede başka adla bulunup bulunmadığına bak, kaynağından doğrulayıp ekle. Eklenmeyecekleri `--kaydet` ile incelendi say. Tarama yapıldığını ve sonucunu handoff.md'ye bir satırla yaz.
+- Yürürlükten kaldırılan kayıt için `durum: "yürürlükten kaldırıldı"` yaz. Kaldıran sitedeyse `kaldiran` alanına kimliğini, değilse `konu_ek` alanına "g/a/yyyy tarihli ve … sayılı Resmî Gazete’de yayımlanan … ile yürürlükten kaldırılmıştır." cümlesini ve `ek_kaynaklar`a bağlantısını koy. Kaldırma maddesini kendi metninden oku: aynı RG sayısında başka düzenlemeler de bulunur.
+
 ## Metni güncellerken (eski metnin üzerine yazma)
 - Değişiklik yapan düzenleme ayrı kayıt olmaz: ana metne "(Değişik/Ek/Mülga …: tarih ve sayılı Olur)" notlarıyla işlenir, sondaki değişiklik tablosuna satır eklenir, son_degisiklik güncellenir.
 - Konsolide metni PDF'ten alırken sayfa geçişlerinde bölünen paragrafları birleştir (cümle ortasında boş satır kalmasın); kaynakta olmayan başlık ekleme, kaynaktaki yazım hatalarını aynen bırak.

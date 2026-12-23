@@ -1750,7 +1750,7 @@ def _kaynak_etiketi(b, u):
     kaldiran = _BELGE.get(_KIMLIK.get(b.get("kaldiran") or "", (0, 0))[1], {})
     if t == b.get("rg_tarih"):
         ad = "ilk yayım"
-    elif t == kaldiran.get("rg_tarih"):
+    elif t == kaldiran.get("rg_tarih") or (mulga(b) and t == b.get("son_degisiklik")):
         ad = "yürürlükten kaldıran düzenleme"
     elif re.search(rf"(?<!\d)0?{int(m[3])}[./]0?{int(m[2])}[./]{m[1]}", (b.get("govde") or "").rpartition("## DEĞİŞİKLİK LİSTESİ")[2]):
         ad = "değişiklik"

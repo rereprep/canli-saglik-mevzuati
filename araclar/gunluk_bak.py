@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Günlük güncelleme taraması ("günlük bak"): Resmî Gazete, HSGM mevzuat sayfası ve saglik.gov.tr mevzuat/birim sayfaları.
+"""Günlük güncelleme taraması ("günlük bak"): Resmî Gazete, HSGM mevzuat sayfası, saglik.gov.tr mevzuat/birim
+sayfaları ve mevzuat listesi olmayan genel müdürlük siteleri (sggm.saglik.gov.tr: eylem planı, protokol, resmî yazı).
 Sitede (icerik/, yedek/) bulunmayan aday belgeleri listeler; hiçbir dosyayı değiştirmez.
 Kullanım: python3 -I araclar/gunluk_bak.py [--gun 3]   (ağ erişimi gerekir)
       python3 -I araclar/gunluk_bak.py --kaydet   (bu çalıştırmadaki tüm adayları "incelendi" listesine ekler)
@@ -99,10 +100,38 @@ def saglik_gov(metin, basliklar, numaralar):
     return out
 
 
+# Mevzuat sayfası olmayan genel müdürlük siteleri: belgeler program ve eylem planı sayfalarının eklerinde yayımlanıyor
+BIRIM_SITELERI = ["https://sggm.saglik.gov.tr"]
+BELGE = re.compile(r"yönerge|genelge|yönetmeli|tebliğ|usul ve esas|protokol|resm[iî] yaz|eylem plan|programı|talimat|karar|strateji belgesi", re.I)
+
+
+def birim_siteleri(metin, basliklar, numaralar):
+    out, gor = [], set()
+    for kok in BIRIM_SITELERI:
+        ana = getir(kok + "/")
+        if not ana:
+            out.append({"kaynak": kok[8:], "ad": "SİTE OKUNAMADI", "url": "", "sitede": False})
+        sayfalar = {}
+        for u, t in re.findall(r'(?s)<a[^>]+href="(/TR-\d+/[^"]+)"[^>]*>(.*?)</a>', ana):
+            t = " ".join(html.unescape(re.sub("<[^>]+>", "", t)).split())
+            if BELGE.search(t):
+                sayfalar.setdefault(u, t)
+        for h in sayfalar:
+            for u, t in re.findall(r'(?s)<a[^>]+href="([^"]*Eklenti/\d+/[^"]+)"[^>]*>(.*?)</a>', getir(kok + h)):
+                t = " ".join(html.unescape(re.sub("<[^>]+>", "", t)).split())
+                n = re.search(r"Eklenti/(\d+)", u)[1]
+                if n in gor or n in numaralar or not BELGE.search(t + " " + u.rsplit("/", 1)[-1].replace("-", " ")):
+                    continue
+                gor.add(n)
+                out.append({"kaynak": kok[8:], "ad": t or sayfalar[h], "url": u, "sayfa": kok + h, "sitede": sitede_mi(t, u, metin, basliklar)})
+    return out
+
+
 def main():
     gun = int(sys.argv[sys.argv.index("--gun") + 1]) if "--gun" in sys.argv else 3
     metin, basliklar, numaralar = site_bilgisi()
-    sonuc = {"rg": resmi_gazete(gun, metin, basliklar), "hsgm": hsgm(metin, basliklar), "saglik_gov": saglik_gov(metin, basliklar, numaralar)}
+    sonuc = {"rg": resmi_gazete(gun, metin, basliklar), "hsgm": hsgm(metin, basliklar), "saglik_gov": saglik_gov(metin, basliklar, numaralar),
+             "birim_siteleri": birim_siteleri(metin, basliklar, numaralar)}
     incelenen = set(json.loads(INCELENEN.read_text(encoding="utf-8"))) if INCELENEN.exists() else set()
     anahtar = lambda x: x.get("url") or sade(x["ad"])
     if "--kaydet" in sys.argv:
