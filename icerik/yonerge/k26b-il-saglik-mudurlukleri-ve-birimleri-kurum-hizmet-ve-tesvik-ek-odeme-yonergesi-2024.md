@@ -2,13 +2,15 @@
 id: "k26b-il-saglik-mudurlukleri-ve-birimleri-kurum-hizmet-ve-tesvik-ek-odeme-yonergesi-2024"
 tur: "yonerge"
 baslik: "İl Sağlık Müdürlükleri ve Birimleri Kurum Hizmet ve Teşvik Ek Ödeme Yönergesi"
-tarih: "2024"
+tarih: "2024-08-14"
+son_degisiklik: "2026-03-26"
 sayi: "E-49635782-010.04-251348942"
 birim: "Yönetim Hizmetleri Genel Müdürlüğü"
 konu: "İl sağlık müdürlükleri ve birimlerinde kurum hizmet ve teşvik ek ödemesi."
 etiketler: ["ek odeme", "il saglik mudurlugu"]
 kaynak: "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı 2026 (İkinci Güncelleme), PDF s. 989-993"
-not: "Onay tarihinin gün ve ayı kitaptaki taramada okunamamaktadır; 1/7/2024 tarihinden geçerlidir. 08/01/2026 tarihli ve 300833714 sayılı değişiklik yönergesiyle yapılan değişiklik işlenmiş metindir."
+not: "1/7/2024 tarihinden geçerlidir; onay tarihi 26.03.2026 tarihli değişiklik yönergesindeki atıftan alınmıştır. 08/01/2026 tarihli ve 300833714 sayılı ile 26/03/2026 tarihli ve 309355402 sayılı değişiklikler metne işlenmiştir. İkinci değişiklikle yenilenen Ek-4, Ek-6, Ek-7, Ek-8 ve Ek-9 için resmî kaynağa bakınız."
+ek_kaynaklar: ["https://dosyamerkez.saglik.gov.tr/Eklenti/54432/0/yonerge-degisiklik-onayipdf.pdf"]
 kaynak_url: "https://dosyamerkez.saglik.gov.tr/Eklenti/55445/0/saglik-bakanligi-yonergeler-ve-genelgeler-kitabi---2026-ikinci-guncellemepdf.pdf"
 durum: "yürürlükte"
 ocr: true
@@ -179,7 +181,7 @@ h) Bakanlık veya bağlı kuruluşlarının kadrosunda tıpta ve diş hekimliği
 
 (ı) Doğal afet, savaş, salgın hastalık, seferberlik, yangın vb. olağanüstü hâllere hizmet sunumunu aksatacak düzeyde maruz kalan İl Sağlık Müdürlüğü ve birimlerinde olağanüstü hâlin meydana geldiği tarihten itibaren Bakanlığın kararıyla 6 (altı) aya kadar lüzumu halinde ise bu süre Bakan Onayı ile uzatılmak üzere Kurum Hizmet Katsayısı ile Birim Teşvik Hedef Gerçekleşme Katsayısı “1,00” olarak esas alınır.
 
-(5) Hizmet Kollarına Yönelik Mali ve Sosyal Haklara İlişkin 2024-2025 Yıllarını Kapsayan 7. Dönem Toplu Sözleşmenin, Sağlık ve Sosyal Hizmet Koluna İlişkin Bölümünün “Net Teşvik Katsayısı” başlıklı 2 nci maddesi hükmünde geçen 0,15 puan “0,15” katsayı, “Çevre sağlığı denetimi ve tütün denetimi yapan personele ek puan” başlıklı 16 ncı maddesinde yer alan 0,07 puan “0,07” katsayı ve “Kadro unvan ve net teşvik katsayısı” başlıklı 24 üncü maddesinde yer alan 0,10 puan “0,10” katsayı olarak aktif çalışılan gün katsayısı oranında ilgili personelin net teşvik katsayısına eklenmek suretiyle teşvik ek ödeme yapılır.
+(5) (Değişik:26/03/2026-309355402 Bakan Onayı) Hizmet Kollarına Yönelik Mali ve Sosyal Haklara İlişkin 2026-2027 Yıllarını Kapsayan 8. Dönem Toplu Sözleşmenin, sağlık ve sosyal hizmet koluna ilişkin bölümünün “Net Teşvik Katsayısı” başlıklı 2 nci maddesi hükmünde geçen 0,25 puan “0,25” katsayı, “Çevre sağlığı denetimi ve tütün denetimi yapan personele ek puan” başlıklı 15 inci maddesinde yer alan 0,07 puan “0,07” katsayı ve “Kadro unvan ve net teşvik katsayısı” başlıklı 23 üncü maddesinde yer alan 0,10 puan “0,10” katsayı olarak aktif çalışılan gün katsayısı oranında ilgili personelin net teşvik katsayısına eklenmek suretiyle teşvik ek ödeme yapılır.
 
 #### Yürürlükten kaldırma
 
@@ -190,6 +192,8 @@ h) Bakanlık veya bağlı kuruluşlarının kadrosunda tıpta ve diş hekimliği
 **MADDE 7 –** (1) Bu Yönerge 1/07/2024 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.
 
 (2) 08/01/2026 tarihli ve 300833714 sayılı İl Sağlık Müdürlükleri ve Birimleri Kurum Hizmet ve Teşvik Ek Ödeme Yönergesinde Değişiklik Yapılmasına Dair Yönergenin 5 inci maddesinin dördüncü fıkrasının (e) bendindeki değişiklik 24/07/2025 tarihinden geçerli olmak üzere yürürlüğe girer.
+
+(3) 26/03/2026 tarihli ve 309355402 sayılı değişiklik yönergesiyle 5 inci maddenin beşinci fıkrasında yapılan değişiklik 1/1/2026 tarihinden itibaren geçerlidir; Ek-4, Ek-6, Ek-7, Ek-8 ve Ek-9’da yapılan değişiklikler 1/4/2026 tarihinde yürürlüğe girmiştir.
 
 #### Yürütme
 

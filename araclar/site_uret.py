@@ -2339,6 +2339,8 @@ KAYNAK_GRUPLARI = [
         ("T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü (shgm.saglik.gov.tr)", "https://shgm.saglik.gov.tr/", r"(?<![Aa])(?:SHGM|shgm\.saglik)"),
         ("T.C. Sağlık Bakanlığı Acil Sağlık Hizmetleri Genel Müdürlüğü (ashgm.saglik.gov.tr)", "https://ashgm.saglik.gov.tr/", r"ASHGM|ashgm\.saglik"),
         ("T.C. Sağlık Bakanlığı Kamu Hastaneleri Genel Müdürlüğü (khgm.saglik.gov.tr)", "https://khgm.saglik.gov.tr/", r"Kamu Hastaneleri Genel Müdürlüğü|khgm"),
+        ("T.C. Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü (yhgm.saglik.gov.tr)", "https://yhgm.saglik.gov.tr/", r"Yönetim Hizmetleri Genel Müdürlüğü|yhgm"),
+        ("Türkiye İlaç ve Tıbbi Cihaz Kurumu mevzuat sayfası (titck.gov.tr)", "https://www.titck.gov.tr/mevzuat", r"Tıbbi Cihaz Kurumu \(titck|titck\.gov"),
         ("T.C. Sağlık Bakanlığı mevzuat sayfası ve dosya arşivi (saglik.gov.tr)", "https://www.saglik.gov.tr/TR-10357/saglik-mevzuati.html", r"Sağlık Bakanlığı|saglik\.gov\.tr|Resmî kurum sitesi"),
     ]),
     ("Kitaplar ve derlemeler", [

@@ -14,32 +14,32 @@ duzeltildi: true
 kontrol_edildi: true
 ---
 
-Sayı : 54567092-010.04  
+Sayı : 54567092-010.04
 Konu : Sağlık Hizmetleri Genel Müdürlüğü Daire Başkanlıklarının Görevlerine Dair Yönerge
 
 ### BAKANLIK MAKAMINA
 
 10/7/2018 tarihli ve 30474 sayılı Resmî Gazete’de yayımlanan 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi’nin 355 inci maddesi ile Sağlık Hizmetleri Genel Müdürlüğü’ne verilen görevlerin yürütülmesine esas olmak üzere “Sağlık Hizmetleri Genel Müdürlüğü Daire Başkanlıklarının Görevlerine Dair Yönerge” hazırlanmış olup, söz konusu Yönerge ekte sunulmaktadır.
 
-Mezkûr Yönerge’nin onaylanarak yürürlüğe konulması hususunu;  
+Mezkûr Yönerge’nin onaylanarak yürürlüğe konulması hususunu;
 Takdir ve tensiplerinize arz ederim.
 
-Prof. Dr. Ahmet TEKİN  
+Prof. Dr. Ahmet TEKİN
 Genel Müdür
 
 Ek: Yönerge Metni (10 sayfa)
 
-Uygun görüşle arz ederim.  
+Uygun görüşle arz ederim.
 .... / .... /2020
 
-Prof. Dr. Muhammet GÜVEN  
+Prof. Dr. Muhammet GÜVEN
 Bakan Yardımcısı
 
 ### OLUR
 
 .... / .... /2020
 
-Dr. Fahrettin KOCA  
+Dr. Fahrettin KOCA
 Bakan
 
 ### BİRİNCİ BÖLÜM

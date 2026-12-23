@@ -7,6 +7,7 @@ birim: "Yönetim Hizmetleri Genel Müdürlüğü"
 konu: "4924 sayılı Kanuna tabi sözleşmeli tabip ve uzman tabip pozisyonlarına yerleştirme usul ve esaslarını düzenler."
 etiketler: ["personel", "sözleşmeli personel", "atama"]
 kaynak: "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2025), s. 996-998"
+son_degisiklik: "2025-10-30"
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
@@ -36,11 +37,13 @@ Bu çerçevede; gerek 4924 sayılı Kanundan gerekse de 3359 sayılı Kanundan a
 
 4- Ek-III sayılı listede vizelenen pozisyonlar öncelikle; Devlet hizmeti yükümlüsü olmayan tabipler için sonrasında boş pozisyon kalması halinde ise Devlet hizmeti yükümlüsü olan tabipler için Devlet hizmeti yükümlülüğünün son 6 (altı) ayı içerisinde başvurmaları ve Devlet hizmeti yükümlülüğünün bitimine müteakip 1 (bir) yıl çalışmayı taahhüt etmeleri kaydıyla kullanılacaktır.
 
-5- Devlet hizmeti yükümlüsü olup da sözleşmeli pozisyona geçen personel, bir yıl çalışacağına dair vermiş olduğu taahhütnameye aykırı davranarak, sözleşmesini mazeret atamaları ile mahkeme kararlarının uygulanması hariç taahhüt ettiği süreden önce feshederse, fesih tarihinden itibaren 3 (üç) yıl geçmeden yeniden sözleşmeli pozisyonda istihdam edilmeyecektir.
+(04/01/2024 tarihli ve 2024/1 sayılı Genelgenin 1 inci maddesi uyarınca Hakkâri ve Şırnak illerindeki Devlet hizmeti yükümlüsü tabip ve uzman tabipler, son 6 ay kısıtlamasına tabi olmaksızın sözleşmeli pozisyona geçebilir.)
 
-Devlet hizmeti yükümlüsü olup olmadığına bakılmaksızın doğum sonrası ve askerlik sebebiyle aylıksız izne ayrılmak amacıyla sözleşmesini fesheden personel için yeniden sözleşme imzalanma aşamasında cezai şart uygulanmayacaktır.
+5- (Değişik: 30/10/2025 tarihli ve 2025/11 sayılı Genelge) Devlet hizmeti yükümlüsü olup da sözleşmeli pozisyona geçen personel, 16 ncı maddede belirtilen sözleşme fesih sebepleri hariç bir yıl çalışacağına dair vermiş olduğu taahhütnameye aykırı davranarak sözleşmesini feshederse, fesih tarihinden itibaren 3 (üç) yıl geçmeden yeniden sözleşmeli pozisyonda istihdam edilmeyecektir.
 
 6- 26/03/2013 tarihli ve 28599 sayılı Sağlık Bakanlığı Atama ve Yer Değiştirme Yönetmeliği hükümleri gereği düzenlenen personel dağılım cetvelinde öngörülmeyen branşlarda veya personel dağılım cetvelinde belirlenen sayının üzerinde sözleşmeli personel istihdamı yapılmayacaktır. Personel dağılım cetvelinin doluluğunda, kadrolu ve sözleşmeli personel sayısının toplamı esas alınacaktır.
+
+(Ek fıkra: 30/10/2025 tarihli ve 2025/11 sayılı Genelge) Herhangi bir sebeple personel dağılım cetvelinde belirlenen sayının üzerinde sözleşmeli personel bulunması veya yargı kararının uygulanacağı birimde boş sözleşmeli pozisyon bulunmaması halinde; o birimde en son sözleşme imzalayan personelin sözleşmesi feshedilerek işlem tesis edilecektir.
 
 7- Yerleştirme işlemlerinde personelin aynı birimde vize edilen sözleşmeli pozisyonlara yerleştirilmesi esastır. Ancak çalıştığı birimde boş pozisyon olmaması halinde sözleşmeli pozisyona geçmek isteyen personelin, pozisyonun müsait olması halinde başka bir birime yerleştirme işlemi yapılabilecektir.
 
@@ -66,7 +69,7 @@ Sözleşmeli Personel ile imzalanacak Sağlık Bakanlığı Sözleşmeli Sağlı
 
 15- Her yıl Cumhurbaşkanı Kararı ile tespit edilen sözleşmeli personel pozisyonları Hazine ve Maliye Bakanlığı tarafından vize edildikten sonra bu Genelge'nin eki olarak yayımlanacaktır.
 
-16- Mazeret atamaları ile mahkeme kararlarının uygulanabilmesi için sözleşmesini feshederek Devlet Memurluğuna dönen sözleşmeli personel hariç usulüne uygun veya usulüne uygun olmadan sözleşmesini fesheden Devlet hizmeti yükümlülüğü bulunmayan sözleşmeli personel ile fesih tarihinden itibaren 2 (iki) yıl geçmeden yeniden sözleşme imzalanmayacaktır. Devlet hizmeti yükümlülüğü bulunanlar hakkında ise 5 inci madde uyarınca işlem tesis edilecektir.
+16- (Değişik: 30/10/2025 tarihli ve 2025/11 sayılı Genelge) Doğum sonrası veya askerlik sebebiyle aylıksız izne ayrılmak, yargı kararlarının uygulanması, uzmanlık/yan dal uzmanlık eğitimi, mazeret atamaları, mazeretlerin sona ermesi ve 663 sayılı Kanun Hükmünde Kararnamenin 42 nci maddesi kapsamında sözleşme imzalamak amacıyla sözleşmesini feshedenler veya sözleşmesi fesih edilenler hariç olmak üzere usulüne uygun veya usulüne uygun olmadan sözleşmesini fesheden personel ile fesih tarihinden itibaren iki yıl geçmeden yeniden sözleşme imzalanmayacaktır.
 
 17- Bu Genelge yürürlüğe girmeden önce sözleşmeli olarak çalışmakta iken usulüne uygun fesih ihbarında bulunmaksızın görevinden ayrılan sözleşmeli personel ile 4 (dört) yıllık sözleşme imzalamama süresi, 2 (iki) yıl olarak uygulanacaktır.
 

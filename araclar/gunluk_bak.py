@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Günlük güncelleme taraması ("günlük bak"): Resmî Gazete, HSGM mevzuat sayfası, saglik.gov.tr mevzuat/birim
-sayfaları ve mevzuat listesi olmayan genel müdürlük siteleri (sggm.saglik.gov.tr: eylem planı, protokol, resmî yazı).
+sayfaları, genel müdürlük siteleri (sggm, shgm, khgm, ashgm, yhgm: site ağacındaki belge sayfaları) ve TİTCK mevzuat listesi.
 Sitede (icerik/, yedek/) bulunmayan aday belgeleri listeler; hiçbir dosyayı değiştirmez.
 Kullanım: python3 -I araclar/gunluk_bak.py [--gun 3]   (ağ erişimi gerekir)
       python3 -I araclar/gunluk_bak.py --kaydet   (bu çalıştırmadaki tüm adayları "incelendi" listesine ekler)
 Çıktı: ekrana özet + calisma/gunluk/<tarih>.json. Daha önce incelenip eklenmemesine karar verilen ya da sitede başka
 adla bulunan kayıtlar kaynak-isleme/gunluk/incelenen.json'da tutulur ve yeniden raporlanmaz."""
-import datetime as dt, glob, html, json, re, subprocess, sys, unicodedata
+import datetime as dt, glob, html, json, re, subprocess, sys, time, unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 KOK = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(KOK / "araclar"))
@@ -105,10 +106,10 @@ def saglik_gov(metin, basliklar, numaralar):
 
 
 # Mevzuat sayfası olmayan genel müdürlük siteleri: belgeler program ve eylem planı sayfalarının eklerinde yayımlanıyor
-BIRIM_SITELERI = ["https://sggm.saglik.gov.tr"]
+BIRIM_SITELERI = ["https://%s.saglik.gov.tr" % x for x in ("sggm", "shgm", "khgm", "ashgm", "yhgm")]
 BELGE = re.compile(r"yönerge|genelge|yönetmeli|tebliğ|usul ve esas|protokol|resm[iî] yaz|eylem plan|programı|talimat|karar|strateji belgesi", re.I)
 BELGE_URL = re.compile(r"yonerge|genelge|yonetmeli|teblig|usul-ve-esas|protokol|resmi-yaz|eylem-plan|talimat|strateji|uygulama-kilavuz", re.I)  # adres Türkçe harfsiz
-ALMA = re.compile(r"gören|görem|çalıştay|form\b|örnek program|iç kontrol|hazırlama kılavuz", re.I)  # mevzuat sayılmayan ekler
+ALMA = re.compile(r"gören|görem|çalıştay|form\b|örnek program|iç kontrol|hazırlama kılavuz|tebligat|kura|sınav|yerleştirme|\bsep\b|sertifikalı eğitim|sunum|duyuru|başvuru form|tercih|atama sonu|kesin liste|afiş|broşür|toplantı", re.I)  # mevzuat sayılmayan ekler
 
 
 def birim_siteleri(metin, basliklar, numaralar):
@@ -120,10 +121,12 @@ def birim_siteleri(metin, basliklar, numaralar):
         sayfalar = {}
         for u, t in re.findall(r'(?s)<a[^>]+href="(/TR-\d+/[^"]+)"[^>]*>(.*?)</a>', ana):
             t = " ".join(html.unescape(re.sub("<[^>]+>", "", t)).split())
-            if BELGE.search(t) or BELGE_URL.search(u):
+            if (BELGE.search(t) or BELGE_URL.search(u)) and not ALMA.search(t):
                 sayfalar.setdefault(u, t)
-        for h in sayfalar:
-            for u, t in re.findall(r'(?s)<a[^>]+href="([^"]*Eklenti/\d+/[^"]+)"[^>]*>(.*?)</a>', getir(kok + h)):
+        with ThreadPoolExecutor(6) as havuz:
+            icerikler = list(havuz.map(lambda h: getir(kok + h), sayfalar))
+        for h, govde in zip(sayfalar, icerikler):
+            for u, t in re.findall(r'(?s)<a[^>]+href="([^"]*Eklenti/\d+/[^"]+)"[^>]*>(.*?)</a>', govde):
                 t = " ".join(html.unescape(re.sub("<[^>]+>", "", t)).split())
                 n = re.search(r"Eklenti/(\d+)", u)[1]
                 if n in gor or n in numaralar or ALMA.search(t) or not (BELGE.search(t) or BELGE_URL.search(u.rsplit("/", 1)[-1])):
@@ -133,11 +136,40 @@ def birim_siteleri(metin, basliklar, numaralar):
     return out
 
 
+def titck(metin, basliklar):
+    """TİTCK mevzuat listesinin tamamı (genelge, yönerge, kılavuz…); sayfa sayfa JSON olarak gelir."""
+    out, son, gor = [], 0, set()
+    for _ in range(60):
+        liste = None
+        for _ in range(5):  # sunucu arada boş yanıt veriyor
+            ham = subprocess.run(["curl", "-sL", "--max-time", "60", "-A", UA, "-H", "X-Requested-With: XMLHttpRequest",
+                                  f"https://www.titck.gov.tr/searchLegislation?term=&lastId={son}"], capture_output=True).stdout
+            try:
+                liste = json.loads(ham)
+                break
+            except Exception:
+                time.sleep(3)
+        if liste is None:
+            out.append({"kaynak": "TİTCK", "ad": "LİSTE OKUNAMADI", "url": "", "sitede": False})
+            break
+        if not liste or liste[-1]["Id"] == son:
+            break
+        for x in liste:
+            u = f"https://www.titck.gov.tr/mevzuat/{x['Id']}"
+            ad = " ".join(html.unescape(x.get("title") or "").split())
+            if u in gor or re.search(re.escape(u) + r"\b", metin) or sitede_mi(ad, "", metin, basliklar):
+                continue
+            gor.add(u)
+            out.append({"kaynak": "TİTCK", "tarih": (x.get("created_at") or "")[:10], "ad": f"[{x.get('tur', '')}] {ad}", "url": u, "sitede": False})
+        son = liste[-1]["Id"]
+    return out
+
+
 def main():
     gun = int(sys.argv[sys.argv.index("--gun") + 1]) if "--gun" in sys.argv else 3
     metin, basliklar, numaralar = site_bilgisi()
     sonuc = {"rg": resmi_gazete(gun, metin, basliklar), "hsgm": hsgm(metin, basliklar), "saglik_gov": saglik_gov(metin, basliklar, numaralar),
-             "birim_siteleri": birim_siteleri(metin, basliklar, numaralar)}
+             "birim_siteleri": birim_siteleri(metin, basliklar, numaralar), "titck": titck(metin, basliklar)}
     incelenen = set(json.loads(INCELENEN.read_text(encoding="utf-8"))) if INCELENEN.exists() else set()
     anahtar = lambda x: x.get("url") or sade(x["ad"])
     if "--kaydet" in sys.argv:

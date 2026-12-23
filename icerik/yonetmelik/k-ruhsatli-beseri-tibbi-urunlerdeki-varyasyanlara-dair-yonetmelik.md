@@ -1,12 +1,12 @@
 ---
 id: "k-ruhsatli-beseri-tibbi-urunlerdeki-varyasyanlara-dair-yonetmelik"
-baslik: "Ruhsatlı Beşeri Tıbbi Ürünlerdeki Varyasyanlara Dair Yönetmelik"
+baslik: "Ruhsatlı Beşeri Tıbbi Ürünlerdeki Varyasyonlara Dair Yönetmelik"
 tur: "yonetmelik"
 tarih: "2021-12-18"
 rg_tarih: "2021-12-18"
 rg_sayi: "31693"
 birim: "Sağlık Bakanlığı"
-konu: "Ruhsatlı Beşeri Tıbbi Ürünlerdeki Varyasyanlara Dair Yönetmelik ile ilgili usul ve esaslar."
+konu: "Ruhsatlı Beşeri Tıbbi Ürünlerdeki Varyasyonlara Dair Yönetmelik ile ilgili usul ve esaslar."
 etiketler: ["yonetmelik", "saglik mevzuati"]
 not: "Yürürlükten kaldırılan önceki düzenleme: Ruhsatlandırılmış\nveya Ruhsatlandırma Başvurusu Yapılmış Beşeri Tıbbi Ürünlerdeki Değişikliklere Dair\nYönetmelik | Önceki RG: RG: 23.05.2005 / 25823"
 durum: "yürürlükte"

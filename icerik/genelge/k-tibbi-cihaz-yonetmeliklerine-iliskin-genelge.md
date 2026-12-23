@@ -7,7 +7,8 @@ sayi: "2022/1"
 birim: "Sağlık Bakanlığı"
 konu: "Tıbbi Cihaz Yönetmeliklerine ilişkin Genelge hakkında Sağlık Bakanlığı genelgesi."
 etiketler: ["genelge", "saglik bakanligi"]
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+kaldiran: "titck-tibbi-cihaz-yonetmeliklerine-iliskin-genelge-2024"
 kaynak: "lexpera.com.tr (resmî yayın değildir; metnin aktarıldığı ikincil kaynak)"
 kaynak_url: "https://www.lexpera.com.tr/resmi-gazete/metin/tibbi-cihazlara-iliskin-genelge-20220930-2022-1"
 ---

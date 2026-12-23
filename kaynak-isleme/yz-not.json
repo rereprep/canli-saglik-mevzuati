@@ -8678,5 +8678,1290 @@
   "tur": "ozet",
   "tarih": "",
   "not": "Tıbbi uygulama hataları, hasta hakları ve sağlık çalışanlarının hukuki sorumluluğuna ilişkin kavramları ve yeni düzenlemeleri açıklayan rehber; Hukuk Hizmetleri Genel Müdürlüğü ile birlikte hazırlanmıştır."
+ },
+ "mg-kontrole-tabi-kimyasal-maddeler-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Uyuşturucu yapımında kullanılabilen kimyasal maddelerin üretim, ithalat, ihracat ve satışında izin, kayıt ve bildirim kurallarını düzenler; denetime tabi maddeleri ekli listelerde sayar."
+ },
+ "mg-turkiye-ilac-ve-tibbi-cihaz-kurumu-urun-denetmenligi-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK ürün denetmenleri ile denetmen yardımcılarının mesleğe alınması, yetiştirilmesi, yeterlik sınavı, atanması, görev ve yetkilerini belirler."
+ },
+ "mg-turkiye-ilac-ve-tibbi-cihaz-kurumu-saglik-denetcileri-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK sağlık denetçileri ve denetçi yardımcılarının seçilmesi, yetiştirilmesi ve atanması ile denetim, inceleme ve soruşturma görevlerinin usul ve esaslarını düzenler."
+ },
+ "mg-turkiye-ilac-ve-tibbi-cihaz-kurumu-disiplin-amirleri-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK personelinin disiplin amirleri ile üst disiplin amirlerini gösterir; 2012 tarihli önceki yönetmeliği yürürlükten kaldırır."
+ },
+ "mg-hayvan-kaynakli-dokular-kullanilarak-imal-edilen-tibbi-cihazlara-dair-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hayvan kaynaklı dokulardan yararlanılarak üretilen tıbbi cihazlarda, hayvanlardan bulaşabilecek süngerimsi beyin hastalıkları riskine karşı imalatçı ve onaylanmış kuruluşların uyacağı değerlendirme kurallarını belirler."
+ },
+ "mg-saglik-beyani-denetimi-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık beyanıyla satışa sunulan ürünlerin denetiminde yapılacak işlemleri, aykırı beyanların durdurulmasını ve ürünlerin toplatılması ile imhasına ilişkin usulleri düzenler."
+ },
+ "mg-gida-ve-takviye-edici-gidalarda-saglik-beyani-kullanimi-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Gıda ve takviye edici gıdalarda hangi sağlık beyanlarının kullanılabileceğini, yeni beyan için izin başvurusunu ve değerlendirmesini düzenler."
+ },
+ "mg-diagnostik-radyoloji-nukleer-tip-ve-radyoterapi-grubu-tibbi-cihazlarin-kalite": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Radyoloji, nükleer tıp ve radyoterapi cihazlarının kalite uygunluk ve kalite kontrol testlerini, bu testleri yapacak kuruluşların ve personelin yetkilendirilmesini düzenler."
+ },
+ "mg-saglik-hizmet-sunumu-kapsaminda-kullanilan-tibbi-cihazlarin-teknik-servis": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık hizmetinde kullanılan tıbbi cihazlara bakım ve onarım hizmeti verecek teknik servislerin yetkilendirilmesini, personelini, yükümlülüklerini ve denetimini düzenler."
+ },
+ "mg-turkiye-ilac-ve-tibbi-cihaz-kurumu-ulusal-kontrol-laboratuvarinin-gorev-yetki-ve": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK Ulusal Kontrol Laboratuvarının ürün analizleri ile aşı ve immün serumların seri serbest bırakma işlemlerindeki görev, yetki ve çalışma esaslarını belirler."
+ },
+ "mg-turkiye-ilac-ve-tibbi-cihaz-kurumu-personeli-gorevde-yukselme-ve-unvan-degisikligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK personelinin görevde yükselme ve unvan değişikliği sınavlarına katılma şartlarını, sınav ve atama usullerini düzenler."
+ },
+ "mg-tibbi-cihaz-yonetmeliginin-ek-xvisinda-listelenen-tibbi-amacli-olmayan-urun": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi amacı olmayan ama tıbbi cihaz kurallarına tabi tutulan ürün gruplarında (Tıbbi Cihaz Yönetmeliği Ek XVI) uygulanacak ortak teknik özellikleri ve geçiş sürelerini belirler."
+ },
+ "mg-belirli-sinif-d-in-vitro-tani-amacli-tibbi-cihazlara-yonelik-ortak-spesifikasyonlar": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "En yüksek risk sınıfındaki (Sınıf D) bazı in vitro tanı cihazlarında performans için uygulanacak ortak teknik özellikleri belirler."
+ },
+ "mg-tibbi-cihazlarin-elektronik-kullanim-talimatlarina-iliskin-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihazların kullanım talimatının hangi şartlarda kâğıt yerine elektronik ortamda sunulabileceğini ve imalatçının yükümlülüklerini belirler."
+ },
+ "titck-kontrole-tabi-madde-ve-mustahzarlarin-ithalat-uretim-ve-tuketim-bilgilerinin-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kontrole tabi madde ve ilaçların aylık ithalat, üretim, sarf ve stok bilgilerinin firmalarca izleyen ayın 15’ine kadar TİTCK’ye bildirilmesini ister; bu ilaçların numune olarak dağıtılmasını yasaklar."
+ },
+ "titck-hasta-destek-programlari-genelgesi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Reçeteli ilaç kullanan hastalara yönelik destek programlarının izin, içerik ve uygulama kurallarını belirler; programların tanıtım aracına dönüşmesini önlemeyi amaçlar."
+ },
+ "titck-uyusturucu-ve-psikotrop-ilaclara-iliskin-faturalar-genelgesi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Uyuşturucu ve psikotrop ilaçların ayrı seri numaralı faturalarla satılmasını, faturada özel ibare bulunmasını ve bu faturaların 5 yıl saklanmasını ister."
+ },
+ "titck-yatakli-tedavi-kurumlarinda-kontrole-tabi-ilaclarin-takibi-genelgesi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yataklı tedavi kurumlarında uyuşturucu ve psikotrop ilaçların klinik bazında istenmesi, kullanımı ve kaydının nasıl izleneceğini belirler."
+ },
+ "titck-aktarlar-baharatcilar-ve-benzeri-dukkanlar-genelgesi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Aktar ve baharatçıların il sağlık müdürlüğünden izin alarak çalışmasını, uyacakları saklama ve satış kurallarını düzenler; satışı yasak 71 maddeyi ekinde sayar."
+ },
+ "titck-mor-ve-turuncu-receteler-genelgesi-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hemofili faktörleri ile kan ürünlerine ait turuncu ve mor reçetelerin Renkli Reçete Sistemi üzerinden yazılıp karşılanmasını düzenler; 2016/9 sayılı Genelgeyi yürürlükten kaldırır."
+ },
+ "titck-hemofili-takip-karnesi-ve-kan-urunleri-receteleri-genelgesi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hemofili hastalarına takip karnesi verilmesini ve kan ürünlerinin turuncu ve mor reçeteyle yazılmasını düzenliyordu; 2017/4 sayılı Genelge ile yürürlükten kaldırıldı."
+ },
+ "titck-ilac-guvenlik-izlem-formlari-genelgesi-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç Güvenlik İzlem Formu ve Hasta Onay Formu uygulamasına giren ilaçların ve formların TİTCK internet sitesinden duyurulacağını bildirir; 2016/7 ve 2017/2 sayılı genelgeleri kaldırır."
+ },
+ "titck-tibbi-cihaz-alimlarinda-yerli-urunlerin-tercih-edilmesi-genelgesi-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık kurumlarının tıbbi cihaz alımlarında yerli ürünlere öncelik vermesini, ihalelerde yerli malı için %15 fiyat avantajı uygulanmasını ister."
+ },
+ "titck-yurt-disi-ilac-kullanimi-genelgesi-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ülkemizde ruhsatlı olmayan ilaçların yurt dışından hasta bazında getirtilmesinde hekim ve kurumların izleyeceği başvuru ve değerlendirme esaslarını açıklar."
+ },
+ "titck-kontrole-tabi-ilaclara-ait-receteler-genelgesi-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Normal reçeteyle verilen izlemeye tabi ilaçların 01.04.2018’den itibaren Renkli Reçete Sistemi üzerinden yazılıp karşılanmasını düzenler; 25.01.2018 tarihli talimatnameyi kaldırır."
+ },
+ "titck-covid-19-hastalarinda-tedavi-yaklasimlari-ve-bilimsel-arastirmalar-genelgesi-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "COVID-19 tedavisinde endikasyon dışı ilaç kullanımı, rehberlere uyum ve klinik araştırmalar için gereken izinleri hatırlatır."
+ },
+ "titck-tibbi-cihaz-teknik-servis-saglayicilarinin-ve-ilgili-teknik-personelin-kaydina-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihazlara bakım ve onarım hizmeti veren kuruluşların ve teknik personelin Ürün Takip Sistemi’ne kaydını zorunlu tutar; 2019/1 ve 2020/5 sayılı genelgeleri kaldırır."
+ },
+ "titck-tibbi-cihaz-kozmetik-ve-insan-vucuduna-dogrudan-temas-eden-biyosidal-urunlerin-urun-2021": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihaz, kozmetik ve vücuda doğrudan temas eden biyosidal ürünlerin Ürün Takip Sistemi’ne kaydedilmeden piyasaya sunulamayacağını ve alımlarda bu kaydın aranacağını bildirir."
+ },
+ "titck-farmakovijilans-bildirimleri-ve-beseri-tibbi-urunlerin-guvenli-kullanimi-genelgesi-2022": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Aşı sonrası istenmeyen etkiler ile ilaç advers etkilerine ait verilerin Bakanlık birimleri ve TİTCK arasında hangi süre ve yolla paylaşılacağını belirler."
+ },
+ "titck-olaganustu-hal-ilan-edilen-illerde-eczacilik-ve-tibbi-cihaz-faaliyetlerinin-2023": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "6 Şubat 2023 depremleri nedeniyle olağanüstü hâl ilan edilen on ilde eczane, optik, işitme cihazı ve tıbbi cihaz işletmelerine geçici faaliyet izni verilmesini düzenler."
+ },
+ "titck-il-saglik-mudurlukleri-ile-ortak-yurutulen-faaliyetlerde-kalite-yonetim-sisteminin-2023": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK ile il sağlık müdürlüklerinin ortak yürüttüğü denetim, numune alma ve imha gibi işlerde kalite yönetim sistemlerinin uyumlu hâle getirilmesini ister."
+ },
+ "titck-tibbi-cihaz-yonetmeliklerine-iliskin-genelge-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihaz ve in vitro tanı cihazı yönetmeliklerinin uygulanmasında mevzuata uyum sorumlusu, kurum içi üretim, klinik kanıt ve etiketleme gibi konuları açıklar; 2022/1 sayılı Genelgeyi kaldırır."
+ },
+ "titck-saglik-bakanligi-fiyat-degerlendirme-komisyonunun-calisma-usul-ve-esaslarina-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç fiyatlarına ilişkin başvuru ve itirazları değerlendiren Fiyat Değerlendirme Komisyonunun kuruluşunu, görevlerini ve karar usulünü belirler; dayandığı 2015 tarihli Tebliğ sonradan yürürlükten kaldırılmıştır."
+ },
+ "titck-saglik-endustrileri-yonlendirme-komitesi-calisma-usul-ve-esaslari-hakkinda-yonerge": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık endüstrilerinde yatırım, üretim, fiyatlandırma ve kamu alımı politikalarını eşgüdümleyen SEYK’in üyelerini, görevlerini ve çalışma düzenini belirler."
+ },
+ "titck-ilac-tedarik-sorunlari-komisyonu-calisma-usul-ve-esaslari-hakkinda-yonerge-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Piyasada bulunmasında güçlük yaşanan ilaçların izlenmesi, erken uyarı ve çözüm önerileri için kurulan komisyonun görev ve çalışma esaslarını düzenler."
+ },
+ "titck-turkiye-ilac-ve-tibbi-cihaz-kurumu-eczaci-kadrolarina-kamu-kurumlarindan-yapilacak-2022": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK eczacı kadrolarına başka kamu kurumlarından 657 sayılı Kanunun 74’üncü maddesine göre yapılacak naklen atamalarda aranan şartları ve seçim sürecini belirler."
+ },
+ "titck-turkiye-ilac-ve-tibbi-cihaz-kurumu-basari-ustun-basari-ve-odul-yonergesi-2022": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK personeline başarı belgesi, üstün başarı belgesi ve ödül verilmesinde uygulanacak ölçütleri, komisyonu ve değerlendirme sürecini düzenler."
+ },
+ "titck-turkiye-ilac-ve-tibbi-cihaz-kurumu-hizmet-bedellerinin-belirlenmesi-ve-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK’nin sunduğu hizmetler için alınacak bedellerin nasıl hesaplanacağını, onaylanacağını ve güncelleneceğini belirler; 2023 tarihli usul ve esasları kaldırır."
+ },
+ "titck-turkiye-ilac-ve-tibbi-cihaz-kurumu-hizmet-bedellerinin-belirlenmesi-ve-2023": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK hizmet bedellerinin belirlenme ve güncellenme yöntemini düzenliyordu; 02.01.2024 tarihli yeni usul ve esaslarla yürürlükten kaldırıldı."
+ },
+ "titck-muvazaa-degerlendirme-komisyonunun-calisma-usul-ve-esaslarina-iliskin-yonerge-2023": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Eczacı adına görünen ama gerçekte başkasınca işletilen (muvazaalı) eczanelerin tespiti için il düzeyinde kurulan komisyonun kuruluş ve çalışma esaslarını belirler."
+ },
+ "titck-yardimci-eczaci-yerlestirmesi-ve-calistirilmasina-dair-usul-ve-esaslar-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Eczane açmadan önce en az bir yıl çalışması gereken yardımcı eczacıların eczanelere yerleştirilmesini, çalışma ve ücret şartlarını, sürenin hesabını düzenler."
+ },
+ "titck-turkiye-ilac-ve-tibbi-cihaz-kurumu-on-mali-kontrol-islemleri-yonergesi-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK’de harcama öncesi yapılacak mali kontrollerin kapsamını, parasal sınırlarını ve sorumlularını düzenler; 19.12.2023 tarihli yönergeyi kaldırır."
+ },
+ "titck-turkiye-ilac-ve-tibbi-cihaz-kurumu-ic-kontrol-islemleri-yonergesi-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK’de iç kontrol sisteminin kurulmasını, izlenmesini ve yöneticiler ile mali hizmetler biriminin bu alandaki sorumluluklarını düzenler."
+ },
+ "titck-turkiye-ilac-ve-tibbi-cihaz-kurumu-ic-kontrol-eylem-plani-ve-risk-eylem-plani-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK birimlerinin iç kontrol ve risk eylem planlarını nasıl hazırlayacağını, izleyeceğini ve raporlayacağını belirler."
+ },
+ "titck-turkiye-ilac-ve-tibbi-cihaz-kurumu-imza-yetkileri-yonergesi-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK’de hangi yazı ve kararların hangi makamca imzalanacağını belirler; 23.09.2020 tarihli yönergeyi kaldırır."
+ },
+ "khgm-refakatci-gerekcesi-ve-mutat-tasit-disi-aracla-sevk-edilme-gerekcesi-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hastaların refakatçi ve mutat taşıt dışı araçla sevk raporlarında tanı ve tıbbi gerekçenin Sağlık Uygulama Tebliği’ne uygun ve açık yazılmasını ister."
+ },
+ "khgm-tibbi-cihazlarin-mkys-malzeme-girisleri-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihazların Malzeme Kaynakları Yönetim Sistemi’ne girişinde barkod/küresel ürün numarası ve ruhsatlı tedarikçi bilgisinin aranmasını düzenler."
+ },
+ "khgm-biyomedikal-dayanikli-tasinirlarin-hek-islemleri-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hurdaya ayrılacak biyomedikal cihazlarda 500.000 TL’ye kadar il sağlık müdürlüğünün, üstünde Genel Müdürlüğün yetkili olduğunu ve izlenecek adımları belirler."
+ },
+ "khgm-sehir-hastanelerinde-tibbi-cihaza-iliskin-tuketim-malzemeleri-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Şehir hastanelerinde tıbbi ekipman için gereken sarf, yedek parça ve bakım malzemelerinden hangilerini idarenin, hangilerini yüklenici firmanın karşılayacağını açıklar."
+ },
+ "khgm-sehir-hastanelerinde-envanter-islemleri-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kamu-özel iş birliğiyle yapılan şehir hastanelerinde tıbbi ekipman ve taşınırların Malzeme Kaynakları Yönetim Sistemi’ne kaydında idare ve firmanın görevlerini belirler."
+ },
+ "khgm-tuketim-iade-giris-islemleri-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Servislere verilip kullanılmayan tüketim malzemelerinin depoya iadesinin Malzeme Kaynakları Yönetim Sistemi’ne nasıl kaydedileceğini açıklar."
+ },
+ "khgm-paket-islem-fiyatlarina-dahil-olmasina-ragmen-ayrica-fatura-edilen-ilaclar-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Paket işlem fiyatına dahil ilaçların SGK’ya ayrıca fatura edilmesini önlemek için hastanelerin alacağı önlemleri bildirir."
+ },
+ "khgm-intraoperatif-noromonitorizasyon-islemleri-2019": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ameliyat sırasında sinir izleme (nöromonitorizasyon) işlemlerinin SGK’ya hatalı faturalandırılmasını önlemek için kayıt ve kontrol kurallarını hatırlatır."
+ },
+ "khgm-tibbi-cihaz-alimlari-2019": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihaz alım şartnamelerinde garanti süresinin ve garanti sonrası bakım-onarım şartlarının açıkça belirtilmesini ister."
+ },
+ "khgm-sigortalilarin-olum-tarihinden-sonra-kuruma-fatura-edilmis-islemler-ile-vefat-eden-2019": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ölüm tarihinden sonra SGK’ya fatura edilen işlemlerin tekrarlanmaması için hizmetlerin aynı gün sisteme girilmesini ve randevulu hizmetlerin denetlenmesini ister."
+ },
+ "khgm-tedarik-planlama-stok-ve-lojistik-yonetim-birimleri-2019": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İl sağlık müdürlüklerinde tedarik, stok ve lojistik birimlerinin yeni teşkilat yapısına göre kurulmasını ve sorumlularının görevlendirilmesini ister."
+ },
+ "khgm-saglik-turizmi-ve-turistin-sagligi-hizmetlerinin-fiyatlandirmasi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık turizmi kapsamındaki yabancı hastalardan alınacak ücretin, Kamu Sağlık Hizmetleri Fiyat Tarifesi’nin en az iki katı olmak üzere hastanelerce belirlenebileceğini bildirir."
+ },
+ "khgm-gib-protokolu-kapsaminda-sunulacak-saglik-hizmetlerine-iliskin-usul-ve-esaslar-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Geçici koruma altındakiler ve Göç İdaresi’nin sorumluluğundaki diğer yabancılara sunulacak sağlık hizmetlerinde başvuru, provizyon, sevk ve faturalandırma kurallarını açıklar."
+ },
+ "shgm-organ-nakli-hizmetlerinde-ilave-ucret-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Organ, doku ve kök hücre nakli hastalarından, nakil sonrası kontroller dahil hiçbir ilave ücret alınamayacağını bildirir."
+ },
+ "shgm-covid-19-tani-ve-tedavi-uygulamalari-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "COVID-19 hastalarının tanı ve tedavisinde Bakanlık rehberlerine ve algoritmalarına uyulmasını, rehber dışı tedavi uygulanmamasını ister."
+ },
+ "shgm-kagit-recete-hakkinda-yazi-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "COVID-19 bulaşma riskini azaltmak için hastanelerde kâğıt reçetenin asgari düzeyde kullanılmasını tavsiye eder."
+ },
+ "shgm-yargitay-baskanligi-saglik-giderleri-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yargıtay üyeleri ve bakmakla yükümlü oldukları kişilerin sağlık giderlerinin Yargıtay bütçesinden ödendiğini, hak sahipliğinin nasıl sorgulanacağını bildirir."
+ },
+ "ashgm-adli-vakalarda-maddi-delillere-yaklasim-egitimi-2021": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Acil sağlık personeline, 2014 tarihli protokol çerçevesinde adli vakalarda delillerin korunması konusunda il emniyet müdürlükleriyle birlikte eğitim verilmesini ister."
+ },
+ "ashgm-afetlerde-saglik-hizmetleri-ve-umke-bolge-koordinatorlugu-2023": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Afetlerde sağlık hizmeti ve UMKE yapılanmasındaki bölge koordinatörlüğü sayısını 21’den 30’a çıkaran Bakanlık onayı."
+ },
+ "ashgm-2026-yili-umke-faaliyet-plani": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "UMKE personeli için 2026’da yapılacak eğitim, tatbikat ve diğer faaliyetleri ile bunların giderlerinin nasıl karşılanacağını belirleyen Bakanlık onayı."
+ },
+ "yhgm-covid-19-pandemisi-nedeniyle-il-saglik-mudurluklerinde-ek-odeme-yapilmasina-iliskin-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "COVID-19 salgını döneminde il sağlık müdürlükleri ve birinci basamak birimlerinde çalışanlara yapılacak ek ödemenin hesaplanma ve ödenme esaslarını belirler."
+ },
+ "yhgm-fiili-hizmet-suresi-zammi-tespit-belgelerinin-elektronik-ortama-gonderilmesi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Radyasyonla çalışan personelin fiili hizmet süresi zammı bilgilerinin SGK’ya elektronik ortamda nasıl ve ne zaman bildirileceğini açıklar."
+ },
+ "khgm-test-kontrol-ve-kalibrasyon-yonetmeligi-hukumlerinin-uygulanmasi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihazlarda test, kontrol ve kalibrasyon yapan kişilerin hak kaybına uğramaması için yönetmeliğin geçici maddesinden yararlanma süresini ve eğitim başvurusunu duyurur."
+ },
+ "khgm-kemoterapi-ilac-hazirlama-ve-tpn-solusyonu-dolum-uniteleri-sorumlu-eczacilari-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kemoterapi ilacı ve damardan beslenme solüsyonu hazırlanan ünitelerde eczacının sorumlu olmasını ister ve sorumlu eczacı bilgilerini toplar."
+ },
+ "khgm-birlikte-kullanim-hizmet-sozlesmesine-iliskin-usul-ve-esaslar-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığı ile devlet üniversitelerinin birlikte kullandığı hastanelerde üniversite personeliyle yapılacak hizmet sözleşmesinin şartlarını ve personel planlamasını düzenler."
+ },
+ "khgm-saglik-bakanligi-ile-devlet-malzeme-ofisi-genel-mudurlugu-tedarik-isbirligi-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığı kurumlarının ilaç ve tıbbi malzeme ihtiyacının Devlet Malzeme Ofisi aracılığıyla karşılanmasına ilişkin iş birliği protokolü."
+ },
+ "khgm-saglik-bakanligi-ile-devlet-malzeme-ofisi-genel-mudurlugu-tedarik-isbirligi-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığı kurumlarının ilaç, tıbbi cihaz ve malzeme ihtiyacının Devlet Malzeme Ofisi (Sağlık Market) aracılığıyla karşılanmasını düzenleyen, 2020’de yenilenen protokol."
+ },
+ "ashgm-acil-saglik-hizmetleri-personelinin-adli-vakalarda-maddi-delillere-yaklasim-egitimi-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ambulans ve acil sağlık çalışanlarına adli olaylarda delilleri tanıma, koruma ve hukuki sorumluluk eğitimi verilmesi için Sağlık ve İçişleri bakanlıkları arasında yapılan protokol."
+ },
+ "yhgm-4-donem-toplu-sozlesmede-il-saglik-mudurluklerinin-ek-odemesine-iliskin-hususlar-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "2018-2019 yıllarını kapsayan toplu sözleşmenin ek ödeme hükümlerinin il sağlık müdürlükleri ve birinci basamak birimlerinde nasıl uygulanacağını açıklar."
+ },
+ "yhgm-saglik-personelinin-il-ici-yer-degisikligi-usul-ve-esaslari-hakkinda-yonerge-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlık taşra teşkilatındaki memurların il içinde yer değiştirmesinde uygulanacak hizmet puanı, tercih ve mazeret kurallarını düzenler; 07.05.2007 tarihli yönergeyi kaldırır."
+ },
+ "shgm-tibbi-laboratuvarlar-ve-genetik-hastaliklar-tani-ve-degerlendirme-merkezleri-icin-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi laboratuvarlar ile genetik tanı merkezlerinde iç kalite kontrolü, dış kalite değerlendirme programlarına katılım ve hatalı sonuçların yönetimi için kuralları belirler."
+ },
+ "mulga-genelge-2015-3": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlık personelinin mal bildirimini ne zaman, kime ve nasıl vereceğini açıklıyordu; 2018/20 sayılı Genelge ile yürürlükten kaldırıldı."
+ },
+ "mulga-genelge-2015-12": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlık ve il sağlık müdürlüklerinin hizmet binası kiralarken izleyeceği adımları ve kiralama komisyonunu düzenliyordu; 2022/5 sayılı Genelge ile kaldırıldı."
+ },
+ "khgm-sahra-ek-hizmet-birimleri-2023": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Deprem gibi afetlerde hastanelere bağlı kurulan sahra ek hizmet birimlerinin kuruluş, personel, hizmet ve kayıt esaslarını belirler."
+ },
+ "shgm-saglik-bakanligina-ait-hastanelerin-yatirim-esaslarinin-tespitine-dair-yonerge": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlık hastanelerinin yatırım programına alınmasında nüfus, yatak ihtiyacı ve kapasite ölçütlerini belirler; dayandığı 181 sayılı KHK sonradan yürürlükten kaldırılmıştır."
+ },
+ "k-saglikta-performans-ve-kalite-yonergesi-2008": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hastane ve birinci basamak kuruluşlarının kurumsal performans katsayısının hasta memnuniyeti, kalite ve verimlilik ölçütleriyle hesaplanmasını düzenliyordu; 2011 tarihli yönergeyle kaldırıldı."
+ },
+ "shgm-kamu-saglik-hizmetleri-fiyat-tarifeleri-usul-ve-esaslari-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kamu sağlık kuruluşlarında sunulan hizmetlerin hizmet başı ve paket fiyatlarının nasıl uygulanacağını, sağlık turizmi ve özel hasta grupları dahil açıklar. Temmuz 2026’da CAR-T tedavisi ve doku ürünleri tarifeye eklenmiştir."
+ },
+ "titck-turkiye-ilac-ve-tibbi-cihaz-kurumu-daire-baskanliklarinin-gorevlerine-dair-yonerge-2023": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK’nin başkan yardımcılıklarına bağlı daire başkanlıklarının görevlerini tek tek sayar; 12.04.2016 tarihli yönergeyi kaldırır."
+ },
+ "titck-kilavuz-2100-beseri-tibbi-urunlerin-siniflandirmasina-dair-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bir ilacın reçeteli mi reçetesiz mi satılacağına ilişkin sınıflandırmanın değiştirilmesi için yapılacak başvurularda yol gösterir."
+ },
+ "titck-kilavuz-2103-kisa-urun-bilgisine-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaçların kısa ürün bilgisinde (KÜB) hangi bilgilerin hangi sırayla ve nasıl sunulacağını açıklar."
+ },
+ "titck-kilavuz-2108-geleneksel-bitkisel-tibbi-urunler-icin-basvuru-dosyasi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Geleneksel bitkisel tıbbi ürünlerin ruhsat başvuru dosyasının ortak teknik doküman (OTD) biçiminde nasıl hazırlanacağını gösterir."
+ },
+ "titck-kilavuz-2110-ruhsatli-beseri-tibbi-urunlerdeki-varyasyonlara-dair-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ruhsatlı ilaçlarda yapılacak değişikliklerin (varyasyon) sınıflandırılmasını ve başvuru esaslarını açıklar."
+ },
+ "titck-kilavuz-2111-ctd-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç ruhsat başvurularının ortak teknik doküman (CTD) biçiminde hazırlanmasını açıklar."
+ },
+ "titck-kilavuz-2126-insani-amacli-ilaca-erken-erisim-programi-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ruhsatlı seçeneği kalmayan hastaların henüz ruhsat almamış ilaçlara insani amaçla erişimindeki başvuru ve değerlendirme esaslarını belirler."
+ },
+ "titck-kilavuz-2127-saglik-beyani-ile-satisa-sunulan-urunlerin-saglik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık beyanıyla satılacak ürünlerin beyan izni başvurusunda istenen bilgi ve belgeleri gösterir. Dayandığı 07.06.2013 tarihli yönetmelik sonradan yürürlükten kaldırılmıştır."
+ },
+ "titck-kilavuz-2136-beseri-tibbi-urunler-icin-iyi-dagitim-uygulamalari-gdp": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaçların alımından teslimine kadar bütün dağıtım zincirinde uyulacak iyi dağıtım uygulamalarını (GDP) açıklar."
+ },
+ "titck-kilavuz-2145-bagimsiz-veri-izleme-komitelerine-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmaları güvenlilik yönünden izleyen bağımsız veri izleme komitelerinin kurulmasını, sorumluluklarını ve çalışmasını açıklar."
+ },
+ "titck-kilavuz-2146-beseri-tibbi-urunlerin-gozlemsel-calismalarina-iliskin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaçlarla yapılacak gözlemsel çalışmaların planlanması, yürütülmesi ve başvurusunda uyulacak esasları gösterir."
+ },
+ "titck-kilavuz-2147-titck-klinik-arastirmalar-daire-baskanligina-yapilan-klinik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırma başvurularının elektronik sistemdeki Klinik Araştırmalar Modülü üzerinden nasıl yapılacağını ve sık yapılan hataları açıklar."
+ },
+ "titck-kilavuz-2149-ileri-tedavi-tibbi-urunlerinin-iyi-klinik-uygulamalarina": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Gen, hücre ve doku temelli ileri tedavi ürünleriyle yapılacak klinik araştırmalarda uyulacak ilkeleri belirler."
+ },
+ "titck-kilavuz-2150-iyi-klinik-uygulamalari-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye’deki klinik araştırmaların planlanması, yürütülmesi, kaydı ve raporlanmasında uyulacak iyi klinik uygulama esaslarını açıklar."
+ },
+ "titck-kilavuz-2151-klinik-arastirmalar-danisma-kurulu-standart-calisma-yontemi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik Araştırmalar Danışma Kurulunun çalışma yöntemini ve değerlendirme esaslarını belirler."
+ },
+ "titck-kilavuz-2153-klinik-arastirmalarda-arsivleme-ilkeleri-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırma belgelerinin saklanması, korunması ve imhasında uyulacak ilkeleri gösterir."
+ },
+ "titck-kilavuz-2154-etik-kurullara-yapilan-klinik-arastirma-basvurularina": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmalar için etik kurullara yapılacak başvuruların biçimini ve sunulacak belgeleri açıklar."
+ },
+ "titck-kilavuz-2156-klinik-arastirmalarda-merkez-organizasyon-yonetimi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırma yerlerinde merkez organizasyon yönetimi (saha görevlisi) hizmetlerinin nasıl yürütüleceğini açıklar."
+ },
+ "titck-kilavuz-2157-klinik-arastirmalarda-yapilacak-olan-sigorta-teminatina": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmaya katılan gönüllülerin zarara karşı korunması için yaptırılacak sigortanın kapsamını açıklar."
+ },
+ "titck-kilavuz-2293-klinik-arastirma-arastirmaci-toplantisi-basvuru-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmalar için düzenlenen araştırmacı toplantılarının TİTCK’ye başvuru usulünü gösterir."
+ },
+ "titck-kilavuz-2363-kozmetik-urunlerde-guvenlilik-degerlendirmesine-iliskin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik ürünlerin piyasaya sunulmadan önce yapılacak güvenlilik değerlendirmesinde üreticilere yol gösterir."
+ },
+ "titck-kilavuz-2364-kozmetik-urunlerin-istenmeyen-etkilerinin-ciddi-istenmeyen": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik ürünlerin yol açtığı istenmeyen ve ciddi istenmeyen etkilerin TİTCK’ye nasıl bildirileceğini açıklar."
+ },
+ "titck-kilavuz-2368-kozmetik-urunler-ile-sinir-teskil-eden-urunlere-iliskin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik ile ilaç, tıbbi cihaz veya biyosidal ürün arasında kalan ürünlerin hangi gruba gireceğini belirlemeye yardımcı olur."
+ },
+ "titck-kilavuz-2372-klinik-arastirmalarda-egitim-programlama-ve-degerlendirme": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırma eğitim programlarının içeriğini ve TİTCK’ye yapılacak başvuruyu açıklar."
+ },
+ "titck-kilavuz-2375-kozmetik-urun-veya-hammaddelerinin-etkinlik-ve-guvenlilik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Gönüllüler üzerinde yapılacak kozmetik etkinlik ve güvenlilik çalışmaları için TİTCK’ye yapılacak başvuruyu açıklar."
+ },
+ "titck-kilavuz-2382-pediatrik-populasyonda-yurutulen-klinik-arastirmalarda-etik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Çocuklarda yapılacak klinik araştırmalarda onam, risk ve yarar değerlendirmesi gibi etik konularda önerilerde bulunur."
+ },
+ "titck-kilavuz-2383-kozmetik-klinik-arastirmalar-etik-kurullarinin-standart": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik klinik araştırmalarını değerlendiren etik kurulların kuruluşunu ve çalışma yöntemini açıklar."
+ },
+ "titck-kilavuz-2384-kozmetik-klinik-arastirmalar-etik-kuruluna-basvuru-sekline": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik araştırmalar için etik kurula yapılacak başvurunun biçimini ve içeriğini gösterir."
+ },
+ "titck-kilavuz-2386-kozmetik-urun-veya-hammaddelerinin-etkinlik-ve-guvenlilik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik çalışma ve araştırmalarına ait belgelerin saklanması ve imhası ilkelerini açıklar."
+ },
+ "titck-kilavuz-2387-kozmetik-urun-veya-hammaddeleri-uzerinde-yapilan-etkinlik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik çalışmalarına katılan gönüllüler için yaptırılacak sigortanın esaslarını açıklar."
+ },
+ "titck-kilavuz-2412-beseri-tibbi-urunlerin-tanitim-faaliyetleri-hakkinda": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç firmalarının sağlık meslek mensupları ve kuruluşlarına yaptığı değer aktarımlarının bildirimine ilişkin esasları belirler."
+ },
+ "titck-kilavuz-2413-bedelsiz-tanitim-numunesi-dagitimi-ve-basin-duyurusu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bedelsiz ilaç numunesi dağıtımı ile basın duyurularında uyulacak kuralları ve başvuruyu açıklar."
+ },
+ "titck-kilavuz-2414-urun-tanitim-temsilcilerinin-sinavina-ve-yeterlilik-belgesi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ürün tanıtım temsilcilerinin yeterlilik sınavını ve yeterlilik belgesi başvurusunu açıklar."
+ },
+ "titck-kilavuz-2441-kozmetik-iyi-uretim-uygulamalari-gmp-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik üretim yerlerinde uygulanacak iyi üretim uygulamalarını ve denetim ölçütlerini belirler."
+ },
+ "titck-kilavuz-2482-iyi-eczacilik-uygulamalari-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Serbest eczanelerde ilaç hazırlama, sunma, danışmanlık ve kayıt hizmetlerinin asgari standartlarını belirler."
+ },
+ "titck-kilavuz-2637-endikasyon-disi-ilac-kullanimi-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bir ilacın onaylı kullanım alanı dışında kullanılması için gereken başvuru, değerlendirme ve izin esaslarını belirler."
+ },
+ "titck-kilavuz-2851-iyi-farmakovijilans-uygulamalari-ifu-kilavuzu-modul-vii": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaçlarla ilgili yeni güvenlilik sinyallerinin nasıl saptanacağını, doğrulanacağını ve değerlendirileceğini açıklar."
+ },
+ "titck-kilavuz-3051-etkin-maddelerin-ve-bitmis-urunlerin-stabilite-testlerine": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Etkin madde ve ilaçların raf ömrünü belirleyen stabilite testlerinin nasıl yapılacağını açıklar."
+ },
+ "titck-kilavuz-3085-uretim-yeri-izin-sahiplerinin-bildirmesi-gereken": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Üretim yeri izin sahiplerinin tesislerindeki hangi değişiklikleri TİTCK’ye bildireceğini gösterir."
+ },
+ "titck-kilavuz-3130-kozmetik-urunlerin-analizlerine-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik ürünlerin güvenliliğini belirlemede kullanılan analiz yöntemlerini açıklar."
+ },
+ "titck-kilavuz-3137-kozmetik-urunlerin-iddialarina-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik ürün iddialarında (reklam ve etiket) uyulacak kuralları örneklerle açıklar."
+ },
+ "titck-kilavuz-3148-beseri-tibbi-urunler-barkod-ve-karekod-uygulama-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaçların izlenebilmesi için ambalajlarına konulacak barkod ve karekodun kurallarını belirler."
+ },
+ "titck-kilavuz-3185-eczane-olacak-yere-ait-belediyeden-alinacak-belgelere": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Eczane açılacak dükkânın şartlara uyduğunu göstermek için belediyeden alınacak belgeleri açıklar."
+ },
+ "titck-kilavuz-3265-turk-farmakopesinin-hazirlanmasina-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türk Farmakopesinin hazırlanması, yazımı ve yayımı ile çalışma gruplarının kuruluşunu açıklar."
+ },
+ "titck-kilavuz-3394-faz-1-klinik-arastirma-merkezleri-hakkinda-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaçların insanda ilk denendiği faz 1 klinik araştırma merkezlerinin taşıması gereken şartları ve denetimini açıklar."
+ },
+ "titck-kilavuz-3395-iyi-imalat-uygulamalari-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç üretiminde uyulacak iyi imalat uygulamalarını (GMP) ayrıntılı olarak belirleyen temel kılavuz."
+ },
+ "titck-kilavuz-3397-farmakovijilans-denetim-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ruhsat sahipleri ve hizmet kuruluşlarında yapılan farmakovijilans denetimlerinin işleyişini açıklar."
+ },
+ "titck-kilavuz-3399-ilac-denetim-faaliyetlerine-iliskin-karsilikli-tanima": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yabancı ülke otoritelerinin ilaç üretim denetimlerinin karşılıklı tanınması için izlenecek süreci açıklar."
+ },
+ "titck-kilavuz-3405-klinik-arastirmalarda-kullanilacak-arastirma-urunlerinin-ve": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmalarda kullanılacak ürünlerin ithalatı, iadesi ve imhasına ilişkin esasları belirler."
+ },
+ "titck-kilavuz-3409-beseri-asilarin-klinik-disi-degerlendirilmesine-iliskin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İnsanlarda denenmeden önce ve deneme sırasında aşıların klinik dışı değerlendirmesinde uyulacak ilkeleri açıklar."
+ },
+ "titck-kilavuz-3417-viral-ve-bakteriyel-ajanlara-karsi-insanlarda-kullanim": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hayvanlardan elde edilen immün serumların üretimi, kalite kontrolü ve klinik dışı çalışmaları için yol gösterir."
+ },
+ "titck-kilavuz-3418-beseri-tibbi-urunlerin-tanitim-faaliyetleri-hakkinda": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç firmalarının çevrim içi bilimsel ve ürün tanıtım toplantıları için yapacağı başvuruları açıklar."
+ },
+ "titck-kilavuz-3420-tibbi-cihaz-teknik-servis-saglayicilarinin-ve-ilgili-teknik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihaz teknik servislerinin ve personelinin Ürün Takip Sistemi’ne kaydını adım adım açıklar."
+ },
+ "titck-kilavuz-3425-biyobenzer-tibbi-urunler-hakkinda-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Biyobenzer ilaç kavramını tanımlar ve ruhsatlandırılmasında uygulanacak genel ilkeleri belirler."
+ },
+ "titck-kilavuz-3426-yetkilendirilmis-laboratuvarlarin-calisma-usul-ve-esaslari": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK’nin analiz yapmak üzere yetkilendirdiği laboratuvarların çalışma esaslarını belirler."
+ },
+ "titck-kilavuz-3432-beseri-tibbi-urun-ve-ozel-tibbi-amacli-gidalarin-geri": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hatalı ya da sakıncalı bulunan ilaç ve özel tıbbi amaçlı gıdaların piyasadan geri çekilmesinde yapılacak işlemleri açıklar."
+ },
+ "titck-kilavuz-3433-numune-alma-usul-ve-esaslari-hakkinda-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Analiz için ilaç ve diğer ürünlerden numune alınması, mühürlenmesi ve gönderilmesinin kurallarını belirler."
+ },
+ "titck-kilavuz-3434-sahte-kacak-veya-yasal-tedarik-zinciri-disina-cikmis": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sahte, kaçak ya da yasal tedarik zinciri dışına çıkmış ilaçlarla karşılaşıldığında izlenecek yolu açıklar."
+ },
+ "titck-kilavuz-3435-tibbi-cihazlarin-urun-takip-sistemi-tekil-hareket": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihazların üretimden kullanıma kadar tek tek izlenmesi için yapılacak Ürün Takip Sistemi bildirimlerini açıklar."
+ },
+ "titck-kilavuz-3436-beseri-tibbi-urunlerin-ambalaj-bilgileri-kullanma-talimati": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç ambalajı, kullanma talimatı ve ürün takibine ilişkin yönetmeliğin uygulama kılavuzlarını bir araya getirir."
+ },
+ "titck-kilavuz-3437-alerjen-urunlerin-ruhsatlandirilmasina-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tanı ve tedavide kullanılan alerjen ürünlerin basitleştirilmiş ruhsatlandırma koşullarını açıklar."
+ },
+ "titck-kilavuz-3438-homeopatik-tibbi-urunlerin-ambalaj-ve-homeopatik-tibbi-urun": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Homeopatik ürünlerin ambalajında ve ürün bilgisinde yer alacak bilgileri, okunabilirlik ve takip kurallarını belirler."
+ },
+ "titck-kilavuz-3439-homeopatik-tibbi-urunler-ruhsat-basvurusu-hakkinda-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Homeopatik ürünlerin ruhsat başvurusunda sunulacak bilgi ve belgeleri gösterir."
+ },
+ "titck-kilavuz-3444-cesitleme-basvurulari-ile-varyasyon-basvurularinin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ruhsatlı ilaçta yapılacak bir değişikliğin çeşitleme mi varyasyon mu sayılacağını ayırt etmeye yardımcı olur."
+ },
+ "titck-kilavuz-3445-piyasa-kontrol-programlarinda-paydaslarin-iletisim": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç piyasa kontrol programlarında TİTCK, il müdürlükleri ve firmaların görev ve sorumluluklarını açıklar."
+ },
+ "titck-kilavuz-3446-beseri-tibbi-urunlerin-biyoyararlanim-ve-biyoesdegerliginin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Jenerik ilaçların referans ilaca eşdeğer olduğunu gösteren biyoyararlanım ve biyoeşdeğerlik çalışmalarının esaslarını belirler."
+ },
+ "titck-kilavuz-3447-iyi-duzenleme-uygulamalari-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK’nin düzenleyici işlemlerini hazırlarken uyacağı iyi düzenleme ilkelerini açıklar."
+ },
+ "titck-kilavuz-3454-serbest-eczane-denetim-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Serbest eczane denetimlerinin nasıl yapılacağını, denetim formu ve raporunun nasıl düzenleneceğini açıklar."
+ },
+ "titck-kilavuz-3455-hastane-eczanesi-denetim-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hastane eczanesi denetimlerinin nasıl yapılacağını, denetim formu ve raporunun nasıl düzenleneceğini açıklar."
+ },
+ "titck-kilavuz-3456-risk-bazli-iyi-klinik-uygulamalari-denetimleri-hakkinda": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırma denetimlerinin risk düzeyine göre planlanmasını ve yürütülmesini açıklar."
+ },
+ "titck-kilavuz-3458-beseri-tibbi-urunlerin-tanitim-faaliyetleri-hakkinda": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç firmalarının bilimsel toplantı ve ürün tanıtım toplantısı başvurularında uyacağı kuralları belirler."
+ },
+ "titck-kilavuz-3463-beseri-tibbi-urunlerin-ruhsatlandirma-ve-ruhsat-sonrasi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç ruhsatlandırma ve ruhsat sonrası işlemlerde TİTCK’nin iyi değerlendirme ilkelerini ve süreçlerini açıklar."
+ },
+ "titck-kilavuz-3464-biyoyararlanim-ve-biyoesdegerlik-calismalarinin-yurutuldugu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Biyoyararlanım ve biyoeşdeğerlik çalışması yapan merkezlerin taşıyacağı şartları ve denetimini açıklar."
+ },
+ "titck-kilavuz-3467-beseri-tibbi-urunlerin-ruhsatlandirma-surecine-iliskin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç ruhsatlandırmasında yabancı otoritelerin değerlendirmelerinden yararlanma (güven uygulaması) esaslarını belirler."
+ },
+ "titck-kilavuz-3469-turkiye-ilac-ve-tibbi-cihaz-kurumu-islemlerine-karsi-idari": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK işlemlerine karşı hangi süre ve yollarla itiraz ya da dava açılabileceğini açıklar."
+ },
+ "titck-kilavuz-3478-kosullu-ruhsatlandirma-acil-kullanim-onayi-basvurusu-ve": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Acil durumlarda ilaç ve aşılara verilen koşullu ruhsatın (acil kullanım onayı) başvuru ve değerlendirme esaslarını belirler."
+ },
+ "titck-kilavuz-3482-beseri-tibbi-urunlere-dair-ruhsat-yenileme-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç ruhsatlarının yenilenmesi için yapılacak başvuruları ve değerlendirmeyi açıklar."
+ },
+ "titck-kilavuz-3485-ortak-pazarlanan-beseri-tibbi-urunlere-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Birden çok firmanın ortak pazarladığı ilaçların ruhsatlandırılmasını ve ruhsat sahiplerinin sorumluluklarını açıklar."
+ },
+ "titck-kilavuz-3486-ruhsatli-beseri-tibbi-urunlerin-varyasyonlarindaki": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ruhsatlı ilaçlarda yapılan değişikliklerden sonra gereken stabilite testlerini açıklar."
+ },
+ "titck-kilavuz-3491-beseri-tibbi-urunler-icin-rutin-duzenleyici-sureclerin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kriz ve acil durumlarda ilaca erişimin aksamaması için uygulanacak esnek düzenleyici süreçleri açıklar."
+ },
+ "titck-kilavuz-3494-yurt-disindan-ilac-temini-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye’de ruhsatlı olmayan ya da bulunmayan ilaçların hasta için yurt dışından getirtilmesinin esaslarını belirler."
+ },
+ "titck-kilavuz-3496-gida-ve-takviye-edici-gidalarda-saglik-beyani-kullanimi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Gıda ve takviye edici gıdalarda kullanılabilecek sağlık beyanlarını ve kullanım şartlarını açıklar."
+ },
+ "titck-kilavuz-3502-beseri-tibbi-urunler-oncelik-degerlendirme-kurulu-calisma": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Önemli bir ihtiyacı karşılayan ilaçların öncelikli değerlendirilmesi için yapılacak başvuruyu ve kurulun çalışmasını açıklar."
+ },
+ "titck-kilavuz-3503-ithalat-basvurulari-ve-piyasaya-sunum-izni-hakkinda-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç, aşı ve kan ürünlerinin ithalat başvuruları ile piyasaya sunum izninin esaslarını açıklar."
+ },
+ "titck-kilavuz-3506-ozel-tibbi-amacli-gidalarin-ambalaj-bilgilerine-ve": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Özel tıbbi amaçlı gıdaların ambalajında yer alacak bilgileri ve okunabilirlik kurallarını belirler."
+ },
+ "titck-kilavuz-3507-ozel-tibbi-amacli-gidalarin-stabilite-calismalarina-iliskin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Özel tıbbi amaçlı gıdaların ruhsat dosyasına konulacak raf ömrü (stabilite) çalışmalarının gereklerini belirler."
+ },
+ "titck-kilavuz-3509-ozel-tibbi-amacli-gidalar-ruhsat-basvurusu-hakkinda-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Özel tıbbi amaçlı gıdaların ruhsat başvurusunda sunulacak bilgi ve belgeleri gösterir."
+ },
+ "titck-kilavuz-3511-tibbi-cihaz-yonetmeliginin-59uncu-maddesi-ile-in-vitro-tani": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Uygunluk değerlendirmesi tamamlanmamış tıbbi cihazlara kamu yararı için verilen istisnai kullanım izninin başvuru sürecini açıklar."
+ },
+ "titck-kilavuz-3518-beseri-tibbi-urunler-icin-bilimsel-tavsiye-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Firmaların ilaç geliştirme ve ruhsat sürecinde TİTCK’den bilimsel tavsiye almasının usulünü açıklar."
+ },
+ "titck-kilavuz-3519-yurt-disi-gmp-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye’ye ithal edilecek ilaçların yurt dışındaki üretim yerlerinin denetim başvurusu ve sürecini açıklar."
+ },
+ "titck-kilavuz-3521-ruhsatli-beseri-tibbi-urunlerde-yeniden-ruhsat": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ruhsatlı bir ilaçta hangi hâllerde yeni ruhsat belgesi düzenleneceğini gösterir."
+ },
+ "titck-kilavuz-3522-beseri-tibbi-urunlerin-ruhsatlandirma-basvurularinin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç ruhsat başvurularının değerlendirme takvimine nasıl alınacağını açıklar."
+ },
+ "titck-kilavuz-3524-iyi-dagitim-uygulamalari-gdp-denetimlerine-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç depolama ve dağıtım yerlerinin iyi dağıtım uygulamaları yönünden denetlenmesini açıklar."
+ },
+ "titck-kilavuz-3525-afet-ve-acil-durum-hallerinde-yurt-disindan-yapilacak": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Afet ve acil durumlarda yurt dışından yapılacak ilaç, tıbbi cihaz ve diğer sağlık ürünü bağışlarının kabul esaslarını belirler."
+ },
+ "titck-kilavuz-3527-diagnostik-radyoloji-nukleer-tip-ve-radyoterapi-grubu-tibbi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Radyoloji, nükleer tıp ve radyoterapi cihazlarında yapılacak kalite testlerini, ölçütlerini ve yetkilendirmeyi ayrıntılı olarak açıklar."
+ },
+ "titck-kilavuz-3531-ecza-ticarethanesi-haricinde-yapilacak-ihracat-kosullarina": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ecza ticarethanesi olmayan firmaların ilaç ihracatı için alacağı izin belgesinin şartlarını açıklar."
+ },
+ "titck-kilavuz-3533-tibbi-cihaz-satis-reklam-ve-tanitim-yonetmeligi-kapsaminda": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihaz firmalarının bilimsel toplantı ve eğitim desteklerinde uyacağı kuralları belirler."
+ },
+ "titck-kilavuz-3535-tibbi-cihazlarin-test-kontrol-ve-kalibrasyonu-hakkinda": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihazların test, kontrol ve kalibrasyonunun hangi aralık ve ölçütlerle yapılacağını açıklar."
+ },
+ "titck-kilavuz-3537-kozmetik-urun-bilgi-dosyasina-ve-sorumlu-teknik-elemana": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik ürün bilgi dosyasında bulunması gerekenleri ve sorumlu teknik elemanın görevlerini açıklar."
+ },
+ "titck-kilavuz-3538-kozmetik-urun-guvenlilik-degerlendiricisine-egitimine-ve": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik ürün güvenlilik değerlendiricilerinin eğitimini ve belgelendirilmesini açıklar."
+ },
+ "titck-kilavuz-3541-tibbi-cihaz-yonetmeliginde-belirtilen-konsultasyon": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç ya da insan ve hayvan dokusu içeren tıbbi cihazlarda onaylanmış kuruluşların TİTCK’den görüş alma sürecini açıklar."
+ },
+ "titck-kilavuz-3542-saglik-hizmet-sunumu-kapsaminda-kullanilan-tibbi-cihazlarin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihaz teknik servislerinin yetki başvurusunu, personelini ve hizmet kurallarını açıklar."
+ },
+ "titck-kilavuz-3552-nanomateryal-iceren-kozmetik-urunlerin-guvenlik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Nanomateryal içeren kozmetiklerin güvenlilik değerlendirmesinde üretici ve değerlendiricilere yol gösterir."
+ },
+ "titck-kilavuz-3553-klinik-arastirma-basvurularinda-guven-uygulamalari-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırma başvurularında yabancı otoritelerin değerlendirmelerinden yararlanma (güven uygulaması) esaslarını belirler."
+ },
+ "titck-kilavuz-3554-farmasotik-urun-sertifikasi-serbest-satis-sertifikasi-ve": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İhracatta istenen farmasötik ürün ve serbest satış sertifikalarının başvuru şartlarını ve belgelerini açıklar."
+ },
+ "titck-kilavuz-3563-ilac-denetim-dairesi-iyi-dagitim-uygulamalari-gdp": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ecza ticarethanesi ve aktarma merkezlerinin faaliyet izni başvurusunu ve değerlendirme sürecini açıklar."
+ },
+ "titck-kilavuz-3564-klinik-arastirmalar-ve-biyoyararlanim-biyoesdegerlik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaç klinik araştırmalarını değerlendiren etik kurulların kuruluşunu, toplantı ve karar yöntemini belirler."
+ },
+ "titck-kilavuz-3567-tibbi-cihaz-satis-reklam-ve-tanitim-yonetmeliginin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihaz satış merkezlerinin yetkilendirilmesini, personelini, reklam ve tanıtım kurallarını açıklar."
+ },
+ "titck-kilavuz-3568-insan-kaynakli-doku-ve-hucreler-ile-bunlardan-elde-edilen": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İnsan doku ve hücreleri ile bunlardan elde edilen ürünlerin ithalat başvurusunda aranan şartları açıklar."
+ },
+ "titck-kilavuz-3571-kozmetik-urun-sorumlu-kisisi-ve-nihai-kullanicilar-icin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetiklerin güvenli kullanımı için sorumlu kişi ve tüketicilere yönelik bilgiler verir."
+ },
+ "titck-kilavuz-3572-kozmetik-urunler-icin-urun-takip-sistemi-kullanimina-ve": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik firma ve ürün kayıtlarının Ürün Takip Sistemi üzerinden nasıl yapılacağını açıklar."
+ },
+ "titck-kilavuz-3573-nanomateryal-iceren-kozmetik-urunlerin-bildirimlerine": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Nanomateryal içeren kozmetiklerin piyasaya sunulmadan önce nasıl bildirileceğini açıklar."
+ },
+ "titck-kilavuz-3574-gonulluler-uzerinde-yapilacak-olan-kozmetik-urun-veya": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Gönüllüler üzerinde yapılacak kozmetik etkinlik ve güvenlilik çalışmalarının esaslarını açıklar."
+ },
+ "titck-kilavuz-3575-kozmetik-urunlerin-veya-hammaddelerinin-insan-cilt": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik ürün ve hammaddelerin insan cildine uyumunu ölçen çalışmaların nasıl yapılacağını açıklar."
+ },
+ "titck-kilavuz-3577-istisnai-durumdaki-klinik-arastirmalarin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Halk sağlığı acili gibi istisnai durumlarda klinik araştırmaların hızlı değerlendirilmesi esaslarını belirler."
+ },
+ "titck-kilavuz-3578-klinik-arastirmalarda-gelistirme-guvenlilik-guncelleme": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırma sürerken hazırlanacak yıllık güvenlilik güncelleme raporunun içeriğini açıklar."
+ },
+ "titck-kilavuz-3579-klinik-arastirmalarda-guvenlilik-bildirimlerine-iliskin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmalarda görülen advers olay ve reaksiyonların izlenmesi ve bildirilmesinin kurallarını belirler."
+ },
+ "titck-kilavuz-3580-klinik-arastirmalarda-kullanilan-beseri-tibbi-urunlerin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmalarda kullanılan ilaçların kimyasal ve farmasötik kalite gereklerini belirler."
+ },
+ "titck-kilavuz-3581-klinik-arastirmalarda-kullanilan-biyolojik-tibbi-urunlerin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmalarda kullanılan biyolojik ve biyoteknolojik ilaçların kalite gereklerini belirler."
+ },
+ "titck-kilavuz-3582-yardimci-beseri-tibbi-urunlere-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmada araştırılan ürün dışında kullanılan yardımcı ilaçların tanımını ve kullanımını açıklar."
+ },
+ "titck-kilavuz-3583-arastirma-urunleri-ve-yardimci-beseri-tibbi-urunlerin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik araştırmalarda kullanılan ürünlerin etiketinde bulunacak bilgileri belirler."
+ },
+ "titck-kilavuz-3585-insani-doku-ve-hucreleri-ile-bunlardan-elde-edilen-urunlere": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tedavi amaçlı biyobanka, doku ve hücre merkezlerinin ön izin, ruhsat ve denetim başvurularını açıklar."
+ },
+ "titck-kilavuz-3590-tibbi-cihazlarin-urun-takip-sistemine-kayit-sureclerine": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihazların Ürün Takip Sistemi’ne kaydının hangi belge ve adımlarla yapılacağını açıklar."
+ },
+ "titck-kilavuz-3597-ruhsat-basvurusu-oncesi-kati-oral-dozaj-formlarindaki": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tablet ve kapsül gibi katı ilaçlarda ruhsat başvurusundan önce seri büyüklüğünün nasıl belirleneceğini açıklar."
+ },
+ "titck-kilavuz-3598-beseri-tibbi-urunlerin-isimlendirmesine-dair-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaçlara verilecek isimlerde uyulacak kuralları ve standart farmasötik biçim adlarını gösterir."
+ },
+ "titck-kilavuz-3599-kozmetik-urunlerde-kullanilan-parfum-alerjenlerinin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetiklerde kullanılan parfüm alerjenlerinin etikette nasıl gösterileceğini açıklar."
+ },
+ "titck-kilavuz-3602-serbest-eczanelerde-miadi-gecen-ve-kullanilamaz-hale-gelmis": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Eczanelerdeki miadı geçmiş ve kullanılamaz ilaçların toplanması, kaydı ve imhasının usulünü belirler."
+ },
+ "titck-kilavuz-3603-eczane-levha-standartlari-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Eczane tabelalarının ölçü, renk ve biçim standartlarını belirler."
+ },
+ "titck-kilavuz-3604-eczaci-yerlestirme-sistemi-kilavuzu": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Eczane açmak ya da nakletmek isteyen eczacıların elektronik yerleştirme sistemindeki başvurusunu açıklar."
+ },
+ "titck-kilavuz-3605-nobetci-eczanelerin-belirlenmesine-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Nöbetçi eczanelerin belirlenmesinde gözetilecek asgari koşulları gösterir."
+ },
+ "titck-kilavuz-3606-beseri-tibbi-urunlerin-fiyatlandirilmasina-iliskin-kilavuz": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "2026 tarihli ilaç fiyat kararı ve tebliğinin uygulanmasını, fiyat başvurularının nasıl yapılacağını örneklerle açıklar."
+ },
+ "titck-kilavuz-3608-sorumlu-teknik-elemanin-gorev-ve-sorumluluklarina-iliskin": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetik firmalarındaki sorumlu teknik elemanın niteliklerini, görev ve sorumluluklarını belirler."
+ },
+ "titck-kilavuz-3609-insan-kaynakli-doku-ve-hucre-urunlerine-tescil-belgesi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İnsan kaynaklı doku ve hücre ürünlerinin tescil başvurusunda aranan bilgi ve belgeleri açıklar."
+ },
+ "titck-kilavuz-3610-kenevirden-elde-edilen-bilesenlerin-destek-urunlerinin-ve": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kenevirden elde edilen sağlık ve destek ürünlerini üretecek yerlerin izin başvurusunu açıklar."
+ },
+ "shgm-bobrek-nakli-canli-donor-secimi-ve-yasam-boyu-takip-klinik-protokolu-2022": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Canlı böbrek vericilerinin seçilmesi ve bağıştan sonra yaşam boyu izlenmesi için yol gösteren klinik protokol."
+ },
+ "shgm-diyaliz-tedavi-yontemlerinin-secimi-ve-degistirilmesi-klinik-protokolu-2022": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hastaya uygun diyaliz yönteminin seçilmesi ve gerektiğinde değiştirilmesi için yol gösteren klinik protokol."
+ },
+ "shgm-kronik-bobrek-hastaligi-klinik-protokolu-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kronik böbrek hastalığı konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "shgm-demir-eksikligi-ve-demir-eksikligi-anemisi-klinik-protokolu-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Demir eksikliği ve buna bağlı kansızlık konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "shgm-hipertansiyon-klinik-protokolu-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yüksek tansiyon konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "shgm-kadaverik-donor-bakim-rehberi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Beyin ölümü gerçekleşmiş organ vericisinin nakle kadar bakımını açıklayan rehber."
+ },
+ "shgm-canli-vericiden-karaciger-naklinde-verici-guvenligi-rehberi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Canlı vericiden karaciğer naklinde vericinin seçilmesi, ameliyatı ve izleminde güvenliği sağlamaya yönelik rehber."
+ },
+ "shgm-pnomokonyozlarda-saglik-gozetimi-klinik-tani-kayit-bildirim-ve-izlem-2021": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tozlu işlerde çalışanlarda görülen akciğer hastalıklarının gözetimi, tanısı, bildirimi ve izlemi için yol gösteren protokol."
+ },
+ "shgm-hematolojik-malignitelerde-tani-molekuler-degerlendirme-ve-izlem-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kan kanserlerinde tanı, moleküler inceleme ve izlem adımlarını algoritmalarla gösteren rehber."
+ },
+ "shgm-kanser-tani-molekuler-degerlendirme-ve-izlem-algoritmalari-rehberi-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kanserlerde tanı, moleküler inceleme ve izlem adımlarını algoritmalarla gösteren rehber."
+ },
+ "shgm-mide-kanseri-klinik-protokolu-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Mide kanseri konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "shgm-astim-klinik-protokolu-2021": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Astım konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "shgm-kolorektal-kanser-klinik-protokolu-2019": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kalın bağırsak ve rektum kanseri konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "shgm-diyabet-tedavi-ve-izlem-klinik-protokolleri-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Diyabetin tedavisi ve komplikasyonlarının izlemi için sağlık çalışanlarına yol gösteren klinik protokoller."
+ },
+ "shgm-beyin-olumu-rehberi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Beyin ölümü tanısının konulması ve sonrasında izlenecek adımları açıklayan rehber."
+ },
+ "shgm-meme-kanseri-korunma-tarama-tani-tedavi-ve-izlem-klinik-rehberi-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Meme kanserinden korunma, tarama, tanı, tedavi ve izlem için sağlık çalışanlarına yol gösteren rehber."
+ },
+ "shgm-hasta-kan-yonetimi-rehberi-modul-1-kritik-kanama-masif-transfuzyon": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ağır kanamalarda ve yoğun kan verilmesi gereken durumlarda kan kullanımına ilişkin rehber."
+ },
+ "shgm-hasta-kan-yonetimi-rehberi-modul-2-perioperatif": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ameliyat öncesi, sırası ve sonrasında kan kullanımına ilişkin rehber."
+ },
+ "shgm-hasta-kan-yonetimi-rehberi-modul-3-dahili-hastaliklar": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Dahili hastalıklarda kan ve kan ürünü kullanımına ilişkin rehber."
+ },
+ "shgm-hasta-kan-yonetimi-rehberi-modul-4-yogun-bakim": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yoğun bakım hastalarında kan ve kan ürünü kullanımına ilişkin rehber."
+ },
+ "shgm-hasta-kan-yonetimi-rehberi-modul-5-gebelik-ve-dogum": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Gebelik, doğum ve doğum sonrasında kan kullanımına ilişkin rehber."
+ },
+ "shgm-hasta-kan-yonetimi-rehberi-modul-6-yenidogan-ve-pediatri": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yenidoğan ve çocuklarda kan ve kan ürünü kullanımına ilişkin rehber."
+ },
+ "shgm-talasemi-tani-ve-izlem-rehberi-2022": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Talasemi (Akdeniz anemisi) hastalarının tanısı ve izlemi için sağlık çalışanlarına yol gösteren rehber."
+ },
+ "shgm-akut-iskemik-inme-tani-ve-tedavi-rehberi-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Damar tıkanıklığına bağlı inmenin erken tanısı ve tedavisi için yol gösteren rehber."
+ },
+ "shgm-ekstrakorporeal-fotoferez-tedavisi-ulusal-rehberi-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kanın vücut dışında ışıkla işlendiği fotoferez tedavisinin hangi hastalarda ve nasıl uygulanacağını açıklayan rehber."
+ },
+ "shgm-tibbi-biyokimya-toplam-test-sureci-rehberi-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Biyokimya laboratuvarlarında test isteminden sonucun yorumlanmasına kadar bütün süreci açıklayan rehber."
+ },
+ "shgm-kanita-dayali-klinik-rehber-ve-protokol-gelistirme-kilavuzu-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Klinik rehber ve protokollerin kanıta dayalı olarak nasıl hazırlanacağını açıklar."
+ },
+ "shgm-asgari-isleyis-standartlari-rehberi-2022": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık tesislerinin işleyişinde aranacak asgari standartları gösteren rehber."
+ },
+ "shgm-turkiye-kok-hucre-koordinasyon-merkezi-turkok-uygulama-rehberi-2022": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kemik iliği ve kök hücre bağışı, doku uyumu taraması ve nakil eşgüdümünün nasıl yürütüleceğini açıklayan rehber."
+ },
+ "shgm-dis-cene-implanti-klinik-protokolu-2021": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Diş ve çene implantı uygulamalarında hasta seçimi, işlem ve izlem için yol gösteren klinik protokol."
+ },
+ "shgm-total-diz-artroplastisi-klinik-protokolu-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Diz protezi ameliyatında hasta seçimi, ameliyat ve izlem için yol gösteren klinik protokol."
+ },
+ "shgm-total-kalca-artroplastisi-klinik-protokolu-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kalça protezi ameliyatında hasta seçimi, ameliyat ve izlem için yol gösteren klinik protokol."
+ },
+ "khgm-saglik-tesisi-degerlendirme-standartlari-hastane-uygulama-rehberi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlık hastanelerinin yerinde değerlendirilmesinde kullanılan standartları ve puanlama yöntemini açıklar."
+ },
+ "khgm-saglik-tesisi-degerlendirme-standartlari-adsm-h-uygulama-rehberi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ağız ve diş sağlığı merkezleri ile hastanelerinin yerinde değerlendirilmesinde kullanılan standartları ve puanlama yöntemini açıklar."
+ },
+ "titck-ilaclarin-piyasada-bulunabilirligi-2023": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK’nin ilaçların piyasada bulunabilirliğine ilişkin genelgesi; metni Kurumun sitesinde yayımlanmamıştır."
+ },
+ "titck-ic-genelge-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "TİTCK daire başkanlıklarına bağlı alt birimleri ve görev tanımlarını belirleyen iç genelge; 21.07.2023 tarihli iç genelgenin yerini almıştır."
+ },
+ "yhgm-yonetim-hizmetleri-genel-mudurlugu-daire-baskanliklari-ve-gorevleri-hakkinda-yonerge-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yönetim Hizmetleri Genel Müdürlüğünün personel, atama, disiplin, emeklilik ve idari işlerden sorumlu daire başkanlıklarını ve görevlerini belirler; Temmuz 2026 değişikliği işlenmiştir. 11.04.2024 tarihli yönergeyi kaldırır."
+ },
+ "yhgm-surekli-iscilerin-yer-degistirmelerine-iliskin-usul-ve-esaslar-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlıkta çalışan sürekli işçilerin sağlık, aile birliği, can güvenliği, öğrenim ve istek nedeniyle iş yeri değişikliğinde uygulanacak şartları ve dönemleri belirler."
+ },
+ "yhgm-663-sayili-kanun-hukmunde-kararnamenin-45-a-maddesine-tabi-sozlesmeli-saglik-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "45/A kapsamındaki sözleşmeli sağlık personelinin eş durumuna bağlı yer değişikliğinde aranan bir yıl çalışma ve boş pozisyon şartlarını düzenler; Haziran 2026 değişikliği işlenmiştir."
+ },
+ "yhgm-2023-1-sayili-4924-sozlesmeli-personel-genelgesinde-degisiklik-yapilmasina-dair-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hakkâri ve Şırnak’ta devlet hizmeti yükümlüsü hekimlerin, yükümlülüğün son altı ayını beklemeden boş 4924 sözleşmeli pozisyonlara geçebilmesini sağlar."
+ },
+ "yhgm-2023-1-sayili-4924-sozlesmeli-personel-genelgesinde-degisiklik-yapilmasina-dair-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "4924 sözleşmeli personelin sözleşmesini feshettiğinde yeniden sözleşme yapabilmesi için geçmesi gereken süreleri ve istisnalarını yeniden düzenler; pozisyon fazlası hâlinde izlenecek yolu ekler."
  }
 }

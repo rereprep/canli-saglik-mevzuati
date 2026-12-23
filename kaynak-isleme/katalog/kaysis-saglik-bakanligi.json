@@ -294,14 +294,17 @@
   "tarih": "2015-03-12",
   "sayi": "352",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Akupunktur alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Akupunktur alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128141",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/47430/0/akupunktur-sertifikali-egitim-programi-standardi-revizyonupdf.pdf"
+  ]
  },
  {
   "id": "kys-fitoterapi-sertifikali-egitim-programi-2015",
@@ -310,14 +313,17 @@
   "tarih": "2015-10-19",
   "sayi": "892",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Fitoterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Fitoterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128142",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/47773/0/fitoterapi-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-ozon-uygulamasi-sertifikali-egitim-programi-2015",
@@ -326,14 +332,17 @@
   "tarih": "2015-10-02",
   "sayi": "839",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Ozon Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Ozon Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128143",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/47772/0/ozon-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-homeopati-sertifikali-egitim-programi-2015",
@@ -342,14 +351,17 @@
   "tarih": "2015-10-21",
   "sayi": "906",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Homeopati alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Homeopati alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128144",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/48130/0/homeopati-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-kupa-uygulamasi-sertifikali-egitim-programi-2015",
@@ -358,14 +370,17 @@
   "tarih": "2015-10-02",
   "sayi": "840",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Kupa Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Kupa Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128145",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/47605/0/kupa-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-suluk-uygulamasi-sertifikali-egitim-programi-2015",
@@ -374,14 +389,17 @@
   "tarih": "2015-10-15",
   "sayi": "886",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Sülük Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Sülük Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128146",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/48106/0/suluk-uygulamasi-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-mezoterapi-sertifikali-egitim-programi-2015",
@@ -406,14 +424,17 @@
   "tarih": "2016-04-10",
   "sayi": "278",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Apiterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Apiterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128148",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/47606/0/apiterapi-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-hipnoz-uygulamasi-sertifikali-egitim-programi-2015",
@@ -422,14 +443,17 @@
   "tarih": "2015-10-16",
   "sayi": "887",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Hipnoz Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Hipnoz Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128149",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/48131/0/hipnoz-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-proloterapi-sertifikali-egitim-programi-2016",
@@ -438,14 +462,17 @@
   "tarih": "2016-07-13",
   "sayi": "470",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Proloterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Proloterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128150",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/48103/0/proloterapi-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-osteopati-sertifikali-egitim-programi-2016",
@@ -454,14 +481,17 @@
   "tarih": "2016-07-13",
   "sayi": "467",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Osteopati alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Osteopati alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128151",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/48129/0/osteopati-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-larva-uygulamasi-sertifikali-egitim-programi-2016",
@@ -470,14 +500,17 @@
   "tarih": "2016-07-13",
   "sayi": "468",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Larva Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Larva Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128152",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/48104/0/larva-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-muzikterapi-sertifikali-egitim-programi-2016",
@@ -486,14 +519,17 @@
   "tarih": "2016-07-13",
   "sayi": "469",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Müzikterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Müzikterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128153",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/48132/0/muzik-terapi-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-refleksoloji-sertifikali-egitim-programi-2016",
@@ -502,14 +538,17 @@
   "tarih": "2016-07-20",
   "sayi": "482",
   "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
-  "konu": "Refleksoloji alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Refleksoloji alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız. Bakanlık bu alan için sonradan yeni bir eğitim standardı yayımlamıştır; güncel standart ek kaynaktadır.",
   "kaynak": "Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi",
   "kaynak_url": "https://kms.kaysis.gov.tr/Home/Goster/128154",
   "durum": "yürürlükte",
   "etiketler": [
    "sertifikali egitim"
   ],
-  "ayri": true
+  "ayri": true,
+  "ek_kaynaklar": [
+   "https://dosyamerkez.saglik.gov.tr/Eklenti/48105/0/refleksoloji-sertifikali-egitim-programi-standardipdf.pdf"
+  ]
  },
  {
   "id": "kys-uremeye-yardimci-tedavi-uyte-laboratuvar-uygulamalari-egitimi-sertifikali-egitim-prog-2015",
