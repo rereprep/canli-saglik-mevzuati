@@ -8,10 +8,11 @@ birim: "Strateji Geliştirme Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 konu: "Bakanlık merkez birimleri ile il sağlık müdürlüklerinin ödenek planlama ve talep süreçlerini düzenler."
 kaynak_url: "https://www.saglik.gov.tr/TR-103619/odenek-islemleri-hakkinda-genelge-201815.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+kaldiran: "kys-odenek-islemleri-genelgesi-2026"
 ---
 
 

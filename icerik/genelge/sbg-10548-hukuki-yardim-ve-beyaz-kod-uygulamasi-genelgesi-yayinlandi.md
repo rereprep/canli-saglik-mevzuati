@@ -3,7 +3,7 @@ id: "sbg-10548-hukuki-yardim-ve-beyaz-kod-uygulamasi-genelgesi-yayinlandi"
 baslik: "Hukuki Yardım ve Beyaz Kod Uygulaması Genelgesi Yayınlandı"
 tur: "genelge"
 tarih: "2016-03-16"
-sayi: "2016/6"
+sayi: "2016/3"
 birim: "Hukuk Hizmetleri Genel Müdürlüğü"
 konu: "Sağlık çalışanlarına yönelik şiddet olaylarında Beyaz Kod bildirimi ve personele yapılacak hukuki yardımın kapsamı ile işleyişini düzenler."
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
@@ -22,7 +22,7 @@ Sayı : 11045126-010.06-
 Konu : Hukuki Yardım ve Beyaz Kod Uygulaması
 
 GENELGE
-2016/6
+2016/3
 
 663 sayılı KHK’nın 54 üncü maddesi “Bakanlık ve bağlı kuruluşlarında; sağlık hizmeti sunumu sırasında veya bu görevlerden dolayı personele karşı işlenen suçlar sebebiyle ceza hukuku kapsamında yürütülmekte olan işlemler ve dâvâlarda personelin talebi üzerine Bakanlık ve bağlı kuruluşlarınca hukukî yardım yapılır. Bakanlık ve bağlı kuruluşları merkez ve taşra teşkilatı ile döner sermaye teşkilatı kadrolarında bulunan hukuk birimi amirleri, hukuk müşavirleri ve avukatlar, ayrıca vekâletname ibraz etmeksizin ilgili personeli vekil sıfatı ile temsil eder. Bu yardımın usûl ve esasları Bakanlıkça belirlenir.” şeklinde düzenlenmiş olup, 28/04/2012 tarihli ve 28277 sayılı Resmî Gazete’de yayımlanan Sağlık Bakanlığı Personeline Karşı İşlenen Suçlar Nedeniyle Yapılacak Hukukî Yardımın Usul ve Esasları Hakkında Yönetmelikte ise, Sağlık Bakanlığı ve bağlı kuruluşlarında sağlık hizmeti sunumu sırasında veya bu görevlerinden dolayı personele karşı işlenen suçlar sebebiyle personelin veya kanunî mirasçılarının talebi üzerine Bakanlık ve bağlı kuruluşlarınca yapılacak hukukî yardıma ilişkin usul ve esaslar belirlenmiştir.
 

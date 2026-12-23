@@ -7,10 +7,11 @@ birim: "Strateji Geliştirme Başkanlığı"
 konu: "Ödenek İşlemleri Hakkında Genelge (2018/15) uyarınca yürütülecek sağlık hizmetleri ve idari uygulamaları düzenler."
 etiketler: ["mali hizmetler", "ödenek işlemleri", "bütçe"]
 kaynak: "Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2025), s. 1093-1094"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+kaldiran: "kys-odenek-islemleri-genelgesi-2026"
 ---
 
 ### T.C. SAĞLIK BAKANLIĞI

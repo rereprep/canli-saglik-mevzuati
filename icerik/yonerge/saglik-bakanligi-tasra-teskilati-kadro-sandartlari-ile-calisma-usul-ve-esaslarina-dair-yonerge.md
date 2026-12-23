@@ -13,6 +13,9 @@ durum: "yürürlükte"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+degisiklikler: [{"rg_tarih": "2024-07-31", "rg_sayi": "", "aciklama": "250100466 sayılı Onay ile EK-IV sayılı cetvel değiştirilmiştir."}, {"rg_tarih": "2024-10-15", "rg_sayi": "", "aciklama": "E-49635782-010.04-256795454 sayılı Onay ile değişiklik yapılmıştır."}, {"rg_tarih": "2025-01-16", "rg_sayi": "", "aciklama": "E-11045126-010.04-265729570 sayılı Onay ile (V) sayılı cetvele “İhtiyaç halinde başhekim yardımcısı ve müdür yardımcısı sayıları Bakanlık Makam Onayı ile artırılabilir.” cümlesi eklenmiştir."}]
+son_degisiklik: "2025-01-16"
+ek_kaynaklar: ["https://kms.kaysis.gov.tr/Home/Goster/207932", "https://kms.kaysis.gov.tr/Home/Goster/207931"]
 ---
 
 07.11.2017 tarihli ve 51275 sayılı Yönerge

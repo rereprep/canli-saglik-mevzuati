@@ -7,11 +7,12 @@ sayi: "2014/18"
 birim: "Yönetim Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-103630/aylik-mahsuplasma-genelgesi-201418.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
 konu: "Döner sermaye ek ödemelerinde aylık mahsuplaşma işlemlerini düzenler."
+kaldiran: "kys-bazi-genelgelerin-yururlukten-kaldirilmasina-dair-genelge-2025"
 ---
 
 **9.3.13. Aylık Mahsuplaşma Genelgesi (2014/18)**

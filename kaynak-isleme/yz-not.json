@@ -7908,5 +7908,755 @@
   "tur": "ozet",
   "tarih": "",
   "not": "İŞKUR avukatlarına, kabahat olmaktan çıkarılan durdurma kararına uymama cezaları için yapılacakları bildirir. İtiraz edilenlerde mahkemeye beyanda bulunulacak, kesinleşenlerde tahsilden ve icra takibinden vazgeçilecektir."
+ },
+ "mg-ulusal-beslenme-konseyi-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ulusal Beslenme Konseyinin kuruluş amacını, oluşumunu, görevlerini ve çalışma usulünü düzenler."
+ },
+ "mg-eczacilikta-uzmanlik-egitimi-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Eczacılıkta uzmanlık eğitimini, uzmanlık belgelerinin verilmesini ve Eczacılıkta Uzmanlık Kurulunun çalışma usulünü düzenler. Eğitim vermeye yetkili fakülteleri ve uzmanlık eğitimi alanları kapsar."
+ },
+ "mg-saglik-uzmanligi-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığı ve bağlı kuruluşlarının merkez teşkilatındaki sağlık uzmanları ile uzman yardımcılarının mesleğe alınmasını, yetiştirilmesini, yeterlik sınavını, görev ve yetkilerini düzenler."
+ },
+ "mg-iyi-laboratuvar-uygulamalari-prensipleri-test-birimlerinin-uyumlastirilmasi-iyi-labor": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İyi laboratuvar uygulamalarının ilkelerini, test birimlerinin uyumlaştırılmasını ve çalışmaların denetlenmesini düzenler. 25.06.2002 tarihli iki yönetmeliği kaldırır."
+ },
+ "mg-turkiye-hudut-ve-sahiller-saglik-genel-mudurlugunce-6183-sayili-amme-alacaklarinin-ta": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Gemi Sağlık Resmi Kanunundan doğan ve süresinde ödenmeyen kamu alacaklarının (para cezası dışında) takip ve tahsilinde, Hudut ve Sahiller Sağlık Genel Müdürlüğünün hangi yetkileri kullanacağını düzenler."
+ },
+ "mg-yalova-termal-kaplicalari-isletme-idaresinin-calisma-usul-ve-esaslari-ile-isletmeye-d": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yalova Termal Kaplıcaları İşletme İdaresinin kuruluşunu, yönetimini, muhasebe ve satın alma işlemleri dâhil mali ve idari işleyişini düzenler."
+ },
+ "mg-yalova-termal-kaplicalarinin-gercek-kisilere-veya-ozel-hukuk-tuzel-kisilerine-kiralan": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığına devredilmiş Yalova Termal Kaplıcalarının su kaynakları, bina ve arazisinin gerçek kişilere veya özel hukuk tüzel kişilerine kiralanmasını ya da restore et-işlet-devret yöntemiyle verilmesini düzenler."
+ },
+ "mg-muhtac-erbas-ve-er-ailelerinin-ucretsiz-tedavisi-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "4341 sayılı Kanundan yararlanacak muhtaç erbaş ve er ailelerinin gelirinin belirlenmesini, başvurunun karara bağlanmasını, muhtaçlık belgesi verilmesini ve tedavi hizmetinin sağlanmasını düzenler."
+ },
+ "mg-gemi-adamlarinin-ikamet-yerleri-saglik-ve-iaselerine-dair-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Deniz İş Kanununa tabi gemilerde gemi adamlarının yatma, dinlenme ve yemek yerlerinin, gemide bulundurulacak ilaç ve tıbbi malzemenin, revirlerin ve verilecek yiyeceklerin koşullarını belirler."
+ },
+ "mg-saglik-hizmetleri-alaninda-sanayi-isbirligi-programi-uygulamalari-hakkinda-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Belirli tutarın üzerindeki sağlık alımlarında yerlileşme, yenilik ve teknoloji aktarımı sağlamak için uygulanacak Sağlık Sanayi İş Birliği Programlarının usul ve esaslarını belirler."
+ },
+ "mg-ambalajli-su-satis-yerleri-ile-ambalajli-su-nakil-araclarinin-tabi-olacagi-usul-ve-es": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İzinli kaynak ve içme suları ile doğal mineralli suların satış yerlerinin, depolarının ve nakil araçlarının niteliklerini, izin koşullarını ve denetimini düzenler."
+ },
+ "mg-tankerle-icme-kullanma-suyu-temini-ve-nakli-hakkinda-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İzinli su tesislerinden tankerle içme-kullanma suyu temini ve naklini, tankerlerin yetkilendirilmesini, çalışma esaslarını ve denetimini düzenler."
+ },
+ "mg-tibbi-cihaz-yonetmeligi-kapsaminda-udem-uluslararasi-belgelendirme-denetim-egitim-mer": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "UDEM Uluslararası Belgelendirme Denetim Eğitim Merkezi şirketini, Tıbbi Cihaz Yönetmeliği kapsamında belirli cihazlar için onaylanmış kuruluş olarak görevlendirir."
+ },
+ "mg-tibbi-cihazlar-uyari-sistemine-iliskin-usul-ve-esaslar-hakkinda-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tıbbi cihazlardan kaynaklanan olumsuz olayların bildirilmesi, değerlendirilmesi ve düzeltici önlemlerin alınması için kurulan uyarı sisteminin usul ve esaslarını belirler."
+ },
+ "mg-kan-hizmet-birimlerinde-gorev-yapacak-saglik-personelinin-egitimi-ve-sertifikalandiri": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kan hizmet birimlerinde ve bunların denetiminde görev alacak personelin eğitimini, sertifikalandırılmasını ve eğitim verecek birimlerin belirlenmesini düzenler. 04.06.2005 tarihli tebliği kaldırır."
+ },
+ "mg-turk-standardlari-enstitusunun-onaylanmis-kurulus-olarak-gorevlendirilmesine-dair-teb": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türk Standardları Enstitüsünü, Oyuncaklar Hakkında Yönetmelik kapsamındaki AT tip incelemesi için onaylanmış kuruluş olarak görevlendirir."
+ },
+ "mg-deterjan-mekanik-temizleme-tozu-camasir-sularindan-numune-alinirken-uyulacak-kurallar": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Deterjan, mekanik temizleme tozu ve çamaşır sularından numune alınırken uyulacak kuralları ve numune alma işlemlerini belirler."
+ },
+ "mg-kozmetik-urun-bilesimlerinin-kontrolu-icin-gerekli-analiz-yontemleri-hakkinda-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kozmetiklerde 2-fenoksietanol, 1-fenoksipropan-2-ol ve 4-hidroksibenzoatların analiz yöntemlerini belirler."
+ },
+ "mg-beseri-ve-veteriner-tibbi-urunlerde-kullanilan-renklendiricilerle-ilgili-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Beşeri ve veteriner tıbbi ürünlerde kullanılabilecek renklendiricilere ilişkin kuralları belirler."
+ },
+ "mg-turk-gida-kodeksi-mercimek-tebligi-no-2003-25": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Mercimeğin üretim, muhafaza, taşıma ve pazarlanmasına ilişkin özellikleri belirler."
+ },
+ "mg-turk-gida-kodeksi-ozel-beslenme-amacli-gidalar-tebligi-no-2002-34": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Özel beslenme amaçlı gıdaların özelliklerini, etiketlenmesini ve piyasaya sunulmasını düzenler."
+ },
+ "mg-turk-gida-kodeksi-insan-tuketimine-sunulan-sekerlerin-analiz-metodlari-tebligi-no-200": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İnsan tüketimine sunulan şekerlerin analizinde kullanılacak yöntemleri belirler."
+ },
+ "mg-turk-gida-kodeksi-yenilebilir-kazein-ve-kazeinatlarin-analiz-metodlari-tebligi-no-200": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yenilebilir kazein ve kazeinatların analizinde kullanılacak yöntemleri belirler."
+ },
+ "mg-turk-gida-kodeksi-koyulastirilmis-sut-ve-suttozunun-analiz-metodlari-tebligi-no-2002": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Koyulaştırılmış süt ve süttozunun analizinde kullanılacak yöntemleri belirler."
+ },
+ "mg-turk-gida-kodeksi-irmik-tebligi-no-2002-21": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İrmiğin üretim, muhafaza, taşıma ve pazarlanmasına ilişkin özellikleri belirler."
+ },
+ "mg-turk-gida-kodeksi-makarna-tebligi-no-2002-20": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Makarnanın üretim, muhafaza, taşıma ve pazarlanmasına ilişkin özellikleri belirler."
+ },
+ "mg-turk-gida-kodeksi-celtik-tebligi-no-2002-11": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Çeltiğin üretim, muhafaza, taşıma ve pazarlanmasına ilişkin özellikleri belirler."
+ },
+ "mg-turk-gida-kodeksi-gida-maddeleri-ile-temas-eden-ve-vinil-klorur-monomer-iceren-madde": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Gıda ile temas eden ve vinil klorür monomeri içeren madde ve malzemelerde bu monomerin sınırlarını ve analizini belirler."
+ },
+ "kys-turkiye-kamu-hastaneleri-kurumu-denetim-hizmetleri-yonetmeligi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye Kamu Hastaneleri Kurumu Denetim Hizmetleri Daire Başkanlığının teşkilatını, görev ve yetkilerini, denetçilerin tabi olduğu esasları düzenliyordu. 01.03.2018 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-turkiye-halk-sagligi-kurumu-denetim-hizmetleri-yonetmeligi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye Halk Sağlığı Kurumunun denetim biriminin görevlerini, denetçilerin yetki ve sorumluluklarını ve denetim usulünü düzenliyordu. 01.03.2018 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-turkiye-kamu-hastaneleri-kurumu-disiplin-yonetmeligi-2012": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye Kamu Hastaneleri Kurumu personelinin disiplin amirlerini ve disiplin işlemlerini düzenliyordu. 22.02.2018 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-turkiye-halk-sagligi-kurumu-disiplin-amirleri-yonetmeligi-2012": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye Halk Sağlığı Kurumu merkez ve taşra teşkilatındaki memurların disiplin amirlerini belirliyordu. 22.02.2018 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-tehlikeli-maddeler-ve-mustahzarlara-iliskin-guvenlik-bilgi-formlarinin-hazirlanmasi-v-2008": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tehlikeli madde ve karışımlar için güvenlik bilgi formu hazırlanmasını ve dağıtılmasını düzenliyordu. 13.12.2014 tarihli yönetmelikle yürürlükten kaldırılmıştır."
+ },
+ "kys-tehlikeli-maddelerin-ve-mustahzarlarin-siniflandirilmasi-ambalajlanmasi-ve-etiketlenm-2008": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tehlikeli madde ve karışımların sınıflandırılmasını, ambalajlanmasını ve etiketlenmesini düzenliyordu. 11.12.2013 tarihli yönetmelikle yürürlükten kaldırılmıştır."
+ },
+ "kys-eczaneler-ve-eczane-hizmetleri-hakkinda-yonetmelik-1992": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Eczanelerin açılmasını, yerini, bölümlerini, bulundurulacak malzemeyi ve eczane hizmetlerini düzenliyordu. 12.04.2014 tarihli Eczacılar ve Eczaneler Hakkında Yönetmelikle yürürlükten kaldırılmıştır."
+ },
+ "kys-ozel-gida-kontrol-laboratuvarlarinin-kurulus-ve-faaliyetleri-hakkinda-yonetmelik-2000": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Özel gıda kontrol laboratuvarlarının kuruluş iznini, çalışma koşullarını, personelini ve denetimini düzenler. 23.06.2005 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-turk-gida-kodeksi-krema-ve-kaymak-tebligi-2003": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Krema ve kaymağın üretim, bileşim, muhafaza ve pazarlama koşullarını belirliyordu. 23.08.2025 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-turk-gida-kodeksi-yenilebilir-kazein-ve-kazeinat-tebligi-2001": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İnsan tüketimine yönelik kazein ve kazeinatların bileşim, üretim ve pazarlama koşullarını belirliyordu. 13.12.2022 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-beseri-tibbi-urunlerin-fiyatlandirilmasi-hakkinda-teblig-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İlaçların azami satış fiyatlarının belirlenmesini, referans fiyat uygulamasını ve başvuruları düzenliyordu. 29.09.2017 tarihli tebliğle yürürlükten kaldırılmıştır."
+ },
+ "kys-kamu-hastaneleri-birlikleri-verimlilik-degerlendirmesi-yonetmeligi-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kamu hastane birliklerinin verimlilik ölçütlerine göre değerlendirilmesini ve sonuçlarını düzenliyordu. 08.05.2025 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-saglik-bakanligi-ve-bagli-kuruluslari-avukatlik-sinav-ve-atama-yonetmeligi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığı ve bağlı kuruluşlarında avukat kadrolarına ilk kez atanacaklar için sınavı ve atama usulünü düzenliyordu. 09.02.2019 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-bulasici-hastaliklarin-ihbari-ve-bildirim-sistemi-hakkinda-teblig-2004": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bildirimi zorunlu bulaşıcı hastalıkları, bildirim gruplarını ve bildirimin nasıl yapılacağını belirliyordu. 08.03.2025 tarihinde yürürlükten kaldırılmıştır."
+ },
+ "kys-odenek-islemleri-genelgesi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlık birimlerinin ek ödenek, aktarma ve gönderme gibi ödenek işlemlerinde izleyeceği yolu ve Strateji Geliştirme Başkanlığına yapılacak başvuruları düzenler. 2018/15 sayılı Genelgeyi kaldırır."
+ },
+ "kys-bazi-genelgelerin-yururlukten-kaldirilmasina-dair-genelge-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Teşkilat değişikliği ve dayanak mevzuatın yenilenmesi nedeniyle aylık mahsuplaşma (2014/18), döner sermaye ek ödemesi (2015/1), idari yargı kararları (2015/13) ve il içi atama (2018/5) genelgelerini kaldırır."
+ },
+ "kys-2013-15-sayili-genelgenin-yururlukten-kaldirilmasina-dair-genelge": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık hizmetlerinde tanıtım ve bilgilendirme yönetmeliği yürürlüğe girdiği için, özel sağlık kuruluşlarının bilgilendirme ve tanıtım faaliyetlerine ilişkin 2013/15 sayılı Genelgeyi kaldırır."
+ },
+ "kys-mali-yonetim-uygulamalari-genelgesi-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye Halk Sağlığı Kurumunun 2017 yılı bütçesinde harcama birimlerini, ödenek, harcama, ihale ve ön mali kontrol işlemlerinde uyulacak kuralları açıklar."
+ },
+ "kys-ar-ge-odenegi-talep-edilen-arastirma-ve-gelistirme-projeleri-hakkinda-genelge-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Merkez paydan ödenek istenen araştırma ve geliştirme projelerinin hazırlanması, değerlendirilmesi, onaylanması ve izlenmesi için uyulacak adımları ve kullanılacak formları belirler."
+ },
+ "kys-arastirma-ve-gelistirme-projelerinin-hizmet-alimlari-hakkinda-genelge-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kamu İhale Kanununun 3 üncü maddesinin (f) bendi kapsamında hizmet alımı yoluyla yapılacak araştırma ve geliştirme projelerinin başvuru, değerlendirme ve onay sürecini belirler."
+ },
+ "kys-partograf-kullanimi-genelgesi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Doğum eyleminin izlenmesinde partograf kullanılmasını ve formların doldurulmasını düzenler. Amaç, anne ve bebekte doğuma bağlı sorunların erken fark edilmesidir."
+ },
+ "kys-icme-kullanma-suyu-izleme-faaliyetleri-genelgesi-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İçme-kullanma sularının izlenmesinde belediye, il özel idaresi ve sağlık müdürlüklerinin sorumluluklarını, numune alma, analiz ve uygunsuzluk hâlinde yapılacakları açıklar."
+ },
+ "kys-izleme-ve-degerlendirme-hakkinda-genelge-2012": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Üreme sağlığı alanındaki hizmet içi eğitimlerin izlenip değerlendirilmesini ve illerin raporlama yükümlülüklerini düzenler."
+ },
+ "kys-saglik-bilgi-sistemleri-genelgesi-2010": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık kurumlarının bilgi sistemlerinde lisans, ihale, veri gönderimi, güvenlik ve yedekleme kurallarını belirler. Önceki yıllara ait 18 bilgi sistemi genelgesini tek metinde toplayarak kaldırır."
+ },
+ "kys-eczanelere-iliskin-islemler-genelgesi-2010": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Eczane açılışı, nakli, devri, muvazaa değerlendirmesi ve ruhsat iptalinde izlenecek yolu ve istenecek belgeleri açıklar. 1992 tarihli eczane yönetmeliğine dayanır; o yönetmelik 2014’te kaldırılmıştır."
+ },
+ "kys-sel-felaketi-genelgesi-2010": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sel sonrasında su ve besinle bulaşan hastalıkları önlemek için su güvenliği, sanitasyon, aşılama, sürveyans ve kurumlar arası iş birliğine ilişkin önlemleri sıralar."
+ },
+ "kys-domuz-gribi-genelgesi-2009": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "2009 influenza A (H1N1) salgınında vaka tanımı, numune alma, bildirim, izolasyon, temaslı takibi ve korunma önlemlerini belirler."
+ },
+ "kys-acil-hasta-sevkleri-genelgesi-2006": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Acil hastaların gerekçesiz geri çevrilmesini önlemek için hastanelerin yatak, uzman ve cihaz durumunu her gün bildirmesini ve sevklerin il düzeyinde eşgüdümle yapılmasını düzenler."
+ },
+ "kys-pandemik-influenza-ulusal-faaliyet-plani-genelgesi-2006": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Olası bir grip pandemisine hazırlık için ulusal faaliyet planının uygulanmasını ve illerin kendi pandemi planlarını hazırlamasını ister."
+ },
+ "kys-insan-avian-influenza-vakalari-genelgesi-2006": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kuş gribinin insanlarda görülmesi üzerine vaka tanımlarını, değerlendirme akışını, sağlık kuruluşlarındaki korunma önlemlerini ve bildirim formlarını belirler."
+ },
+ "kys-hac-ve-umre-donemi-saglik-uygulamalari-genelgesi-2005": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hac ve umreye gideceklerin bilgilendirilmesini, menenjit ve çocuk felci aşılarını ve dönüşte bulaşıcı hastalıklara karşı alınacak önlemleri düzenler."
+ },
+ "kys-bulasici-hastaliklarin-ihbari-ve-bildirim-sistemi-influenza-genelgesi-2005": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bildirim sistemindeki influenza tanımını, laboratuvar ölçütlerini, sürveyans yapılacak illeri ve kullanılacak formları günceller."
+ },
+ "kys-bebek-olumu-kayit-bildirim-formu-hakkinda-genelge-2005": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bebek ölümlerinin her ay ayrı formla kaydedilip bildirilmesini ve formların sağlık müdürlüklerince toplanmasını düzenler."
+ },
+ "kys-sars-hastaligi-genelgesi-2004": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "SARS için vaka tanımı, bildirim, sınır kapılarında yolcu izlemi, hastanede enfeksiyon kontrolü ve il düzeyinde izleme ekiplerini düzenler."
+ },
+ "kys-kisi-ve-kurumlar-ile-yapilacak-protokoller-hakkinda-genelge-2003": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlığın kişi ve kurumlarla yapacağı protokollerin hazırlanma, görüş alma ve imza sürecini ve kullanılacak metin biçimini belirler. 2001/44 sayılı Genelgeyi kaldırır."
+ },
+ "kys-kadin-sagligi-ve-aile-planlamasi-hizmetleri-hakkinda-genelge-2003": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kadın sağlığı ve aile planlaması hizmetlerinin planlanması, sunumu, eğitimi, kayıt ve izlenmesinde illerin uyacağı esasları belirler."
+ },
+ "kys-ria-tazeleme-egitimleri-genelgesi-2002": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Rahim içi araç uygulayan sertifikalı personelin bilgi ve becerisini yenilemek için verilecek tazeleme eğitimlerini düzenler."
+ },
+ "kys-saglik-hizmetleri-tazminati-usul-ve-esaslari-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Millî Savunma Bakanlığı emrine görevlendirilen Sağlık Bakanlığı tabiplerine 926 sayılı Kanunun ek 17 nci maddesine göre ödenecek sağlık hizmetleri tazminatının, Bakanlığın yaptığı ödemelerden mahsup edilmeden ayrıca ödeneceğini bildirir."
+ },
+ "kys-bisiklet-dagitimi-usul-ve-esaslari-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Fiziksel aktiviteyi artırmak için alınan bisikletlerin dağıtımı, kullandırılması ve denetimine ilişkin esasların yürürlüğe konulması olurudur."
+ },
+ "kys-ogrenci-stajlarina-iliskin-usul-ve-esaslar-makam-oluru-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye Halk Sağlığı Kurumu birimlerinde öğrenci stajlarının başvuru ve kabulüne ilişkin esasların yürürlüğe konulması olurudur."
+ },
+ "kys-ayni-yerleske-icindeki-hastanelerin-musterek-yonetimine-ve-isleyisine-dair-yonerge-2019": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Aynı yerleşkede bulunan birden çok hastanenin ortak yönetimini, ortak birim ve hizmetlerini, yöneticilerin görev ve yetkilerini düzenler."
+ },
+ "kys-saglik-bilgi-sistemleri-genel-mudurlugu-hizmet-birimleri-ve-gorevleri-hakkinda-yonerg-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bilgi Sistemleri Genel Müdürlüğünün daire başkanlıklarını ve görevlerini düzenliyordu. Aynı adlı yeni yönergeyle yürürlükten kaldırılmıştır."
+ },
+ "kys-saglik-bakanligi-tasra-teskilati-kadro-standartlari-yonergesi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İl ve ilçe sağlık müdürlüklerinin kadro standartlarını ve şube müdürlüklerinin görev tanımlarını belirliyordu. 07.11.2017 tarihli yönergeyle yürürlükten kaldırılmıştır."
+ },
+ "kys-kamu-hastaneleri-birlikleri-verimlilik-karne-degerlendirmesi-hakkinda-yonerge-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kamu hastane birliklerinin kaynak kullanımı ve hizmet sunumunu ölçen verimlilik karnesinin göstergelerini, puanlamasını ve değerlendirme sürecini belirler."
+ },
+ "kys-ozel-saglik-kurum-ve-kuruluslarinin-il-saglik-mudurluklerince-denetimine-iliskin-usul-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İl sağlık müdürlüklerinin özel hastane, tıp merkezi ve muayenehaneleri denetlemesinde ekiplerin oluşumunu, denetim türlerini, denetleyicilerin yetkilerini ve yaptırım sürecini düzenler."
+ },
+ "kys-saglik-turizmi-ve-turist-sagligi-kapsaminda-sunulacak-saglik-hizmetleri-hakkinda-yone-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yurt dışından gelen hastalara ve turistlere kamu ve özel sağlık kuruluşlarında verilecek hizmetleri, ücretlendirmeyi ve kayıt kurallarını belirler. 13.06.2011 tarihli genelgeyi kaldırır."
+ },
+ "kys-saglik-bakanligi-ve-bagli-kuruluslarinin-elektronik-belge-yonetim-sistemi-uygulama-yo-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlık ve bağlı kuruluşlarda elektronik belge yönetim sisteminin kullanımını, e-imza, yetki, kayıt ve arşiv işlemlerini düzenler. 31.07.2012 tarihli oluru kaldırır."
+ },
+ "kys-turkiye-kamu-hastaneleri-kurumu-tasra-teskilati-calisma-usul-ve-esaslari-hakkinda-yon-2012": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kamu hastane birlikleri genel sekreterlikleri ile hastanelerin teşkilatını, yöneticilerin görev ve yetkilerini düzenliyordu. 07.11.2017 tarihli yönergeyle yürürlükten kaldırılmıştır."
+ },
+ "kys-yuksek-saglik-surasi-calisma-usul-ve-esaslari-hakkinda-yonerge-2012": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yüksek Sağlık Şûrasının, danışma kurullarının ve ihtisas komisyonlarının oluşumunu ve çalışma usulünü düzenler. 18.07.2007 tarihli yönergeyi kaldırır."
+ },
+ "kys-turkiye-kamu-hastaneleri-kurumu-merkez-teskilati-gorev-ve-calisma-usul-ve-esaslari-ha-2012": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye Kamu Hastaneleri Kurumunun merkez birimlerini ve görevlerini düzenler. 2014 ve 2015 değişiklikleri metne işlenmiştir."
+ },
+ "kys-663-sayili-kanun-hukmunde-kararname-kapsaminda-saglik-bakanliginda-gorev-yapan-sozles-2019": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "663 sayılı KHK kapsamındaki sözleşmeli yöneticilere yapılacak ek ödemenin ölçüt ve hesaplanmasını belirliyordu. Aynı konudaki yeni yönergeyle yürürlükten kaldırılmıştır."
+ },
+ "kys-ambulansa-refakatci-alinmasi-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ambulansa hasta yakını, stajyer, kolluk görevlisi ve başka sağlık personelinin hangi koşullarda alınabileceğini belirler."
+ },
+ "kys-ambulans-gorevlendirilmesi-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ambulansların sosyal, sportif ve benzeri etkinliklerde görevlendirilmesinde uyulacak kuralları bildirir."
+ },
+ "kys-askom-acil-saglik-hizmetleri-koordinasyon-komisyonu-toplantilari-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "İllerde acil sağlık hizmetleri koordinasyon komisyonu toplantılarının yapılmasını ve sonuçlarının Bakanlığa bildirilmesini ister."
+ },
+ "kys-ambulans-ve-tibbi-malzeme-temizlik-ve-dezenfeksiyon-talimati-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ambulansların ve içindeki tıbbi malzemenin günlük, haftalık ve enfeksiyon sonrası temizlik ve dezenfeksiyon adımlarını belirler."
+ },
+ "kys-kis-donemi-ambulans-bakim-talimati-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ambulansların kış koşullarına hazırlanması için yapılacak bakım, kontrol ve ekipman işlemlerini sıralar."
+ },
+ "kys-uyum-egitimleri-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "112 acil sağlık hizmetlerinde göreve yeni başlayan personele verilecek uyum eğitimlerine ilişkin esasları bildirir."
+ },
+ "kys-saglik-bakanligi-ile-universiteler-arasinda-birlikte-kullanim-protokolu-ornek-metin-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bakanlık hastaneleri ile üniversitelerin birlikte kullanımında tarafların görev, personel, eğitim ve mali yükümlülüklerini gösteren örnek protokol metnidir."
+ },
+ "kys-milli-egitim-bakanligi-ile-saglik-bakanligi-arasinda-okul-sagligi-hizmetleri-is-birli-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Okullarda sağlık taramaları, aşılama, beslenme, hijyen ve sağlık eğitimi için iki bakanlığın görevlerini ve iş birliğini belirler."
+ },
+ "kys-trafik-kazalarinda-yaralananlardan-otuz-gun-icinde-olenlerin-takip-ve-bildirimine-ili-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Trafik kazasında yaralanıp otuz gün içinde ölenlerin izlenmesi için Emniyet Genel Müdürlüğü ile Türkiye Halk Sağlığı Kurumu arasındaki veri paylaşımını düzenler."
+ },
+ "kys-turkiye-halk-sagligi-kurumu-ile-acil-saglik-hizmetleri-genel-mudurlugu-arasinda-ortak-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Birinci basamak sağlık tesisleriyle birlikte çalışan 112 istasyonlarında personel, bina, malzeme ve işletme sorumluluklarını paylaştırır."
+ },
+ "kys-turkiye-kamu-hastaneleri-kurumu-ile-acil-saglik-hizmetleri-genel-mudurlugu-arasinda-o-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hastane acil servisleriyle birlikte çalışan 112 istasyonlarında tarafların personel, bina, malzeme ve işleyiş sorumluluklarını belirler."
+ },
+ "kys-hibe-yoluyla-acil-saglik-hizmetleri-istasyonu-ve-komuta-merkezi-binasi-yapimi-protoko-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Bağışçıların 112 istasyonu veya komuta merkezi binası yaptırmasında tarafların yükümlülüklerini gösteren örnek protokoldür."
+ },
+ "kys-turizm-bakanligi-ve-saglik-bakanligi-is-birligi-protokolu-2001": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Turizm tesislerinin sağlık yönünden denetimi ve sağlık-turizm alanındaki iş birliğini düzenler. 23.02.1989 tarihli protokolü kaldırır."
+ },
+ "kys-organize-sanayi-bolgeleri-mulkiyet-sinirlari-icinde-birakilacak-saglik-koruma-bantlar-2005": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Organize sanayi bölgelerinde bırakılacak sağlık koruma bantlarının mesafesini ve uygulanacak esasları Sanayi ve Ticaret Bakanlığı ile birlikte belirler."
+ },
+ "kys-ceza-infaz-kurumlarinin-yonetim-dis-koruma-hukumlu-ve-tutuklularin-sevk-ve-nakilleri-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Adalet, İçişleri ve Sağlık bakanlıklarının ceza infaz kurumlarında yönetim, dış koruma, hasta sevki ve sağlık hizmetlerindeki görevlerini düzenler. 19.08.2011 tarihli aynı konudaki protokolün yerini almıştır."
+ },
+ "kys-beslenme-dostu-okullar-programi-is-birligi-protokolu-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Okullarda sağlıklı beslenme ve hareketli yaşamı özendiren Beslenme Dostu Okullar Programında Sağlık ve Millî Eğitim bakanlıklarının görevlerini belirler."
+ },
+ "kys-saglik-raporlari-yonetmeliginin-yururluge-girmesi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "19.05.2026 tarihli Sağlık Raporları Yönetmeliğinin uygulanmasına ilişkin açıklamalar yapar: e-Nabız üzerinden başvuru, sağlık durum belgesi, rapor biçimleri ve geçiş süreci."
+ },
+ "kys-tasinmaz-edinim-surecleri-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kamulaştırmasız el atma davalarında bedel ödendikten sonra taşınmazın Hazine adına tescili için il sağlık müdürlüklerinin izleyeceği adımları bildirir."
+ },
+ "kys-sureli-engelli-saglik-kurulu-raporlari-hakkinda-alinan-tedbirler-2021": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Salgın nedeniyle süresi dolan süreli engelli sağlık kurulu raporlarının hangi tarihlere kadar geçerli sayılacağını bildirir."
+ },
+ "kys-sertifikali-egitimler-2021": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sertifikalı eğitimlerin ilgili biriminin belirlendiğini ve tescil edilecek sertifikalarda tek tip örnek kullanılacağını bildirir."
+ },
+ "kys-saglik-meslek-mensubu-diploma-tescili-2021": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık meslek mensuplarının diploma tescil işlemlerinde izlenecek yolu ve istenecek belgeleri açıklar."
+ },
+ "kys-696-sayili-khk-ile-surekli-isci-kadrolarina-gecen-iscilerle-imzalanacak-sozlesme-ile-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Taşeron işçilikten sürekli işçi kadrosuna geçenlerle imzalanacak sözleşmeyi ve bu işçilerin ücret, izin ve sosyal haklarına ilişkin uygulamayı açıklar."
+ },
+ "kys-geleneksel-ve-tamamlayici-tip-uygulamalari-yonetmeliginin-uygulanmasi-2017": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "2014 tarihli yönetmeliğin uygulama odası yüzölçümü koşulunu açıklar ve uygulama sayısına göre aranacak alan büyüklüğünü belirler."
+ },
+ "kys-geleneksel-ve-tamamlayici-tip-uygulamalari-yonetmeligi-hakkinda-aciklamalar-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "2014 tarihli yönetmeliğe göre uygulama merkezi ve ünite açılması, yetki belgesi, sertifika ve denetim konularını açıklar."
+ },
+ "kys-yabanci-uyruklu-saglik-personeli-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yabancı uyruklu sağlık personelinin çalıştırılmasına ilişkin usulü ve illerin yapacağı işlemleri açıklar."
+ },
+ "kys-aile-hekimligine-geciste-muvafakat-islemleri-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Aile hekimliğine geçmek isteyen kamu personelinin kurum muvafakati işlemlerinde uyulacak kuralları günceller."
+ },
+ "kys-aile-hekimligine-geciste-muvafakat-islemleri-2012": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Aile hekimliğine geçişte hangi personele muvafakat verileceğini ve hangi durumların Kurumun değerlendirmesine bırakılacağını belirler."
+ },
+ "kys-kimlik-paylasim-sistemi-kps-kullanici-talepleri-2012": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kimlik Paylaşım Sisteminin merkez teşkilatı dışındaki kullanıcı yönetiminin il sağlık müdürlüklerince yapıldığını ve kullanım taleplerinin bu müdürlüklerce karşılanacağını bildirir."
+ },
+ "kys-cocuk-yogun-bakim-unitesine-hasta-kabul-ve-taburculuk-kriterleri-protokolu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Çocuk yoğun bakım ünitesine kabul ve üniteden taburcu edilme ölçütlerini gösteren protokol."
+ },
+ "kys-epidermolizis-bulloza-klinik-protokolu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Epidermolizis Bülloza konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "kys-alzheimer-ve-diger-demans-hastaliklari-klinik-protokolu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Alzheimer ve Diğer Demans Hastalıkları konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "kys-koroner-arter-hastaligi-klinik-protokolu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Koroner Arter Hastalığı konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "kys-migren-klinik-protokolu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Migren konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "kys-tiroid-kanseri-klinik-protokolu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Tiroid Kanseri konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "kys-beyin-olumunde-nororadyolojik-tani-kriterleri-klinik-protokolu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Beyin Ölümünde Nöroradyolojik Tanı Kriterleri konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "kys-dental-travma-klinik-protokolu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Dental Travma konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "kys-yenidogan-yogun-bakim-unitesine-hasta-kabul-ve-taburculuk-kriterleri-protokolu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Yenidoğan yoğun bakım ünitelerine kabul ve taburculukta standart sağlamak ve hekimlere yol göstermek için hazırlanan protokol."
+ },
+ "kys-dis-hekimliginde-sabit-protetik-restorasyon-uygulamalari-klinik-protokolu-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Diş Hekimliğinde Sabit Protetik Restorasyon Uygulamaları konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "kys-obezite-ve-metabolik-cerrahi-klinik-protokolu-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Obezite ve Metabolik Cerrahi konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik protokol."
+ },
+ "kys-cocuk-palyatif-bakim-klinik-rehberi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Çocuk Palyatif Bakım konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik rehber."
+ },
+ "kys-geriatride-kronik-hastaliklarin-yonetimi-klinik-rehberi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Geriatride Kronik Hastalıkların Yönetimi konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik rehber."
+ },
+ "kys-cocuklarda-isitme-kayiplari-klinik-rehberi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Çocuklarda İşitme Kayıpları konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik rehber."
+ },
+ "kys-eriskinlerde-isitme-kayiplari-klinik-rehberi-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Erişkinlerde İşitme Kayıpları konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik rehber."
+ },
+ "kys-geriatrik-sendromlarin-yonetimi-klinik-rehberi-2-2026": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Geriatrik Sendromların Yönetimi konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik rehber."
+ },
+ "kys-duchenne-muskuler-distrofi-dmd-klinik-rehberi-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Duchenne Musküler Distrofi (DMD) konusunda sağlık çalışanlarına tanı, tedavi ve izlemde yol gösteren klinik rehber."
+ },
+ "kys-ebelere-yonelik-dogum-eylem-yonetimi-klinik-rehberi-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ebelerin doğum eyleminin yönetiminde kullanacağı klinik rehber."
+ },
+ "kys-akupunktur-sertifikali-egitim-programi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Akupunktur alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-fitoterapi-sertifikali-egitim-programi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Fitoterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-ozon-uygulamasi-sertifikali-egitim-programi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ozon Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-homeopati-sertifikali-egitim-programi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Homeopati alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-kupa-uygulamasi-sertifikali-egitim-programi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Kupa Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-suluk-uygulamasi-sertifikali-egitim-programi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sülük Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-mezoterapi-sertifikali-egitim-programi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Mezoterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-apiterapi-sertifikali-egitim-programi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Apiterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-hipnoz-uygulamasi-sertifikali-egitim-programi-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Hipnoz Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-proloterapi-sertifikali-egitim-programi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Proloterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-osteopati-sertifikali-egitim-programi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Osteopati alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-larva-uygulamasi-sertifikali-egitim-programi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Larva Uygulaması alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-muzikterapi-sertifikali-egitim-programi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Müzikterapi alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-refleksoloji-sertifikali-egitim-programi-2016": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Refleksoloji alanında verilecek sertifikalı eğitimin içeriğini, süresini ve eğitici ile katılımcı koşullarını belirleyen program."
+ },
+ "kys-uremeye-yardimci-tedavi-uyte-laboratuvar-uygulamalari-egitimi-sertifikali-egitim-prog-2015": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Üremeye yardımcı tedavi laboratuvarlarında çalışacak personele verilecek sertifikalı eğitimin programı."
+ },
+ "kys-ucus-tabipligi-sertifikali-egitim-programi-standardi-2024": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Uçuş tabibi yetiştirmek için verilecek sertifikalı eğitimin içeriğini ve standardını belirler."
+ },
+ "kys-turkiye-viral-hepatit-onleme-ve-kontrol-programi-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Viral hepatitlerin önlenmesi ve kontrolü için 2018’de yayımlanan ulusal program. Yerine 2025-2030 dönemi programı yayımlanmıştır."
+ },
+ "kys-saglik-bakanligi-mali-uygulamalar-rehberi-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığı birimlerinin mali iş ve işlemlerinde izleyeceği uygulamaları gösteren rehber."
+ },
+ "kys-saglik-bakanligi-mali-yonetim-kilavuzu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığı birimlerinin mali yönetim süreçlerini açıklayan kılavuz."
+ },
+ "kys-hastalik-yonetim-platformu-hyp-tarama-ve-takip-kilavuzu-2025": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Aile hekimliğinde kronik hastalık tarama ve takiplerinin Hastalık Yönetim Platformu üzerinden yapılmasını açıklayan kılavuz."
+ },
+ "kys-girisimsel-islemler-yonergesi-2013": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Girişimsel işlemler ve bu işlemlerin puanlarını gösteren yönerge."
+ },
+ "kys-bilgi-guvenligi-politikalari-kilavuzu-2014": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığı Bilgi Güvenliği Politikaları Yönergesinin uygulanmasına ilişkin 2014 tarihli kılavuz."
+ },
+ "kys-saglikli-hayat-merkezleri-uygulama-rehberleri-2020": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlıklı hayat merkezlerindeki hizmetlerin uygulanmasına ilişkin rehberler."
+ },
+ "kys-turk-gida-kodeksi-sakiz-tebligi-1999": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Şekerli ve şekersiz sakızların bileşimini, katkı maddelerini, etiketlenmesini, taşınmasını ve denetimini düzenler."
+ },
+ "kys-okullara-kuru-uzum-dagitimi-programi-2018": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "2018 yılında anaokulu ve ilkokul öğrencilerine kuru üzüm dağıtılmasının esaslarını belirler. Amaç, kuru meyve tüketimi alışkanlığı kazandırmak ve dengeli beslenmeye katkı sağlamaktır."
  }
 }

@@ -2331,7 +2331,8 @@ KAYNAK_GRUPLARI = [
     ("Resmî kaynaklar", [
         ("Mevzuat Bilgi Sistemi (mevzuat.gov.tr)", "https://www.mevzuat.gov.tr/", r"Mevzuat Bilgi Sistemi|mevzuat\.gov\.tr"),
         ("Resmî Gazete (resmigazete.gov.tr)", "https://www.resmigazete.gov.tr/", r"Resm[iî] Gazete"),
-        ("Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Çalışma ve Sosyal Güvenlik Bakanlığı mevzuat listesinde “Sağlık” etiketli düzenlemeler (kms.kaysis.gov.tr)", "https://kms.kaysis.gov.tr/Home/kurum/24304011", r"KAYSİS"),
+        ("Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Çalışma ve Sosyal Güvenlik Bakanlığı mevzuat listesinde “Sağlık” etiketli düzenlemeler (kms.kaysis.gov.tr)", "https://kms.kaysis.gov.tr/Home/kurum/24304011", r"KAYSİS(?!\), Sağlık Bakanlığı)"),
+        ("Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi (kms.kaysis.gov.tr)", "https://kms.kaysis.gov.tr/Home/Kurum/24322010", r"KAYSİS\), Sağlık Bakanlığı"),
         ("TBMM kanun metinleri", "https://www.tbmm.gov.tr/", r"TBMM"),
         ("T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)", "https://hsgm.saglik.gov.tr/tr/mevzuat.html", r"Halk Sağlığı Genel Müdürlüğü|(?<!a)hsgm\.saglik"),
         ("T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü (shgm.saglik.gov.tr)", "https://shgm.saglik.gov.tr/", r"(?<![Aa])(?:SHGM|shgm\.saglik)"),

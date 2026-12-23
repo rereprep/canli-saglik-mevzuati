@@ -6,11 +6,12 @@ sayi: "2015/1"
 birim: "Yönetim Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-103632/doner-sermaye-ek-odemesi-hakkinda-genelge-20151.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 ocr: true
 duzeltildi: true
 konu: "Döner sermaye ek ödemesi uygulamasına ilişkin açıklamaları düzenler."
 kontrol_edildi: true
+kaldiran: "kys-bazi-genelgelerin-yururlukten-kaldirilmasina-dair-genelge-2025"
 ---
 
 **9.3.12. Döner Sermaye Ek Ödemesi Hakkında Genelge (2015/1)**

@@ -6,11 +6,12 @@ sayi: "2018/5"
 birim: "Yönetim Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-103635/il-ici-atamalari-hakkinda-genelge-20185.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 ocr: true
 duzeltildi: true
 konu: "İl içi atamalarda personelin görev yerlerinin belirlenmesine ilişkin esasları düzenler."
 kontrol_edildi: true
+kaldiran: "kys-bazi-genelgelerin-yururlukten-kaldirilmasina-dair-genelge-2025"
 ---
 
 **9.3.8. İl İçi Atamaları Hakkında Genelge (2018/5)**
