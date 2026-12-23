@@ -7,7 +7,9 @@ rg_sayi: "23783"
 kaynak: "Resmî kurum sitesi (mevzuat.gov.tr)"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuatmetin/3.5.9913144.pdf"
 not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler. Bakanlar Kurulu / Cumhurbaşkanlığı kararıyla yürürlüğe konulmuştur."
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "26/4/2013 tarihli ve 28629 sayılı Resmî Gazete’de yayımlanan Bazı Yönetmeliklerin Yürürlükten Kaldırılmasına Dair Yönetmeliğin 1 inci maddesinin (b) bendi ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/04/20130426-46.htm"]
 ---
 
 ## 3659 KAMU PERSONELİ VE BUNLARIN EMEKLİLERİNİN YURT DIŞINDA TEDAVİLERİNE İLİŞKİN YÖNETMELİK

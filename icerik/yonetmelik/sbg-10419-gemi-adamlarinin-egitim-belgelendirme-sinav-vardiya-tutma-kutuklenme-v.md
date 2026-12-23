@@ -5,9 +5,9 @@ id: "sbg-10419-gemi-adamlarinin-egitim-belgelendirme-sinav-vardiya-tutma-kutukle
 baslik: "Gemi adamlarının Eğitim, Belgelendirme, Sınav, Vardiya Tutma, Kütüklenme ve Donatım Esasları Hakkında"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10419/gemi-adamlarinin-egitim-belgelendirme-sinav-vardiya-tutma-kutuklenme-ve-donatim-esaslari-hakkinda-yonetmelik-ilgili-hukumler.html"
-durum: "yürürlükte"
-konu_ek: "Aynı konu 24/7/2001, 31/7/2002, 10/2/2018 ve 29/8/2024 tarihlerinde yayımlanan yönetmeliklerle yeniden düzenlenmiştir. 2001 tarihli yönetmeliğin metnine ulaşılamadığı için bu yönetmeliği kaldıran hüküm doğrulanamamıştır."
-ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2024/08/20240829-10.htm"]
+durum: "yürürlükten kaldırıldı"
+konu_ek: "Resmî Gazete’nin resmî dizin kaydına göre 24/7/2001 tarihli ve 24472 sayılı Resmî Gazete’de yayımlanan Gemiadamları Yönetmeliği ile yürürlükten kaldırılmıştır. Yürürlükteki düzenleme 29/8/2024 tarihli Gemiadamları ve Kılavuz Kaptanlar Yönetmeliğidir."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2001/07/20010724.htm", "https://www.resmigazete.gov.tr/eskiler/2024/08/20240829-10.htm"]
 ---
 
 Tarihi:30.01.1997

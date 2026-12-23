@@ -4,8 +4,9 @@ baslik: "Tanı ve Tedavi Protokolleri Etik Kurulu Hakkında Yönetmelik"
 tur: "yonetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10464/tani-ve-tedavi-protokolleri-etik-kurulu-hakkinda-yonetmelik.html"
-durum: "yürürlükte"
-konu_ek: "Yönetmeliğin dayanaklarından 13/12/1983 tarihli ve 181 sayılı KHK, 2/11/2011 tarihli ve 28103 mükerrer sayılı Resmî Gazete’de yayımlanan 663 sayılı KHK ile yürürlükten kaldırılmıştır; 3359 sayılı Kanun yürürlüktedir. Yönetmeliği açıkça kaldıran bir düzenleme bulunamamıştır."
+durum: "yürürlükten kaldırıldı"
+konu_ek: "30/7/2000 tarihli ve 24125 sayılı Resmî Gazete’de yayımlanan bu Yönetmelik, 23/12/2008 tarihli ve 27089 sayılı Resmî Gazete’de yayımlanan Klinik Araştırmalar Hakkında Yönetmeliğin 36 ncı maddesi ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2008/12/20081223-2.htm"]
 ---
 
 **30.07.2000/24125** Sağlık Bakanlığından :
