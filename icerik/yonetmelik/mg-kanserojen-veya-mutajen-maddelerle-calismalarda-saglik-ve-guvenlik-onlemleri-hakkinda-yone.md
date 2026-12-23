@@ -309,8 +309,7 @@ Bu Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (a) bendinin (2) num
 
 ### MESLEKİ MARUZİYET SINIR DEĞERLERİ
 
-| Maddenin adı | EINECS(1) | CAS(2) | Sınır Değerler | Açıklama |
-| mg/ m3(3) | ppm(4) |
+| Maddenin adı | EINECS(1) | CAS(2) | Sınır değer mg/m3(3) | Sınır değer ppm(4) | Açıklama |
 | Benzen | 200-753-7 | 71-43-2 | 3.25(5) | 1(5) | Deri(6) |
 | Vinilklorür monomeri | 200-831 | 75-01-4 | 7.77(5) | 3(5) | — |
 | Sert ağaç tozları | — | — | 5.0(5)(7) | — | — |

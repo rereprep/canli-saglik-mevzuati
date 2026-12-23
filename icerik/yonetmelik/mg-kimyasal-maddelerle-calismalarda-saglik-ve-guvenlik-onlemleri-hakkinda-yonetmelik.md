@@ -298,9 +298,7 @@ h) İşyerinde faaliyetin sona ermesi halinde, işveren sağlık ve maruziyet ka
 
 ### MESLEKİ MARUZİYET SINIR DEĞERLERİ
 
-| EINECS (1) | CAS (2) | Maddenin Adı | Sınır Değer UZUN SÜRE | Sınır Değer KISA SÜRE | Özel İşa-ret (3) |
-| TWA (4) (8 Saat) | STEL (5) (15 Dak.) | CEILING (8) Tavan değer |
-| mg/m3 (6) | ppm (7) | mg/m3 | ppm | mg/m3 | ppm |
+| EINECS (1) | CAS (2) | Maddenin Adı | Uzun süre TWA (4) (8 saat) mg/m3 (6) | Uzun süre TWA (4) (8 saat) ppm (7) | Kısa süre STEL (5) (15 dk.) mg/m3 | Kısa süre STEL (5) (15 dk.) ppm | Tavan değer CEILING (8) mg/m3 | Tavan değer CEILING (8) ppm | Özel İşaret (3) |
 | 201-865-9 | 88-89-1 | Pikrik asit | 0,1 | — |  |  |  |  |  |
 | 202-049-5 | 91-20-3 | Naftalin | 50 | 10 |  |  |  |  |  |
 | 203-809-9 | 110-86-1 | Piridin | 15 | 5 |  |  |  |  |  |
