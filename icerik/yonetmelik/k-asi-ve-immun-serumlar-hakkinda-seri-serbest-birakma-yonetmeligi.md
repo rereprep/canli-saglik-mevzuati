@@ -6,9 +6,12 @@ rg_sayi: "31969"
 birim: "Sağlık Bakanlığı"
 konu: "Aşı ve İmmun Serumlar Hakkında Seri Serbest Bırakma Yönetmeliği ile ilgili usul ve esaslar."
 etiketler: ["yonetmelik", "saglik mevzuati"]
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+kaldiran: "mg-ulusal-seri-serbest-birakma-yonetmeligi"
 kaynak: "lexpera.com.tr (resmî yayın değildir; metnin aktarıldığı ikincil kaynak)"
 kaynak_url: "https://www.lexpera.com.tr/resmi-gazete/metin/asi-ve-immun-serumlar-hakkinda-seri-serbest-birakma-yonetmeligi-31969"
+konu_ek: "1/6/2023 tarihli ve 32208 sayılı Resmî Gazete’de yayımlanan Ulusal Seri Serbest Bırakma Yönetmeliğinin 10 uncu maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2023/06/20230601-7.htm"]
 ---
 
 Aşı ve İmmun Serumlar Hakkında Seri Serbest Bırakma Yönetmeliği

@@ -5,7 +5,9 @@ tur: "yonetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10436/saglik-bakanligina-bagli-egitim-kurumlarini-hizmete-acma--kapatma-ve-bunlara-ad-verme-usul-ve-esaslarina-dair-yonetmelik.html"
 not: "Başlık kaynak listede kısaltılmış."
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "23/7/2009 tarihli ve 27297 sayılı Resmî Gazete’de yayımlanan Sağlık Bakanlığına Bağlı Eğitim Kurumlarını Hizmete Açma, Kapatma ve Bunlara Ad Verme Usul ve Esaslarına Dair Yönetmeliğin Yürürlükten Kaldırılması Hakkında Yönetmelik ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2009/07/20090723-25.htm"]
 ---
 
 ## 6 OCAK 1994 GÜN VE 21810 SAYILI RESMİ GAZETEDE YAYINLANAN

@@ -5,7 +5,9 @@ baslik: "Oyuncaklar Hakkında Yönetmelik ile İlgili Uyumlaştırılmış Stand
 birim: "Temel Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11333/oyuncaklar-hakkinda-yonetmelik-ile-ilgili-uyumlastirilmis-standardlara-dair-teblig-uyumlastirilmis-standardlar.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "31/10/2013 tarihli ve 28807 sayılı Resmî Gazete’de yayımlanan Oyuncaklar Hakkında Yönetmelik ile İlgili Uyumlaştırılmış Standardlara Dair Tebliğin Yürürlükten Kaldırılmasına Dair Tebliğ ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/10/20131031-22.htm"]
 ---
 
 15.11.2003 tarih ve 25290 sayılı Resmi Gazetede yayımlanan

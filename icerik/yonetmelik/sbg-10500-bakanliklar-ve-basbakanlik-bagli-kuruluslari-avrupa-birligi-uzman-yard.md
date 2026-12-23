@@ -1,11 +1,12 @@
 ---
 tur: "yonetmelik"
-not: "Başlık kaynak listede kısaltılmış."
 id: "sbg-10500-bakanliklar-ve-basbakanlik-bagli-kuruluslari-avrupa-birligi-uzman-yard"
-baslik: "Bakanlıklar ve Başbakanlık Bağlı Kuruluşları Avrupa Birliği Uzman Yardımcılığına Giriş ve Avrupa Birliği"
+baslik: "Bakanlıklar ve Başbakanlık Bağlı Kuruluşları Avrupa Birliği Uzman Yardımcılığına Giriş ve Avrupa Birliği Uzmanlığı Yeterlik Sınavlarının Usul ve Esasları Hakkında Yönetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10500/bakanliklar-ve-basbakanlik-bagli-kuruluslari-avrupa-birligi-uzman-yardimciligina-giris-ve-avrupa-birligi-uzmanligi-yeterlik-sinavlarinin-usul-ve-esaslari-hakkinda-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "5/11/2013 tarihli ve 28812 sayılı Resmî Gazete’de yayımlanan Bakanlıklar ve Başbakanlık Bağlı Kuruluşları Avrupa Birliği Uzmanlığı Yönetmeliğinin 37 nci maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/11/20131105-8.htm"]
 ---
 
 Başbakanlıktan:

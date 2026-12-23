@@ -79,5 +79,39 @@
   "rozet": "iptal edildi",
   "fiil": "iptal edilmiştir",
   "kaldiran": "Anayasa Mahkemesinin 16/7/2026 tarihli ve E.: 2025/144; K.: 2026/164 sayılı Kararıyla (RG 17.11.2026, 33433; erteleme süresi yok)"
+ },
+ "sbg-11310-ozel-tibbi-amacli-diyet-gidalar-tebligi": {
+  "dayanak": "16.11.1997 tarihli ve 23172 mükerrer sayılı Resmî Gazete'de yayımlanan Türk Gıda Kodeksi Yönetmeliği",
+  "kaldiran": "29.12.2011 tarihli ve 28157 (3. mükerrer) sayılı Resmî Gazete'de yayımlanan Türk Gıda Kodeksi Yönetmeliğinin 13 üncü maddesiyle",
+  "guncel": "Özel Tıbbi Amaçlı Gıdalar Ruhsatlandırma Yönetmeliği",
+  "guncel_id": "mg-ozel-tibbi-amacli-gidalar-ruhsatlandirma-yonetmeligi"
+ },
+ "sbg-11302-uremeye-yardimci-tedavi-yontemleri-konusunda-egitim-verecek-merkezleri": {
+  "dayanak": "21.08.1987 tarihli ve 19551 sayılı Resmî Gazete'de yayımlanan Üremeye Yardımcı Tedavi Merkezleri Yönetmeliği",
+  "kaldiran": "06.03.2010 tarihli Üremeye Yardımcı Tedavi Uygulamaları ve Üremeye Yardımcı Tedavi Merkezleri Hakkında Yönetmeliğin 21 inci maddesiyle",
+  "guncel": "Üremeye Yardımcı Tedavi Uygulamaları ve Üremeye Yardımcı Tedavi Merkezleri Hakkında Yönetmelik",
+  "guncel_id": "k-uremeye-yardimci-tedavi-uygulamalari-ve-uremeye-yardimci-tedavi-merkezleri-hakkinda-yonetmelik"
+ },
+ "sbg-11317-tibbi-cihaz-vucuda-yerlestirilebilir-aktif-tibbi-cihazlar-ve-vucut-dis": {
+  "dayanak": "13.03.2002 tarihli ve 24694 sayılı Resmî Gazete'de yayımlanan Tıbbi Cihaz Yönetmeliği ve aynı alandaki iki yönetmelik",
+  "kaldiran": "09.01.2007 tarihli ve 26398 sayılı Resmî Gazete'de yayımlanan yeni yönetmeliklerle",
+  "guncel": "Tıbbi Cihaz Yönetmeliği",
+  "guncel_id": "oz-tibbi-cihaz-yonetmeligi-2011-06-07"
+ },
+ "sbg-11343-tasinir-mal-yonetmeligi-genel-tebligi": {
+  "dayanak": "28.12.2006 tarihli ve 2006/11545 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Taşınır Mal Yönetmeliği",
+  "kaldiran": "10.10.2024 tarihli ve 32688 sayılı Resmî Gazete'de yayımlanan Taşınır Mal Yönetmeliğinin 41 inci maddesiyle",
+  "guncel": "Taşınır Mal Yönetmeliği (10.10.2024)"
+ },
+ "sbg-11306-ayniyat-islemlerinde-uyulmasi-gereken-usul-ve-esaslar": {
+  "dayanak": "1050 sayılı Muhasebei Umumiye Kanunu",
+  "kaldiran": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 81 inci maddesiyle",
+  "guncel": "Taşınır Mal Yönetmeliği (10.10.2024)"
+ },
+ "sbg-11328-kaynak-ve-icme-sulari-ile-ilgili-teblig": {
+  "dayanak": "18.10.1997 tarihli ve 23144 sayılı Resmî Gazete'de yayımlanan içilebilir nitelikteki sulara ilişkin yönetmelik",
+  "kaldiran": "İnsani Tüketim Amaçlı Sular Hakkında Yönetmeliğin 51 inci maddesiyle",
+  "guncel": "İnsani Tüketim Amaçlı Sular Hakkında Yönetmelik",
+  "guncel_id": "k-insani-tuketim-amacli-sular-hakkinda-yonetmelik"
  }
 }

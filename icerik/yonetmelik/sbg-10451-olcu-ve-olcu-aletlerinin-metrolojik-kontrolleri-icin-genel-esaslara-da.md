@@ -4,7 +4,9 @@ id: "sbg-10451-olcu-ve-olcu-aletlerinin-metrolojik-kontrolleri-icin-genel-esasla
 baslik: "Ölçü ve Ölçü Aletlerinin Metrolojik Kontrolleri İçin Genel Esaslara Dair Yönetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10451/olcu-ve-olcu-aletlerinin-metrolojik-kontrolleri-icin-genel-esaslara-dair-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "11/1/2010 tarihli ve 27459 sayılı Resmî Gazete’de yayımlanan Ölçü Aletleri ve Metrolojik Kontrol Yöntemleri Hakkında Yönetmeliğin (2009/34/AT) 24 üncü maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2010/01/20100111-2.htm"]
 ---
 
 R.G. Tarihi:03.06.2002 R.G. Sayısı:24776

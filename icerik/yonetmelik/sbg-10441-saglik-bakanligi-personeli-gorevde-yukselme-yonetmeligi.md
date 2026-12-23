@@ -4,7 +4,9 @@ id: "sbg-10441-saglik-bakanligi-personeli-gorevde-yukselme-yonetmeligi"
 baslik: "Sağlık Bakanlığı Personeli Görevde Yükselme Yönetmeliği"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10441/saglik-bakanligi-personeli-gorevde-yukselme-yonetmeligi.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "9/9/2006 tarihli ve 26284 sayılı Resmî Gazete’de yayımlanan Sağlık Bakanlığı Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliğinin 26 ncı maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2006/09/20060909-1.htm"]
 ---
 
 R.G. Tarihi:01.12.1999 R.G. Sayısı:23893

@@ -7658,5 +7658,30 @@
   "tur": "ozet",
   "tarih": "",
   "not": "Normal doğumu desteklemek ve tıbben gerekli olmayan sezaryenleri azaltmak için hazırlanmıştır. Halkın bilinçlendirilmesi, sağlık çalışanlarının eğitimi, ebelerin rolünün güçlendirilmesi ve doğumhanelerin anne dostu hâle getirilmesi gibi faaliyetleri kapsar."
+ },
+ "mg-ulusal-seri-serbest-birakma-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Türkiye’de üretilen veya dolumu yapılan aşı, immün serum ve kan ürünlerinde her serinin piyasaya verilmeden önce dosya incelemesi ve kalite kontrol testinden geçirilip sertifikalanmasını düzenler. Yurt dışında serbest bırakılan serilerin sertifikalarının değerlendirilmesini de kapsar. 2022 tarihli yönetmeliği kaldırır."
+ },
+ "mg-ozel-tibbi-amacli-gidalar-ruhsatlandirma-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Endüstriyel olarak hazırlanan özel tıbbi amaçlı gıdaların ruhsat başvurusunu, değerlendirilmesini, ruhsatın verilmesini, askıya alınmasını ve iptalini düzenler. Ambalaj bilgileri ve tanıtımı da kapsar. İzinli mevcut ürünler için ruhsat başvurusunun son tarihi 01.07.2027’dir."
+ },
+ "mg-saglik-bakanligi-personeli-gorevde-yukselme-ve-unvan-degisikligi-yonetmeligi": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Sağlık Bakanlığında 657 sayılı Kanunun 4/A maddesine göre çalışan memurların görevde yükselme ve unvan değişikliğini düzenler. Aranacak şartları, yazılı ve sözlü sınavları, başarı sıralamasını, atama ve itiraz işlemlerini belirler. 2011 tarihli yönetmeliği kaldırır."
+ },
+ "mg-ozel-tibbi-amacli-diyet-gidalarin-uretim-yerleri-hakkinda-teblig": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Özel tıbbi amaçlı diyet gıdaların üretim yerleri için izin başvurusu, izin verilmesi ve denetim kurallarını belirler. Mesul müdür, personel, bina, üretim, kalite kontrol, kayıt ve fason üretim koşullarını düzenler."
+ },
+ "mg-beseri-tibbi-urunlerin-ve-ozel-tibbi-amacli-gidalarin-piyasa-kontrolu-hakkinda-yonetmelik": {
+  "tur": "ozet",
+  "tarih": "",
+  "not": "Ruhsatlı veya izinli ilaçlar, etkin maddeleri ve özel tıbbi amaçlı gıdalar için yapılacak piyasa kontrollerinin planlanmasını, numune analizini ve uygunsuzlukta uygulanacak yaptırımları düzenler. Eczanede hazırlanan (majistral) ilaçları kapsamaz. 2023 tarihli yönetmeliği kaldırır."
  }
 }

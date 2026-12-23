@@ -5,7 +5,9 @@ baslik: "Oyuncaklar Konusunda Faaliyet Gösterecek Onaylanmış Kuruluşlara Dai
 birim: "Temel Sağlık Hizmetleri Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11332/oyuncaklar-konusunda-faaliyet-gosterecek-onaylanmis-kuruluslara-dair-teblig.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "31/10/2013 tarihli ve 28807 sayılı Resmî Gazete’de yayımlanan Oyuncaklar Konusunda Faaliyet Gösterecek Onaylanmış Kuruluşlara Dair Tebliğin Yürürlükten Kaldırılmasına Dair Tebliğ ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/10/20131031-23.htm"]
 ---
 
 Sağlık Bakanlığından:

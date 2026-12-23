@@ -4,7 +4,9 @@ baslik: "Sağlık Bakanlığı Sicil Amirleri Yönetmeliği"
 tur: "yonetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10444/saglik-bakanligi-sicil-amirleri-yonetmeligi.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "10/12/2005 tarihli ve 26019 sayılı Resmî Gazete’de yayımlanan Sağlık Bakanlığı Sicil Amirleri Yönetmeliğinin 6 ncı maddesiyle yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2005/12/20051210-7.htm"]
 ---
 
 Sağlık Bakanlığı

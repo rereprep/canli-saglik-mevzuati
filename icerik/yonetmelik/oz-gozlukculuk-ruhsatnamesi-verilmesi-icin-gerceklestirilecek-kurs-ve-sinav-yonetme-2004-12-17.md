@@ -5,9 +5,11 @@ tur: "yonetmelik"
 rg_tarih: "2004-12-17"
 rg_sayi: "25673"
 not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 kaynak: "Resmî Gazete (ilk yayımlanan metin; sonraki değişiklikler işlenmemiş olabilir)"
 kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2004/12/20041217.htm#5"
+konu_ek: "6/4/2007 tarihli ve 26485 sayılı Resmî Gazete’de yayımlanan Gözlükçülük Ruhsatnamesi Verilmesi İçin Gerçekleştirilecek Kurs ve Sınav Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2007/04/20070406-8.htm"]
 ---
 
 Sağlık Bakanlığından:

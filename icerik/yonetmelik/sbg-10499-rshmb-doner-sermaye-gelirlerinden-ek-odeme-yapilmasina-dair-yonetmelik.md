@@ -4,9 +4,11 @@ baslik: "Rshmb Döner Sermaye Gelirlerinden Ek Ödeme Yapılmasına Dair Yönetm
 tur: "yonetmelik"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10499/rshmb-doner-sermaye-gelirlerinden-ek-odeme-yapilmasina-dair-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 duzeltildi: true
 kontrol_edildi: true
+konu_ek: "28/5/2013 tarihli ve 28660 sayılı Resmî Gazete’de yayımlanan Refik Saydam Hıfzıssıhha Merkezi Başkanlığı Merkez ve Taşra Teşkilatında Görevli Personele Döner Sermaye Gelirlerinden Ek Ödeme Yapılmasına Dair Yönetmeliğin Yürürlükten Kaldırılmasına Dair Yönetmelik ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/05/20130528-10.htm"]
 ---
 
 Sağlık Bakanlığından:

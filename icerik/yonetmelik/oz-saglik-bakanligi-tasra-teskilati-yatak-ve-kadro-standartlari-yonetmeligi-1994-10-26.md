@@ -7,10 +7,12 @@ rg_sayi: "22093"
 kaynak: "Resmî Gazete arşivi (ilk yayımlanan metin; sonraki değişiklikler işlenmemiş olabilir)"
 kaynak_url: "https://www.resmigazete.gov.tr/arsiv/22093.pdf"
 not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
 ocr: true
 duzeltildi: true
 kontrol_edildi: true
+konu_ek: "4/7/2013 tarihli ve 28697 sayılı Resmî Gazete’de yayımlanan Sağlık Bakanlığı Taşra Teşkilatı Yatak ve Kadro Standartları Yönetmeliğinin Yürürlükten Kaldırılmasına Dair Yönetmelik ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2013/07/20130704-2.htm"]
 ---
 
 **Sağlık Bakanlığından:**

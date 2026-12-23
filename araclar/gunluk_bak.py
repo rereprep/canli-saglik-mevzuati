@@ -35,6 +35,10 @@ def site_bilgisi():
         m = re.search(r'^baslik: "([^"]+)"', s, re.M)
         if m:
             basliklar.add(sade(m.group(1)))
+    for f in glob.glob(str(KOK / "kaynak-isleme/katalog/*.json")):  # yalnız künyesi olan kayıtlar
+        s = open(f, encoding="utf-8").read()
+        metin.append(s)
+        basliklar |= {sade(k["baslik"]) for k in json.loads(s) if isinstance(k, dict) and k.get("baslik")}
     t = "\n".join(metin)
     return t, basliklar, set(re.findall(r"TR-(\d+)", t)) | set(re.findall(r"Eklenti/(\d+)", t))
 
@@ -103,6 +107,7 @@ def saglik_gov(metin, basliklar, numaralar):
 # Mevzuat sayfası olmayan genel müdürlük siteleri: belgeler program ve eylem planı sayfalarının eklerinde yayımlanıyor
 BIRIM_SITELERI = ["https://sggm.saglik.gov.tr"]
 BELGE = re.compile(r"yönerge|genelge|yönetmeli|tebliğ|usul ve esas|protokol|resm[iî] yaz|eylem plan|programı|talimat|karar|strateji belgesi", re.I)
+ALMA = re.compile(r"gören|görem|çalıştay|form\b|örnek program|iç kontrol|hazırlama kılavuz", re.I)  # mevzuat sayılmayan ekler
 
 
 def birim_siteleri(metin, basliklar, numaralar):
@@ -120,7 +125,7 @@ def birim_siteleri(metin, basliklar, numaralar):
             for u, t in re.findall(r'(?s)<a[^>]+href="([^"]*Eklenti/\d+/[^"]+)"[^>]*>(.*?)</a>', getir(kok + h)):
                 t = " ".join(html.unescape(re.sub("<[^>]+>", "", t)).split())
                 n = re.search(r"Eklenti/(\d+)", u)[1]
-                if n in gor or n in numaralar or not BELGE.search(t + " " + u.rsplit("/", 1)[-1].replace("-", " ")):
+                if n in gor or n in numaralar or ALMA.search(t) or not BELGE.search(t + " " + u.rsplit("/", 1)[-1].replace("-", " ")):
                     continue
                 gor.add(n)
                 out.append({"kaynak": kok[8:], "ad": t or sayfalar[h], "url": u, "sayfa": kok + h, "sitede": sitede_mi(t, u, metin, basliklar)})

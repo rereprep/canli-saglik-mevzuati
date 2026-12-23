@@ -5,7 +5,9 @@ id: "sbg-10532-saglik-mesleklerinin-uygulanmasindan-dolayi-ugranilan-zararlarin-
 baslik: "Sağlık Mesleklerinin Uygulanmasından Dolayı Uğranılan Zararların Uzlaşma Yoluyla Halledilmesine İlişkin"
 kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-10532/saglik-mesleklerinin-uygulanmasindan-dolayi-ugranilan-zararlarin-uzlasma-yoluyla-halledilmesine-iliskin-yonetmelik.html"
-durum: "yürürlükte"
+durum: "yürürlükten kaldırıldı"
+konu_ek: "20/2/2014 tarihli ve 28919 sayılı Resmî Gazete’de yayımlanan Sağlık Mesleklerinin Uygulanmasından Dolayı Uğranılan Zararların Uzlaşma Yoluyla Halledilmesine İlişkin Yönetmeliğin Yürürlükten Kaldırılmasına Dair Yönetmelik ile yürürlükten kaldırılmıştır."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2014/02/20140220-4.htm"]
 ---
 
 Sağlık Bakanlığından:
