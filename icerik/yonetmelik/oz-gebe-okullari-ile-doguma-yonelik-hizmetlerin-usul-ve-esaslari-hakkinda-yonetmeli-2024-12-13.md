@@ -1,6 +1,6 @@
 ---
 id: "oz-gebe-okullari-ile-doguma-yonelik-hizmetlerin-usul-ve-esaslari-hakkinda-yonetmeli-2024-12-13"
-baslik: "Gebe Okulları ile Doğuma Yönelik Hizmetlerin Usul ve Esasları Hakkında Yönetmelik Usul Ve Esasları Hakkında Yönetmelik"
+baslik: "Gebe Okulları ile Doğuma Yönelik Hizmetlerin Usul ve Esasları Hakkında Yönetmelik"
 tur: "yonetmelik"
 rg_tarih: "2024-12-13"
 rg_sayi: "32751"

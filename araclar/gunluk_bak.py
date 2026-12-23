@@ -107,25 +107,26 @@ def saglik_gov(metin, basliklar, numaralar):
 # Mevzuat sayfası olmayan genel müdürlük siteleri: belgeler program ve eylem planı sayfalarının eklerinde yayımlanıyor
 BIRIM_SITELERI = ["https://sggm.saglik.gov.tr"]
 BELGE = re.compile(r"yönerge|genelge|yönetmeli|tebliğ|usul ve esas|protokol|resm[iî] yaz|eylem plan|programı|talimat|karar|strateji belgesi", re.I)
+BELGE_URL = re.compile(r"yonerge|genelge|yonetmeli|teblig|usul-ve-esas|protokol|resmi-yaz|eylem-plan|talimat|strateji|uygulama-kilavuz", re.I)  # adres Türkçe harfsiz
 ALMA = re.compile(r"gören|görem|çalıştay|form\b|örnek program|iç kontrol|hazırlama kılavuz", re.I)  # mevzuat sayılmayan ekler
 
 
 def birim_siteleri(metin, basliklar, numaralar):
     out, gor = [], set()
     for kok in BIRIM_SITELERI:
-        ana = getir(kok + "/")
+        ana = getir(kok + "/") + getir(kok + "/Siteagaci") + getir(kok + "/TR-4256/duyurular.html")  # site ağacı bütün sayfaları verir
         if not ana:
             out.append({"kaynak": kok[8:], "ad": "SİTE OKUNAMADI", "url": "", "sitede": False})
         sayfalar = {}
         for u, t in re.findall(r'(?s)<a[^>]+href="(/TR-\d+/[^"]+)"[^>]*>(.*?)</a>', ana):
             t = " ".join(html.unescape(re.sub("<[^>]+>", "", t)).split())
-            if BELGE.search(t):
+            if BELGE.search(t) or BELGE_URL.search(u):
                 sayfalar.setdefault(u, t)
         for h in sayfalar:
             for u, t in re.findall(r'(?s)<a[^>]+href="([^"]*Eklenti/\d+/[^"]+)"[^>]*>(.*?)</a>', getir(kok + h)):
                 t = " ".join(html.unescape(re.sub("<[^>]+>", "", t)).split())
                 n = re.search(r"Eklenti/(\d+)", u)[1]
-                if n in gor or n in numaralar or ALMA.search(t) or not BELGE.search(t + " " + u.rsplit("/", 1)[-1].replace("-", " ")):
+                if n in gor or n in numaralar or ALMA.search(t) or not (BELGE.search(t) or BELGE_URL.search(u.rsplit("/", 1)[-1])):
                     continue
                 gor.add(n)
                 out.append({"kaynak": kok[8:], "ad": t or sayfalar[h], "url": u, "sayfa": kok + h, "sitede": sitede_mi(t, u, metin, basliklar)})

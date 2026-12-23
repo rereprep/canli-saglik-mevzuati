@@ -50,5 +50,43 @@
   "etiketler": [
    "eylem plani"
   ]
+ },
+ {
+  "id": "sggm-bagimlilik-ile-mucadele-stratejik-iletisim-belgesi-2019",
+  "baslik": "Bağımlılık ile Mücadele Stratejik İletişim Belgesi",
+  "tur": "yazi",
+  "tarih": "2019",
+  "sayi": "Yayın No: 1127",
+  "birim": "Sağlığın Geliştirilmesi Genel Müdürlüğü",
+  "konu": "Uyuşturucu, tütün ve teknoloji bağımlılığıyla mücadelede kullanılacak iletişim yaklaşımını gösteren strateji belgesi. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "kaynak": "T.C. Sağlık Bakanlığı Sağlığın Geliştirilmesi Genel Müdürlüğü (sggm.saglik.gov.tr)",
+  "kaynak_url": "https://dosyamerkez.saglik.gov.tr/Eklenti/36068/0/bagimlilik-ile-mucadele-stratejik-iletisim-belgesipdf.pdf",
+  "ek_kaynaklar": [
+   "https://sggm.saglik.gov.tr/TR-62257/bagimlilik-ile-mucadele-stratejik-iletisim-belgesi-kitabi.html"
+  ],
+  "durum": "yürürlükte",
+  "etiketler": [
+   "rehber"
+  ],
+  "ayri": true
+ },
+ {
+  "id": "sggm-saglik-meslek-mensuplarinin-hukuki-sorumluluk-haritasi-2026",
+  "baslik": "Sağlık Meslek Mensuplarının Hukuki Sorumluluk Haritası: Kavramlardan Yeni Düzenlemelere El Rehberi",
+  "tur": "yazi",
+  "tarih": "2026",
+  "sayi": "",
+  "birim": "Sağlığın Geliştirilmesi Genel Müdürlüğü",
+  "konu": "Tıbbi uygulama hataları, hasta hakları ve sağlık çalışanlarının hukuki sorumluluğuna ilişkin kavramları ve yeni düzenlemeleri açıklayan rehber; Hukuk Hizmetleri Genel Müdürlüğü ile birlikte hazırlanmıştır. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "kaynak": "T.C. Sağlık Bakanlığı Sağlığın Geliştirilmesi Genel Müdürlüğü (sggm.saglik.gov.tr)",
+  "kaynak_url": "https://dosyamerkez.saglik.gov.tr/Eklenti/54137/0/saglik-meslek-mensuplarinin-hukuki-sorumluluk-haritasi-rehberipdf.pdf",
+  "ek_kaynaklar": [
+   "https://sggm.saglik.gov.tr/TR-116731/saglik-meslek-mensuplarinin-hukuki-sorumluluk-haritasi-rehberi.html"
+  ],
+  "durum": "yürürlükte",
+  "etiketler": [
+   "rehber"
+  ],
+  "ayri": true
  }
 ]

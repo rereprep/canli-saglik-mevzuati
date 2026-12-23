@@ -2335,6 +2335,7 @@ KAYNAK_GRUPLARI = [
         ("Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi (kms.kaysis.gov.tr)", "https://kms.kaysis.gov.tr/Home/Kurum/24322010", r"KAYSİS\), Sağlık Bakanlığı"),
         ("TBMM kanun metinleri", "https://www.tbmm.gov.tr/", r"TBMM"),
         ("T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)", "https://hsgm.saglik.gov.tr/tr/mevzuat.html", r"Halk Sağlığı Genel Müdürlüğü|(?<!a)hsgm\.saglik"),
+        ("T.C. Sağlık Bakanlığı Sağlığın Geliştirilmesi Genel Müdürlüğü (sggm.saglik.gov.tr)", "https://sggm.saglik.gov.tr/", r"Sağlığın Geliştirilmesi Genel Müdürlüğü|sggm\.saglik"),
         ("T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü (shgm.saglik.gov.tr)", "https://shgm.saglik.gov.tr/", r"(?<![Aa])(?:SHGM|shgm\.saglik)"),
         ("T.C. Sağlık Bakanlığı Acil Sağlık Hizmetleri Genel Müdürlüğü (ashgm.saglik.gov.tr)", "https://ashgm.saglik.gov.tr/", r"ASHGM|ashgm\.saglik"),
         ("T.C. Sağlık Bakanlığı Kamu Hastaneleri Genel Müdürlüğü (khgm.saglik.gov.tr)", "https://khgm.saglik.gov.tr/", r"Kamu Hastaneleri Genel Müdürlüğü|khgm"),
