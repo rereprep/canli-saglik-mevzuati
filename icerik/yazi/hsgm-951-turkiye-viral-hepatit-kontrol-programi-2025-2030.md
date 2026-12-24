@@ -34,6 +34,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Türkiye Viral Hepatit Kontrol Programı 2025-2030
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Turkiye_Viral_Hepatit_Kontrol_Programi_2025-2030.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

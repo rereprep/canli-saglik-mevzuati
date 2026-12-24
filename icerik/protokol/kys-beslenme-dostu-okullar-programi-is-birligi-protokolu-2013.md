@@ -626,4 +626,4 @@ KIZ - Persentil (kg/m²)
 
 EKLER
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/24825#page=25).</i>

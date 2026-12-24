@@ -85,4 +85,4 @@ DAĞITIM:
 Gereği
 81 İl Valiliği (İl Sağlık Müdürlükleri)
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/128155#page=4).</i>

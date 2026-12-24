@@ -40,6 +40,8 @@ Ek:
 
 ( İl Aylık çalışma Bildirim Formu)
 
+<i>Ekin metni sitede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-11134/kadina-yonelik-aile-ici-siddetle-mucadele-saha-egitimi-hakkinda-genelge.html)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

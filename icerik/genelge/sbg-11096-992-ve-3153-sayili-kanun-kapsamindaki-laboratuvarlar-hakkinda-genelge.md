@@ -34,6 +34,8 @@ Vali a.
 
 Ek: Diploma ve Uzmanlık Belgesi (Noter veya Müdürlükçe onaylı)
 
+<i>Ek dosyası: [Ek-12](https://dosyasb.saglik.gov.tr/Eklenti/1141/0/ek12doc.doc)</i>
+
 2 fotoğraf
 
 * Sahibi tüzel kişilik ise tüzel kişiliğin ismi yazılacak

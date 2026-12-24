@@ -67,6 +67,8 @@ Ek:
 
 4 - HIV Tanı Testi Algoritması
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Indikator_Hastalik_Varliginda_HIV_Tani_Testi_Yapilmasi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

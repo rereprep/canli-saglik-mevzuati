@@ -162,6 +162,8 @@ Müsteşar
 
 EK: Mal Bildirim Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103636/mal-bildirimleri-konulu-genelge-201820.html)).</i>
+
 ### DAĞITIM:
 
 A Planı

@@ -41,7 +41,7 @@ Ekler:
 1- Partograf Kullanma Kılavuzu (3 Sayfa)
 2- Partograf (1 Sayfa)
 
-Ek için resmî kaynağa bakınız.
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/128716)).</i>
 
 Dağıtım:
 Gereği:

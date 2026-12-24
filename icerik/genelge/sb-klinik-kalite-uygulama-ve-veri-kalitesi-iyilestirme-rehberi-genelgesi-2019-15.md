@@ -41,6 +41,8 @@ Bakan
 
 EK: Klinik Kalite Uygulama ve Veri Kalitesi İyileştirme Rehberi (28 s.)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=182)).</i>
+
 DAĞITIM:
 81 İl Valiliği
 Yüksek Öğretim Kurulu (YÖK) Başkanlığına

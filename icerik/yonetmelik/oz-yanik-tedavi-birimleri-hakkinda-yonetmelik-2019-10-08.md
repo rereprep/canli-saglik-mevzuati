@@ -312,4 +312,4 @@ d) Araç-gereç, tıbbi cihaz ve donanım listesi.
 
 **MADDE 24 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.33852-Ek.zip).**

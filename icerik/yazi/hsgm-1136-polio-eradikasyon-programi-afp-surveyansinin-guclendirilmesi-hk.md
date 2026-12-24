@@ -54,6 +54,8 @@ Ek:
 
 3 - Akut Flask Paralizi (AFP) Aktif Sürveyansı İl İzlem Formu (HSGM)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Polio_Eradikasyon_Programi_AFP_Surveyansinin_Guclendirilmesi2.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

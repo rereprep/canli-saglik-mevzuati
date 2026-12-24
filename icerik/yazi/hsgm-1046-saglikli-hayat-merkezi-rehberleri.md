@@ -52,6 +52,8 @@ Ek:
 1-Sağlıklı Hayat Merkezi Mahal Alanları ve Malzeme İhtiyaç Listesi Rehberi.pdf
 2-Sağlıklı Hayat Merkezi Rehberi.pdf
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Saglikli_Hayat_Merkezi_Rehberleri.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

@@ -59,6 +59,8 @@ Ek:
 
 2 - EK-2 İzin Prosedürü (4 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Gocmen_Sagligi_Merkezleri_Calisma_Usul_ve_Esaslari_Hakkinda.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

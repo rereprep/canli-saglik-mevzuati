@@ -39,6 +39,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Aile Hekimliği Uygulaması Performans İtiraz Formu (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Aile_Hekimligi_Uygulamasi_Performans_Itiraz_Formu_Degisikligi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

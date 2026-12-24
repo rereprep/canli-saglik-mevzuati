@@ -136,6 +136,8 @@ Halk Sağlığı Genel Müdürü
 13. Yerinde Tespit Tutanağı (1 sayfa)
 14. Tablo Örneği (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf)).</i>
+
 Bu belge, güvenli elektronik imza ile imzalanmıştır. Belge doğrulama kodu: 761D8BCB-D415-4AA7-AB58-556A79F87EC7. Belge doğrulama adresi: https://www.turkiye.gov.tr/saglik-bakanligi-ebys
 
 Üniversiteler Mah. Dumlupınar Bulvarı Şehit Mehmet Bayraktar Cad. No:9 Kat 1 Çankaya/Ankara 06800. Telefon No: 0(312) 565 50 00. İnternet Adresi: https://www.saglik.gov.tr/. Bilgi için: Münüre YILMAZ, Hemşire. Telefon No: 03125655161

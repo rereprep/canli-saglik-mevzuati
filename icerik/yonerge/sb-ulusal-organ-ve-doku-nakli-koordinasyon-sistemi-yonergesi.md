@@ -382,3 +382,6 @@ Ek: 6 Alıcı İzleme Formu
 Ek: 7 Kadavradan Böbrek Dağıtımı Puanlama Tablosu
 Ek: 8 Acil Hasta Bildirim Formu
 Ek: 9 Aile İzin Formu
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=131)).</i>
+

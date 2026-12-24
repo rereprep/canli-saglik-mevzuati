@@ -332,4 +332,4 @@ b) Grup 2, grup 3 veya grup 4’te yer alan biyolojik etkenlerin kullanılması 
 
 **MADDE 21 –** (1) Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.
 
-**Yönetmeliğin eklerini görmek için tıklayınız**
+**Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.18485%20ek.doc)**

@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Yönetmelik
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/TRSM_ve_CIM_Izleme.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliği (İl Sağlık Müdürlüğü)

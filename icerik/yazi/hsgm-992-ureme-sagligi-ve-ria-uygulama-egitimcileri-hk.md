@@ -67,4 +67,6 @@ Ekler: 1) 11 Mayıs 2006 gün ve 754 sayılı Makam Olur’u (1 sayfa)
 
 3) 94/6192 Karar Sayılı Bakanlar Kurulu Kararının İlgili Bölümü (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ureme_Sagligi_ve_RIA_Uygulama_Egitimcileri_Hk.pdf)).</i>
+
 Dağıtım: 81 İl Valiliği (İl Sağlık Müdürlükleri)

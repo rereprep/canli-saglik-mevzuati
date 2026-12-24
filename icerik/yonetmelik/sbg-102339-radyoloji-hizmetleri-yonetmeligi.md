@@ -498,7 +498,7 @@ f) Radyoloji merkezlerinde ve ünitelerde tanıtım ve bilgilendirme konusunda i
 
 <i>(2) 22/5/2024 tarihli ve 32553 sayılı Resmî Gazete’de yayımlanan değişiklik ile Yönetmeliğin 8</i> inci maddesine altıncı fıkradan sonra gelmek üzere fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.
 
-<i>(3) 22/5/2024 tarihli ve 32553 sayılı Resmî Gazete’de yayımlanan değişiklik ile Yönetmeliğin 11</i> inci maddesine dördüncü fıkradan sonra gelmek üzere fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir. Ekleri için tıklayınız.
+<i>(3) 22/5/2024 tarihli ve 32553 sayılı Resmî Gazete’de yayımlanan değişiklik ile Yönetmeliğin 11</i> inci maddesine dördüncü fıkradan sonra gelmek üzere fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir. Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39497-EK.zip).
 
 **Yönetmeliğin Yayımlandığı Resmî Gazete’nin**
 

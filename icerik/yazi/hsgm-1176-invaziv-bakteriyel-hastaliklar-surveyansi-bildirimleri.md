@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdür Yardımcısı
 
 Ek: Harita (2 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Invaziv_Bakteriyel_Hastaliklar_Surveyansi_Bildirimleri.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

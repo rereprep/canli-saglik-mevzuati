@@ -43,6 +43,8 @@ Ek:
 1- Makam Oluru (1 Sayfa)
 2- Kılavuz (220 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Aile_Hekimligi_Tarama_ve_Takip_Katsayisina_Iliskin_Yonerge_EKi_Kilavuz_Degisikligi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

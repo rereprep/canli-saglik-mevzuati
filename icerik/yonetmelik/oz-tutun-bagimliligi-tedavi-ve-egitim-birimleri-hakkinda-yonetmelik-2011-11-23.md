@@ -310,7 +310,7 @@ yerine getirilir.
 
 **MADDE 23 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.15510-ek.doc).**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

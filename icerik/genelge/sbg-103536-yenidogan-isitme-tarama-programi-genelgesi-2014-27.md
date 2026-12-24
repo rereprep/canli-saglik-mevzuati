@@ -76,6 +76,8 @@ EKLER:
 1. Yenidoğan İşitme Taraması Uygulama Rehberi (13 sayfa)  
 2. Ulusal Yenidoğan İşitme Tarama Programı Yazılımı Kullanım Kılavuzu (http://isitmetarama.saglik.gov.tr)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103536/yenidogan-isitme-tarama-programi-genelgesi-201427.html)).</i>
+
 DAĞITIM:
 
 Gereği: 81 İl Valiliği  

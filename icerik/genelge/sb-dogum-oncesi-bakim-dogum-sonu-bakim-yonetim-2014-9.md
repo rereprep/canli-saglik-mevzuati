@@ -39,6 +39,8 @@ EKLER:
 1- Doğum Öncesi Bakım Yönetim Rehberi (44 Sayfa)  
 2- Doğum Sonu Bakım Yönetim Rehberi (56 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=747)).</i>
+
 ### DAĞITIM:  
 **Gereği:**  
 81 İl Valiliği (İl Sağlık Müdürlüğü)  

@@ -9,7 +9,7 @@ rg_sayi: "23765"
 birim: "Tarım ve Köyişleri Bakanlığı ile Sağlık Bakanlığı"
 kaynak: "Resmî Gazete (ilk yayımlanan metin)"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi"]
-kaynak_url: "https://www.resmigazete.gov.tr/arsiv/23765.pdf"
+kaynak_url: "https://www.resmigazete.gov.tr/arsiv/23765.pdf#page=16"
 ek_kaynaklar: ["https://kms.kaysis.gov.tr/Home/Goster/151335"]
 durum: "yürürlükte"
 ocr: true
@@ -17,6 +17,8 @@ kontrol_edildi: true
 ---
 
 ### TÜRK GIDA KODEKSİ SAKIZ TEBLİĞİ
+
+(Tebliğ No: 99/4)
 
 #### Amaç
 
@@ -36,7 +38,7 @@ kontrol_edildi: true
 
 a) Sakız; sakız mayası, diğer bileşenler, izin verilen katkı ve aroma maddeleri ile tekniğine uygun olarak şekerli veya şekersiz hazırlanan ürünleri,
 
-b) Sakız mayası; gıdaya uygun elastomer, reçine, vinil polimer, parafin, mikrokristalize vaks, bitkisel yağ ve izin verilen katkı maddeleri ile tekniğine uygun olarak hazırlanan ürünleri.
+b) Sakız mayası; gıdaya uygun elastomer, reçine, vinil polimer, parafin, mikrokristalize vaks, bitkisel yağ ve izin verilen katkı maddeleri ile tekniğine uygun olarak hazırlanan ürünleri,
 
 c) Şeker; sakızların hazırlanmasında kullanılan, sakkaroz, glukoz, fruktoz, glukoz şurubu, fruktoz şurubu veya invert şeker şurubunu,
 
@@ -72,7 +74,7 @@ b) Sakız mayası oranı tatlandırıcı içermeyen şekersiz sakızlarda ağır
 
 a) Sakızların ambalajlanmasında Türk Gıda Kodeksi Yönetmeliği'nin 9 uncu bölümüne uygun ambalaj materyaleri kullanılmalıdır.
 
-b) Sakızların etiketleme-işaretlemesi Türk Gıda Kodeksi Yönetmeliği'nin 9 uncu bölümüne uygun olmalıdır,
+b) Sakızların etiketleme-işaretlemesi Türk Gıda Kodeksi Yönetmeliği'nin 9 uncu bölümüne uygun olmalıdır.
 
 c) Bileşiminde farklılık yapıldığı beyan edilen sakızlarda, 15 gr sakız Türk Gıda Kodeksi Yönetmeliği'nin 21 no'lu ekinde yer alan beyan koşullarını karşılamalıdır.
 
@@ -92,7 +94,7 @@ c) Bileşiminde farklılık yapıldığı beyan edilen sakızlarda, 15 gr sakız
 
 **Madde 14 –** Bu Tebliğe ait hükümler; 24/6/1995 tarihli ve 560 sayılı Kanun Hükmünde Kararnameye göre Tarım ve Köyişleri Bakanlığı ve Sağlık Bakanlığınca denetlenir.
 
-#### Geçici madde 1- Halen faaliyet gösteren ve bu Tebliğ kapsamında yer alan ürünleri üreten ve satan işyerleri yayımı tarihinden itibaren 1 yıl içinde bu Tebliğ hükümlerine uymak zorundadır. Bu süre içinde gerekli düzenlemeleri yapmayan işyerleri ve satış yerlerinin faaliyetlerine izin verilmez. Bu işyerleri hakkında 24/6/1995 tarihli ve 560 sayılı Kanun Hükmünde Kararname hükümlerine göre yasal işlem yapılır.
+**Geçici madde 1 –** Halen faaliyet gösteren ve bu Tebliğ kapsamında yer alan ürünleri üreten ve satan işyerleri yayımı tarihinden itibaren 1 yıl içinde bu Tebliğ hükümlerine uymak zorundadır. Bu süre içinde gerekli düzenlemeleri yapmayan işyerleri ve satış yerlerinin faaliyetlerine izin verilmez. Bu işyerleri hakkında 24/6/1995 tarihli ve 560 sayılı Kanun Hükmünde Kararname hükümlerine göre yasal işlem yapılır.
 
 #### Yürürlük
 

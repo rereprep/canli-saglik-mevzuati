@@ -122,6 +122,8 @@ Ekler:
 1- Protokol Taslağı (1 Adet-2 sayfa)
 2- Muhasebeleştirme Örnekleri (11 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103616/kamu-idarelerine-bagli-saglik-kurum-ve-kuruluslarinin-birbirlerinden-yapacaklari-mal-ve-hizmet-alimlari-genelgesi-201801.html)).</i>
+
 DAĞITIM
 Gereği:
 81 İl Valiliği (İl Sağlık Müdürlüğü)

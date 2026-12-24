@@ -8633,7 +8633,7 @@ yürürlüğe girer.
 
 Tebliğ olunur.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.17229-EK.zip)**
 
 <i>___________________________</i>
 

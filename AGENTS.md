@@ -29,6 +29,7 @@ Bu dosyayı ve handoff.md'nin son bölümlerini işe başlamadan oku. Başka bir
 - Künyede tek ana kaynak olsun: mevzuat.gov.tr'de güncel metin varsa kaynak_url odur (kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"). İlk yayım ve değişiklik RG bağlantılarını tablodaki sayı hücresine koy, ek_kaynaklar'da yineleme.
 - Değişikliği elle işlemeden önce metni mevzuat.gov.tr'deki güncel metinle karşılaştır; orada listelenen bütün değişikliklerin ve metin içindeki tabloların bizde de bulunduğunu doğrula.
 - Bütün yönetmelik ve tebliğleri bir arada denetlemek için: python3 araclar/mevzuat_karsilastir.py (ayda bir; dosya değiştirmez, eksik satırları ve işlenmemiş değişiklikleri yazar). Kitaptan ya da eski Bakanlık sayfasından alınmış metinlerin asıl kaynağı mevzuat.gov.tr olarak bağlandı; ekler kitaptan geliyorsa kaynakta "; ekler: …" yazar.
+- Belgenin eki sitede yoksa ek listesinin altına bağlantılı, italik bir not koy: ek ayrı dosyaysa "Ek dosyaları: [ad](url)", kaynak PDF'in içindeyse "Ek için [resmî kaynağa bakınız](url#page=N).", kaynakta da yoksa "Ekin metni kaynak belgede yer almıyor ([resmî kaynak](url)).". Bağlantısız "tıklayınız" bırakma. mevzuat.gov.tr'de tebliğ ekleri de /MevzuatMetin/yonetmelik/ klasöründedir; /MevzuatMetin/teblig/ adresleri açılmaz. Olmayan dosya 200 kodlu bir HTML sayfasıyla yanıtlanır, bu yüzden içerik türüne de bak.
 - Yürürlüğü ileri tarihli değişikliklerde resmî metindeki "(5) Bu değişiklik 1/1/2027 tarihinde yürürlüğe girer." dipnotunu koru.
 
 ## Birleştirilen kopyalar: önceki metin mi, aynı metin mi?

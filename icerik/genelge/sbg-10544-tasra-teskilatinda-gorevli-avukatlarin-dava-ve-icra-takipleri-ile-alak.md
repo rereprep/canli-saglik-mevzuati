@@ -67,6 +67,8 @@ Müsteşar
 
 EK-1 Genel Vekaletname ve
 
+<i>Ekin metni sitede yer almıyor ([resmî kaynak](https://dosyasb.saglik.gov.tr/Eklenti/402/0/tasra-teskilatinda-gorevli-avukatlarin-dava-ve-icra-takipleri-ile-alakali-olarak-tesis-edecekleri-is-ve-islemlerdoc.doc)).</i>
+
 vekil listesi
 
 #### Dağıtım:

@@ -190,8 +190,8 @@ Alt solunum yolu enfeksiyon bulguları olan hastalardan alınacak örnek tipleri
 **NOT:** Laboratuvarlara domuz gribi şüpheli numune gönderilmesi durumunda; laboratuvar ile temasa geçilmesi ve gelecek örneğin tahmini varış saatinin bildirilmesi, mesai saati dışı ve tatil günlerinde organizasyonun yapılabilmesi açısından önem arz etmektedir.
 
 Ekler:
-1- Olası Vaka Bildirimi ve Laboratuvar Formu (boş form; ek için resmî kaynağa bakınız.)
-2- İl Pandemi Planı Hazırlıklılık Kontrol Listesi (boş form; ek için resmî kaynağa bakınız.)
-3- Laboratuvarlara Örnek Gönderecek İllerin Listesi (tablo eki; ek için resmî kaynağa bakınız.)
-4- Numune Gönderilecek Laboratuvarların İl Dağılımı (harita eki; ek için resmî kaynağa bakınız.)
-5- Domuz Gribi Vaka Yönetim Şeması (ek için resmî kaynağa bakınız.)
+1- Olası Vaka Bildirimi ve Laboratuvar Formu (boş form; ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/128795#page=8).)
+2- İl Pandemi Planı Hazırlıklılık Kontrol Listesi (boş form; ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/128795#page=8).)
+3- Laboratuvarlara Örnek Gönderecek İllerin Listesi (tablo eki; ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/128795#page=8).)
+4- Numune Gönderilecek Laboratuvarların İl Dağılımı (harita eki; ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/128795#page=8).)
+5- Domuz Gribi Vaka Yönetim Şeması (ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/128795#page=8).)

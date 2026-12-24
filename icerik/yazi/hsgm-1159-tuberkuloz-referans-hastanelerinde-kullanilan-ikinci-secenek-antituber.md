@@ -69,6 +69,8 @@ Ek:
 
 5 - Tüberküloz Referans Hastanesi Akış Şeması
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Tuberkuloz_Referans_Hastanelerinde_Kullanilan_Ikinci_Secenek_Anti-Tuberkuloz_Ilaclarin_Ikmali.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

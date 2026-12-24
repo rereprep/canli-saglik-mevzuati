@@ -35,6 +35,8 @@ Genel Müdür
 
 Ek: Türkiye Sağlık Hizmeti ile İlişkili Enfeksiyonları Önleme ve Kontrol Programı 2025-2029
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Turkiye_Saglik_Hizmeti_ile_Iliskili_Enfeksiyonlar_SHIE_Onleme_ve_Kontrol_Programi_2025-2029.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

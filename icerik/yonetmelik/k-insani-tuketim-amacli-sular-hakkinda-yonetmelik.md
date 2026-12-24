@@ -807,7 +807,7 @@ Bu Yönetmeliğin 10 uncu maddesinin beşinci fıkrasındaki suyun debisine ve b
 
 **Madde 53 –** Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Yönetmeliğin eklerini görmek için tıklayınız
+Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.7510%20ek.doc)
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

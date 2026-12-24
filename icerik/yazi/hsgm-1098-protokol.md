@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdür Yardımcısı
 
 Ek: Sağlık Koruma Bandı Protokolü (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Protokol.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

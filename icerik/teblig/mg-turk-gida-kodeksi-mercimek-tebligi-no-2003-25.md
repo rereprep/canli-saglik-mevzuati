@@ -10,7 +10,7 @@ birim: "Tarım ve Köyişleri Bakanlığı ile Sağlık Bakanlığı"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40434&MevzuatTur=9&MevzuatTertip=5"
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.40434-ek.doc"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.40434-ek.doc"]
 durum: "yürürlükte"
 ---
 
@@ -158,7 +158,7 @@ Etikette “Türk Gıda Kodeksi Yönetmeliği” nin Etiketleme ve İşaretleme 
 
 **Madde 17 –** Bu Tebliğ hükümlerini Tarım ve Köyişleri Bakanı ile Sağlık Bakanı yürütür.
 
-Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.40434-ek.doc).
+Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.40434-ek.doc).
 
 _______________
 

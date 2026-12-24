@@ -144,4 +144,4 @@ g) Koruyucu dolap üzerinde OED’nin kullanım talimatları görsel ve yazılı
 
 **MADDE 11 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Eki için tıklayınız**
+**Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42840%20EK.docx)**

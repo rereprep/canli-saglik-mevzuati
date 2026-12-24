@@ -41,6 +41,8 @@ Ek:
 
 2 - Koordinatör İsim Bildirim formu.xlsx
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ust_Yazi_Aile_Hekimligi_Hizmet_Ici_Egitimleri_2.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (Sağlık Müdürlüğü)

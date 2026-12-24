@@ -46,5 +46,7 @@ Halk Sağlığı Genel Müdürü
 Ek:
 Diyanet İşleri Başkanlığı yazısı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Zemzem_Suyu_Adi_Altinda_Niteligi_Bilinmeyen_Sular_1.pdf)).</i>
+
 Dağıtım:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

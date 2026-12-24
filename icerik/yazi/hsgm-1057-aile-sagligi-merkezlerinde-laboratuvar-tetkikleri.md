@@ -45,6 +45,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Aile Sağlığı Merkezlerinde İstenilecek Tetkik Listesi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Aile_Sagligi_Merkezlerinde_Laboratuvar_Tetkikleri.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

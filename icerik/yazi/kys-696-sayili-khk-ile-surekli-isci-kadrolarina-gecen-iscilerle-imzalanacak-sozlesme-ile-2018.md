@@ -45,7 +45,7 @@ Ek-1 Mülga Çalışma ve Sosyal Güvenlik Bakanlığının Resmî İnternet Sit
 
 Ek-2 Sağlık Bakanlığı Belirsiz Süreli İş Sözleşmesi
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/143571#page=2).</i>
 
 EK-I
 

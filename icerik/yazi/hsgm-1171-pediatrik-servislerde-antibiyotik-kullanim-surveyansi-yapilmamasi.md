@@ -37,6 +37,8 @@ Genel Müdür
 
 Ek: Pediatrik Servislerde AKS Veri Girişi Yapılan Hastaneler Listesi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Pediatrik_Servislerde_Antibiyotik_Kullanim_Surveyansi_Yapilmamasi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

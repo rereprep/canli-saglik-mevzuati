@@ -42,6 +42,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: İller Arası Çapraz Denetim Usul ve Esasları
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Iller_Arasi_Capraz_Denetim_Uygulamasi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Sağlık Müdürlüğü

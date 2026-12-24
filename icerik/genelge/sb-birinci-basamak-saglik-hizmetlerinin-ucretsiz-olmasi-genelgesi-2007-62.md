@@ -70,6 +70,8 @@ Müsteşar V.
 Ek-1: Liste (1 sayfa)  
 Ek-2: Form Örneği (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=510)).</i>
+
 ### DAĞITIM:
 **Gereği:**  
 A Planı

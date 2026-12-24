@@ -223,4 +223,4 @@ Prof. Dr. Eyüp GÜMÜŞ
 Bakan a.
 Müsteşar
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://dosyamerkez.saglik.gov.tr/Eklenti/2683/0/20153genelgepdf.pdf#page=7).</i>

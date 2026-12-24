@@ -8,7 +8,7 @@ kaynak: "T.C. Sağlık Bakanlığı internet sitesi (saglik.gov.tr)"
 kaynak_url: "https://www.saglik.gov.tr/TR-11151/birinci-basamak-saglik-hizmetlerinde-lojman-tahsisi-hakkinda-genelge.html"
 ---
 
-Genelge İçin Tıklayınız T.C SAĞLIK BAKANLIĞI Temel Sağlık Hizmetleri Genel Müdürlüğü
+Genelge İçin [Tıklayınız](https://dosyasb.saglik.gov.tr/Eklenti/1258/0/lojmangenelgesidoc.doc) T.C SAĞLIK BAKANLIĞI Temel Sağlık Hizmetleri Genel Müdürlüğü
 
 Sayı : B.10.0.TSH.0.20.00.06
 

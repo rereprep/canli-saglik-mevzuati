@@ -67,6 +67,8 @@ EKLER:
 
 4- İlgi (c) yazı eki tablo
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/HEMODIYALIZ_COZELTILERININ_DILUSYONUNDA_KULLANILAN_SULARIN_ANALIZLERI.pdf)).</i>
+
 DAĞITIM:
 
 Gereği:

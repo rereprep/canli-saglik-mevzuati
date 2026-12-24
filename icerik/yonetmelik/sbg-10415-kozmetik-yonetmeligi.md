@@ -593,7 +593,7 @@ b) Sorumlu kişinin 28 inci maddenin birinci fıkrasında belirtilen süre zarf�
 
 **MADDE 40 –** (1) Bu Yönetmelik hükümlerini Türkiye İlaç ve Tıbbî Cihaz Kurumu Başkanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.40405-Ek.docx).**
 
 **Yönetmeliğin Yayımlandığı Resmî Gazete’nin**
 

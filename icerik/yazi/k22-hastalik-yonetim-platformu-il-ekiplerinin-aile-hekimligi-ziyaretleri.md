@@ -44,6 +44,8 @@ Ek:
 2- Aile Hekimliği Ziyareti Soru Listesi (Ek-2)
 3- İl Anket Sayısı (Ek-3)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/birimler/aile-hekimligi-egitim-ve-izleme-db/Dokumanlar/Rehberler/MEVZUAT_KITABI_2022.pdf#page=593)).</i>
+
 Dağıtım:
 
 Gereği:

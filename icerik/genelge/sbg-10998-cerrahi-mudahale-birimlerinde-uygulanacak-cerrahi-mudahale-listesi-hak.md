@@ -40,3 +40,6 @@ Ek-1 : Cerrahi Müdahale Birimlerinde Uygulanacak Cerrahi Müdahale Listesi
 Ek-2 : Cerrahi Müdahale Birimlerinde Bulundurulması Gerekli Asgari Malzemeler
 
 Ek-3 : Bulundurulması Zorunlu Asgari İlaç Listesi
+
+<i>Ek dosyaları: [Ekler](https://dosyasb.saglik.gov.tr/Eklenti/984/0/eklerxls.xls), [Ek görsel](https://dosyasb.saglik.gov.tr/Eklenti/985/0/resim-032jpg.jpg)</i>
+

@@ -275,4 +275,4 @@ b) Aracı kuruluş tarafından;
 
 **MADDE 19 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42376-Ek.zip).**

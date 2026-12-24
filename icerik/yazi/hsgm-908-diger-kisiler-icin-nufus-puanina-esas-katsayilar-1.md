@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü V.
 
 Ek: Diğer Kişiler İçin Nüfus Puanına Esas Katsayılar (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Diger_Kisiler_Icin_Nufus_Puanina_Esas_Katsayilar-1.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

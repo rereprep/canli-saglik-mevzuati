@@ -35,6 +35,8 @@ Bulaşıcı Hastalıklar ve Erken Uyarı Daire Başkanı
 
 Ek: Antimikrobiyal Direnç Farkındalık Bulmaca Kitabı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ust_Yazi_Antimikrobiyal_Direnc_AMR_Farkindalik_Haftasi_Kapsaminda_Hazirlanan_Bulmaca_Kitabi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

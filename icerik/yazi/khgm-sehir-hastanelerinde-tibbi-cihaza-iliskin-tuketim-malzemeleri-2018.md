@@ -63,7 +63,7 @@ Gereği:
 
 Valilikler
 
-Şehir hastaneleri müşavir firmaları ve yüklenici şirketleri (liste için resmî kaynağa bakınız.)
+Şehir hastaneleri müşavir firmaları ve yüklenici şirketleri (liste için [resmî kaynağa bakınız](https://dosyamerkez.saglik.gov.tr/Eklenti/27442/0/sehir-hastanelerinde-tibbi-cihaza-iliskin-tuketim-malzemeleriustyazipdf.pdf).)
 
 Bilgi:
 

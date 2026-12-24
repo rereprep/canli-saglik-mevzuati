@@ -239,4 +239,4 @@ h) Uzaktan sağlık hizmeti sunumu esnasında elde edilen kişisel veriler, ilgi
 
 **MADDE 20 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39363-EK.zip)**

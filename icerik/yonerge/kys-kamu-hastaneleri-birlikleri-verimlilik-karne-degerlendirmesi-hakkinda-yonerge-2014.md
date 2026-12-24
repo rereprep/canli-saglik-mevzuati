@@ -311,4 +311,4 @@ GEÇİCİ MADDE: 2014 Değerlendirmesinde Başarı grubu düşen Birlik ve Sağl
 
 **MADDE 15 –** (1) Bu Yönerge hükümlerini Kurum Başkanı yürütür.
 
-Karne gösterge kartları için resmî kaynağa bakınız.
+Karne gösterge kartları için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/24384#page=7).

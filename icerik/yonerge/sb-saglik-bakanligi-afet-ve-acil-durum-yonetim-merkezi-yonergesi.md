@@ -458,4 +458,4 @@ Son Hükümler
 **MADDE 26 –** (1) Bu Yönerge hükümlerini Sağlık Bakanı yürütür.
 
 Ekler:
-SAKOM ve İl SAKOM çalışma şeması, haberleşme araç-gereç ve malzeme tabloları, ceride ve mesaj formları, afet kriterleri ile rapor ve bilgi notu formları için resmî kaynağa bakınız.
+SAKOM ve İl SAKOM çalışma şeması, haberleşme araç-gereç ve malzeme tabloları, ceride ve mesaj formları, afet kriterleri ile rapor ve bilgi notu formları için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/207901#page=11).

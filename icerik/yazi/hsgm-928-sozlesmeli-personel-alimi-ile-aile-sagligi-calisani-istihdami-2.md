@@ -41,6 +41,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Aile Sağlığı Çalışanı Pozisyon Tespiti
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Sozlesmeli_Personel_Alimi_Ile_Aile_Sagligi_Calisani_Istihdami-2.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

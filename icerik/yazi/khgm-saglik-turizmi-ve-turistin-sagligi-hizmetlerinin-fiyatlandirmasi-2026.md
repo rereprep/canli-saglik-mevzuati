@@ -51,6 +51,8 @@ Genel Müdür Yardımcısı
 
 Ek: İlgi (ç) kayıtlı Makam Oluru
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/57049/0/ustyazisaglik-turizmi-ve-turistin-sagligihizmetlerinin-fiyatlandirmasipdf.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

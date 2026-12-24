@@ -9,7 +9,7 @@ birim: "Sağlık Bakanlığı"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15790&MevzuatTur=9&MevzuatTertip=5"
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.15790%20ek.doc"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.15790%20ek.doc"]
 durum: "yürürlükte"
 ---
 
@@ -27,4 +27,4 @@ TIBBİ CİHAZ YÖNETMELİĞİ KAPSAMINDA UDEM ULUSLAR ARASI BELGELENDİRME DENET
 
 **MADDE 3 –** (1) Bu Tebliğ hükümlerini Sağlık Bakanı yürütür.
 
-Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.15790%20ek.doc)
+Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.15790%20ek.doc)

@@ -55,6 +55,8 @@ Halk Sağlığı Genel Müdür Yardımcısı V.
 
 Ek: Tablo (1 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Mobil_Saglik_Hizmetleri_Kirsal_Nufus_Calismasi_1.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

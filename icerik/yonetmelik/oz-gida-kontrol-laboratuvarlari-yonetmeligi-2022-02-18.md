@@ -670,7 +670,7 @@ e) Raporda mevzuatın gerektirdiği durumlarda geri alma sonuçları, ölçüm b
 
 **MADDE 32 –** (1) Bu Yönetmelik hükümlerini Tarım ve Orman Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39375-EK.doc)**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

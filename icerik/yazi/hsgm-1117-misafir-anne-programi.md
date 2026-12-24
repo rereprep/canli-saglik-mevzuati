@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Kışa Hazırlık Bilgi Notu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Misafir_Anne_Programi_1.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

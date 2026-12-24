@@ -36,6 +36,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: SAGEB_Uygulama_Rehberi_2024 .pdf
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/SAGEB_Uygulama_Rehberi_Duzenleme.pdf)).</i>
+
 Dağıtım:
 
 81 İl Sağlık Müdürlüğü

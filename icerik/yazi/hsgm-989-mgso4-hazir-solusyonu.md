@@ -43,6 +43,8 @@ EK:
 
 1-Türkiye İlaç ve Tıbbi Cihaz Kurumu'nun 27.09.2017 tarihli yazısı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/MgSO4_Hazir_Solusyonu_81_il_yazisi.pdf)).</i>
+
 DAĞITIM:
 
 Gereği:

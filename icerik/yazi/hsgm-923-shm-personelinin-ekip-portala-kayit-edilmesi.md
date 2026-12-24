@@ -41,6 +41,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Entegre Kurumsal İşlem Platformu (Ekip) Sağlıklı Hayat Merkezi Kullanıcı Kılavuzu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/SHM_Personelinin_EKIP_Portala_Kayit_Edilmesi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

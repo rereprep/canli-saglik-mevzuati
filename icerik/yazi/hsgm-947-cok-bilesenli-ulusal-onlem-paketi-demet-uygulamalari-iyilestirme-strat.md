@@ -39,6 +39,8 @@ Ek:
 
 2 - Ulusal Önlem Paketi (Demet) Uygulamaları Posterleri
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Cok_Bilesenli_Ulusal_Onlem_Paketi_Demet_Uygulamalari_Iyilestirme_Stratejisi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

@@ -86,6 +86,8 @@ Bakan Yardımcısı
 **EKLER:**  
 1) Bebek ve Küçük Çocuk Beslenme Programları Uygulama Rehberi (31 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf)).</i>
+
 **DAĞITIM:**  
 A Planı
 

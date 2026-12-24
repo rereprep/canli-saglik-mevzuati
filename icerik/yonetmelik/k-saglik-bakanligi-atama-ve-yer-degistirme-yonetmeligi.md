@@ -419,7 +419,7 @@ _______
 
 <i>(5) Danıştay İkinci Dairesinin 5/5/2025 tarihli ve Esas No:2024/5198 sayılı kararı ile “Eşi, 2547 sayılı Kanun kapsamında kurulan Devlet üniversitelerinde öğretim üyesi ve öğretim görevlisi olanlar ile vakıf yükseköğretim kurumlarında tam zamanlı profesör ve doçent olarak görev yapanların ataması eşinin görev yaptığı yere yapılır.” ibaresindeki eksik düzenlemenin yürütmesinin durdurulmasına karar verilmiştir.</i>
 
-**Eki için tıklayınız.**
+**Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.17232-ek.doc).**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

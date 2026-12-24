@@ -198,4 +198,4 @@ m) Diğer Bilgiler.
 
 **MADDE 11 –** (1) Bu Yönetmelik hükümlerini Çevre ve Orman Bakanı, Sağlık Bakanı ve Tarım ve Köyişleri Bakanı müştereken yürütür.
 
-Ekleri İçin Tıklayınız
+Ekleri İçin [Tıklayınız](https://www.resmigazete.gov.tr/eskiler/2008/12/20081226M1-3-1.doc)

@@ -270,4 +270,4 @@ d) Entegre ilçe hastanelerinde acil sağlık hizmetleri, hasta yoğunluğuna ve
 
 **MADDE 20 –** (1) Bu Tebliğ hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için tıklayınız.
+Ekleri için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2009/10/20091016-16-1.rar).

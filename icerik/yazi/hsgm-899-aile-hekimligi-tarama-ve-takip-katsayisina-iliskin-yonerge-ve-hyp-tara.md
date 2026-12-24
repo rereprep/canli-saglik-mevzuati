@@ -38,6 +38,8 @@ Ek:
 1 - Aile Hekimliği Tarama ve Takip Katsayısına İlişkin Yönerge
 2 - Hastalık Yönetim Platformu (HYP) Tarama ve Takip Kılavuzu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Aile_Hekimligi_Tarama_ve_Takip_Katsayisina_Iliskin_Yonerge_ve_HYP_Tarama_ve_Takip_Kilavuzu.pdf)).</i>
+
 Dağıtım:
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğüne)

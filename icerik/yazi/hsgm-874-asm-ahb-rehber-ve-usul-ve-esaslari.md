@@ -47,6 +47,8 @@ Ek:
 
 2 - ASM-AHB İzleme ve Değerlendirme Rehberi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/ASM-AHB_Rehber_ve_Usul.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

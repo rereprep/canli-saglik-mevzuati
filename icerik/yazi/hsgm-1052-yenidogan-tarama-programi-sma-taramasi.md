@@ -45,6 +45,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: SMA Yeni Akış Şeması
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Yenidogan_Tarama_Programi_SMA_Taramasi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

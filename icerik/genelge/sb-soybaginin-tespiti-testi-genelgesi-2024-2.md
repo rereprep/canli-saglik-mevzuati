@@ -114,6 +114,8 @@ EKLER:
 5. Numune Kabul Kriterleri (Ek-5)
 6. Bakanlığımızca Yetkilendirilmiş Genetik Hastalıklar Değerlendirme Merkezleri İsim Listesi (Ek-6)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=147)).</i>
+
 DAĞITIM:
 
 Gereği:

@@ -466,7 +466,7 @@ g) Özel sağlık kuruluşları bünyesinde veya mesleğini serbest olarak icra 
 
 #### Yürütme
 
-**MADDE 21 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür. Ekleri için tıklayınız.
+**MADDE 21 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür. Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.40158-EK.zip).
 
 **Yönetmeliğin Yayımlandığı Resmî Gazete’nin**
 

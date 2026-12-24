@@ -40,6 +40,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Aşı Bildirim Çizelgesi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Is_Sagligi_ve_Guvenligi_Birimlerinde_Asilama_Hizmetleri.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

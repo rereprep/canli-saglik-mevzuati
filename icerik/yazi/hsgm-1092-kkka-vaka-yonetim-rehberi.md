@@ -39,6 +39,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Kırım Kongo Kanamalı Ateşi Vaka Yönetim Rehberi (32 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/KKKA_Vaka_Yonetim_Rehberi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

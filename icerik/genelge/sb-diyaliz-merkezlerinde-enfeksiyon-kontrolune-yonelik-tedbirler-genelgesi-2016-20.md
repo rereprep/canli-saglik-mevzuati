@@ -54,6 +54,8 @@ Müsteşar
 
 EK: Diyaliz Ünite/Merkezleri İçin Enfeksiyon Kontrol Kılavuzu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=153)).</i>
+
 ### DAĞITIM:  
 Gereği:  
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

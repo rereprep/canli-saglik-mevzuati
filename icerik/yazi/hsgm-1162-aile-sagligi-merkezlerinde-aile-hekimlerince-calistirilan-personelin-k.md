@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: ASM'de Aile Hekimlerince Çalıştırılan Personel Kıyafet Esasları
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ust_Yazi_Aile_Sagligi_Merkezlerinde_Aile_Hekimlerince_Calistirilan_Personelin_Kiyafet_Standartlari.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

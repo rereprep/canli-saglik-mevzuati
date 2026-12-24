@@ -263,4 +263,4 @@ Brüt Ek Ödeme Tutarı = Tavan ek ödeme tutarı X unvan katsayısı X sağlık
 
 **MADDE 11 –** (1) Bu Yönerge hükümlerini Bakan yürütür.
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/155638#page=7).</i>

@@ -491,4 +491,4 @@ b) Tetkiki çalışan kurum ve kuruluş isminin ve adresinin tetkik sonuç rapor
 
 **MADDE 32 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için tıklayınız.
+Ekleri için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2020/01/20200110-1-1.pdf).

@@ -50,6 +50,8 @@ Genel Müdür V.
 2- İşletme ruhsatına esas analiz sertifikası örneği  
 3- Sağlık Sertifikası Örneği
 
+<i>Ekin metni sitede yer almıyor ([resmî kaynak](https://dosyasb.saglik.gov.tr/Eklenti/1227/0/genelgedoc.doc)).</i>
+
 ### DAĞITIM:
 
 81 İl Valiliğine

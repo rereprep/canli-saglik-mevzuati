@@ -1032,4 +1032,4 @@ Yukarıda açık kimliği yazılı olan tabip, sadece nöbet hizmetlerini yürü
 
 ### MESUL MÜDÜR
 
-Devamı için tıklayınız
+Devamı için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2008/02/20080215-4-1.rtf)

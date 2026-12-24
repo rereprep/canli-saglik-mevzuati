@@ -338,4 +338,4 @@ daha üst güvenlik ve emniyet tedbirlerinin alınma şartı ile bireysel veya g
 
 **MADDE 18 –** (1) Bu Yönetmelik hükümlerini Refik Saydam Hıfzıssıhha Merkez Başkanlığının bağlı olduğu Bakan yürütür.
 
-**Ekler için tıklayınız**
+**Ekler için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.14314%20ekler.doc)**

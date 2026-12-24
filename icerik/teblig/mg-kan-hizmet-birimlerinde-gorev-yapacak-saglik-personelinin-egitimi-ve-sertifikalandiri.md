@@ -9,7 +9,7 @@ birim: "Sağlık Bakanlığı"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13695&MevzuatTur=9&MevzuatTertip=5"
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.13695-EK.zip"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.13695-EK.zip"]
 durum: "yürürlükte"
 ---
 
@@ -173,4 +173,4 @@ katılır. Eğitim sonucu Bakanlıkça sertifika düzenlenen personel, denetim f
 
 **MADDE 17 –** (1) Bu Tebliğ hükümlerini Sağlık Bakanı yürütür.
 
-Ekler için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.13695-EK.zip).
+Ekler için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.13695-EK.zip).

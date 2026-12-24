@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Genel Yazı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/EAHBlere_Nufus_Aktarimi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

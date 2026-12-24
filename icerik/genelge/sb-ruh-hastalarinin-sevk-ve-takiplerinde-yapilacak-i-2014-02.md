@@ -73,6 +73,8 @@ Müsteşar
 
 Ekler: Formlar (1420, 10) (8 Soyta) 81 İl Valiliği -İt Sağlık Müdürlükleri,
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=728)).</i>
+
 -Halk Sagl gi Müdürluklerl,
 
 -Katina Hastaneleri Birlikleri

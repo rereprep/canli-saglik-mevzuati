@@ -38,6 +38,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Bebek Çocuk Bilgileri
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Valilik_Oluru_Ile_SMA_Bagis_Kampanyasina_Basvuran_Bebek_Cocuk_Bilgileri.pdf)).</i>
+
 Dağıtım:
 
 81 İL VALİLİĞİNE

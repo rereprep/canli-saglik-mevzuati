@@ -173,4 +173,4 @@ Bakan a.
 
 Müsteşar
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://dosyamerkez.saglik.gov.tr/Eklenti/41516/0/3--ash-personelinin-adli-vakalardaicisleri-saglik-bakanligi-isbirligi-protokolupdf.pdf#page=4).</i>

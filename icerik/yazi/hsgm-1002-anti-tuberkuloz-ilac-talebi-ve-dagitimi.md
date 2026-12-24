@@ -73,6 +73,8 @@ Ek:
 
 15 - İş Akış Şemaları
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ust_Yazi_Anti-tuberkuloz_Ilac_Talebi_ve_Dagitimi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

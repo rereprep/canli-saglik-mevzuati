@@ -734,7 +734,7 @@ yürürlüğe girer.
 
 **MADDE 29 –** (1) Bu Yönetmelik hükümlerini Çevre ve Şehircilik Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.20644-Ek.docx).**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

@@ -282,4 +282,4 @@ f) Birim sorumlusu veya koordinatör hekimin vereceği diğer görevleri yapmak.
 
 **MADDE 27 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.38662-Ek.docx)**

@@ -41,6 +41,8 @@ Ek:
 
 2 - Sözleşmeli Aile Hekimlerine Verilecek Aile Hekimliği Uzmanlık Eğitimi Usul ve Esasları
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/sahu_usul_esaslari.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

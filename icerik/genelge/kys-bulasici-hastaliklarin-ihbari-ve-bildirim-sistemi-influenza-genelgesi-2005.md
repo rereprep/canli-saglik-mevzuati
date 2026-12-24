@@ -177,4 +177,4 @@ Refik Saydam Hıfzıssıhha Merkezi Başkanlığı, Viroloji Laboratuvar Şefli�
 
 (Tel: 0 312 435-5680/1261; e-mail: rsvir@saglik.gov.tr)
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/128793#page=6).</i>

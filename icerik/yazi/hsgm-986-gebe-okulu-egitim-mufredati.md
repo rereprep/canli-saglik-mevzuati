@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Gebe Okulu Eğitim Müfredatı (3 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Gebe_Okulu_Egitim_Mufredati.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

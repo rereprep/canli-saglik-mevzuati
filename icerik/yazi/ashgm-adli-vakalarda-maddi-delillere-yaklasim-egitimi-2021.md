@@ -67,4 +67,4 @@ EKLER:
 
 7. Eğitim Afişi (1 sayfa)
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyaları: [Uygulama Talimatı](https://dosyamerkez.saglik.gov.tr/Eklenti/41523/0/4---ash-personelinin-adli-vakalarda-maddi-delillere-yaklasimiuygulama-talimatipdf.pdf), [Eğitim Programı](https://dosyamerkez.saglik.gov.tr/Eklenti/41524/0/5---ash-personelinin-adli-vakalarda-maddi-delillere-yaklasimiegitim-programipdf.pdf), [Eğitim Kılavuzu](https://dosyamerkez.saglik.gov.tr/Eklenti/41522/0/6---ash-personelinin-adli-vakalarda-maddi-delillere-yaklasimiegitim-kilavuzupdf.pdf), [Değerlendirme Formu](https://dosyamerkez.saglik.gov.tr/Eklenti/41520/0/7--ash-personelinin-adli-vakalarda-maddi-delillere-yaklasimidegerlendirme-formudocx.docx)</i>

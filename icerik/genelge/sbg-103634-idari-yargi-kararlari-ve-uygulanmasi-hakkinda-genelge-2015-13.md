@@ -39,6 +39,8 @@ Müsteşar
 
 EKLER: 1- Tebliğ-Tebellüğ Belgesi (1 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103634/idari-yargi-kararlari-ve-uygulanmasi-hakkinda-genelge-201513.html)).</i>
+
 DAĞITIM:
 1- A Planı (Bağlı kuruluşlar dâhil)
 2- TKHK Başkanlığı (Taşra teşkilatına duyurulmak üzere)

@@ -55,6 +55,8 @@ Ek:
 
 3 - Kontrol Listesi 2024 (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ulusal_Tuberkuloz_Surveyansi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliği, İl Sağlık Müdürlüğü

@@ -35,6 +35,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Teknik Şartname (İlçe SM / TSM ve Bağlı Birimleri)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Birinci_Basamak_Saglik_Kuruluslarinda_Gorev_Yapan_Personelin_Kiyafet_Standartlari.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

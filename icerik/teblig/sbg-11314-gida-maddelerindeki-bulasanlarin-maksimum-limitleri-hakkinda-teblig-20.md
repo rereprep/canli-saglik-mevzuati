@@ -114,7 +114,7 @@ Yürütme
 
 **MADDE 11 –** (1) Bu Tebliğ hükümlerini Tarım ve Köyişleri Bakanı yürütür.
 
-#### Ekler için tıklayınız
+#### Ekler için [tıklayınız](https://www.saglik.gov.tr/TR-11027/tibbi-atiklarin-kontrolu-yonetmeligi-uygulamalari-hakkinda-genelge201075.html)
 
 ### EK – 1
 

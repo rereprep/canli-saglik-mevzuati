@@ -52,6 +52,8 @@ Genel Müdür
 1- SHM İzleme ve Değerlendirme Formu (17 Sayfa)  
 2- SHM İzleme ve Değerlendirme Rehberi (128 Sayfa)  
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf)).</i>
+
 ### DAĞITIM:
 **Gereği:** 81 İl Valiliğine (İl Sağlık Müdürlüğü)  
 **Bilgi:** HSGM Daire Başkanlıklarına

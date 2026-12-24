@@ -309,6 +309,8 @@ Ek 1. Hastane Hizmet Kalite Standartları
 
 Ek 2. ADSM Hizmet Kalite Standartları
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.medlineadana.com.tr/kalite/saglikta-performans-kalite-yonergesi.pdf)).</i>
+
 (Değişik:31/01/2012-4565, 3. Md.) Ek 3. Veri İzleme İndikatör Seti
 
 Ek 4. 112 Hizmet Kalite Standartları

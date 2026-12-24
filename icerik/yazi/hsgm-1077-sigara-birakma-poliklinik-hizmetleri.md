@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Sağlık Hizmetleri Genel Müdürlüğü Yazısı (2 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Sigara_Birakma_Poliklinik_Hizmetleri.pdf)).</i>
+
 Dağıtım:
 
 81 İl Sağlık Müdürlüğüne

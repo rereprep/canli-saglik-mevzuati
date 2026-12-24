@@ -51,4 +51,6 @@ Müsteşar Yardımcısı
 
 EK: Yetkilendirilmiş Aile Hekimliği Sözleşme Belgesi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf)).</i>
+
 **Aile Hekimliği Daire Başkanlığı Uygulama Şubesi**, Mithatpaşa Cad E-Blok No: 3 Sıhhiye/ANKARA. Tlf: (0 312) 585 14 29. Faks: 432 26 65. E-posta adresi: aile@saglik.gov.tr

@@ -482,7 +482,7 @@ s) İlgili mevzuat hükümlerine uygun olarak bakım, onarım, test, kontrol ve 
 
 **MADDE 34 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.41246-ek.zip)**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

@@ -43,6 +43,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Cumhurbaşkanlığı ASM Kiralama İzin Yazısı (2 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Aile_Sagligi_Merkezi_Kiralama_Izni.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

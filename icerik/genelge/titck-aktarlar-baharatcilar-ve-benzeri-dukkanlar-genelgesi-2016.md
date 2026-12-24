@@ -64,6 +64,8 @@ Müsteşar
 
 EK: Aktarlarda, Bah. ve Benzeri Dük. Satılması Mahzurlu ve Tehlikeli olan Maddeler Listesi (71 madde, 2 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.titck.gov.tr/mevzuat/2539)).</i>
+
 DAĞITIM:
 
 81 İl Valiliği

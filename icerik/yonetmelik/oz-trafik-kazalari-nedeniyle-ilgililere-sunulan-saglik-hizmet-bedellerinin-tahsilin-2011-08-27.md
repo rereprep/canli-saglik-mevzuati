@@ -222,7 +222,7 @@ ______________
 
 <i>(4) Bu değişiklik 1/1/2022 tarihinde yürürlüğe girer.</i>
 
-**Yönetmeliğin eklerini görmek için tıklayınız**
+**Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.15259-EK.zip)**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

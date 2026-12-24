@@ -276,7 +276,7 @@ bu Yönetmelik hükümlerine göre sonuçlandırılır.
 
 **MADDE 19 –** (1) Bu Yönetmelik hükümlerini Aile, Çalışma ve Sosyal Hizmetler Bakanı ve Sağlık Bakanı müştereken yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.31274-%20Ek.zip)**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

@@ -239,4 +239,4 @@ e) Sosyal paylaşım ve internet siteleri üzerinden yapılan sağlıkla ilgili 
 
 **MADDE 15 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için tıklayınız
+Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42694%20EK.zip)

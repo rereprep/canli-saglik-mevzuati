@@ -48,7 +48,7 @@ Yukarıda belirtilen konuların ilinizde titizlikle uygulanması hususunda bilgi
 
 Eki: Acil Obstetrik Bakım Yönetim Rehberi
 
-(36 sayfa) tıklayınız....
+(36 sayfa) [tıklayınız](https://dosyasb.saglik.gov.tr/Eklenti/1192/0/aob-duzeltilmisprotokollersonzip.zip)....
 
 Prof. Dr. Nihat TOSUN
 

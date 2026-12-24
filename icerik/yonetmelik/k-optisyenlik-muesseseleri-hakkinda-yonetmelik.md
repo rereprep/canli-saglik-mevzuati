@@ -385,4 +385,4 @@ _____________________
 | 1. | 3/6/2021 | 31500 |
 | 2. | 18/8/2023 | 32283 |
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.19311-ek.docx).**

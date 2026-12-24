@@ -44,5 +44,7 @@ EK-1: Aile Sağlığı Merkezi Denetim Formu
 EK-2: Aile Hekimliği Birimi Denetim Formu  
 EK-3: ASM ve AHB'nin Olağan Dışı Durum, İhbar Ve Şikâyetlerinde Kullanılacak Denetim Formu Ve İnceleme Tutanağı  
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf)).</i>
+
 ### DAĞITIM:
 81 İl Valiliğine

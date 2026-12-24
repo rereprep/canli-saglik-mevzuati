@@ -55,6 +55,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Sağlık Bakanlığı Dosya Transfer Linki
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Saglikli_Menopoz_Okulu.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

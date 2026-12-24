@@ -45,6 +45,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: VSD-17 Aylık çalışma ve ikmal raporu-HVTS Anket Soruları
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/VSD-17_Aylik_Calisma_ve_Ikmal_Raporu.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

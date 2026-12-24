@@ -46,6 +46,8 @@ Genel Müdür
 
 Ek: İlgi Yazılar (2 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Hemoglobinopati_Tarama_Hizmeti_Talasemi_Analizi-870.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

@@ -51,6 +51,8 @@ Müsteşar
 
 EK: Kontrol Listeleri
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103565/diyaliz-merkezlerinde-enfeksiyon-kontrolune-yonelik-tedbirler-2-genelgesi-201707.html)).</i>
+
 DAĞITIM:
 Gereği
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

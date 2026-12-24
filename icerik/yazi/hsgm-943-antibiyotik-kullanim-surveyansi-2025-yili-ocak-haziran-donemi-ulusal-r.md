@@ -35,6 +35,8 @@ Genel Müdür
 
 Ek: Yoğun Bakım Ünitelerinde Antibiyotik Kullanım Sürveyansı (AKS) Ulusal Raporu Ocak-Haziran 2025
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ust_Yazi_Antibiyotik_Kullanim_Surveyansi_2025_Yili_Ocak__Haziran_Donemi_Ulusal_Raporu.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

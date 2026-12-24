@@ -65,6 +65,8 @@ Ek:
 
 2 - Hasta Yönlendirme İşleyiş Algoritması (EK2)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Saglik_Basamaklari_Arasinda_Entegrasyon.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

@@ -48,5 +48,7 @@ Müsteşar V.
 EK:
 Uygulama Rehberi (32 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103495/4207-sayili-kanun-hukumlerinin-uygulanmasi-genelgesi-200944.html)).</i>
+
 DAĞITIM:
 A Planı

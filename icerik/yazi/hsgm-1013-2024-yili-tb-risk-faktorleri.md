@@ -50,6 +50,8 @@ Ek:
 1 - 2024 Yılı Risk Faktörleri Kılavuzu (1 sayfa)
 2 - 2024 Yılı Sağlık Personeli Tablosu (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/2024_Yili_TB_Risk_Faktorleri.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliği, İl Sağlık Müdürlüğü

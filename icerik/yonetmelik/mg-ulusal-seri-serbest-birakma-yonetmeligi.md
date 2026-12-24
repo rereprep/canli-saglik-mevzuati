@@ -353,4 +353,4 @@ o) Sertifika numarası (Ulusal Kontrol Laboratuvarı tarafından verilen numara)
 
 **MADDE 12 –** (1) Bu Yönetmelik hükümlerini Türkiye İlaç ve Tıbbî Cihaz Kurumu Başkanı yürütür.
 
-Ekleri için tıklayınız
+Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.40217-ek.zip)

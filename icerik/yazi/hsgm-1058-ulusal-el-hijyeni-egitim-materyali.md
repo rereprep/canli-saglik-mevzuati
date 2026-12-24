@@ -45,6 +45,8 @@ Ek:
 
 3 - El Hijyeni Eğitici Kılavuzu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Ulusal_El_Hijyeni_Egitim_Materyali.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

@@ -34,6 +34,8 @@ Bu kapsamda, HSL bünyesinde yapılanması gereken Bölge Tüberküloz Tanı Lab
 
 1- Tüberküloz Laboratuvarları Ek-1
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Tuberkluoz_Laboratuvarlari.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliği

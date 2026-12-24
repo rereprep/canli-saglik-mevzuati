@@ -310,4 +310,4 @@ c) Eğitimde kullanılmak üzere günün teknolojisine uygun araç ve gereçler.
 
 **MADDE 29 –** (1) Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.45087-EK.docx).**

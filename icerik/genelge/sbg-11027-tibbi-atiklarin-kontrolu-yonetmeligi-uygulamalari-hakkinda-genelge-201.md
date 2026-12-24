@@ -64,6 +64,8 @@ Ek-1: Tıbbi atık alındı belgesi
 
 Ek-2: Yıllık analiz rapor formu
 
+<i>Ek dosyaları: [Ek-1](https://dosyasb.saglik.gov.tr/Eklenti/1037/0/ek-1xls.xls), [Ek-2](https://dosyasb.saglik.gov.tr/Eklenti/1038/0/ek-2xls.xls)</i>
+
 ### DAĞITIM:
 
 Gereği: A Planı

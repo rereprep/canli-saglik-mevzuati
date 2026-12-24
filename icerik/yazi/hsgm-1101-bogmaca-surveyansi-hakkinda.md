@@ -63,6 +63,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Boğmaca Vakaları
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Bogmaca_Surveyansi_Hakkinda.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğüne)

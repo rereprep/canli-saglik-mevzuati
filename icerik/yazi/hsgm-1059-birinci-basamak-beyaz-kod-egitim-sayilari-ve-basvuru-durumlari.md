@@ -36,6 +36,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: İl Sağlık Müdürlüğü Birinci Basamak Beyaz Kod Eğitim Bildirim Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Birinci_Basamak_Beyaz_Kod_Egitim_Sayilari_ve_Basvuru_Durumlari.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

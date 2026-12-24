@@ -47,4 +47,4 @@ durum: "yürürlükte"
 
 **MADDE 8 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Eki için tıklayınız
+Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.45085-Ek.xlsx)

@@ -63,4 +63,4 @@ Dağıtım:
 
 81 İl Valiliği (İl Sağlık Müdürlükleri)
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyaları: [Tedarik Planlama, Stok ve Lojistik Yönetimi Birimi](https://dosyamerkez.saglik.gov.tr/Eklenti/33647/0/ek-1---tedarik-planlama-stok-ve-lojistik-yonetimi-birimipdf.pdf), [İl Sağlık Müdürlüğü Organizasyon Şeması](https://dosyamerkez.saglik.gov.tr/Eklenti/33648/0/ek-2---il-saglik-mudurlugu-organizasyon-semasipdf.pdf)</i>

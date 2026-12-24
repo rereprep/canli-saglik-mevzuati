@@ -435,4 +435,4 @@ Ek-4 Yapım İşlerinde Hakediş Ödemeleri Ön Mali Kontrol Listesi
 
 Ek-5 Yurtdışı Geçici Görev Harcırahı Ödemeleri Ön Mali Kontrol Listesi
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://www.titck.gov.tr/mevzuat/3556).</i>

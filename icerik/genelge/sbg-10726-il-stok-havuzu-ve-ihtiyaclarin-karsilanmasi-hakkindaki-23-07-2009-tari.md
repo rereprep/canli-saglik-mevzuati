@@ -107,6 +107,8 @@ Ek:
 
 - 2008 yılı itibarıyla geliri 2.500.000-TL.’nin
 
+<i>Ek dosyası: [Kurumlar listesi](https://dosyasb.saglik.gov.tr/Eklenti/601/0/200945genelgeekikurumlarlistesixls.xls)</i>
+
 altında olan kurumlar listesi ( 7 Sayfa)
 
 ### DAĞITIM:

@@ -184,6 +184,8 @@ Müsteşar
 5. Bebek Ölümleri İnceleme Kurul Kararı Formu (1 sayfa)
 6. Yenidoğan Epikriz Formu (7 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103467/bebek-olumleri-izleme-sistemi-genelgesi-20187.html)).</i>
+
 **DAĞITIM:**
 
 Gereği:

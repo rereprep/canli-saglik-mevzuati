@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Kışa Hazırlık Bilgi Notu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Misafir_Anne_Uygulamasi_Kisa_hazirlik.pdf)).</i>
+
 Dağıtım:
 
 81İL VALİLİĞİNE

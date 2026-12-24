@@ -255,6 +255,8 @@ Genel Müdür Yardımcısı
 
 Ek:     İlgi Genelge (8 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103549/tibbi-cihaz-hizmet-ve-tibbi-hizmet-alimlarinda-yaklasik-maliyet-tespiti-genelgesi-201156.html)).</i>
+
 Dağıtım:  
 Gereği:                                                         Bilgi:  
 81 İl Valiliğine (İl Sağlık Müdürlüğü)                Strateji Geliştirme Başkanlığına

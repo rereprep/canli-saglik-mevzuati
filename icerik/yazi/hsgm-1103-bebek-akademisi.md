@@ -59,6 +59,8 @@ Ek:
 
 4 - Bebek Akademisi Uygulama Rehberi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Bebek_Akademisi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

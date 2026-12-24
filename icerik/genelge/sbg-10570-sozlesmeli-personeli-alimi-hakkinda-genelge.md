@@ -113,3 +113,6 @@ Bilgilerinizi ve yukarıda belirtilen hususların titizlikle takibi ile ifasın�
 ### EKLER :
 
 Ek-1 Başvuru formu (2 sayfa) Ek-2 Bilgi notu (11 sayfa) Ek-3 Kura ile atanacak sağlık personeli pozisyonları (1 sayfa) Ek-4 Sözleşmeli Sağlık Personeli Ücretlerine İlişkin Esaslar (3 sayfa)
+
+<i>Ekin metni sitede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-10570/sozlesmeli-personeli-alimi-hakkinda-genelge.html)).</i>
+

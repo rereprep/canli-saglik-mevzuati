@@ -598,4 +598,4 @@ s) Metotlara ait validasyon raporları.
 
 **MADDE 33 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekler için tıklayınız**
+**Ekler için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2015/01/20150122-7-1.doc)**

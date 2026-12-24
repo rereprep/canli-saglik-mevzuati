@@ -357,4 +357,4 @@ oluşturulur.
 
 **MADDE 27 –** (1) Bu Tebliğ hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için tıklayınız.
+Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.21199-ek.rar).

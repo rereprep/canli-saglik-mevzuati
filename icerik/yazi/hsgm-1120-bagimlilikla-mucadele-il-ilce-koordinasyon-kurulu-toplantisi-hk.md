@@ -45,6 +45,8 @@ Ek:
 
 2 - Koordinasyon Toplantı Tutanağı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Bagimlilikla_Mucadele_Il_Ilce_Koordinasyon_Kurulu_Toplantisi_Hkpdf.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

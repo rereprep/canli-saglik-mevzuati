@@ -35,6 +35,8 @@ Genel Müdür
 
 Ek: Hastanelerde Enfeksiyon Kontrol Programı Hazırlama Rehberi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/hastanelerde_Enfeksiyon_Kontrol_Programi_Hazirlama_Rehberi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

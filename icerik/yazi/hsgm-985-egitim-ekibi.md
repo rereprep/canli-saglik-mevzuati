@@ -37,6 +37,8 @@ Kurum Başkanı V.
 
 EK: Resmi Yazı (2 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Egitim_Ekibi.pdf)).</i>
+
 DAĞITIM:
 
 81 İl Valiliği (Halk Sağlığı Müdürlüğü)

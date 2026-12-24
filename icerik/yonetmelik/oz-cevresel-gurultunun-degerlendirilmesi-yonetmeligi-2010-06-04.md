@@ -790,4 +790,4 @@ c) Yapılan denetimlerde, bu Yönetmelikte verilen sınır değerlerin aşıldı
 
 **MADDE 44 –** (1) Bu Yönetmelik hükümlerini Çevre ve Orman Bakanı yürütür.
 
-Ekler için tıklayınız.
+Ekler için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2010/06/ÇEVRE%20EKLER.rar).

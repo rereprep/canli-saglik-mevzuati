@@ -45,6 +45,8 @@ Genel Müdür
 
 Ek: Eğitim Sunumu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Kadinin_Guclenmesi_Strateji_Belgesi_ve_Eylem_Plani.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

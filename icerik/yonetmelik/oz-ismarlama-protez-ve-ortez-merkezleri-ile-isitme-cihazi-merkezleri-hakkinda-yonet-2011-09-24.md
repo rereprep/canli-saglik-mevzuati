@@ -488,4 +488,4 @@ d) (a), (b) ve (c) bentlerinde belirlenen şartları yerine getirmeden merkezini
 | 3. | 10/9/2021 | 31594 |
 | 4. | 18/8/2023 | 32283 |
 
-**Yönetmeliğin eklerini görmek için tıklayınız.**
+**Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.15333%20ek.doc).**

@@ -42,3 +42,6 @@ Ek:
 1 - Kayıt Girişinde Dikkat Edilecek Hususlar
 
 2 - Dağıtım Listesi (81 Muhatap)
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Kamu_Kurumlarinda_4207_Sayili_Kanun_Uygulamalari_1.pdf)).</i>
+

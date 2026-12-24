@@ -70,6 +70,8 @@ Ek:
 
 9 - Destekleyici Kurum BD Değerlendirme Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Bebek_Dostu_Programi__Revize_Edilen_8_Adim_ve_Degerlendirme_Formlarinin_Kullanimi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

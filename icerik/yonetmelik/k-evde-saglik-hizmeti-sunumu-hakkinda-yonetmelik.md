@@ -370,4 +370,4 @@ hallerinde sonlandırılır.
 
 **MADDE 31 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için tıklayınız
+Ekleri için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2023/06/20230602-1-1.pdf)

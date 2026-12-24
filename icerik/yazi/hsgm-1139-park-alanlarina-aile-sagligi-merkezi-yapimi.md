@@ -69,6 +69,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Çevre Şehircilik ve İklim Değişikliği Bakanlığı Görüş Yazısı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Park_Alanlarina_Aile_Sagligi_Merkezi_Yapimi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

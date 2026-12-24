@@ -452,4 +452,4 @@ f) Performans kriteri belirlenecek birimler ile birim performans kriterleri ve p
 
 **MADDE 23 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2012/08/20120817-5-1.doc).**

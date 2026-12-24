@@ -79,6 +79,8 @@ Ek:
 
 17- Etkinlik Planı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50881/0/saglikli-cocuk-saglikli-gelecek-programi-resmi-yazisipdf.pdf)).</i>
+
 Dağıtım:
 
 | Gereği: | Bilgi: |

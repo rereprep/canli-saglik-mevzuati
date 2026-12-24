@@ -2519,4 +2519,4 @@ ____
 | 2. | 2/4/2023 | 32151 |
 | 3. | 17/8/2024 | 32635 |
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.38657-Ek.docx)**

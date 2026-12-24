@@ -457,4 +457,4 @@ g) Özel sağlık tesisleri bünyesinde veya mesleğini serbest olarak icra etme
 
 **MADDE 23 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için tıklayınız
+Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42765-Ek.zip)

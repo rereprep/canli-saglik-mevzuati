@@ -136,4 +136,4 @@ d) Çalışanlara uygun ve yeterli yıkanma yeri, tuvalet ve temizlik malzemesi 
 
 **MADDE 13 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Yönetmeliğin eklerini görmek için tıklayınız**
+**Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.14180-ek.doc)**

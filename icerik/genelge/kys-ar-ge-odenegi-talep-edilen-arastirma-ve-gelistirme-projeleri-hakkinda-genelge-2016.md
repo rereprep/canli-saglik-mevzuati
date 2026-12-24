@@ -68,5 +68,7 @@ Ekler:
 6. Ek-V: Proje Gelişme Raporu (1 sayfa)
 7. Ek-VI: Proje Sonuç Raporu (2 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/128845)).</i>
+
 Dağıtım:
 A-2 Planı

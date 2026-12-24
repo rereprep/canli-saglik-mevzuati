@@ -39,6 +39,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Sağlıklı Hayat Merkezi MHRS Kurum Modülü Kullanıcı Kılavuzu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Saglikli_Hayat_Merkezleri_MHRS_Randevusu.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

@@ -139,4 +139,4 @@ Türkiye Halk Sağlığı Kurumu
 
 TİTCK Ekonomik Değerlendirmeler ve Laboratuvar Hizmetleri Başkan Yardımcılığı
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyaları: [Tıbbi Cihaz Yetki Grupları](https://dosyamerkez.saglik.gov.tr/Eklenti/24381/0/yetki-gruplaripdf.pdf), [Sınıflandırma Tablosu](https://dosyamerkez.saglik.gov.tr/Eklenti/24382/0/siniflandirma-tablosu-excelxlsx.xlsx), [Sınıflandırma Kılavuzu](https://dosyamerkez.saglik.gov.tr/Eklenti/24380/0/biyomedikal-adlandirma-ve-siniflandirma-kilavuzupdf.pdf)</i>

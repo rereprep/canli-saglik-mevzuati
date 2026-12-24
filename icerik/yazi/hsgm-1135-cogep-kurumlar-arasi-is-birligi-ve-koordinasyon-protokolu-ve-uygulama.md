@@ -40,6 +40,8 @@ Ek:
 
 2 - ÇOGEP UYGULAMA REHBERİ
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/COGEP_Kurumlar_Arasi_Is_birligi_ve_Koordinasyon_Protokolu_ve_Uygulama_Rehberi_2022-2026.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

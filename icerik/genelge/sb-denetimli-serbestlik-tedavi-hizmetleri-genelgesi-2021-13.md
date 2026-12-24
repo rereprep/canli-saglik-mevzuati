@@ -204,6 +204,8 @@ Bakan Yardımcisı
 
 1- Resmi yazı örneği (1 sayfa) 2- Rapor örneği (1 sayfa) 3- Tedavi Hizmeti Kuralları (1 sayfa) 4- Rapor Orneği (1 sayfa) 5- Değerlendirme Formu (1 sayfa) 6- Bağımlılık Programı(1 sayfa) 7- Bilgilendirme Formu (1 sayfa) 8- Rapor Orneği (1 sayfa) 9- Rapor Orneği (1 sayfa) 10- Rapor Orneği (1 sayfa) 11- Rapor Omeği (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=268)).</i>
+
 ### DAGITIM
 
 **Gereği** Bilgi

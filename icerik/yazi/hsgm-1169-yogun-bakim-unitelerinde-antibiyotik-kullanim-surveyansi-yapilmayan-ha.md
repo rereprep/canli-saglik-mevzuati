@@ -37,6 +37,8 @@ Genel Müdür
 
 Ek: Yoğun Bakım Ünitelerinde Antibiyotik Kullanım Sürveyansı Yapılmayan Hastanelerin Listesi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Yogun_Bakim_Unitelerinde_Antibiyotik_Kullanim_Surveyansi_Yapilmayan_Hastaneler.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

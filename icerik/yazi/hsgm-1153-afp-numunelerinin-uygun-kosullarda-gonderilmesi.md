@@ -45,6 +45,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: AFP Numunelerinin Uygun Koşullarda Gönderilmesi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/AFP_Numunelerinin_Uygun_Kosullarda_Gonderilmesi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

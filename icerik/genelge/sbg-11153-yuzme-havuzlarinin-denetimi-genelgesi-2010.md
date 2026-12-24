@@ -42,6 +42,8 @@ Genel Müdür V.
 
 Ek: 3 sayfa
 
+<i>Ek dosyası: [Ekler](https://dosyasb.saglik.gov.tr/Eklenti/1261/0/ekleridoc.doc)</i>
+
 ### DAĞITIM:
 
 Gereği:

@@ -9,7 +9,7 @@ birim: "Sağlık Bakanlığı"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Sağlık Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21294&MevzuatTur=9&MevzuatTertip=5"
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.21294-ek.doc"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.21294-ek.doc"]
 durum: "yürürlükte"
 ---
 
@@ -775,4 +775,4 @@ a) Kategori-A ve Kategori-B faaliyetleri çerçevesinde gerçekleştirilecek yat
 
 **MADDE 52 –** (1) Bu Tebliğ hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.21294-ek.doc).
+Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.21294-ek.doc).

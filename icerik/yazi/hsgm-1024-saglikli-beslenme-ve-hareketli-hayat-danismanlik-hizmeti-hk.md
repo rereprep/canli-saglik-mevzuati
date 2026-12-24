@@ -45,6 +45,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Resmi yazı 2013
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Saglikli_Beslenme_Danismanlik.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

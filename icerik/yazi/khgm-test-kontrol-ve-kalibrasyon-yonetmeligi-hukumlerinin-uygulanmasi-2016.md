@@ -44,4 +44,4 @@ EK: İlgi yazı (1 Sayfa)
 
 Dağıtım: 89 Kamu Hastaneleri Birliği Genel Sekreterliği
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyası: [İlgi yazı](https://dosyamerkez.saglik.gov.tr/Eklenti/24358/0/test-kontrol-ve-kalibrasyon-yek20886842pdf.pdf)</i>

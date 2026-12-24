@@ -35,6 +35,8 @@ Halk Sağlığı Genel Müdürü V.
 
 Ek: Aile Hekimliğinde Ücret Karşılığı Sunulacak Hizmetlere İlişkin Usul ve Esaslar
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Aile_Hekimliginde_Ucret_Karsiligi_Sunulacak_Hizmetlere_Iliskin_Usul_ve_Esaslarda_Yapilan_Degisiklik.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

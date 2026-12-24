@@ -194,9 +194,9 @@ i) Öğrenci hemşirelerin eğitiminde uygun eğitim ortamını sağlar.
 
 **MADDE 13 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ek -1 için tıklayınız.**
+**Ek -1 için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.13830-ek.pdf).**
 
-**Ek- 2 ve 3 için tıklayınız .**
+**Ek- 2 ve 3 için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.13830-ek-2%20ve%203.htm) .**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

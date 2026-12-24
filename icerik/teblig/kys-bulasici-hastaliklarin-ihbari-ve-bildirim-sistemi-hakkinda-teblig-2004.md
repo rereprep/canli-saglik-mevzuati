@@ -60,4 +60,4 @@ Vakanın ikamet ettiği bölgeden sorumlu sağlık ocağının bilinmemesi durum
 
 **Madde 15 –** Bu Tebliğin hükümlerini Sağlık Bakanı yürütür.
 
-Tebliğ Eklerini görmek için tıklayınız
+Tebliğ Eklerini görmek için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2004/11/Bulaşıcı%20Hastalıkları%20Ekleri.doc)

@@ -420,4 +420,4 @@ f) Bakanlıkça uygun görülen diğer konularda bilimsel ve teknik görüş bil
 
 **MADDE 24 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.44942-EK.docx).**

@@ -221,7 +221,7 @@ e) Travma İleri Yaşam Desteği Eğitim Programı (AABT)
 
 sunulmuştur)
 
-**AKIŞ ŞEMALARI'nı görmek için tıklayınız**
+**AKIŞ ŞEMALARI'nı görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.12941-Ek2-Hastane%20%C3%96ncesi%20Acil%20T%C4%B1bbi%20Yard%C4%B1m%20ve%20Bak%C4%B1m%20Ak%C4%B1%C5%9F%20%C5%9Eemalar%C4%B1.pdf)**
 
 ### EK-3
 

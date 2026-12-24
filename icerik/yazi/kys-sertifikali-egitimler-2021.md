@@ -40,4 +40,6 @@ Sağlık Hizmetleri Genel Müdürü
 
 Ek: 09/12/2021 tarihli ve 924 sayılı Makam Oluru ve sertifika örneği (3 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/185644)).</i>
+
 Dağıtım: A Planı

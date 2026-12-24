@@ -35,6 +35,8 @@ Genel Müdür
 
 Ek: SHİE Sürveyans Tanı Rehberi 2026
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ulusal_SHIE_Surveyans_Tani_Rehberi_2026.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

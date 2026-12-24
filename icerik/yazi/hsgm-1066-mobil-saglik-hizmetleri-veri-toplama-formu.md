@@ -30,6 +30,8 @@ Halk Sağlığı Genel Müdür Yardımcısı
 
 Ek: Mobil Sağlık Hizmetleri Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Mobil_Saglik_Hizmetleri_Veri_Toplama_Formu.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

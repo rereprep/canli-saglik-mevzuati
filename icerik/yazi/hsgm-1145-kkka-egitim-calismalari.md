@@ -47,6 +47,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: KKKA Eğitim Çalışmaları Tablosu 2026 (1-KKKA Toplu Halk Eğitimleri, 2-KKKA Tekrarlanan Toplu Halk Eğitimleri, 3-KKKA Okul Eğitimleri, 4-KKKA Din Görevlisi ve Muhtar Eğitimleri, 5-KKKA Sağlık Personeli Eğitimleri)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/KKKA_Egitim_Calismalari_1.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

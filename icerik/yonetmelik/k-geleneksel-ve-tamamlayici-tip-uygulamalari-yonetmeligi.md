@@ -245,4 +245,4 @@ Denetimler, İdari Müeyyideler ve Yasaklar
 
 **MADDE 21 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için tıklayınız
+Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.45117-Ek.zip)

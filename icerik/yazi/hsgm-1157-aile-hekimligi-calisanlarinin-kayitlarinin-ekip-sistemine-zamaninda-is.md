@@ -45,6 +45,8 @@ Ek:
 
 3 - Aile Hekimliği Çalışanlarının Vekalet ve Yıllık İzin Sürecine İlişkin Kılavuz
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Aile_Hekimligi_Calisanlarinin_Kayitlarinin_EKIP_Sistemine_Zamaninda_Islenmesi.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

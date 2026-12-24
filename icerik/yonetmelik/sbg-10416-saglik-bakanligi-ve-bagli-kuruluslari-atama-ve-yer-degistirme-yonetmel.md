@@ -417,4 +417,4 @@ c) Yer değişikliği talebinde bulunan personelin eşinin görev yaptığı yer
 
 **Dipnotlar**
 
-<small>Eki için tıklayınız.</small>
+<small>Eki için [tıklayınız](https://www.saglik.gov.tr/TR-10416/saglik-bakanligi-ve-bagli-kuruluslari-atama-ve-yer-degistirme-yonetmeligi.html).</small>

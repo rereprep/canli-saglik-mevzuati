@@ -36,6 +36,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Muayene Bilgi Yönetim Sistemi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/mbys.pdf)).</i>
+
 Dağıtım:
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

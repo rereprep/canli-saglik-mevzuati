@@ -50,6 +50,8 @@ Genel Müdür
 1. GSM İzleme ve Değerlendirme Formu (17 Sayfa)  
 2. GSM İzleme ve Değerlendirme Rehberi (136 Sayfa)  
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf)).</i>
+
 ### DAĞITIM:
 **Gereği:** 81 İl Valiliğine (İl Sağlık Müdürlüğü)  
 **Bilgi:** HSGM Daire Başkanlıklarına

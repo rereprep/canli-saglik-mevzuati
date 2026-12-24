@@ -51,6 +51,8 @@ Genel Müdür
 
 Ek: İlgi yazı (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/26983/0/yargitay-baskanligi-saglik-giderleriustyazipdf.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

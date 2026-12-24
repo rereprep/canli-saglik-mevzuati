@@ -47,6 +47,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: 2025-2026 SBP MUAYENE TABLOSU
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/2026_Yili_Sigara_Birakma_Poliklinigi_Hizmetleri.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

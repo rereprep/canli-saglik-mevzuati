@@ -64,7 +64,7 @@ Ek-3: Örnek tazeleme eğitimi programı
 Ek-4: Son değerlendirme soru formu ve cevap anahtarı
 Ek-5: Aile Planlaması Beceri Kursu Formu ve doldurma klavuzu
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/131238#page=3).</i>
 
 Dağıtım:
 APEM olan 50 il Valiliği ve il Listesi

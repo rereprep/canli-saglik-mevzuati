@@ -57,6 +57,8 @@ Bakan Yardımcısı
 7- Gebe Bilgilendirme Sınıfı Denetim Formu
 8- Gebe Adayı/Gebe/Yakını Eğitim Planı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103573/gebe-okulu-gebe-bilgilendirme-sinifi-doguma-hazirlik-ve-danismanlik-merkezleri-genelgesi-201823.html)).</i>
+
 **Dağıtım:**
 **Gereği:** 81 İl Valiliği (İl Sağlık Müdürlüğü)
 **Bilgi:** Halk Sağlığı Genel Müdürlüğü; Kamu Hastaneleri Genel Müdürlüğü

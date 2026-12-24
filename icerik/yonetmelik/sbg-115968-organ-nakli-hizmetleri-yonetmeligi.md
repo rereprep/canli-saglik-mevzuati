@@ -900,7 +900,7 @@ d) Pankreas nakli ve kalp-akciğer nakli faaliyetlerinde;
 
 #### Yürütme
 
-**MADDE 38 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür. Ekleri için tıklayınız.
+**MADDE 38 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür. Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39872-ek.zip).
 
 **Yönetmeliğin Yayımlandığı Resmî Gazete’nin**
 

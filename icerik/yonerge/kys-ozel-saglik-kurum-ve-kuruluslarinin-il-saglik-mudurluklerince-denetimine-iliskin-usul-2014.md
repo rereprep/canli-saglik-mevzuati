@@ -269,3 +269,6 @@ EK5- MUAYENEHANE DENETİM FORMU
 EK6- DENETİM TUTANAĞI
 
 EK7- YILLIK DENETİM FAALİYET RAPORU
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/25080)).</i>
+

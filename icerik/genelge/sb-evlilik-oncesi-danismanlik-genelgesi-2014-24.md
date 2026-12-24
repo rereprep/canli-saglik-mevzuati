@@ -53,6 +53,8 @@ Müsteşar
 2) Evliliğe Sağlıklı Başlangıç Dokümanı (66 Sayfa)  
 3) Evlilik Öncesi Danışmanlık Formu (1 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=766)).</i>
+
 ### DAĞITIM:  
 Gereği:  
 81 İl Halk Sağlığı Müdürlüğü

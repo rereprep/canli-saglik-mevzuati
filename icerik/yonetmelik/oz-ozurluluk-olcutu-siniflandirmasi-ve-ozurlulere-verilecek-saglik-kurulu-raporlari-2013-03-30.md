@@ -206,4 +206,4 @@ e) 60 yaşın üzerindekilerde hesaplanan özürlülük oranına balthazard form
 
 **MADDE 21 –** (1) Bu Yönetmelik hükümlerini Aile ve Sosyal Politikalar Bakanı ile Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2013/03/20130330-4-1.rar).**

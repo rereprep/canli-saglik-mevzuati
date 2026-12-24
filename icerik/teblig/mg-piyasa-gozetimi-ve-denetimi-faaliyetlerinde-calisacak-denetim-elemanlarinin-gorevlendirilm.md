@@ -10,7 +10,7 @@ etiketler: ["is sagligi ve guvenligi"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Çalışma ve Sosyal Güvenlik Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11977&MevzuatTur=9&MevzuatTertip=5"
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.11977-ek.pdf"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.11977-ek.pdf"]
 durum: "yürürlükte"
 ---
 
@@ -92,4 +92,4 @@ Görevle İlişiğin Kesilmesi
 
 **MADDE 10 –** (1) Bu Tebliğ hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.
 
-PGD kimlik için tıklayınız
+PGD kimlik için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.11977-ek.pdf)

@@ -204,4 +204,4 @@ c) Ünitelerde, bu Yönetmelik hükümlerine aykırı olarak ve müdürlükten i
 
 **MADDE 17 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42693%20EK.zip)**

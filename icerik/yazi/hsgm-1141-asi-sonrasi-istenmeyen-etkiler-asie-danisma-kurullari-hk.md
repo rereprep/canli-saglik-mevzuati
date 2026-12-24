@@ -35,6 +35,8 @@ Halk Sağlığı Genel Müdür Yardımcısı
 
 Ek: İl ASİE İzlem Sorumlusu ve İl ASİE Danışma Kurul Üyeleri
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Asi_Sonrasi_Istenmeyen_Etkiler__ASIE_Danisma_Kurullari_Hkpdf.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

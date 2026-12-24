@@ -63,6 +63,8 @@ Ek:
 
 2 - Hac ve Umreye Giden Saglik Personeline MERS-CoV Bilgi Notu (6 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Hac_Donemi_Saglik_Uygulamalari.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

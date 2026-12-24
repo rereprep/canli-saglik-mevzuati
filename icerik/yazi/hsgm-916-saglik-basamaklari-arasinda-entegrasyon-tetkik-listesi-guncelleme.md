@@ -39,6 +39,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Tetkik Listesi ve SUT Kodları
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Saglik_Basamaklari_Arasinda_Entegrasyon_Tetkik_Listesi_Guncelleme.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

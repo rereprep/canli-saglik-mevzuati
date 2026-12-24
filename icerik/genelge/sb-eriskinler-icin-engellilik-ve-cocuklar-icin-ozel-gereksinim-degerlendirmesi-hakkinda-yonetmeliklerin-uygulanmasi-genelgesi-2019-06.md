@@ -117,6 +117,8 @@ Bakan Yardımcısı
 Ek:  
 1- ÇÖZGER Danışım Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=261)).</i>
+
 ### DAĞITIM:  
 81 İl Valiliğine  
 Yükseköğretim Kurulu (YÖK) Başkanlığına

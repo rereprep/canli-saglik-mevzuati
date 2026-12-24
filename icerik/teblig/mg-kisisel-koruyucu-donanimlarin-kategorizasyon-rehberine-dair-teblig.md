@@ -10,7 +10,7 @@ etiketler: ["is sagligi ve guvenligi"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Çalışma ve Sosyal Güvenlik Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15953&MevzuatTur=9&MevzuatTertip=5"
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.15953-ek.doc"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.15953-ek.doc"]
 durum: "yürürlükte"
 ---
 
@@ -78,4 +78,4 @@ b) Birkaç parçadan oluşmuş kişisel koruyucu donanımın parçalarının tam
 
 **MADDE 13 –** (1) Bu Tebliğ hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.
 
-Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.15953-ek.doc).
+Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.15953-ek.doc).

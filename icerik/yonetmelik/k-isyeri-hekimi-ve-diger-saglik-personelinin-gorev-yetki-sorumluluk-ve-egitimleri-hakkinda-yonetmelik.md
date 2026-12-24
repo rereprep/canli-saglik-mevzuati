@@ -880,4 +880,4 @@ _____________________
 | 6. | 6/7/2021 | 31533 |
 | 7. | 4/2/2024 | 32450 |
 
-**Yönetmeliğin eklerini görmek için tıklayınız**
+**Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.18615%20ek.doc)**

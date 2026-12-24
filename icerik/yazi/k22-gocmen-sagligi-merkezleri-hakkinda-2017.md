@@ -43,6 +43,8 @@ Kurum Başkanı
 
 EK: Tablo
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/birimler/aile-hekimligi-egitim-ve-izleme-db/Dokumanlar/Rehberler/MEVZUAT_KITABI_2022.pdf#page=642)).</i>
+
 Aile Hekimliği Uygulama Daire Başkanlığı
 Adres: Sağlık Mahallesi A.Adnan Saygun 2 Cad No: 55 06100 Sıhhiye/Ankara
 Tel: (312) 565 58 87  Faks: (312) 565 59 81

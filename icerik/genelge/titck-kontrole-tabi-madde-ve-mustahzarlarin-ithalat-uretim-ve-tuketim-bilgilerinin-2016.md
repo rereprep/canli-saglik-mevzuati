@@ -52,4 +52,4 @@ Ecza Depocuları Derneği
 Sağlık Ürünleri Derneği
 Kamu İlaç Tedarikçileri Derneği
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://www.titck.gov.tr/mevzuat/2561).</i>

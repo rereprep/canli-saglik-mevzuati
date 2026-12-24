@@ -159,5 +159,7 @@ EK 3 - Personel Çalışma Belgesi,
 EK 4 - Uygunluk belgesi,
 EK 5 - Denetim Formu.
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=277)).</i>
+
 DAĞITIM:
 81 İl Valiliğine

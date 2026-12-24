@@ -43,6 +43,8 @@ Ek:
 3- Aile Hekimliği Tarama ve Takip Katsayısına İlişkin Yönerge Değişikliği
 4- Eğitim Aile Hekimliği Birimlerinde Tarama ve Takip Katsayısına İlişkin Usul ve Esaslar
 
+<i>Ek için [resmî kaynağa bakınız](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Aile_Hekimligi_Sozlesme_ve_Odeme_Yonetmeligi_Duzenlemeleri.pdf#page=3).</i>
+
 Dağıtım:
 
 Gereği:

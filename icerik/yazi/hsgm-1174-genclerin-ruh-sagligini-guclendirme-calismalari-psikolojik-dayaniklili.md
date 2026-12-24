@@ -39,6 +39,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Psikolojik Dayanıklılık Sunumu-2026
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Genclerin_Ruh_Sagligini_Guclendirme_Calismalari_Psikolojik_Dayaniklilik_Sunumu.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

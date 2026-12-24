@@ -40,6 +40,8 @@ Sağlık Bakanı
 
 Ek : (1) Disket
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/128798)).</i>
+
 Dağıtım:
 Gereği için:
 A PLANI

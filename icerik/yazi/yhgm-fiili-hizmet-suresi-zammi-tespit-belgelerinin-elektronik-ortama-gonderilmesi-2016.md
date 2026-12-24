@@ -79,4 +79,4 @@ Gereği:
 
 81 İl Sağlık Müdürlüğü
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyaları: [FHZ Tespit Bildirimi Kullanım Kılavuzu](https://dosyamerkez.saglik.gov.tr/Eklenti/4581/0/fiili-hizmet-tespit-bildirim-klavuzupdf.pdf), [SGK’nın Duyurusu](https://dosyamerkez.saglik.gov.tr/Eklenti/4580/0/fiili-hizmet-suresi-zammi-tespit-belgeleri-hakkinda-duyurupdf.pdf)</i>

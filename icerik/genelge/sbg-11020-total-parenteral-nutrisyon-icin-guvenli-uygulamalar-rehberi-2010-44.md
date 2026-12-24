@@ -41,6 +41,8 @@ Müsteşar V.
 
 EK: Total Parenteral Nütrisyon İçin Güvenli Uygulamalar Rehberi ( 12 sayfa)
 
+<i>Ek dosyası: [Rehber](https://dosyasb.saglik.gov.tr/Eklenti/1024/0/tpn-28510docx.docx)</i>
+
 ### DAĞITIM :
 
 A Planı

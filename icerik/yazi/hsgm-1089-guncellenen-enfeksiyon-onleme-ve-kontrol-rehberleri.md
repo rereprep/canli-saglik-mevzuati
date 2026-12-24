@@ -41,6 +41,8 @@ Ek:
 
 3 - Ventilatör ile İlişkili Olay Kılavuzu (Güncelleme 2025)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Guncellenen_Enfeksiyon_Onleme_ve_Kontrol_Rehberleri.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

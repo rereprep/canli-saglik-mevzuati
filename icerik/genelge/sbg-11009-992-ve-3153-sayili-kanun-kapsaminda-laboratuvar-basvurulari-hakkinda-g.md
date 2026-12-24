@@ -41,6 +41,8 @@ Ek-1, Ek-2/A, Ek-2/B, Ek-3, Ek-4, Ek-5, Ek-6/A, Ek-6/B,
 
 Ek-7, Ek-8, Ek-9,Ek-10, Ek-11, Ek-12, Ek-13 (Toplam 16 Sayfa)
 
+<i>Ek dosyası: [Ekler](https://dosyasb.saglik.gov.tr/Eklenti/999/0/eklersondoc.doc)</i>
+
 ### DAĞITIM :
 
 81 İl Valiliğine

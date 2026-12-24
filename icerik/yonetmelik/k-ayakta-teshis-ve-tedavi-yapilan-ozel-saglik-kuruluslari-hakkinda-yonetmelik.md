@@ -803,4 +803,4 @@ yürürlüğe girer.
 
 **MADDE 40 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42369-ek.zip).**

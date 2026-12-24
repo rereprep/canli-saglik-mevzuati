@@ -442,6 +442,8 @@ Merkez Danışma Kurulu yılda en az iki kez ve toplanmalarını gerektirecek ac
 
 8. ASĐE Vaka Özet Bilgi Bildirim Formu
 
+<i>Ekin metni sitede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-11107/asi-sonrasi-istenmeyen-etkiler-genelgesi.html)).</i>
+
 ---
 
 **Dipnotlar**

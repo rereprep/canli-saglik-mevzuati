@@ -39,6 +39,8 @@ Ek:
 
 2 - DDD MATİK (AKS raporları hesaplama ve grafiklendirme aracı)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Yogun_Bakim_Unitelerinde_Antibiyotik_Kullanim_Surveyansi_AKS.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

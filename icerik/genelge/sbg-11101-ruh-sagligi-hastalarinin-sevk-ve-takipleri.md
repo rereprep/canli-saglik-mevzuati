@@ -38,6 +38,8 @@ Müsteşar
 
 EK: Bölgelendirme Listesi (1 sayfa)
 
+<i>Ekin metni sitede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-11101/ruh-sagligi-hastalarinin-sevk-ve-takipleri.html)).</i>
+
 ### DAĞITIM:
 
 81 İl

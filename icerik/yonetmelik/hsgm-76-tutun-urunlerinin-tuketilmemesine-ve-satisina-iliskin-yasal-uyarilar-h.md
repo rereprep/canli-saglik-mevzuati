@@ -164,4 +164,4 @@ Son Hükümler
 
 **MADDE 12 –** (1) Bu Yönetmelik hükümlerini Tütün ve Alkol Piyasası Düzenleme Kurumu Başkanı yürütür.
 
-Yönetmeliğin eklerini görmek için tıklayınız
+Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.13942%20ek.doc)

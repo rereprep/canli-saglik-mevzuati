@@ -550,7 +550,7 @@ düzenlenerek 5 (beş) iş günü içerisinde ilgili kişilerce imzalanıp gerek
 
 **MADDE 25 –** (1) Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.
 
-**Yönetmeliğin ekleri için tıklayınız**
+**Yönetmeliğin ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.16924-ek.docx)**
 
 ____________
 

@@ -86,6 +86,8 @@ Müsteşar
 
 Ek - 1 Mal Bildirim Formu
 
+<i>Ek dosyası: [Ek](https://dosyasb.saglik.gov.tr/Eklenti/469/0/1931pdf.pdf)</i>
+
 ### DAĞITIM:
 
 A Planı

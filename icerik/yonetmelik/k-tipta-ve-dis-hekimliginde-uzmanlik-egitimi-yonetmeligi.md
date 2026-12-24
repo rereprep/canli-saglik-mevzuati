@@ -553,7 +553,7 @@ c) Bilimsel yeterlik sınavında başarılı olanların uzmanlık belgeleri Baka
 
 **MADDE 30 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39700%20ek.docx)**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

@@ -88,5 +88,7 @@ Müsteşar
 
 **Ek: 112 AÇM** Tablosu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103423/112-acil-cagri-merkezleri-genelgesi-201426.html)).</i>
+
 ### DAĞITIM:
 81 İl Valiliği

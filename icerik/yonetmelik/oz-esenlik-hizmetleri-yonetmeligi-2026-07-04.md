@@ -233,4 +233,4 @@ g) Merkez veya ünitenin denetimi ile ilgili bilgi ve belgeleri muhafaza etmek.
 
 **MADDE 20 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için tıklayınız
+Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.46202-Ek.zip)

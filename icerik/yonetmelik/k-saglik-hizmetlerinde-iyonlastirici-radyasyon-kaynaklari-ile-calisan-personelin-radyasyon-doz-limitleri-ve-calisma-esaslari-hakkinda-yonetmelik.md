@@ -165,4 +165,4 @@ geçmesi halinde bu seviyeler, inceleme düzeyi doz seviyeleri olarak değerlend
 
 **MADDE 11 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Yönetmeliğin eklerini görmek için tıklayınız**
+**Yönetmeliğin eklerini görmek için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2012/07/20120705-8-1.doc)**

@@ -169,4 +169,4 @@ Son Hükümler
 
 **MADDE 15 –** Bu Yönerge, Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanı tarafından yürütülür.
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://www.titck.gov.tr/mevzuat/3448).</i>

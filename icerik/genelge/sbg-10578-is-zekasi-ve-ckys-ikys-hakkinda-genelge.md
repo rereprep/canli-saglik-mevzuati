@@ -40,3 +40,6 @@ Gereği:
 81 İl Valiliğine (Sağlık Müdürlüğü)
 
 Ek : CKYS/IKYS İstatistik giriş formu açıklaması
+
+<i>Ek dosyası: [Ek-1](https://dosyasb.saglik.gov.tr/Eklenti/461/0/is-zekasi-ek1doc.doc)</i>
+

@@ -47,6 +47,8 @@ Genel Müdür
 
 Ek: Geri Gönderme Merkezleri Listesi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Geri_Gonderme_Merkezlerinde_Tuberkuloz_Kontrol_Faaliyetleri.pdf)).</i>
+
 Dağıtım:
 
 Adana Valiliğine (İl Sağlık Müdürlüğü)

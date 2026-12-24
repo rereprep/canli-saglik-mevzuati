@@ -43,3 +43,6 @@ Dr. Fahrettin KOCA
 Bakan
 
 Ek: Genel Tıbbi İşlem Listesi Değişiklik Taslağı (1 sayfa)
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyasb.saglik.gov.tr/Eklenti/48532/0/genel-tibbi-islemler-yonergesi-eki-liste-degisikligi-yonergesipdf.pdf?_tag1=372EBFCA6B4BD642B1C300E51377D99558299132)).</i>
+

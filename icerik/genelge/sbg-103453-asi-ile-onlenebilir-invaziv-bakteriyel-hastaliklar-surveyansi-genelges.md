@@ -81,5 +81,7 @@ Müsteşar
 ### EKLER:
 Ek: Aşı ile Önlenebilir İnvaziv Bakteriyel Hastalıkların Sürveyansı Rehberi (... sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=631)).</i>
+
 ### DAĞITIM:
 81 İl Valiliğine (Halk Sağlığı Müdürlüğü)

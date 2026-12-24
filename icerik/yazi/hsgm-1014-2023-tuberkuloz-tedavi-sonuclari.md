@@ -42,6 +42,8 @@ Ek:
 1 - 2023 Tedavi Sonuçları Kılavuzu
 2 - Tedavi Sonuçları Raporu Örnek Form
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/2023_Tuberkuloz_Tedavi_Sonuclari.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine, İl Sağlık Müdürlüğü

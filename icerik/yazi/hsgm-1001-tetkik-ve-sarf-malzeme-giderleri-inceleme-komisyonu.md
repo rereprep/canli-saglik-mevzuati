@@ -43,6 +43,8 @@ Genel Müdür
 
 Ek: İlgi Yazı Örneği (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/SARF_MALZEME_TETKIK_GIDERLERI.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliği (İl Sağlık Müdürlüğü)

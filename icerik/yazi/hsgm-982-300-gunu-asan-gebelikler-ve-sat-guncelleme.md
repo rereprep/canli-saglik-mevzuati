@@ -35,6 +35,8 @@ Genel Müdür
 
 EK: İşlem Adımları Bilgi Notu (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/300_Gunu_Asan_Gebelikler_ve_SAT.pdf)).</i>
+
 Koordinasyon:
 
 Bilgi Sistemleri Genel Müdürlüğü

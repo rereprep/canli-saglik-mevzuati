@@ -59,6 +59,8 @@ Ek:
 
 2 - İlgi (b) Yazı (1 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Birinci_Basamak_Beyaz_Kod_Calismalari.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

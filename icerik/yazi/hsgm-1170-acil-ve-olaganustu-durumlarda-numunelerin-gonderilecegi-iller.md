@@ -35,6 +35,8 @@ Genel Müdür
 
 Ek: Halk Sağlığı Laboratuvarlarının Acil ve Olağanüstü Durumlarda Numuneleri Göndereceği İller Listesi (1 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Acil_ve_Olaganustu_Durumlarda_Numunelerin_Gonderilecegi_Iller.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

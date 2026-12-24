@@ -121,6 +121,8 @@ Bakan Yardımcısı
 
 Ek: Organizasyon Şeması (1 Sayfa)
 
+<i>Ek dosyası: [Organizasyon Şeması](https://dosyamerkez.saglik.gov.tr/Eklenti/45509/0/sahra-ek-hizmet-birimleri-organizasyon-semasipdf.pdf)</i>
+
 Dağıtım:
 
 Gereği:

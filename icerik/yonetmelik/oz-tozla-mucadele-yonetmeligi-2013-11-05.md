@@ -258,4 +258,4 @@ yürürlüğe girer.
 
 **MADDE 20 –** (1) Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.
 
-Yönetmeliğin ekleri için tıklayınız
+Yönetmeliğin ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.18989-EK.doc)

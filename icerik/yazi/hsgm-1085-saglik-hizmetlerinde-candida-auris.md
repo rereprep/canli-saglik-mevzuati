@@ -26,6 +26,9 @@ Doç. Dr. Muhammed Emin DEMİRKOL
 Bakan a.
 Genel Müdür
 Ek: Sağlık Hizmetlerinde Candida auris (Rehber)
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Saglik_Hizmetlerinde_Candida_auris.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

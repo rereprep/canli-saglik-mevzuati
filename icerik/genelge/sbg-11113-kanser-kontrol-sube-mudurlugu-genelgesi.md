@@ -41,6 +41,8 @@ Müsteşar
 3. KETEM Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik
 4. Kanser Kayıt Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik
 
+<i>Ekin metni sitede yer almıyor ([resmî kaynak](https://dosyasb.saglik.gov.tr/Eklenti/1168/0/kanser-kontrol-sube-mudurlugu-genelgesizip.zip)).</i>
+
 **DAĞITIM:**  
 **Gereği:**  
 A Planı

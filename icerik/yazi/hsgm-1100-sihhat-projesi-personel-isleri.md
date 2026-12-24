@@ -63,6 +63,8 @@ Ek:
 
 2 - Gece Çalışma Muvafakatnamesi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/SIHHAT_Projesi_Personel_Isleri.pdf)).</i>
+
 Dağıtım:
 
 Adana Valiliğine

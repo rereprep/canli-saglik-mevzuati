@@ -10,7 +10,7 @@ etiketler: ["is sagligi ve guvenligi"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Çalışma ve Sosyal Güvenlik Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20829&MevzuatTur=9&MevzuatTertip=5"
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.20829-EK.docx"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.20829-EK.docx"]
 durum: "yürürlükte"
 ---
 
@@ -38,4 +38,4 @@ durum: "yürürlükte"
 
 **MADDE 5 –** (1) Bu Tebliğ hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.
 
-Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.20829-EK.docx)
+Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.20829-EK.docx)

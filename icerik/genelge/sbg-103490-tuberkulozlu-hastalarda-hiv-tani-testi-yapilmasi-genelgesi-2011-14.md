@@ -62,6 +62,8 @@ Bakan a.
 b) D-86-B Taşıyıcılar İçin Kişisel Bilgi Formu
 5- Bulaşıcı Hastalıkların İhbarı ve Bildirim Sistemi, Standart Tanı, Sürveyans ve Laboratuvar Rehberi (CD)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103490/tuberkulozlu-hastalarda-hiv-tani-testi-yapilmasi-genelgesi-201114.html)).</i>
+
 ### DAĞITIM:
 **Gereği**:
 81 İl Valiliği

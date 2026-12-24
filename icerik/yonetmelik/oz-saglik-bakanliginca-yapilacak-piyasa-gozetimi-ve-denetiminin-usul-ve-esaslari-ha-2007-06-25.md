@@ -430,7 +430,7 @@ düzenlenen uyarı sistemi, koruma önlemleri, ret, sınırlama ve piyasadan çe
 
 **MADDE 33 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri görmek için tıklayınız
+Ekleri görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.11399-Ek.doc)
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

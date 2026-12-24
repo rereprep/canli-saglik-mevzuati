@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Türkiye Böbrek Hastalıkları Önleme ve Kontrol Programı (71 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Turkiye_Bobrek_Hastaliklari_Onleme_ve__Kontrol_Programi_2025-2030_1.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliği

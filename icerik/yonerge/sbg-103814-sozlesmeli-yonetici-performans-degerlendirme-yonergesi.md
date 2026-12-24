@@ -250,3 +250,6 @@ c) Müdür yardımcıları, müdür için oluşturulmuş olan performans göster
 **Ek-2 Yetkinlik Bazlı Performans Değerlendirme Formu**
 
 **Ek-3 İtiraz Başvuru Formu**
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103814/sozlesmeli-yonetici-performans-degerlendirme-yonergesi.html)).</i>
+

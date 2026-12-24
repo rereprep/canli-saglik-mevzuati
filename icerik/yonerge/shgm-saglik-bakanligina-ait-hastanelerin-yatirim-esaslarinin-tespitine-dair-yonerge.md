@@ -150,4 +150,4 @@ Son Hükümler
 
 **Madde 13 –** Bu Yönerge hükümlerini Sağlık Bakanı yürütür.
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://dosyamerkez.saglik.gov.tr/Eklenti/3163/0/saglik-bakanligina-ait-hastanelerin-yatirim-esaslarinin-belirlenmesine-dair-yonergepdf.pdf#page=5).</i>

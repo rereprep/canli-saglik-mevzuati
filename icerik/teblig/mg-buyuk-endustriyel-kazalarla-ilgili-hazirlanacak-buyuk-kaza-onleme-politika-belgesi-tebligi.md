@@ -10,7 +10,7 @@ etiketler: ["is sagligi ve guvenligi"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Çalışma ve Sosyal Güvenlik Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=31437&MevzuatTur=9&MevzuatTertip=5"
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.31437-Ek.doc"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.31437-Ek.doc"]
 durum: "yürürlükte"
 ---
 
@@ -92,4 +92,4 @@ BKÖP Belgesinin Gizli Bölümleri ve Belgede Belirtilen Bilgilerin Dayanakları
 
 **MADDE 11 –** (1) Bu Tebliğ hükümlerini Aile, Çalışma ve Sosyal Hizmetler Bakanı yürütür.
 
-Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.31437-Ek.doc)
+Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.31437-Ek.doc)

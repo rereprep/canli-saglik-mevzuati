@@ -52,6 +52,8 @@ Müsteşar
 
 EKLER: 1- Antineoplastik İlaç Teslim Formu (1 sayfa) 2- Antineoplastik İlaçların Güvenli Kullanım Standartları (10 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/53936/0/sb-yonergevegenelge2026pdf.pdf#page=310)).</i>
+
 DAĞITIM: 81 İL VALİLİĞİNE Sağlık Bakanlığı Tedavi Hizmetleri Genel Müdürlüğü Mithatpaşa Cad.
 No:3 B Blok 2.
 Kat Sıhhiye/ANKARA Tel: 0.312.435 64 40 – 1459 Fax: 0.312. 432 42 73 ACİL SAĞLIK HİZMETLERİ GENEL MÜDÜRLÜĞÜ

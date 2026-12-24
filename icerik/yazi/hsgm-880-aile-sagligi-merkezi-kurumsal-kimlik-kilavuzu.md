@@ -45,6 +45,8 @@ Sağlık Bakanı
 
 Ek: Aile Sağlığı Merkezi Kurumsal Kimlik Kılavuzu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/ASM_Kurumsal_Kimlik_Kilavuzu.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

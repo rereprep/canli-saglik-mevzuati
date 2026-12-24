@@ -55,6 +55,8 @@ Ek:
 
 2 - Aile Hekimliğinde Ücret Karşılığı Sunulacak Hizmetlere İlişkin Usul ve Esaslar (3 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Aile_Hekimliginde_Ucret_Karsiligi__Sunulacak_Hizmetler.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

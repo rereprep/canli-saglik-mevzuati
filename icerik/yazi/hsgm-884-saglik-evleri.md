@@ -39,6 +39,8 @@ Kurum Başkanı
 EK:
 ..... Sayfa
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Saglik_Evleri.pdf)).</i>
+
 DAĞITIM:
 81 İL VALİLİĞİ
 (Halk Sağlığı Müdürlüğü)

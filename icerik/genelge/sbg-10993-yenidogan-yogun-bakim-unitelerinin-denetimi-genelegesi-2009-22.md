@@ -53,6 +53,8 @@ Müsteşar V.
 
 2-2007/73 sayılı Genelge Eki (2 sayfa)
 
+<i>Ek dosyaları: [Ek-1 Denetim Formu](https://dosyasb.saglik.gov.tr/Eklenti/976/0/ek1denetimformuwebdoc.doc), [Ek-2](https://dosyasb.saglik.gov.tr/Eklenti/977/0/ek2webdoc.doc)</i>
+
 ### DAĞITIM:
 
 Gereği:

@@ -327,7 +327,7 @@ e) Sağlık meslek mensubunun, yetki ve donanımı dışında olan her türlü t
 
 **MADDE 25 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42353-Ek.zip).**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

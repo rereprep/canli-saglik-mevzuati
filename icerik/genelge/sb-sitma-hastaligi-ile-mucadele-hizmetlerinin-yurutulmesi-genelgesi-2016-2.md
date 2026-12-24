@@ -120,6 +120,8 @@ Ek -4- Sıtma Epidemiyolojik İnceleme Formu
 Ek -5- Sıtma Tedavi İlacı Stok Durumu
 Ek -6- Vektör Kontrol Malzeme Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=663)).</i>
+
 DAĞITIM:
 Gereği: A Planı
 

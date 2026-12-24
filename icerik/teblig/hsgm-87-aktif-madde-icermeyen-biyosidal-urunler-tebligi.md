@@ -172,4 +172,4 @@ ifadelerinin yer alması zorunludur. Bununla birlikte, ürünün niteliğine gö
 
 **MADDE 17 –** (1) Bu Tebliğ hükümlerini Sağlık Bakanı yürütür.
 
-**Tebliğin eklerini görmek için tıklayınız**
+**Tebliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.18678%20ek.doc)**

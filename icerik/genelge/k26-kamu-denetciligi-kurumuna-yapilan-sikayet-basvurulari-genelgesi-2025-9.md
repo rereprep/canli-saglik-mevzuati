@@ -84,6 +84,8 @@ Ek:
 1- Bilgi ve Belge İsteme Yazıları Tablosu (1 Sayfa)
 2- Tavsiye Kararı Yazıları Tablosu (1 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/53936/0/sb-yonergevegenelge2026pdf.pdf#page=967)).</i>
+
 Dağıtım:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
 A Planı

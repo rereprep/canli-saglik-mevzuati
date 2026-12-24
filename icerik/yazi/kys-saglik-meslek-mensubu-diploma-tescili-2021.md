@@ -80,6 +80,8 @@ Sağlık Hizmetleri Genel Müdürü
 
 Ek: Tescil Edilecek Sağlık Meslek Mensubu Branş Listesi (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/180159)).</i>
+
 Dağıtım:
 A Planı (Bakanlık, Merkez Teşkilat ve Bağlı Kuruluşlar ile Genel Müdürlükler)
 Sağlık Hizmetleri Genel Müdürlüğü Daire Başkanlıkları

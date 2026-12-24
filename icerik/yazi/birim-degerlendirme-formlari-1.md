@@ -46,6 +46,8 @@ EKLER:
 8. Çocuk İzlem Merkezi İzleme ve Değerlendirme Formu (6 sayfa)
 9. Entegre İlçe Hastanesi İzleme ve Değerlendirme Formu (15 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf)).</i>
+
 DAĞITIM:
 
 Gereği:

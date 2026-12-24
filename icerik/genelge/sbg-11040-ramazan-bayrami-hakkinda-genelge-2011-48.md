@@ -44,6 +44,8 @@ Müsteşar
 
 Ek: 1 liste
 
+<i>Ek dosyası: [Merkez listesi](https://dosyasb.saglik.gov.tr/Eklenti/1054/0/kopya-rt-merkez-listesixlsx.xlsx)</i>
+
 ### DAĞITIM:
 
 **Gereği:** 81 İl Valiliğine

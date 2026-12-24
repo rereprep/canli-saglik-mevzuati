@@ -35,6 +35,8 @@ Genel Müdür
 
 Ek: Hatalı Veri Girişi Tespit Edilen Hastaneler, Branşlar ve Antibiyotikler
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Antibiyotik_Kullanim_Surveyansi_Hatali_Veri_Girisleri.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

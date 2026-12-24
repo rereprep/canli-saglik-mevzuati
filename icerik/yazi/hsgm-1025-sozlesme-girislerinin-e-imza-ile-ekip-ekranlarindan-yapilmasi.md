@@ -43,6 +43,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Aile Hekimlerinin E-imza ile Sözleşme İmzalama İşlemleri Kılavuzu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Sozlesme_Girislerinin_E-Imza_ile_EKIP.pdf)).</i>
+
 Dağıtım:
 
 Gereği: 81 İl Valiliğine (İl Sağlık Müdürlüğü)

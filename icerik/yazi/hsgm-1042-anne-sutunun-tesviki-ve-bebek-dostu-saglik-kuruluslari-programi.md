@@ -50,6 +50,8 @@ Ek:
 1 - Bebek ve Küçük Çocuk Beslenme Programları Uygulama Rehberi
 2 - Liste
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Anne_Sutunun_Tesviki_ve_Bebek_Dostu_Saglik_Kuruluslari_Programi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliği

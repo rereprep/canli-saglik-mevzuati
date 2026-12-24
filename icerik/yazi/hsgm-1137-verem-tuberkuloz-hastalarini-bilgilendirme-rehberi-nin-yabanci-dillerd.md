@@ -54,6 +54,8 @@ Ek:
 
 7 - Teknik Şartname (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Verem_Tuberkuloz_Hastalarini_Bilgilendirme_Rehberinin_Yabanci_Dillerde_Basimi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

@@ -123,6 +123,8 @@ Bakan a.
 13. Anne Dostu Hastane Aylık Bildirim Formu (Form 9)
 14. Hastanelere verilecek Anne Dostu Hastane Sertifika örneği
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103444/anne-dostu-hastane-genelgesi-201827.html)).</i>
+
 ### DAĞITIM:
 Gereği:
 A Planı

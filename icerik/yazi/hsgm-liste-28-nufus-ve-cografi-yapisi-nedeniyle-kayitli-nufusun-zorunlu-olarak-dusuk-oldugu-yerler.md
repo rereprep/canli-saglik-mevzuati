@@ -41,6 +41,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Makam Oluru (1 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Nufus_ve_Cografi_Yapisi_Nedeniyle_Kayitli_Nufusun_Zorunlu_Olarak_Dusuk_Oldugu_Yerler.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

@@ -53,4 +53,4 @@ Ek:
 
 2- Afetlerde Sağlık Hizmetleri ve UMKE Bölge Koordinatörlüğü Listesi.xlsx
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyası: [Dağıtım yazısı](https://dosyamerkez.saglik.gov.tr/Eklenti/45794/0/umke-30-bolge-dagitim-yazisipdf.pdf)</i>

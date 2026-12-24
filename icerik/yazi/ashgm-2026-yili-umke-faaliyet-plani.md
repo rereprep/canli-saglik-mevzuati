@@ -131,4 +131,4 @@ Ek:
 
 33- 2026 Yılı Sağlık Afet Planı
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyaları: [UMKE Faaliyet Planı uygulama talimatı, eğitim ve tatbikat programı](https://dosyamerkez.saglik.gov.tr/Eklenti/54101/0/ek2026-yili-umke-faaliyet-plani-uygulama-talimati-ile-egitim-ve-tatbikat-programipdf.pdf), [Sağlık Afet Planı](https://dosyamerkez.saglik.gov.tr/Eklenti/54100/0/ek2026-yili-saglik-afet-planixlsx.xlsx), [Sağlık Afet Planı uygulama talimatı](https://dosyamerkez.saglik.gov.tr/Eklenti/54102/0/eksaglik-afet-plani-uygulama-talimatidocx.docx)</i>

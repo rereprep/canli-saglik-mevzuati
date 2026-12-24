@@ -47,3 +47,6 @@ EKLER:
 2- Değerlendirme Rehberleri (11 Sayfa)
 3- İzleme Değerlendirme Rapor Formatı Kurum (1 Sayfa)
 4- İzleme Değerlendirme Rapor Formatı İl (1 Sayfa)
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/128723)).</i>
+

@@ -10,7 +10,7 @@ kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40922&MevzuatTur=9&Mev
 diger_kaynaklar: ["Türkiye İlaç ve Tıbbi Cihaz Kurumu (titck.gov.tr)"]
 durum: "yürürlükte"
 kontrol_edildi: true
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.40922-Ek.docx"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.40922-Ek.docx"]
 ---
 
 ### BELİRLİ SINIF D İN VİTRO TANI AMAÇLI TIBBİ CİHAZLARA YÖNELİK
@@ -127,4 +127,4 @@ yürürlüğe girer.
 
 **MADDE 7 –** (1) Bu Tebliğ hükümlerini Türkiye İlaç ve Tıbbî Cihaz Kurumu Başkanı yürütür.
 
-[Ekleri için resmî dosyayı açınız](https://www.mevzuat.gov.tr/MevzuatMetin/teblig/9.5.40922-Ek.docx)
+[Ekleri için resmî dosyayı açınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.40922-Ek.docx)

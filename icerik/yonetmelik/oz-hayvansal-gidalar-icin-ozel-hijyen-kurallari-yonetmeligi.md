@@ -2144,7 +2144,7 @@ ___________
 
 (5) Bu değişiklik 1/1/2027 tarihinde yürürlüğe girer.
 
-Yönetmeliğin eklerini görmek için tıklayınız
+Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.15664-ek.doc)
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

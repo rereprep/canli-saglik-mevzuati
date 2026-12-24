@@ -39,6 +39,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: SAHU Genel Yazı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/SAHUdan_Mezun_Olacak_Hekimlerin_DHY_Durumlari.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

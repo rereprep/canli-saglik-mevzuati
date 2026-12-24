@@ -36,6 +36,8 @@ Halk Sağlığı Genel Müdür Yardımcısı V.
 
 Ek: E-Nabız İş Kuralları
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/YUP_ve_GSMlere_E-Nabiz_Bireysel_Kayit_Islemleri.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

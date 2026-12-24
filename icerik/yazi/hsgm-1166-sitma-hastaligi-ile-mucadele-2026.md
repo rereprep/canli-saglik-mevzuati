@@ -96,6 +96,8 @@ Ek:
 
 9 -Ek 9 -Faaliyet Planlama ve İzleme Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Sitma_Hastaligi_ile_Mucadele_1.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

@@ -45,5 +45,7 @@ Ek:
 2 - EÖ-Hemoglobinopati Tarama Programı 2022 Yılı Yazısı Eki
 3 - EÖ-Hemoglobinopati Tarama Programı 2023 Yılı Yazısı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Hemoglobinopati_Tarama_Programi.pdf)).</i>
+
 Dağıtım:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

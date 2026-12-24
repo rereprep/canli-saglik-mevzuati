@@ -233,4 +233,4 @@ Ekler:
 
 2. Dizi Pusulası
 
-Ek için resmî kaynağa bakınız.
+<i>Ek için [resmî kaynağa bakınız](https://kms.kaysis.gov.tr/Home/Goster/128843#page=9).</i>

@@ -42,3 +42,6 @@ Bakan Yardımcısı
 
 ### EKLER:
 Ek: Bulaşıcı Hastalıklar İle Mücadele Rehberi (85 Sayfa)
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=626)).</i>
+

@@ -275,4 +275,4 @@ c) Gebe adaylarına verilecek gebeliğe hazırlık eğitimleri ile babalara yön
 
 **MADDE 16 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.41098-Ek.zip)**

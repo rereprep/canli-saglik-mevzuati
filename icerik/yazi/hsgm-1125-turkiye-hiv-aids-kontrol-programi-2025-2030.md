@@ -39,6 +39,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Türkiye HIV AIDS Kontrol Programı (2025- 2030)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Turkiye_HIV_AIDS_Kontrol_Programi_2025-2030.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

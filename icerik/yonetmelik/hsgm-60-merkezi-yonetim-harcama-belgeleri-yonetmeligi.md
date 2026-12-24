@@ -1787,4 +1787,4 @@ Bu maddenin yürürlüğe girdiği tarihten önce Yönetmeliğin 54 üncü madde
 | 6. | 29/7/2021 | 31552 |
 | 7. | 26/10/2024 | 32704 |
 
-**Yönetmeliğin eklerini görmek için tıklayınız.**
+**Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.9815-Ek.xls).**

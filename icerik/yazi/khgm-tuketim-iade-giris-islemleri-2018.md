@@ -57,4 +57,4 @@ Dağıtım:
 
 81 İl Valiliği (İl Sağlık Müdürlüğü)
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyası: [MKYS İade İşlem Türü Kılavuzu](https://dosyamerkez.saglik.gov.tr/Eklenti/27525/0/tuketim-iade-giris-kilavuzupdf.pdf)</i>

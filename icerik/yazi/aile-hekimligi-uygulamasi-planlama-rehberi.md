@@ -42,6 +42,9 @@ Halk Sağlığı Genel Müdürü
 
 Ek:
 Aile Hekimliği Uygulaması Planlama Rehberi (34 Sayfa)
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf)).</i>
+
 Formlar
 
 Dağıtım:

@@ -51,6 +51,8 @@ Bakan
 
 Ek: 2023/1 sayılı 4924 Sözleşmeli Personel Genelgesi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/52184/0/20231-sayili-genelgede-degisiklikpdf.pdf)).</i>
+
 Dağıtım:
 
 A Planı

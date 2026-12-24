@@ -61,6 +61,8 @@ Müsteşar
 
 Ek : 2 sayfa liste
 
+<i>Ekin metni sitede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-10981/psiko-teknik-degerlendirme-merkezi-hakkinda-genelge-200861.html)).</i>
+
 #### Dağıtım:
 
 Gereği:

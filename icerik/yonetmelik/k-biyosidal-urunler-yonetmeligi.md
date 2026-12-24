@@ -1513,7 +1513,7 @@ b) Biyosidal ürün envanterinde bulunmayan biyosidal ürünlerin üreticileri, 
 
 **MADDE 62 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.13672-Ek.zip).**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

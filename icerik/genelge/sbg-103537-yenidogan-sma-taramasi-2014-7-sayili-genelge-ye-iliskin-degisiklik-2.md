@@ -70,6 +70,8 @@ Bakan Yardımcısı
 3- SMA Pozitif Tarama Sonucu İdari Akış Şeması (2 sayfa)  
 4- NTP SMA Taraması Akış Şeması (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103537/yenidogan-sma-taramasi-20147-sayili-genelgeye-iliskin-degisiklik-2.html)).</i>
+
 **DAĞITIM:**
 
 Gereği: 81 İl Valiliğine (İl Sağlık Müdürlüğü)  

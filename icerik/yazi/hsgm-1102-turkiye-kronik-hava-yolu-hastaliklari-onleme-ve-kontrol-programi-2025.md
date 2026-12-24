@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Türkiye KHYH Kontrol Programı 2025-2030 Kitabı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Turkiye_Kronik_Hava_Yolu_Hastaliklari_Onleme_ve_Kontrol_Programi_2025-2030.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

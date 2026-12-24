@@ -42,6 +42,8 @@ Ek:
 3- Sağlık Hizmetleri Tazminatı Puanlama Formu (1 sayfa)
 4- (I) Sayı Cetvel (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/159266)).</i>
+
 Dağıtım:
 
 Gereği:

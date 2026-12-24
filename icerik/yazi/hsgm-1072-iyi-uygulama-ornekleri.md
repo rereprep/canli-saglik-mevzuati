@@ -37,6 +37,8 @@ Halk Sağlığı Genel Müdürü V.
 
 Ek: İyi Uygulama Örnekleri Hazırlama Rehberi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Iyi_Uygulama_Ornekleri.pdf)).</i>
+
 Dağıtım:
 
 81 İl Sağlık Müdürlüğü

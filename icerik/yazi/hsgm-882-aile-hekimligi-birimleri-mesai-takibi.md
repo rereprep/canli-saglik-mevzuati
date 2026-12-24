@@ -41,4 +41,6 @@ Kurum Başkanı
 
 EK: 1 adet form
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/mesai_takibi.pdf)).</i>
+
 DAĞITIM: 81 İl Valiliği

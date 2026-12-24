@@ -31,6 +31,8 @@ Ek:
 1- Öğrenci Stajlarına İlişkin Usul ve Esaslar (2 sayfa, 25 Madde).
 2- Stajyer Öğrenci Başvuru Formu (2 adet).
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/129082)).</i>
+
 Uygun görüşle arz ederim.
 …/05/2015
 

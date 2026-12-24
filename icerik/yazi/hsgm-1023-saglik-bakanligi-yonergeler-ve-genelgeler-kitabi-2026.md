@@ -39,6 +39,8 @@ Bakan Yardımcısı
 
 Ek: Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı 2026 (1158 Sayfa)
 
+<i>Ek dosyası: [Sağlık Bakanlığı Yönergeler ve Genelgeler Kitabı (2026)](https://dosyamerkez.saglik.gov.tr/Eklenti/53936/0/sb-yonergevegenelge2026pdf.pdf)</i>
+
 Dağıtım:
 
 A PLANI (Merkez Teşkilat ve Bağlı Kuruluşlar)

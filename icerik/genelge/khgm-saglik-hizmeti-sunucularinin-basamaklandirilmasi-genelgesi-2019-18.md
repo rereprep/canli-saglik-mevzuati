@@ -109,6 +109,8 @@ Dr. Fahrettin KOCA
 **EK:**
 Ek-1 Üçüncü Basamak Sağlık Kurumlarının Alt Grup Koşul Ve Standartları, İzleme Ve Değerlendirme Kriterleri (3 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/birimler/aile-hekimligi-egitim-ve-izleme-db/Dokumanlar/Rehberler/MEVZUAT_KITABI_2022.pdf#page=475)).</i>
+
 **DAĞITIM**
 - Kamu Hastaneleri Genel Müdürlüğü
 - Halk Sağlığı Genel Müdürlüğü

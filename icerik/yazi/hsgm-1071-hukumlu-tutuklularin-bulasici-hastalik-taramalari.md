@@ -59,6 +59,8 @@ Ek:
 
 6 - Ek-6 Hepatit B, Hepatit C ve HIV Testi Bilgilendirilmiş Gönüllü Onam Formu.docx
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Hukumlu_Tutuklularin_Bulasici_Hastalik_Taramalari.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliği (İl Sağlık Müdürlükleri)

@@ -35,6 +35,8 @@ Müsteşar V.
 
 EK: Döner Sermayeli İşletmelerin Bütçe Kalemlerinin Yapım,
 
+<i>Ek dosyası: [Yapım, mal ve hizmet kalemleri tablosu](https://dosyasb.saglik.gov.tr/Eklenti/595/0/-10-tabloxls.xls)</i>
+
 Mal ve Hizmet Olarak Sınıflandırılması Tablosu (1 sayfa)
 
 ### DAĞITIM:

@@ -117,6 +117,8 @@ Bakan a.
 5. Birinci Basamakta Düzenlenecek Durum Bildirir Tek Hekim Rapor Formatı  
 6. Kişiye Ait Sağlık Bilgileri Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103519/saglik-raporlarinin-duzenlenmesi-hakkinda-genelge-201429.html)).</i>
+
 **DAĞITIM:**  
 **Gereği:**  
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

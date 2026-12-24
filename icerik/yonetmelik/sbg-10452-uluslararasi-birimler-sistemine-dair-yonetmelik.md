@@ -97,7 +97,7 @@ Bakanlık, bu Yönetmelik yayımlandıktan sonra yönetmelik metnini Komisyona b
 
 Bu Yönetmelik hükümlerini Sanayi ve Teknoloji Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.6401-Ek.docx)**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

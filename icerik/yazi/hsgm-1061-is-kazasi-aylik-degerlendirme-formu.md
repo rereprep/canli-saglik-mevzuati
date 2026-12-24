@@ -32,6 +32,8 @@ Ekler:
 
 F04- İş Kazası Aylık Değerlendirme Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Is_Kazasi_Aylik_Degerlendirme_Formu.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine

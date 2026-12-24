@@ -71,4 +71,4 @@ Bilgi:
 
 Strateji Geliştirme Başkanlığı
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyaları: [HEK Bilgi Formu](https://dosyamerkez.saglik.gov.tr/Eklenti/25146/0/hek-bilgi-formuxlsx.xlsx), [HEK Yerinde İnceleme Formu](https://dosyamerkez.saglik.gov.tr/Eklenti/25147/0/hek-islemi-baslatilacak-biyomedikal-dayanikli-tasinir-yerinde-inceleme-raporuxlsx.xlsx)</i>

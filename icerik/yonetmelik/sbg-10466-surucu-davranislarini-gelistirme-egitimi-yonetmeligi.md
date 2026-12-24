@@ -155,4 +155,4 @@ Son Hükümler
 
 **Madde 16 –** Bu Yönetmelik hükümlerini Sağlık ve İçişleri Bakanları birlikte yürütür.
 
-Yönetmeliğin eklerini görmek için tıklayınız
+Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.4804%20ek.doc)

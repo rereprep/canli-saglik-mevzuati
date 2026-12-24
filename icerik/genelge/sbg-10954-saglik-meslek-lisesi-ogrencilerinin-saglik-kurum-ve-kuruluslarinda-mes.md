@@ -68,6 +68,8 @@ Müsteşar
 
 1- Sözleşme Örneği
 
+<i>Ekin metni sitede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-10954/saglik-meslek-lisesi-ogrencilerinin-saglik-kurum-ve-kuruluslarinda-mesleki-beceri-egitimi-2007-2.html)).</i>
+
 ### DAĞITIM:
 
 81 İl Valiliğine

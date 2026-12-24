@@ -44,6 +44,8 @@ Ek:
 1 - HSYS-MBYS “Eksik Kızamık Aşı Listesi” Modülü Kullanım Yönergesi
 2 - HSYS-MBYS “Eksik Kızamık Aşı Listesi” İl Sağlık Müdürlüğü Dönem Raporu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/HSYS-MBYS_Eksik_Kizamik_Asi_Listesi_Guncellenmesi_Hkpdf.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

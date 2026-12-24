@@ -138,4 +138,6 @@ Bakan
 1-Formlar (9 Sayfa)  
 2- Ölçekler (16 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103546/saglikli-yas-alma-merkezleri-yasam-genelgesi-20235.html)).</i>
+
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

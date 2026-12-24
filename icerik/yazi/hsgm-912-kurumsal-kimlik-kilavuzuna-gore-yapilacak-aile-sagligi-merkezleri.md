@@ -57,6 +57,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Kurumsal Kimliğe Uygun Hale Getirilen ASM Tablosu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Kurumsal_Kimlik_Kilavuzuna_Gore_Yapilacak_Aile_Sagligi_Merkezleri.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

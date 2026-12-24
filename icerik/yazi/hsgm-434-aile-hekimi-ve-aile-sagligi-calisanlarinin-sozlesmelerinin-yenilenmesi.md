@@ -55,6 +55,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Sözleşme Yenileme Gösterge ve Puan Tablosu (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Aile_Hekimi_ve_Aile_Sagligi_Calisanlarinin_Sozlesmelerinin_Yenilenmesi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğüne)

@@ -95,6 +95,8 @@ Ekler:
 4- Kuduz Riskli Temas Vaka İnceleme Formu
 5- Kuduz Riskli Temas Aylık İzlem Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=660)).</i>
+
 Dağıtım:
 
 Gereği:

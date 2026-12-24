@@ -781,4 +781,4 @@ e) Hizmet alımı yapılan tıbbi laboratuvar kalite kontrol süreçlerinin taki
 
 **MADDE 28 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-Ekleri için tıklayınız
+Ekleri için [tıklayınız](https://www.resmigazete.gov.tr/eskiler/2024/06/20240604-1-1.pdf)

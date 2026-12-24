@@ -89,7 +89,7 @@ Gereği:
 
 81 İl Sağlık Müdürlüğü
 
-Şehir hastaneleri müşavir firmaları ve yüklenici şirketleri (liste için resmî kaynağa bakınız.)
+Şehir hastaneleri müşavir firmaları ve yüklenici şirketleri (liste için [resmî kaynağa bakınız](https://dosyamerkez.saglik.gov.tr/Eklenti/27445/0/sehir-hastanelerinde-envanter-islemleriustyazipdf.pdf).)
 
 Bilgi:
 

@@ -35,6 +35,8 @@ Halk Sağlığı Genel Müdür Yardımcısı
 
 Ek: Yasal ve Yasa Dışı Bahis Karşılaştırmalı Risk Değerlendirme Formu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Lisansli_ve_Yasa_Disi_Bahis_Platformlari_Karsilastirmali_Risk_Degerlendirme_Arastirmasi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

@@ -138,7 +138,7 @@ Dikmeler arasında, camın arkasında kalacak şekilde yatay korkuluk kaydı ola
 76-100 yatak için = 3 genel +1 lokal ameliyat odası olarak düzenlenecektir.
 Yatak sayısı 100-300 e kadar olan hastanelerde ise her 50 yatak için en az bir adet ameliyat odası eklenecek, 300 üzeri yatak sayısı olan hastanelerde ise her 30 yatağa bir adet ameliyat odası projesinde planlanacaktır. Yatak sayısı 100 ün üzerinde olan hastanelerde lokal ameliyathaneler günübirlik (out-patient) olarak düşünüleceğinden sayısı ihtiyaç programında belirtilen sayıda olacaktır.
 
-*(Kaynakta bu sayfada “Ameliyathane Detayı” başlıklı teknik çizim yer almaktadır; çizim için resmî kaynağa bakınız.)*
+*(Kaynakta bu sayfada “Ameliyathane Detayı” başlıklı teknik çizim yer almaktadır; çizim için [resmî kaynağa bakınız](https://www.saglik.gov.tr/TR-103624/mevcut-ve-yeni-yapilacak-saglik-tesislerinde-uyulmasi-gereken-asgari-teknik-standartlar-genelgesi.html).)*
 
 6- Ameliyathanelerde asepsi mahal sayısı doktor-hemşire için bay-bayan olmak üzere 2 tane, personel için bay-bayan olmak üzere 2 tane, toplamda 4 adet asepsi mahali projesinde yer verilecektir. Asepsi mahal sayısı 200 yatak ve üzeri hastanelerde en az 4 adet olacaktır, 200 yatağın altında ki hastanelerde ise proje sürecinde 2 veya 3 asepsi mahali personel sayısı oranında çözülecektir.
 

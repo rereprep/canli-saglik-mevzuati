@@ -38,5 +38,7 @@ Ek:
 3 - ASM Kiralama ve Oluşturma İş Akış Şeması (1 sayfa)
 4 - ASM Bakım Onarım Tefrişat (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/ASM_Kiralama_ve_Olusturma_Islemleri_Is_Akis_Semasi.pdf)).</i>
+
 Dağıtım:
 81 İl Valiliğine (81 İl Sağlık Müdürlüğü)

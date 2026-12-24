@@ -412,7 +412,7 @@ yetkili ve görevlidir.
 
 **MADDE 30 –** (1) Bu Yönetmelik hükümlerini İçişleri Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.24288-Ek.docx).**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

@@ -69,6 +69,8 @@ Ek:
 
 9 - 9- Acil Obstetrik Bakım Programı İş Takvimi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Acil_Obstetrik_Bakim_Programi_81_il_yazisi.pdf)).</i>
+
 Dağıtım:
 
 81 İL VALİLİĞİNE (İl Sağlık Müdürlüğü)

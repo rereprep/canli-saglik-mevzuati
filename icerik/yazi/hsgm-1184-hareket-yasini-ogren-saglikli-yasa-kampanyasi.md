@@ -53,6 +53,8 @@ Ek:
 
 2 - Veri Toplama Formu (1 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Hareket_Yasini_Ogren_Saglikli_Yasa_Kampanyasi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

@@ -300,6 +300,8 @@ Bakan
 
 3) Adli Tabiplik Hizmetleri le Doğrudem İlgili Mevzuat (13 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=798)).</i>
+
 ### DAĞITIM:
 
 Gereği: 81 İl Valiliği

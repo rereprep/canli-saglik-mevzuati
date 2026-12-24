@@ -560,4 +560,4 @@ c) ESH birimlerinde ve palyatif bakım servislerinde, bu Yönetmelik hükümleri
 
 **MADDE 33 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.46186-EK.zip)**

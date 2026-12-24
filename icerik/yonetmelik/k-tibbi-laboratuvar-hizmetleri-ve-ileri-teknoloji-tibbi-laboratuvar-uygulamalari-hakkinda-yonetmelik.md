@@ -944,4 +944,4 @@ e) Hizmet alımı yapılan sağlık tesisi kalite kontrol süreçlerinin takibi 
 
 **MADDE 32 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42668-Ek.zip)**

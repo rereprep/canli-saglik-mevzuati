@@ -55,6 +55,8 @@ Ek:
 
 4 - Anne Bebek Bilgi Notu
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Zidovudin_Etken_Maddeli_Surup_Dagitimi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

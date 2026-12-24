@@ -33,6 +33,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Görüş - İş Yeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik Yapılmasının Sağlık Koruma Bandına Etkisi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Is_Yeri_Acma_ve_Calisma_Ruhsatlarina_Iliskin_Yonetmelik_Kapsaminda_Degisiklik_Yapilmasi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

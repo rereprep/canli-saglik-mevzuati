@@ -43,6 +43,8 @@ Ek:
 
 2 - BZBH Değişenler Tablosu (1Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/BZBH_ICD-10_Tani_Kodlari_Listesinde_Guncelleme.pdf)).</i>
+
 Dağıtım:
 
 Gereği:

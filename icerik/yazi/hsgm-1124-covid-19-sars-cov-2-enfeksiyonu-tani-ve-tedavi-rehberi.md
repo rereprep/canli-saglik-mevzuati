@@ -35,6 +35,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: COVID-19 (SARS-CoV-2 Enfeksiyonu) Tanı ve Tedavi Rehberi (74 Sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/COVID-19_SARS-CoV-2_Enfeksiyonu_Tani_ve_Tedavi_Rehberi.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

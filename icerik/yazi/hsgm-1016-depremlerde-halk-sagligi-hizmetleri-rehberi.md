@@ -48,6 +48,8 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Depremde Halk Sağlığı Hizmetleri Rehberi
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Depremlerde_Halk_Sagligi_Hizmetleri_Rehberi.pdf)).</i>
+
 Dağıtım:
 
 Gereği: 81 İl Valiliğine (İl Sağlık Müdürlüğü)

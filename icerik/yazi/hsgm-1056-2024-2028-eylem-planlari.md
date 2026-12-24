@@ -43,6 +43,8 @@ Ek:
 
 4 - Davranışsal Bağımlılıkla Mücadele Eylem Planı 2024-2028
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/2024-2028_Eylem_Planlari.pdf)).</i>
+
 Dağıtım:
 
 Sağlık Hizmetleri Genel Müdürlüğüne

@@ -45,6 +45,8 @@ Ek:
 
 3 - Üst Yazı İnsan Ticaretiyle Mücadele ve Mağdurların Korunmasına Yönelik Tedbirler
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Insan_Ticaretiyle_Mucadele_ve_Magdurlarin_Korunmasina_Yonelik_Tedbirler.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliği

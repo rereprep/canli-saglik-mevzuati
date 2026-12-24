@@ -48,6 +48,8 @@ Ek:
 1 - VSD Temaslı Bilgileri Raporu Kılavuzu
 2 - VSDTemasliReport-Örnek Form
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/VSD_Temasli_Bilgileri_Raporu.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine, İl Sağlık Müdürlüğü

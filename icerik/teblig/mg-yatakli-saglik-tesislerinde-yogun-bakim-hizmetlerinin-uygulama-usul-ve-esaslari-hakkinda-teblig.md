@@ -458,7 +458,7 @@ __________________
 
 (1) Bu değişiklik 30/6/2025 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.
 
-Tebliğin eklerini görmek için tıklayınız
+Tebliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/9.5.15146-EK.zip)
 
 |  | Tebliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

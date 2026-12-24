@@ -41,6 +41,8 @@ EKLER:
 3. Sağlık Evi Değerlendirme Formu (4 sayfa)
 4. Sıtma Birimi İzleme ve Değerlendirme Formu (5 sayfa)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/MEVZUAT_KITABI_2025.pdf)).</i>
+
 DAĞITIM:
 
 Gereği:

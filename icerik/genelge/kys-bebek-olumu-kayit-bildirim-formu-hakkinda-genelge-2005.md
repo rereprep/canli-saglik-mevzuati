@@ -52,4 +52,6 @@ EK 1/b : Form doldurma kılavuzu
 
 EK 1/c : Perinatal Ölümleri Sınıflama Tablosu (TÜM_GENELGE.doc)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://kms.kaysis.gov.tr/Home/Goster/24243)).</i>
+
 DAĞITIM : 81 İl Valiliği

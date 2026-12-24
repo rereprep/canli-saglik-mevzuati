@@ -551,7 +551,7 @@ ____________
 
 <i>(1) Bu değişiklik yayımından bir yıl sonra yürürlüğe girer.</i>
 
-**Yönetmeliğin eklerini görmek için tıklayınız**
+**Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.5272%20ekler.doc)**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

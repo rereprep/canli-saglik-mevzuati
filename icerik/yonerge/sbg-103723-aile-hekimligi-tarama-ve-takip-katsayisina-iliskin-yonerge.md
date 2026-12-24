@@ -189,3 +189,6 @@ Ek-4: Diyabet Değerlendirme Kılavuzu
 Ek-5: Obezite Değerlendirme Kılavuzu
 
 Ek-6: Aile Sağlığı Merkezlerinde Kanser Tarama Kılavuzu Ek-7: Kardiyovasküler Risk Değerlendirmesi Kılavuzu Ek-8: Çok Yönlü Yaşlı Değerlendirme Kılavuzu
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://www.saglik.gov.tr/TR-103723/aile-hekimligi-tarama-ve-takip-katsayisina-iliskin-yonerge.html)).</i>
+

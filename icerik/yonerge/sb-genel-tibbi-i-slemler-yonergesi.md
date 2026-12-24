@@ -91,3 +91,6 @@ Ek:
 Ek-1 Genel Tıbbi İşlemler Listesi
 
 Ek-2 Mesai Dışına Esas Tıbbi İşlemler Listesi
+
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://dosyamerkez.saglik.gov.tr/Eklenti/50380/0/sbyonergevegenelge202520022025pdf.pdf#page=816)).</i>
+

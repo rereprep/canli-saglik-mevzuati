@@ -784,4 +784,4 @@ c) Kurum ve kuruluşlarda personel istihdamı zorunluluğu.
 | 9. | 4/2/2024 | 32450 |
 | 10. | 27/12/2024 | 32765 |
 
-**Yönetmeliğin eklerini görmek için tıklayınız**
+**Yönetmeliğin eklerini görmek için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.16923-ek.doc)**

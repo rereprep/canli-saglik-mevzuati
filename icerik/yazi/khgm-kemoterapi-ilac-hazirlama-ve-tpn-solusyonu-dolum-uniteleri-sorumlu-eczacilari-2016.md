@@ -48,4 +48,4 @@ Ek: Tablo (1 Sayfa)
 
 Dağıtım: 89 Kamu Hastaneleri Birliği Genel Sekreterliği
 
-Ek için resmî kaynağa bakınız.
+<i>Ek dosyası: [Kemoterapi ve TPN üniteleri bilgi tablosu](https://dosyamerkez.saglik.gov.tr/Eklenti/24363/0/kemoterapi-ve-tpn-uniteleri-bilgilerixlsx.xlsx)</i>

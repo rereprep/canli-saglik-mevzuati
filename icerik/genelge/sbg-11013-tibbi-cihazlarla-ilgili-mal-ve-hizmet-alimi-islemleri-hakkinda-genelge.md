@@ -331,6 +331,8 @@ Ek–4 / A - B – C : Ödenek Talep Formları
 
 Ek–5 / A – B : Yeni Açılacak Kurum Ödenek Talep Formları
 
+<i>Ek dosyaları: [Ekler](https://dosyasb.saglik.gov.tr/Eklenti/1014/0/eklerrar.rar), [Genelge açıklaması](https://dosyasb.saglik.gov.tr/Eklenti/1015/0/2010-11-sayili-genelge-aciklamasidocx.docx)</i>
+
 ### DAĞITIM
 
 Gereği:

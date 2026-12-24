@@ -42,6 +42,8 @@ Genel Müdür
 
 Ek: Onay Yazısı
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Icme_Kullanma_Suyu_Analiz_Yetkisi_531_EK_783_EK.pdf)).</i>
+
 DAĞITIM:
 
 Gereği:

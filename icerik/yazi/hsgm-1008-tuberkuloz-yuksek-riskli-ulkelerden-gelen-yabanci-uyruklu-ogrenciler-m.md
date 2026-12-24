@@ -43,6 +43,8 @@ Ek:
 
 5 - MEB-MSB Tüberküloz (TB) Taraması Yapılacak Ülkeler
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/tbc_Yuksek_Riskli_Ulkelerden_Gelen_Yabanci_Uyruklu_Ogrenciler_Misafir_Askeri_Personelde_Tuberkuloz_Taramasi_1.pdf)).</i>
+
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)

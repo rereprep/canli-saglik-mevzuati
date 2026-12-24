@@ -1056,7 +1056,7 @@ __________
 
 <i>(3) Bu değişiklik 11/12/2023 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.</i>
 
-**Eki için tıklayınız.**
+**Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39102-Ek.docx).**
 
 |  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
 | Tarihi | Sayısı |

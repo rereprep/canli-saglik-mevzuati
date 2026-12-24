@@ -35,6 +35,8 @@ Halk Sağlığı Genel Müdür V.
 
 Ek: Ulusal Çocukluk Dönemi Aşılama Takvimi (Renk Kodu: PANTONE PMS 253 C #AD1AAC)
 
+<i>Ekin metni kaynak belgede yer almıyor ([resmî kaynak](https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Asi_Takviminin_Guncellenmesi.pdf)).</i>
+
 Dağıtım:
 
 A PLANI (Merkez Teşkilat ve Bağlı Kuruluşlar)

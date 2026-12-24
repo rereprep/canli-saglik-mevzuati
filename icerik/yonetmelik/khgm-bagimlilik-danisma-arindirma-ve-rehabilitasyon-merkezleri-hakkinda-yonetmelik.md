@@ -432,4 +432,4 @@ h) Veri hazırlama ve kontrol işletmeni; Bakanlıkça istenilen verileri toplam
 
 **MADDE 34 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için tıklayınız.**
+**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.31311-Ek.docx).**
