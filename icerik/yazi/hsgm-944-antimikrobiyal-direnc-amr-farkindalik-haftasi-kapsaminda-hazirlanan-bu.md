@@ -11,25 +11,15 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-HSGM GENEL MÜDÜR YARDIMCILIĞI 3
-
-HSGM BULAŞICI HASTALIKLAR VE ERKEN UYARI DAİRE
-
-BAŞKANLIĞI
-
 T.C.
 
-SAĞLIK BAKANLIĞI 287954542
+SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-13588366-771-287954542 11.09.2025
 
-Konu : Antimikrobiyal Direnç (AMR)
-
-Farkındalık Haftası Kapsamında
-
-Hazırlanan Bulmaca Kitabı
+Konu : Antimikrobiyal Direnç (AMR) Farkındalık Haftası Kapsamında Hazırlanan Bulmaca Kitabı
 
 DAĞITIM YERLERİNE
 
@@ -55,10 +45,4 @@ Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanlığına
 Sağlık Hizmetleri Genel Müdürlüğüne
 Kamu Hastaneleri Genel Müdürlüğüne
 Sağlık Bilgi Sistemleri Genel Müdürlüğüne
-Halk Sağlığı Genel Müdürlüğü
-
-(Mikrobiyoloji Referans Laboratuvarı ve Biyolojik
-
-Ürünler Daire Başkanlığına)
-
-Çankaya/Ankara 06800 Hemşire
+Halk Sağlığı Genel Müdürlüğü (Mikrobiyoloji Referans Laboratuvarı ve Biyolojik Ürünler Daire Başkanlığına)

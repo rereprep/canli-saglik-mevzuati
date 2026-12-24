@@ -27,9 +27,7 @@ Tüberküloz (verem) solunum yolu ile bulaşan, çoğunlukla akciğerler olmak �
 
 Bakanlık Makamının 14.05.2025 tarihli ve E-60949272-020-276307114 sayılı onayı ile;
 
-Yetişkin hastalara hizmet vermek üzere; “Ankara Atatürk Sanatoryum Eğitim ve Araştırma Hastanesi,
-
-İstanbul Süreyyapaşa Göğüs Hastalıkları ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesi ile İstanbul Yedikule Göğüs Hastalıkları ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesi ile İzmir SBÜ Dr. Suat Seren Göğüs Hastalıkları ve Cerrahisi Eğitim ve Araştırma Hastanesi” Yetişkin Tüberküloz Referans Hastanesi olarak,
+Yetişkin hastalara hizmet vermek üzere; “Ankara Atatürk Sanatoryum Eğitim ve Araştırma Hastanesi, İstanbul Süreyyapaşa Göğüs Hastalıkları ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesi ile İstanbul Yedikule Göğüs Hastalıkları ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesi ile İzmir SBÜ Dr. Suat Seren Göğüs Hastalıkları ve Cerrahisi Eğitim ve Araştırma Hastanesi” Yetişkin Tüberküloz Referans Hastanesi olarak,
 
 Çocuk hastalara hizmet vermek üzere; “Ankara Bilkent Şehir Hastanesi, Ankara Etlik Şehir Hastanesi, Diyarbakır Çocuk Hastalıkları Hastanesi, Marmara Üniversitesi Pendik Eğitim ve Araştırma Hastanesi, Başakşehir Çam ve Sakura Şehir Hastanesi, SBÜ İTF İzmir Dr. Behçet Uz Çocuk Hastalıkları ve Cerrahisi Eğitim ve Araştırma Hastanesi ile İzmir Şehir Hastanesi” Çocuk Tüberküloz Referans Hastanesi olarak yetkilendirilerek, tüberküloz referans hastanelerinin Ulusal Tüberküloz Kontrol Programı kapsamındaki görev, yetki ve sorumlulukları belirlenmiştir.
 
@@ -51,15 +49,49 @@ A PLANI (Merkez Teşkilat ve Bağlı Kuruluşlar)
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
 
-Üniversiteler Mah. Dumlupınar Bulvarı Şehit Mehmet Bayraktar Cad. No:9 Kat 1 Bilgi için: Zeliha ÖZDEMİR Çankaya/Ankara 06000 Tıbbi Teknolog
-
-SAHA HİZMETLERİ VE İKMAL BİRİMİ
-
 T.C.
 
 SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
+
+Sayı : E-60949272-020-276361173 14.05.2025
+
+Konu: Tüberküloz Referans Hastaneleri
+
+**BAKANLIK MAKAMINA**
+
+Tüberküloz (verem) solunum yolu ile bulaşan, çoğunlukla akciğerler olmak üzere tüm doku ve organları (kemik, deri, göz gibi) tutabilen bulaşıcı bir hastalıktır. Tüberküloz (TB) hastalarının erken tanı ve tedavisi toplumda tüberküloz bulaşının önlenmesi açısından önemlidir. Tüberküloz hastalarının bir kısmında ilaç direnci gelişebilmektedir. Bu hastalara erken tanı konulması, etkili ve doğru bir tedavi rejiminin başlanması ve uzun süreli tedavinin sürdürülüp tamamlanması Ulusal Tüberküloz Kontrol Programı’nın önemli bir konusudur.
+
+Ülkemizde ilaca dirençli tüberküloz hastalarının yönetimi ve ihtiyaç halinde yatırılarak tedavi edilmeleri “Tüberküloz Referans Hastaneleri” tarafından sağlanmaktadır. Ankara, İzmir ve İstanbul illerinde olmak üzere dört tüberküloz referans hastanesi bulunmaktadır. Mevcutta hizmet veren tüberküloz referans hastanelerinde yetişkin tüberküloz hastalarına tanı ve yataklı tedavi hizmetleri verilmektedir. Yetişkin tüberküloz referans hastanelerinin yanı sıra çocuk tüberküloz hastalarının sistemli bir şekilde tedavilerini sağlamak amacıyla çocuk tüberküloz referans hastanelerinin belirlenmesine ihtiyaç duyulmuştur.
+
+Bu kapsamda;
+
+Yetişkin hastalara hizmet vermek üzere:
+
+Mevcut tüberküloz referans hastanelerinin; Ankara Atatürk Sanatoryum Eğitim ve Araştırma Hastanesi, İstanbul Süreyyapaşa Göğüs Hastalıkları ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesi, İstanbul Yedikule Göğüs Hastalıkları ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesi ile İzmir Dr. Suat Seren Göğüs Hastalıkları ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesinin yetişkin tüberküloz referans hastanesi olarak yetkilendirilmesi,
+
+Çocuk hastalara hizmet vermek üzere:
+
+T.C. Sağlık Bakanlığı Ankara Bilkent Şehir Hastanesi, T.C. Sağlık Bakanlığı Ankara Etlik Şehir Hastanesi, T.C. Sağlık Bakanlığı Diyarbakır Çocuk Hastalıkları Hastanesi, T.C. Sağlık Bakanlığı Marmara Üniversitesi Pendik Eğitim ve Araştırma Hastanesi, T.C.Sağlık Bakanlığı Başakşehir Çam ve Sakura Şehir Hastanesi, T.C. Sağlık Bakanlığı SBÜ İzmir Dr. Behçet Uz Çocuk Hastalıkları ve Cerrahisi Eğitim ve Araştırma Hastanesi ile T.C. Sağlık Bakanlığı İzmir Şehir Hastanesinin çocuk tüberküloz referans hastanesi olarak yetkilendirilmesi,
+
+Yetkilendirilen tüberküloz referans hastanelerinin görev, yetki ve sorumluluklarını Tüberküloz Tanı ve Tedavi Rehberi ile Ulusal Tüberküloz Kontrol Programı kapsamında belirlenen ekteki talimatlar doğrultusunda yürütmesi hususlarını;
+
+Tensiplerinize arz ederim.
+
+Doç. Dr. Muhammed Emin DEMİRKOL
+
+Halk Sağlığı Genel Müdürü
+
+OLUR
+
+...../...../2025
+
+Doç. Dr. Şuayip BİRİNCİ
+
+Bakan Yardımcısı
+
+EK: Tüberküloz Referans Hastanelerinin Ulusal Tüberküloz Kontrol Programı Kapsamındaki Görev, Yetki ve Sorumlulukları
 
 EK:
 
@@ -91,19 +123,7 @@ Tüberküloz vakaları ile ilgili diğer sağlık kuruluşlarına danışmanlık
 
 Bakanlık tarafından tüberküloz kontrol programı ile ilgili yürütülen eğitimlere destek sağlamak,
 
-Referans hastanelerde tüberküloz tanısı alan hastalar için sevk öncesi boş yatak ve yoğun bakım ünitesi gibi hastanenin durumu hakkında güncel bilgi sunulması amacıyla sağlık personeli, klinik 1
-
-Üniversiteler Mah. Dumlupınar Bulvarı Şehit Mehmet Bayraktar Cad. Bilgi için: Süleyman Murat MUTLU
-
-No:9 Kat 1 Çankaya/Ankara 06000 Birim Sorumlusu
-
-T.C.
-
-SAĞLIK BAKANLIĞI
-
-Halk Sağlığı Genel Müdürlüğü
-
-sorumlusu, idari sorumlu ve hastane başhekim yardımcısından mütevellit tüberküloz koordinasyon birimi kurmak,
+Referans hastanelerde tüberküloz tanısı alan hastalar için sevk öncesi boş yatak ve yoğun bakım ünitesi gibi hastanenin durumu hakkında güncel bilgi sunulması amacıyla sağlık personeli, klinik sorumlusu, idari sorumlu ve hastane başhekim yardımcısından mütevellit tüberküloz koordinasyon birimi kurmak,
 
 Başhekimlikçe belirlenen ve koordinasyon birimine yazılı olarak görevlendirilen personele görevlerini yazılı olarak tebliğ ederek personel bilgilerini bakanlığa iletilmek üzere il sağlık müdürlüğüne bildirmek ve koordinasyon ekip bilgilerinin güncel tutulması sağlamak.
 
@@ -124,7 +144,3 @@ Bakanlıkça istenilen bilgi notu/belge/formların gönderilmesini sağlanması 
 Halk Sağlığı Genel Müdürlüğü (Tüberküloz Dairesi Başkanlığı) tüberküloz referans hastanelerinde tüberkülozla ilgili yürütülen hizmetlerin Ulusal Tüberküloz Kontrol Programına uygun olup olmadığını yerinde izler, değerlendirir ve Kamu Hastaneleri Genel Müdürlüğüne raporlandırır.
 
 Kamu Hastaneleri Genel Müdürlüğü (Sağlık Hizmetleri Daire Başkanlığı, Verimlilik ve Kalite Uygulamaları Daire Başkanlığı) tüberküloz referans hastanelerinin tüberküloz kontrol hizmetlerine ilişkin kalite standartlarını oluşturur ve sürekliliğini sağlar.
-
-Üniversiteler Mah. Dumlupınar Bulvarı Şehit Mehmet Bayraktar Cad. Bilgi için: Süleyman Murat MUTLU
-
-No:9 Kat 1 Çankaya/Ankara 06000 Birim Sorumlusu

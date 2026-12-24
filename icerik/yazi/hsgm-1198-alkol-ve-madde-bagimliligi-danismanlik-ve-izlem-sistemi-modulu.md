@@ -25,15 +25,15 @@ DAĞITIM YERLERİNE
 
 Bakanlığımız tarafından kullanılan HSYS kapsamında yer alan Uyuşturucu ile Mücadele Modülünün, sunulan hizmetlerin daha etkin, işlevsel ve kullanıcı dostu bir yapıya kavuşturulması amacıyla içeriği ve sistem yapısında çeşitli düzenlemeler gerçekleştirilmiştir. Bu kapsamda, Uyuşturucu ile Mücadele Modülünün adı “Alkol ve Madde Bağımlılığı Danışmanlık ve İzlem Sistemi Modülü” olarak değiştirilmiş olup söz konusu modül, Psikolojik Destek, Sosyal Hizmet ve Gelişim Takibi modüllerinin altında ayrı ayrı erişilebilir şekilde yapılandırılmıştır. Ayrıca, “Sevk ve Başvuru Nedeni” başlığı altında “Alkol ve Madde Kullanım Bozukluğu” seçeneğinin yer alması sağlanmıştır. Yapılan düzenlemelerle;
 
- Veri giriş sürecinin kolaylaştırılması amacıyla modüldeki zorunlu alanların sayısı azaltılmıştır.
+• Veri giriş sürecinin kolaylaştırılması amacıyla modüldeki zorunlu alanların sayısı azaltılmıştır.
 
- “Alkol ve Madde Kullanım Bozukluğu” seçeneğinin seçilmesiyle, başvuranın niteliğine uygun formların sistem üzerinde otomatik olarak açılması sağlanmıştır.
+• “Alkol ve Madde Kullanım Bozukluğu” seçeneğinin seçilmesiyle, başvuranın niteliğine uygun formların sistem üzerinde otomatik olarak açılması sağlanmıştır.
 
- İlk görüşmelerin kaydı için “Görüşme Formu”, sonraki görüşmelerin izlenmesi amacıyla “Takip Görüşme Formu” oluşturulmuştur.
+• İlk görüşmelerin kaydı için “Görüşme Formu”, sonraki görüşmelerin izlenmesi amacıyla “Takip Görüşme Formu” oluşturulmuştur.
 
- Görüşme ve takip formlarına psikososyal durum, madde kullanım ve aile takibi, risk düzeyi, sonraki görüşme planı ve acil risk durumu başlıkları eklenmiştir.
+• Görüşme ve takip formlarına psikososyal durum, madde kullanım ve aile takibi, risk düzeyi, sonraki görüşme planı ve acil risk durumu başlıkları eklenmiştir.
 
- Başvuranın durumunun bütüncül değerlendirilmesi, tedavi ve takip sürecinin sistematik şekilde izlenmesi ve risk durumlarının kayıt altına alınması amaçlanmıştır.
+• Başvuranın durumunun bütüncül değerlendirilmesi, tedavi ve takip sürecinin sistematik şekilde izlenmesi ve risk durumlarının kayıt altına alınması amaçlanmıştır.
 
 Alkol ve Madde Bağımlılığı Danışmanlık ve İzlem Sistemi Modülü 19 Ağustos 2026 tarihi itibarıyla kullanıma açılacak olup, ilgili personelin bu tarih itibarıyla https://hsys2.saglik.gov.tr adresi üzerinden sisteme giriş yaparak yeni modül yapısını kullanması gerekmektedir.
 

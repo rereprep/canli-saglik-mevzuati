@@ -2,6 +2,8 @@
 id: "hsgm-879-hizmet-ici-egitimler"
 baslik: "Hizmet İçi Eğitimler"
 tur: "yazi"
+tarih: "2014-07-18"
+sayi: "23248055/774.01.09/2014.5679.59453"
 birim: "Aile Hekimliği Eğitim ve İzleme Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Hizmet_Ici_Egitimler.pdf"

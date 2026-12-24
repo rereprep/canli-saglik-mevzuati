@@ -2,6 +2,8 @@
 id: "hsgm-972-sitma-laboratuvarlari"
 baslik: "Sıtma Laboratuvarları"
 tur: "yazi"
+tarih: "2012-09-14"
+sayi: "B.10.1.HSK.0.27.00.00/2107"
 birim: "Halk Sağlığı Referans Laboratuvarları Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Sitma_Laboratuvarlari.pdf"
@@ -29,7 +31,7 @@ Bu kapsamda, ilinizdeki sıtma laboratuvarlarının cihaz ve ekipmanları ile bi
 
 Bilgilerini ve gereğini rica ederim.
 
-Yrd. Doç. Dr. [ ? ] AKSOY
+Yrd. Doç. Dr. Mustafa AKSOY
 Kurum Başkanı
 
 DAĞITIM:
@@ -56,7 +58,7 @@ Dr. Mehmet Ali TÖRENOĞLU
 Başkan a.
 Başkan Yardımcısı
 
-Ek: Toplantı Kararları (1 sayfa)
+EK: Toplantı Kararları (1 sayfa)
 
 DAĞITIM:
 81 İl Valiliğine

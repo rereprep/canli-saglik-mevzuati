@@ -45,8 +45,6 @@ Dağıtım:
 
 81 İl Valiliği
 
-Çankaya/Ankara 06800 Hemşire
-
 Kızamık, salgınlara neden olabilen akut, bulaştırıcılığı yüksek bir viral hastalık olup dünyada ve ülkemizde kızamık virüs dolaşımının halen devam etmekte olduğu bilinmektedir.
 
 **1. Eğitim:**
@@ -71,9 +69,7 @@ Bilindiği gibi; il düzeyinde, yılda her 100.000 nüfus için en az 2 olası k
 
 - İllerde vaka saptanması durumunda ise günlük aktif sendromik (makülopapüler döküntü) sürveyansa geçilmesi gerekmektedir.
 
-- Hekimlerin şüpheli ve olası kızamık vakası ile karşılaşmaları durumunda bildirimi
-
-İZCİ Sistemi üzerinden yapılmalı ve tüm vakalar değerlendirilmelidir.
+- Hekimlerin şüpheli ve olası kızamık vakası ile karşılaşmaları durumunda bildirimi İZCİ Sistemi üzerinden yapılmalı ve tüm vakalar değerlendirilmelidir.
 
 - Hastane kayıtlarında ve ICD-10 sisteminde aranacak olan vaka tanıları/kodları şunlardır: kızamık (rubeola)/B05, kızamıkçık (rubella)/B06, beşinci hastalık (eritema infeksiyozum)/B08.3, altıncı hastalık (roseola infantum)/B08.2.
 
@@ -167,15 +163,11 @@ Kesin tanı alan vaka ile karşılaşılması durumunda gerekli olacak incelemel
 
 Değerli Hekimler,
 
-Dünya Sağlık Örgütü Avrupa Bölgesinin **Kızamık** Eliminasyon hedefine paralel olarak kızamık ve kızamıkçığın eliminasyonu hedef olarak benimsenmiş olup 2002 yılından bu yana Kızamık Eliminasyonu Programı yürütülmektedir.
+Dünya Sağlık Örgütü Avrupa Bölgesinin Kızamık Eliminasyon hedefine paralel olarak kızamık ve kızamıkçığın eliminasyonu hedef olarak benimsenmiş olup 2002 yılından bu yana Kızamık Eliminasyonu Programı yürütülmektedir.
 
-Ülkemizdeki yasal düzenlemelere göre; kızamık ihbarı ve bildirimi zorunlu bir hastalıktır.
+Ülkemizdeki yasal düzenlemelere göre; kızamık ihbarı ve bildirimi zorunlu bir hastalıktır. Sağlık Bakanlığı’nın 01.04.2010 tarihli ve 18617-2010/20 sayılı Kızamık/Kızamıkçık ve Konjenital Kızamıkçık Sendromu Sürveyansı Genelgesi’ne göre makülopapüler döküntüsü olan herkes şüpheli kızamık vakası olarak değerlendirilmelidir.
 
-Sağlık Bakanlığı’nın 01.04.2010 tarihli ve 18617-2010/20 sayılı Kızamık/Kızamıkçık ve
-
-Konjenital Kızamıkçık Sendromu Sürveyansı Genelgesi’ne göre makülopapüler döküntüsü olan herkes şüpheli kızamık vakası olarak değerlendirilmelidir.
-
-Kızamık
+**Kızamık**
 
 Kızamık çocukluk yaş grubunda daha sık olmak üzere her yaşta görülebilen bulaşıcı bir hastalıktır. Hastalıktan korunmanın tek yolu ise aşılamadır.
 
@@ -193,7 +185,7 @@ Kızamık döküntü çıkışından 4 gün öncesinden başlayarak döküntüde
 
 **Klinik (Olası) Kızamık Vaka Tanımı:**
 
-• 38oC’den yüksek ateş ve
+• 38°C’den yüksek ateş ve
 
 • Makülopapüler döküntü ve
 
@@ -225,7 +217,9 @@ Doğrulanmış en az bir kızamık vakasının bulunduğu durumlarda takip eden 
 
 Hekimlerin şüpheli ve olası kızamık vakası ile karşılaşmaları durumunda bildirimi İZCİ Sistemi üzerinden yapılmalı ve ayrıca İl Sağlık Müdürlüğü/İlçe Sağlık Müdürlüğü’ne ihbarda bulunulmalıdır.
 
-**2. Hastadan uygun kan/idrar/nazofarengeal sürüntü örnekleri alınmalı** a. Hastadan 5 ml kan örneği steril tüpe alınmalı ve hastanın adı-soyadı ve örneğin alındığı tarih etiketlenmelidir.
+**2. Hastadan uygun kan/idrar/nazofarengeal sürüntü örnekleri alınmalı**
+
+a. Hastadan 5 ml kan örneği steril tüpe alınmalı ve hastanın adı-soyadı ve örneğin alındığı tarih etiketlenmelidir.
 
 b. Vakadan seruma ek olarak idrar ve nazofarengeal sürüntü alınarak laboratuvara gönderilmelidir.
 
@@ -241,7 +235,9 @@ e. Örnekler, laboratuvara gönderilene kadar buzdolabında 4-8°C’de saklanma
 
 • Formlar İl Sağlık Müdürlüğüne elektronik belge yönetim sistemi ile iletilmelidir.
 
-**4. Uygun solunum izolasyonu önlemleri alınmalı/alınması sağlanmalı a. Evde Alınması Gereken Solunum İzolasyonu Önlemleri:**
+**4. Uygun solunum izolasyonu önlemleri alınmalı/alınması sağlanmalı**
+
+**a. Evde Alınması Gereken Solunum İzolasyonu Önlemleri:**
 
 • Yatışı gerekmeyen durumlarda vakalar 5 gün boyunca evde izole edilmeli, başka kişilerin eve ziyareti engellenmeli ve ev halkı aşılanmalıdır.
 
@@ -269,9 +265,7 @@ Hastaneye yatışı gereken vakalar için döküntünün başlamasından itibare
 
 • Hastanın zorunlu haller dışında odadan çıkışı sınırlandırılmalıdır. Çıkmak zorundaysa, virüs yayılımını azaltmak için hastaya mutlaka maske takılmalıdır.
 
-• Hastaya bakım veren aşısız sağlık personeli maske (tercihen N95)
-
-kullanmalıdır.
+• Hastaya bakım veren aşısız sağlık personeli maske (tercihen N95) kullanmalıdır.
 
 • Hastanın kullandığı kişisel/tıbbi araç gereç ayrı tutulmalı ve kullanım sonrası dezenfekte edilmelidir.
 

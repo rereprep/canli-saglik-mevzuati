@@ -2,6 +2,8 @@
 id: "hsgm-957-personel-egitimine-uygun-istihdam-saglanmasi"
 baslik: "Personel Eğitimine Uygun İstihdam Sağlanması"
 tur: "yazi"
+tarih: "2018-10-18"
+sayi: "43252159-659-2507"
 birim: "Hukuk ve Mevzuat Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Personel_Egitimine_Uygun_Istihdam_Saglanmasi.pdf"
@@ -41,9 +43,3 @@ Dağıtım:
 
 **Gereği:**
 81 İl Valiliği (İl Sağlık Müdürlüğü)
-
-Halk Sağlığı Genel Müdürlüğü
-Sağlık Mah. A. Adnan Saygun 2. Cad. No:55 Sıhhiye/ANKARA
-
-İrtibat için: Hukuk ve Mevzuat Dairesi Başkanlığı
-Tel: (0312) 565 5853

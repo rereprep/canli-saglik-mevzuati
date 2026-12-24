@@ -11,13 +11,11 @@ kontrol_edildi: true
 sayi: "60949272-010.08"
 ---
 
-HALK SAĞLIĞI GENEL MÜDÜRLÜĞÜ.
-
 T.C.
 
 SAĞLIK BAKANLIĞI
 
-Halk Sağlığı Genel Müdürlüğü.
+Halk Sağlığı Genel Müdürlüğü
 
 Sayı: 60949272-010.08
 
@@ -27,15 +25,11 @@ Saha Uygulama Kılavuzu
 
 DAĞITIM YERLERİNE
 
-Tüberküloz Dairesi Başkanlığınca, tüberküloz saha hizmetlerinin sahada etkin ve verimli bir şekilde sunumunun sağlanması ve göreve yeni başlayan personele bazı idari-teknik detayları hatırlatmak ve uygulamalarda standardizasyonu sağlamak amacıyla “Tüberküloz
-
-Kontrol Faaliyetleri Saha Uygulama Kılavuzu” hazırlanmıştır.
+Tüberküloz Dairesi Başkanlığınca, tüberküloz saha hizmetlerinin sahada etkin ve verimli bir şekilde sunumunun sağlanması ve göreve yeni başlayan personele bazı idari-teknik detayları hatırlatmak ve uygulamalarda standardizasyonu sağlamak amacıyla “Tüberküloz Kontrol Faaliyetleri Saha Uygulama Kılavuzu” hazırlanmıştır.
 
 Müdürlüğünüzce, söz konusu kılavuzun bulaşıcı hastalıklar birimleri, tüberküloz birimleri, ilçe sağlık müdürlükleri, toplum sağlığı merkezleri, sağlıklı hayat merkezleri, tüberküloz il koordinatörleri, dernek verem savaş dispanserleri ile bakanlık verem savaş dispanserlerine EBYS üzerinden dağıtımının sağlanması hususunda;
 
 Bilgilerini ve gereğini rica ederim.
-
-e-imzalıdır.
 
 Doç. Dr. Fatih KARA
 
@@ -52,7 +46,3 @@ Ek:
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
-
-Halk Sağlığı Genel Müdürlüğü Tüberküloz Dairesi Başkanlığı Adnan Saygun Cad.
-
-No:55 Refik Saydam Yerleşkesi G Blok Sıhhıye ANKARA

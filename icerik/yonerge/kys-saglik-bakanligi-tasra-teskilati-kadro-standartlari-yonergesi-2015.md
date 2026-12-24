@@ -41,15 +41,13 @@ c) İdari birim: İl Sağlık Müdürlüğü, İlçe Sağlık Müdürlüğü ve 
 
 d) İl grubu: Sağlık Bakanlığı Taşra Teşkilatı İdari ve Hizmet Birimleri Kadro Standartları Yönetmeliğinde belirtilen il gruplarını,
 
-e) Kadro standartı: İl Sağlık Müdürlüğü, İlçe Sağlık Müdürlüğü, İl Ambulans Servisi Başhekimliği ve Acil Sağlık Hizmetleri birimlerinde unvan itibariyle çalıştırılabilecek azami personel sayısını, ifade eder.
+e) Kadro standartı: İl Sağlık Müdürlüğü, İlçe Sağlık Müdürlüğü, İl Ambulans Servisi Başhekimliği ve Acil Sağlık Hizmetleri birimlerinde unvan itibariyle çalıştırılabilecek azami personel sayısını,
+
+ifade eder.
 
 #### Şube müdürlükleri
 
-**Madde 5 –** (1) Bakanlık taşra teşkilatı il ve ilçe müdürlüklerinde kurulacak Şube müdürlüklerinin birim adları ile bunların görev tanımları EK I İL VE İLÇE SAĞLIK
-
-MÜDÜRLÜĞÜ ŞUBE MÜDÜRLÜKLERİ BİRİM ADLARI VE GÖREV TANIMLARI
-
-cetvelinde gösterilmiştir.
+**Madde 5 –** (1) Bakanlık taşra teşkilatı il ve ilçe müdürlüklerinde kurulacak Şube müdürlüklerinin birim adları ile bunların görev tanımları EK I İL VE İLÇE SAĞLIK MÜDÜRLÜĞÜ ŞUBE MÜDÜRLÜKLERİ BİRİM ADLARI VE GÖREV TANIMLARI cetvelinde gösterilmiştir.
 
 #### Kadro standartları
 

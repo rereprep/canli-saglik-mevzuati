@@ -45,6 +45,9 @@ Halk Sağlığı Genel Müdürü
 
 Dağıtım:
 
-Gereği: 81 İl Valiliğine (İl Sağlık Müdürlüğü)
+Gereği:
+81 İl Valiliğine (İl Sağlık Müdürlüğü)
 
-Bilgi: Sağlık Hizmetleri Genel Müdürlüğüne; Kamu Hastaneleri Genel Müdürlüğüne
+Bilgi:
+Sağlık Hizmetleri Genel Müdürlüğüne
+Kamu Hastaneleri Genel Müdürlüğüne

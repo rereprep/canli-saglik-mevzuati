@@ -56,9 +56,15 @@ Gereği:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
 
-Aile ve Sosyal Hizmetler Bakanlığına Hazine ve Maliye Bakanlığına Kültür ve Turizm Bakanlığına (Vakıflar Genel Müdürlüğü)
+Aile ve Sosyal Hizmetler Bakanlığına
 
-Milli Eğitim Bakanlığına Yükseköğretim Kurulu Başkanlığına
+Hazine ve Maliye Bakanlığına
+
+Kültür ve Turizm Bakanlığına (Vakıflar Genel Müdürlüğü)
+
+Milli Eğitim Bakanlığına
+
+Yükseköğretim Kurulu Başkanlığına
 
 Bilgi:
 

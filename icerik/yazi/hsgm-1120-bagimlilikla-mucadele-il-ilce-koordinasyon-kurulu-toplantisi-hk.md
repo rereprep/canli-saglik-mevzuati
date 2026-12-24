@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-86696344-289-295202236 19.11.2025
 
-Konu : Bağımlılıkla Mücadele İl/İlçe
-
-Koordinasyon Kurulu Toplantısı Hk.
+Konu : Bağımlılıkla Mücadele İl/İlçe Koordinasyon Kurulu Toplantısı Hk.
 
 DAĞITIM YERLERİNE
 
@@ -43,7 +41,9 @@ Halk Sağlığı Genel Müdürü
 
 Ek:
 
-1 - Bağımlılıkla Mücadele Kurullarının Çalışma Usul ve Esasları 2 - Koordinasyon Toplantı Tutanağı
+1 - Bağımlılıkla Mücadele Kurullarının Çalışma Usul ve Esasları
+
+2 - Koordinasyon Toplantı Tutanağı
 
 Dağıtım:
 

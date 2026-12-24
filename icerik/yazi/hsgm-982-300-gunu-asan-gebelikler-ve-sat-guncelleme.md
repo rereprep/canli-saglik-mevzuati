@@ -17,11 +17,11 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : 57536863-231.01.01
 
-Konu : 300 Günü Aşan Gebelikler ve SAT
-
-Güncelleme
+Konu : 300 Günü Aşan Gebelikler ve SAT Güncelleme
 
 DAĞITIM YERLERİNE
+
+İllerden son adet tarihi güncelleme ve 300 günü aşan gebeliklerin sonlandırılması taleplerinde artış gözlenmiştir. Bu konuların sonuçlandırılması Müdürlüğünüz Çocuk Ergen Kadın ve Üreme Sağlığı biriminde çalışan bir yetkilinin sorumluluğunda olacaktır. Sorumlu yetkili; ilgili tüm birimlere ulaşarak, oluşturulan işlem adımlarının titizlikle uygulanmasını sağlayarak 11 Aralık 2017 tarihe kadar seher.duman1@saglik.gov.tr e-posta adresine ekte yer alan İşlem Adımları bilgi notu kapsamında oluşturulan liste gönderilecektir.
 
 Uygulamada sırasında aile hekimlikleri ile ilgili konularda; Aile Hekimliği Uygulama Daire Başkanlığına, veri girişi ve akışının sağlanması ile ilgili; İzleme Değerlendirme ve İstatistik Dairesi Başkanlığına, Bakanlığımız veri giriş sistemleri ve yazılım (USS, KDS, AHBS vs.) ile ilgili; Bilgi Sistemleri Genel Müdürlüğüne ulaşılarak destek alınabilecektir.
 
@@ -48,5 +48,3 @@ DAĞITIM:
 Gereği:
 
 81 İl Valiliği (İl Sağlık Müdürlüğü)
-
-Türkiye Halk sağlığı Genel Müdürlüğü Kadın ve Üreme Sağlığı Daire Başkanlığı

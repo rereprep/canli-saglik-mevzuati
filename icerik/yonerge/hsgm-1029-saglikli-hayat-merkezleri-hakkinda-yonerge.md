@@ -24,7 +24,7 @@ BAKANLIK MAKAMINA
 
 Sağlık Bakanlığı taşra teşkilatı yapılanmasında yer alan ve ilçe sağlık müdürlüğü / toplum sağlığı merkezleri (TSM) bağlı birimi olarak kurulan Sağlıklı Hayat Merkezlerinin (SHM) kurulması ve işleyişi, personel standardının ve ilgili personelin görev, yetki ve sorumlulukları ile çalışma usul ve esaslarının belirlenerek hizmetin etkin ve ulaşılabilir bir şekilde sunulmasını sağlamak amacıyla hazırlanan ve ilişikte sunulan Sağlıklı Hayat Merkezleri Hakkında Yönergenin yürürlüğe konulması hususlarını tensiplerinize arz ederim.
 
-Av. Ülker KÜÇÜK
+Av. Ülker KUĞU
 Hukuk Hizmetleri Genel Müdürü
 
 Uygun görüşle arz ederim.
@@ -355,7 +355,7 @@ c) Yaşlıların fiziksel ve ruhsal iyilik halini engelleyen fiziksel, psikososy
 
 a) Ağırlıklı olarak kadınlar olmak üzere başvuran bireylere üreme sağlığı hizmeti ve eğitimi verilir.
 
-b) Evlilik öncesi bilgilendirme ve gebe okulu eğitimleri düzenlenerek emzirme ve bebek bakımı eğitimi paketler üzerinde uygulamalı olarak verilir. Gerekirse bu konularda merkez dışında halk eğitimleri düzenlenir.
+b) Evlilik öncesi bilgilendirme ve gebe okulu eğitimleri düzenlenerek emzirme ve bebek bakımı eğitimi maketler üzerinde uygulamalı olarak verilir. Gerekirse bu konularda merkez dışında halk eğitimleri düzenlenir.
 
 c) Gebelik dönemi ile bebeklik ve çocukluk çağı aşılamaları konusunda eğitimler verilir.
 
@@ -477,7 +477,7 @@ i) Hizmetli sayısı iki.
 
 **Sorumlu hekim**
 
-**MADDE 29-** (1) Sağlıklı hayat merkezini sevk ve idare etmek üzere il sağlık müdürünün teklifi ve valinin oluru ile sorumlu hekim görevlendirilir. Sorumlu hekim görevlendirme işlemi Bakanlığa bildirilir.
+**MADDE 29-** (1) Sağlıklı hayat merkezini sevk ve idare etmek üzere il sağlık müdürünün teklifi ve valinin oluruyla sorumlu hekim görevlendirilir. Sorumlu hekim görevlendirme işlemi Bakanlığa bildirilir.
 
 (2) Sorumlu hekimin görevleri şunlardır:
 

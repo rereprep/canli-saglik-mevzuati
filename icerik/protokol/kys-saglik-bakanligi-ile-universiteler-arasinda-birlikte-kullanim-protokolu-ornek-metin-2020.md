@@ -34,7 +34,9 @@ c) …….. Üniversitesi Tıp/Diş Hekimliği Fakültesi öğrencileri ile üni
 
 ç) Uzmanlık öğrencilerinin tıpta ve diş hekimliğinde uzmanlık mevzuatı çerçevesindeki eğitimlerini,
 
-d) Öğretim elemanlarının, eğitim görevlilerinin, başasistanların ve uzmanların teorik ve uygulamalı eğitim faaliyetlerinin yürütülmesi ve sağlık hizmeti sunulabilmesi için ilgili mevzuat çerçevesinde görevlendirilmelerini, kapsar.
+d) Öğretim elemanlarının, eğitim görevlilerinin, başasistanların ve uzmanların teorik ve uygulamalı eğitim faaliyetlerinin yürütülmesi ve sağlık hizmeti sunulabilmesi için ilgili mevzuat çerçevesinde görevlendirilmelerini,
+
+kapsar.
 
 #### Dayanak
 
@@ -42,9 +44,7 @@ d) Öğretim elemanlarının, eğitim görevlilerinin, başasistanların ve uzma
 
 #### Taraflar
 
-**MADDE 4 –** (1) Bu Protokolün tarafları, Sağlık Bakanlığı ile ……………………….
-
-Üniversitesi Rektörlüğüdür.
+**MADDE 4 –** (1) Bu Protokolün tarafları, Sağlık Bakanlığı ile ………………………. Üniversitesi Rektörlüğüdür.
 
 #### Tanımlar
 
@@ -80,11 +80,15 @@ k) Üniversite: ………………………………………Üniversitesini,
 
 l) Üniversite hastanesi: Üniversiteler tarafından işletilen hastane veya sağlık tesislerini veyahut üniversitelerin birlikte kullanım protokolü imzaladığı hastane veya sağlık tesislerini,
 
-m) YÖK: Yükseköğretim Kurulunu, ifade eder.
+m) YÖK: Yükseköğretim Kurulunu,
+
+ifade eder.
 
 ### İKİNCİ BÖLÜM
 
-#### Yönetim, Organizasyon ve Planlama ile Sağlık Tesisinin İşletilmesi ve Nöbet Hizmetleri Yönetim, organizasyon ve planlama esasları
+Yönetim, Organizasyon ve Planlama ile Sağlık Tesisinin İşletilmesi ve Nöbet Hizmetleri
+
+#### Yönetim, organizasyon ve planlama esasları
 
 **MADDE 6 –** (1) Birlikte kullanımdaki sağlık tesisinde, tesisin hangi üniversiteler ile birlikte kullanımda olduğunu belirten tabela/logo bulundurulur.
 
@@ -138,9 +142,7 @@ e) Uzmanlık öğrencileri.
 
 (3) Başhekimin sağlık hizmetlerini aksatmadan yürütebilmesi ve planlama yapabilmesi için Dekanlık, eğitim görevlilerinin ve öğretim elemanlarının, öğrenci ve araştırma görevlileri için hazırlanan yıllık eğitim ve araştırma programını Başhekime bildirir; Başhekim bu programa uygun olarak eğitim görevlilerinin, başasistanların, öğretim elemanlarının ve uzmanların aylık randevulu çalışma sistemindeki MHRS çalışmalarını planlar. Eğitim ve araştırma programında değişiklik olması halinde, bu durum Dekan tarafından Başhekime en az bir hafta önce bildirilir. Başhekim de Sağlık Bakanlığı kadrosunda olup eğitim faaliyetlerinde görevli olan eğitim görevlisi ve başasistanların çalışma planında bir değişiklik olması halinde en az bir hafta önce Dekanlığa bilgi verir.
 
-(4) Dekan, her yıl sonunda eğitim programına uyum değerlendirmesini Başhekime;
-
-Başhekim de, yıl sonunda performans hedeflerine ulaşmadaki başarı değerlendirmesini Dekana karşılıklı olarak bildirir.
+(4) Dekan, her yıl sonunda eğitim programına uyum değerlendirmesini Başhekime; Başhekim de, yıl sonunda performans hedeflerine ulaşmadaki başarı değerlendirmesini Dekana karşılıklı olarak bildirir.
 
 (5) Üniversitelerin sağlık uygulama ve araştırma merkezleri ile ağız ve diş sağlığı uygulama ve araştırma merkezlerinin uygulamaları, üniversiteler tarafından işletilen hastanelerde ve sağlık tesislerinde veyahut üniversitelerin birlikte kullanım protokolü imzaladığı hastanelerde veya sağlık tesislerinde yapılabilir.
 
@@ -152,9 +154,7 @@ Başhekim de, yıl sonunda performans hedeflerine ulaşmadaki başarı değerlen
 
 **MADDE 9 –** (1) Öğretim elemanları da dahil, bu protokol kapsamındaki sağlık tesisinde görevli tüm tabipler, ilgili mevzuatı gereği ihtiyaç duyulan tıbbi ve bilimsel danışmanlık, nöbet, konsültasyon ve diğer sağlık hizmetlerini yerine getirmekle ve bu kapsamda kendilerine yapılan davete icabet etmekle yükümlüdürler.
 
-(2) Uzmanlık öğrencilerinin nöbetleri, ilgili eğitim sorumlusu tarafından düzenlenir.
-
-İdari sorumlu, uzmanlık öğrencilerinin nöbet çizelgesini de dikkate alarak konsültasyon ve nöbet hizmetlerini düzenler ve başhekimin onayına sunar.
+(2) Uzmanlık öğrencilerinin nöbetleri, ilgili eğitim sorumlusu tarafından düzenlenir. İdari sorumlu, uzmanlık öğrencilerinin nöbet çizelgesini de dikkate alarak konsültasyon ve nöbet hizmetlerini düzenler ve başhekimin onayına sunar.
 
 (3) Branş nöbeti tutulmayan klinik/laboratuvarlarda öğretim elemanları dahil bütün hekimler normal hastane nöbetine katılırlar. Hekimlerin nöbet hizmetleri idari görev, kıdem ve çalışma programındaki diğer görevleri de dikkate alınarak düzenlenir.
 
@@ -162,7 +162,9 @@ Başhekim de, yıl sonunda performans hedeflerine ulaşmadaki başarı değerlen
 
 ### ÜÇÜNCÜ BÖLÜM
 
-#### Mali Hususlar ve Personelin Özlük İşlemleri Mali hususlar
+Mali Hususlar ve Personelin Özlük İşlemleri
+
+#### Mali hususlar
 
 **MADDE 10 –** (1) Üniversitenin bu Protokol kapsamındaki sağlık birimlerinin geri ödeme kurumlarından alacakları pay, 31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu çerçevesinde Bakanlık için belirlenen götürü hizmet bedeline eklenir.
 
@@ -190,7 +192,9 @@ Başhekim de, yıl sonunda performans hedeflerine ulaşmadaki başarı değerlen
 
 ### DÖRDÜNCÜ BÖLÜM
 
-#### Çeşitli ve Son Hükümler Protokolün süresi
+Çeşitli ve Son Hükümler
+
+#### Protokolün süresi
 
 **MADDE 12 –** (1) Protokolün süresi …………… yıldır.
 
@@ -206,7 +210,7 @@ Başhekim de, yıl sonunda performans hedeflerine ulaşmadaki başarı değerlen
 
 a) Döner sermaye nakit hesabında yer alan tutar, birlikte kullanıma geçildiği tarihteki aktif ve pasif oranları dikkate alınmak sureti ile ayrılır ve Üniversitenin payı döner sermaye hesabına aktarılır.
 
-#### b) Taşınır mal varlıkları, demirbaş kaydının olduğu tarafa devir tutanağı ile devredilir.
+b) Taşınır mal varlıkları, demirbaş kaydının olduğu tarafa devir tutanağı ile devredilir.
 
 #### Sözleşmelerin niteliği, süresi ve feshi
 

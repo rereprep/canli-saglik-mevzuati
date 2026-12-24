@@ -12,13 +12,9 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-**SÖZLEŞMELİ AİLE HEKİMLERİNE VERİLECEK AİLE HEKİMLİĞİ UZMANLIK**
+**SÖZLEŞMELİ AİLE HEKİMLERİNE VERİLECEK AİLE HEKİMLİĞİ UZMANLIK EĞİTİMİ USUL VE ESASLARI**
 
-**EĞİTİMİ USUL VE ESASLARI**
-
-1. Sözleşmeli aile hekimlerine verilecek aile hekimliği uzmanlık eğitimi (SAHU)
-
-kontenjanlarına başvurabilmek için 5258 Sayılı Aile Hekimliği Kanunu hükümlerine göre sözleşmeli aile hekimi olmak, Tıpta Uzmanlık Eğitimi Giriş Sınavında (TUS) “A Puanı” hesaplanmış ve bu puan türünden en az 40 puan almış olmak gereklidir.
+1. Sözleşmeli aile hekimlerine verilecek aile hekimliği uzmanlık eğitimi (SAHU) kontenjanlarına başvurabilmek için 5258 Sayılı Aile Hekimliği Kanunu hükümlerine göre sözleşmeli aile hekimi olmak, Tıpta Uzmanlık Eğitimi Giriş Sınavında (TUS) “A Puanı” hesaplanmış ve bu puan türünden en az 40 puan almış olmak gereklidir.
 
 2. Tıpta Uzmanlık Kurulunun (TUK) 02-03/01/2014 tarih ve 406 sayılı kararının ikinci maddesine istinaden SAHU yerleştirme başvurularında yabancı dil yeterliliği aranmayacaktır.
 
@@ -30,37 +26,31 @@ kontenjanlarına başvurabilmek için 5258 Sayılı Aile Hekimliği Kanunu hük�
 
 Aşağıdaki hallerde adayların yerleştirmeye esas mesleki bilgi puanı %5 oranında düşürülecektir:
 
-i. Uzmanlık eğitimine devam etmekte iken sınava girildiğinde, ii. Uzmanlık eğitimine devam etmekte iken istifa edenlerin istifalarını takip eden ilk sınavda, iii. Bir uzmanlık alanına yerleştirildiği halde eğitime başlamayanların takip eden ilk sınavda,
+i. Uzmanlık eğitimine devam etmekte iken sınava girildiğinde,
 
-TUS'a başvuran adayların, bu durumlarını Aday Başvuru Formunda belirtmeleri zorunludur.
+ii. Uzmanlık eğitimine devam etmekte iken istifa edenlerin istifalarını takip eden ilk sınavda,
 
-Aday Başvuru Formunda doğru beyanda bulunmayanlar, bu durumları sınavdan sonra tespit edildiği takdirde, kazanmış oldukları tüm haklarını kaybedeceklerdir. Başvuru süresinden sonra uzmanlık eğitiminde değişiklik olan adaylar için herhangi bir işlem yapılmayacaktır.
+iii. Bir uzmanlık alanına yerleştirildiği halde eğitime başlamayanların takip eden ilk sınavda,
+
+TUS'a başvuran adayların, bu durumlarını Aday Başvuru Formunda belirtmeleri zorunludur. Aday Başvuru Formunda doğru beyanda bulunmayanlar, bu durumları sınavdan sonra tespit edildiği takdirde, kazanmış oldukları tüm haklarını kaybedeceklerdir. Başvuru süresinden sonra uzmanlık eğitiminde değişiklik olan adaylar için herhangi bir işlem yapılmayacaktır.
 
 6. Yerleştirme başvuruları ilgili dönemlerde https://ekip.saglik.gov.tr adresinden erişim sağlanan Entegre Kurumsal İşlem Platformu (EKİP) üzerinden e-devlet kapısı kimlik doğrulama sistemi ile giriş sağlanarak yapılacaktır.
 
 7. Yerleştirme esasları:
 
-• EKİP üzerinden yapılan başvuruların incelenmesi neticesinde uygun görülmeyen müracaatlar, ret gerekçeleri ile birlikte tebligat yerine geçmek üzere Halk Sağlığı Genel
-
-Müdürlüğü (HSGM) web sitesi (hsgm.saglik.gov.tr) üzerinden ilan edilecektir.
-
-Başvurusu uygun görülmeyen adaylar, ilan edilen takvim çerçevesinde belirlenmiş e- posta adresi üzerinden itiraz edebileceklerdir.
+• EKİP üzerinden yapılan başvuruların incelenmesi neticesinde uygun görülmeyen müracaatlar, ret gerekçeleri ile birlikte tebligat yerine geçmek üzere Halk Sağlığı Genel Müdürlüğü (HSGM) web sitesi (hsgm.saglik.gov.tr) üzerinden ilan edilecektir. Başvurusu uygun görülmeyen adaylar, ilan edilen takvim çerçevesinde belirlenmiş e-posta adresi üzerinden itiraz edebileceklerdir.
 
 • Yerleştirme işleminde EKİP üzerinden yapılan başvurular esas alınacaktır. Tercih bildirmeyen, EKİP üzerinden başvurularını kesinleştirmeyen veya diğer başvuru şartlarını taşımayanlar yerleştirmeye dahil edilmeyecektir.
 
 • EKİP üzerinden yapılacak tercih başvurusu işleminden sonra T.C. Sağlık Bakanlığı tarafından gerekli görülmedikçe herhangi bir evrak istenmeyecektir.
 
-• Yerleştirme sonuçları kontenjan açılan eğitim kurumlarına ve il sağlık müdürlüklerine
-
-HSGM tarafından bildirilecektir.
+• Yerleştirme sonuçları kontenjan açılan eğitim kurumlarına ve il sağlık müdürlüklerine HSGM tarafından bildirilecektir.
 
 8. Yerleştirme işlemi sonucunda bir eğitim kurumuna yerleşen aile hekimi belirlenen takvim çerçevesinde HSGM web sitesinde yayımlanacak olan dilekçe örneği ile eğitim kurumuna başvuru yapacaktır.
 
 9. Eğitim kurumunca, kayıt işlemi yaptıran aile hekimleri ve eğitici bilgilerinin yer aldığı liste kayıt süresinin bitiminden itibaren 10 gün içerisinde aile hekiminin görev yaptığı ildeki il sağlık müdürlüğüne ulaştırılacaktır.
 
-10. SAHU kontenjanlarına yerleştirilen ve eğitime başlayan her sözleşmeli aile hekimi için eğitim kurumundaki birim eğitim sorumlusu tarafından “sorumlu eğitici” görevlendirilir.
-
-Sorumlu eğiticinin belirlenmesinde, eğitim hizmetlerinin etkinliği ile eğiticiler arasındaki iş yükü dengesinin korunması amacıyla, ilgili aile hekimliği anabilim dalı veya aile hekimliği kliniğinde görev yapan eğiticiler arasında eşit iş yükü ve asistan dağılımı gözetilerek eğiticilere eşit görevlendirme yapılması, görevlendirilen sorumlu eğiticilerin il sağlık müdürlüğüne bildirilmesi ve ödemelerin buna göre yapılması gerekmektedir.
+10. SAHU kontenjanlarına yerleştirilen ve eğitime başlayan her sözleşmeli aile hekimi için eğitim kurumundaki birim eğitim sorumlusu tarafından “sorumlu eğitici” görevlendirilir. Sorumlu eğiticinin belirlenmesinde, eğitim hizmetlerinin etkinliği ile eğiticiler arasındaki iş yükü dengesinin korunması amacıyla, ilgili aile hekimliği anabilim dalı veya aile hekimliği kliniğinde görev yapan eğiticiler arasında eşit iş yükü ve asistan dağılımı gözetilerek eğiticilere eşit görevlendirme yapılması, görevlendirilen sorumlu eğiticilerin il sağlık müdürlüğüne bildirilmesi ve ödemelerin buna göre yapılması gerekmektedir.
 
 11. Eğitim Kurumu tarafından gönderilen listede yer alan aile hekimleri ve eğitici bilgileri, il sağlık müdürlükleri tarafından EKİP’te yer alan ilgili alana kaydedilecektir.
 
@@ -82,9 +72,7 @@ Sorumlu eğiticinin belirlenmesinde, eğitim hizmetlerinin etkinliği ile eğiti
 
 20. Uzmanlık eğitimi kapsamında yapılacak rotasyonlara görevlendirme işlemleri eğitim kurumu ile koordinasyon içinde il sağlık müdürlüğü tarafından eğitim kurumunun belirlediği takvim çerçevesinde yapılacak olup il sağlık müdürlükleri tarafından EKİP’e kaydedilecektir.
 
-21. SAHU kontenjanlarına yerleştirilen ve eğitime başlayan sözleşmeli aile hekimlerine ilişkin eğitim süreçleri, eğitim aldıkları aile hekimliği anabilim dalları veya eğitim klinikleri tarafından yürütülür. Rotasyonlar dışında eğitim kurumunda verilecek eğitimler, aile hekimliği hizmetlerini aksatmayacak şekilde çalışma saatleri dışında ayda 8 saati geçmeyecek şekilde ve en fazla iki farklı günde olacak şekilde eğitim kurumunca planlanır. Eğitim kurumları tarafından rotasyon dışındaki 8 saatlik eğitim süresinin tamamı interaktif yöntemler kullanılarak gerçekleştirilecek olup, mümkün olmaması durumunda eğitim süresinin en az 4 saati interaktif, diğer 4 saat ise tek bir günde yüz yüze olacak şekilde gerçekleştirilebilecektir.
-
-Bu 8 saatlik süre; haftada 4 saati geçmemek üzere, esnek mesai uygulaması kapsamında kullanılabilir.
+21. SAHU kontenjanlarına yerleştirilen ve eğitime başlayan sözleşmeli aile hekimlerine ilişkin eğitim süreçleri, eğitim aldıkları aile hekimliği anabilim dalları veya eğitim klinikleri tarafından yürütülür. Rotasyonlar dışında eğitim kurumunda verilecek eğitimler, aile hekimliği hizmetlerini aksatmayacak şekilde çalışma saatleri dışında ayda 8 saati geçmeyecek şekilde ve en fazla iki farklı günde olacak şekilde eğitim kurumunca planlanır. Eğitim kurumları tarafından rotasyon dışındaki 8 saatlik eğitim süresinin tamamı interaktif yöntemler kullanılarak gerçekleştirilecek olup, mümkün olmaması durumunda eğitim süresinin en az 4 saati interaktif, diğer 4 saat ise tek bir günde yüz yüze olacak şekilde gerçekleştirilebilecektir. Bu 8 saatlik süre; haftada 4 saati geçmemek üzere, esnek mesai uygulaması kapsamında kullanılabilir.
 
 22. SAHU kontenjanlarına yerleştirilen ve eğitime başlayan sözleşmeli aile hekimleri, eğitimleri bakımından eğitim mevzuatına, diğer tüm iş ve işlemleri bakımından aile hekimliği ile ilgili mevzuata tabidir.
 
@@ -132,26 +120,16 @@ a) SAHU uzmanlık öğrencilerinin görev yaptığı Aile Hekimliği Birimleri (
 
 b) Aile hekimliği uzmanlık eğitimi (AHU) öğrencilerinin ihtiyaç duyduğu aile hekimliği uygulamaları, ilgili eğitim birimlerinin yanı sıra Aile Hekimliği Uygulama Birimlerinde de planlanabilecektir.
 
-c) SAHU uzmanlık öğrencilerinin rotasyon eğitimleri kapsamında eğitim kurumlarına görevlendirilmeleri hâlinde, aile hekimliği hizmetlerinin vekaleten yürütülmesi esastır.
-
-Ancak bunun mümkün olmaması durumunda aile hekimliği hizmetlerinin kesintisiz yürütülmesini ve uzmanlık eğitiminin sürekliliğini sağlamak amacıyla, boşalan Aile
-
-Hekimliği Uygulama Birimlerine İl Sağlık Müdürlüklerince eğitim kurumlarından
-
-AHU öğrencileri görevlendirilecektir.
+c) SAHU uzmanlık öğrencilerinin rotasyon eğitimleri kapsamında eğitim kurumlarına görevlendirilmeleri hâlinde, aile hekimliği hizmetlerinin vekaleten yürütülmesi esastır. Ancak bunun mümkün olmaması durumunda aile hekimliği hizmetlerinin kesintisiz yürütülmesini ve uzmanlık eğitiminin sürekliliğini sağlamak amacıyla, boşalan Aile Hekimliği Uygulama Birimlerine İl Sağlık Müdürlüklerince eğitim kurumlarından AHU öğrencileri görevlendirilecektir.
 
 d) İl Sağlık Müdürlükleri ile eğitim kurumları, görevlendirme planlamalarını uzmanlık eğitiminin sürekliliği ile sağlık hizmetinin etkin ve kesintisiz sunulmasını sağlayacak şekilde koordinasyon içerisinde yürütecektir.
 
-e) Görevlendirmeler, uzmanlık eğitiminin aksamaması ve birinci basamak sağlık hizmetlerinin kesintisiz sunulmasını sağlayacak şekilde planlanacaktır.
-
-Görevlendirmeler en az bir ay süreyle yapılacaktır. Görevlendirme planlamasında, eğitim kurumunun aile hekimliği uygulama birimine olan yakınlığı mümkün olduğunca dikkate alınacaktır.
+e) Görevlendirmeler, uzmanlık eğitiminin aksamaması ve birinci basamak sağlık hizmetlerinin kesintisiz sunulmasını sağlayacak şekilde planlanacaktır. Görevlendirmeler en az bir ay süreyle yapılacaktır. Görevlendirme planlamasında, eğitim kurumunun aile hekimliği uygulama birimine olan yakınlığı mümkün olduğunca dikkate alınacaktır.
 
 f) Aile hekimliği uygulama birimlerinde görev yapan uzmanlık öğrencilerinin bağlı bulunduğu eğitim kurumundaki eğiticilerden eğitim almasının sağlanması eğitim kurumunun sorumluluğundadır. Bu iş birliği interaktif, yüz yüze ve benzeri yöntemler kullanılmak suretiyle sağlanabilir. Aile hekimliği uygulama birimleri eğiticiler arasında paylaştırılabilir.
 
 g) Aile Hekimliği Uygulama Birimlerine eğitim kurumlarından görevlendirilen uzmanlık öğrencilerine AHSÖY’nin 19 uncu maddesinin 2. Fıkrasına istinaden ödeme yapılacaktır.
 
-h) Aile Hekimliği Uygulama Birimine görevlendirmeler; vekaleten hizmetin sürdürülemediği durumlarda yapılacaktır. Rotasyona giden SAHU öğrencisi aile hekimliği uygulama birimini teknik donanımıyla birlikte hizmetin sunumu sürdürülebilecek şekilde görevlendirilen öğrenciye bırakacaktır. Aile Hekimliği
-
-Uygulama Biriminin giderleri mevzuatta öngörüldüğü haliyle SAHU öğrencisine ödenmeye devam edecek ve birimin giderleri mevzuata göre asıl aile hekimi olan SAHU öğrencisi tarafından karşılanacaktır.
+h) Aile Hekimliği Uygulama Birimine görevlendirmeler; vekaleten hizmetin sürdürülemediği durumlarda yapılacaktır. Rotasyona giden SAHU öğrencisi aile hekimliği uygulama birimini teknik donanımıyla birlikte hizmetin sunumu sürdürülebilecek şekilde görevlendirilen öğrenciye bırakacaktır. Aile Hekimliği Uygulama Biriminin giderleri mevzuatta öngörüldüğü haliyle SAHU öğrencisine ödenmeye devam edecek ve birimin giderleri mevzuata göre asıl aile hekimi olan SAHU öğrencisi tarafından karşılanacaktır.
 
 i) Aile Hekimliği Uygulama Birimine görevlendiren AHU öğrencisi, birime ait aile hekimliği görevlerini yerine getirmekle mükelleftir. Görevlerini yerine getirmemesi halinde tâbi olduğu mevzuat hükümlerince işlem tesis edilecektir.

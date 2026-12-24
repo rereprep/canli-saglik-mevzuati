@@ -45,8 +45,8 @@ Dağıtım:
 
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
+Kamu Hastaneleri Genel Müdürlüğüne
+Yükseköğretim Kurulu Başkanlığına
 
 Bilgi:
 Sağlık Hizmetleri Genel Müdürlüğüne
-Kamu Hastaneleri Genel Müdürlüğüne
-Yükseköğretim Kurulu Başkanlığına

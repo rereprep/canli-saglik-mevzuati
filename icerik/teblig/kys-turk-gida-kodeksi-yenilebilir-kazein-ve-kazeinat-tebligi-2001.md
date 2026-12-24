@@ -47,9 +47,9 @@ a) Kazein; yağsız sütün ana proteininin çökeltilmesi, yıkanması, kurutul
 
 - Yenilebilir asit kazein; teknolojisinde madde 6’nın “d” bendinde belirtilen asitler kullanılarak elde edilen kazeini,
 
-- Yenilebilir rennet kazein; teknolojisinde kimozin enzimi veya sütü pıhtılaştıran insan tüketimine uygun diğer enzimler kullanılarak elde edilen kazeini,
+- Yenilebilir rennet kazein; teknolojisinde kimozin enzimi veya sütü pıhtılaştıran insan tüketimine uygun diğer enzimler kullanılarak üretilen kazeini,
 
-b) Kazeinat; kazeinlerin işlem yardımcı maddeler ile nötralize edilerek kurutulması ile elde edilen ürünü,
+b) Kazeinat; kazeinlerin işlem yardımcısı maddeler ile nötralize edilerek kurutulması ile elde edilen ürünü,
 
 ifade eder.
 
@@ -57,7 +57,7 @@ ifade eder.
 
 **Madde 6 –** Bu Tebliğ kapsamındaki ürünlerin özellikleri aşağıda verilmiştir:
 
-a) Kazein ve kazeinatlar kendine has tat ve kokuda olacaklardır.
+a) Kazein ve kazeinatlar kendine has tat ve kokuda olacaktır.
 
 b) Bu Tebliğ kapsamındaki ürünlerin rengi, beyazdan açık krem rengine kadar değişebilir. Ürün iki parmak arasında ezilmeye dayanıklı topaklar içeremez.
 
@@ -67,7 +67,7 @@ d) Asit kazeinlerin üretiminde teknoloji gereği, insan sağlığına zarar ver
 
 e) Rennet kazein üretiminde, teknoloji gereği kimozin ve/veya insan sağlığına zarar vermeyen, sütü pıhtılaştıran diğer enzimler kullanılabilir.
 
-f) Kazeinatların üretiminde teknoloji gereği insan sağlığına zarar vermeyen işlem yardımcıları, sodyum, potasyum, kalsiyum, amonyum ve magnezyum hidroksitleri, karbonatları, fosfatları ve sitratları kullanılabilir.
+f) Kazeinatların üretiminde teknoloji gereği insan sağlığına zarar vermeyen işlem yardımcıları; sodyum, potasyum, kalsiyum, amonyum ve magnezyumun hidroksitleri, karbonatları, fosfatları ve sitratları kullanılabilir.
 
 g) Kalsiyum kazeinat haricindeki kazeinatlar, damıtık suda tamamına yakın miktarda çözünme özelliğine sahip olacaktır.
 
@@ -103,7 +103,7 @@ Veteriner İlaçları Tolerans Düzeyleri
 
 - Ürünün adı madde 5’deki tanımlara ve madde 6’daki üretim teknolojisi ve ürün özelliklerine uygun olarak, sodyum kazeinat, potasyum kazeinat gibi isimlendirilecektir.
 
-- Bu Tebliğ kapsamındaki ürünlerin karışım şeklinde bulunması halinde, “………..” karışımı ifadesi azalan oranlara göre belirtilecektir.
+- Bu Tebliğ kapsamındaki ürünlerin karışım şeklinde bulunması halinde, “…….nın” karışımı ifadesi azalan oranlara göre belirtilecektir.
 
 - Kazeinat veya kazeinatların bulunması durumunda kazeinatların tipi belirtilecektir.
 
@@ -123,7 +123,7 @@ Tescil ve Denetim
 
 **Madde 17 –** Bu Tebliğe ait hükümlerin uygulanması 24/6/1995 tarihli ve 560 sayılı Kanun Hükmünde Kararnameye göre Tarım ve Köyişleri Bakanlığı ve Sağlık Bakanlığı’nca denetlenir.
 
-#### Geçici Madde 1 - Halen faaliyette gösteren bu Tebliğ kapsamındaki ürünleri üreten ve satan işyerleri yayımı tarihinden itibaren bir yıl içinde bu Tebliğ hükümlerine uymak zorundadır.
+#### Geçici Madde 1 - Halen faaliyet gösteren bu Tebliğ kapsamındaki ürünleri üreten ve satan işyerleri yayımı tarihinden itibaren 1 yıl içinde bu Tebliğ hükümlerine uymak zorundadır.
 
 #### Yürürlük
 
@@ -142,7 +142,7 @@ Kazein ve Kazeinatlara Ait Kimyasal ve Fiziksel Özellikler
 | Nem içeriği en fazla | % 10 ağırlıkça | % 10 ağırlıkça | % 8 ağırlıkça |
 | Kuru maddede en az süt proteini* | % 90 ağırlıkça | % 84 ağırlıkça | - |
 | Süt proteininde en az kazein | % 95 ağırlıkça | % 95 ağırlıkça | % 88 (ağırlıkça) |
-| Kuru maddede en fazla süt yağı | % 2.5 ağırlıkça | % 2 ağırlıkça | % 2 ağırlıkça |
+| Kuru maddede en fazla süt yağı | % 2.25 ağırlıkça | % 2 ağırlıkça | % 2 ağırlıkça |
 | Serbest asit en fazla (ml 0.1 N NaOH/g) | 0.27 | - | - |
 | Kül miktarı en fazla (P₂O₅ dahil) | En fazla % 2.5 ağırlıkça | en az % 7.5 ağırlıkça | - |
 | Anhidrit laktoz içeriği en fazla | % 1 ağırlıkça | % 1 ağırlıkça | % 1 ağırlıkça |

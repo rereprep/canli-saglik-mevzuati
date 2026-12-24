@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-21001706-131.02-287302046 05.09.2025
 
-Konu : Milli Savunma Bakanlığında Uygulanan
-
-Bağışıklama Faaliyetleri
+Konu : Milli Savunma Bakanlığında Uygulanan Bağışıklama Faaliyetleri
 
 DAĞITIM YERLERİNE
 
@@ -35,7 +33,9 @@ Bu kapsamda;
 
 3) İl sağlık müdürlükleri ve MSB’ye bağlı birliklerin koordinasyonunda, birliğe katılış muayeneleri esnasında herhangi bir sebeple birliğe katılış öncesinde aşılanmamış olan yükümlülerin tespiti durumunda aşı uygulamalarının, tespit edildiği birliklerde toplum sağlığı merkezleri/ilçe sağlık müdürlükleri tarafından yapılması,
 
-4) Aşılama hizmetlerinin il sağlık müdürlükleri koordinasyonunda aile hekimliği birimleri, toplum sağlığı merkezleri, ilçe sağlık müdürlükleri tarafından etkin bir şekilde yürütülmesi, hususunda;
+4) Aşılama hizmetlerinin il sağlık müdürlükleri koordinasyonunda aile hekimliği birimleri, toplum sağlığı merkezleri, ilçe sağlık müdürlükleri tarafından etkin bir şekilde yürütülmesi,
+
+hususunda;
 
 Bilgilerinizi ve gereğini rica ederim.
 
@@ -48,7 +48,3 @@ Halk Sağlığı Genel Müdürü V.
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
-
-Çankaya/Ankara 06800 Hemşire
-
-Çankaya/Ankara 06800 Hemşire

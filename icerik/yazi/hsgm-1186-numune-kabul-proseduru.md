@@ -20,19 +20,43 @@ Ulusal Halk Sağlığı Referans Laboratuvarına gelen numunelerin numune kabul 
 
 **2.1. HSGM:** Halk Sağlığı Genel Müdürlüğü
 
-**2.2. HSRLDB:** Halk Sağlığı Referans Laboratuvarları Daire Başkanlığı, **2.3. UHSRL:** Ulusal Halk Sağlığı Referans Laboratuvarı **2.4. Üst Yönetim:** Halk Sağlığı Referans Laboratuvarları Daire Başkanı, UHSRL Sorumlusu
+**2.2. HSRLDB:** Halk Sağlığı Referans Laboratuvarları Daire Başkanlığı,
 
-**2.5. Müşteri:** Laboratuvarların deney/analiz hizmetlerinden yararlanmak isteyen her türlü özel, tüzel ve resmi kurum/kuruluşlar **2.6. Deney/Analiz:** Ulusal Halk Sağlığı Referans Laboratuvarında ithal izni, üretim izni, kontrol, denetim, tanı, araştırma, referans ve danışmanlık hizmetlerine yönelik laboratuvarlarda ulusal/uluslararası standart metotlar veya standart olmayan/işletme içi metotlar ile gerçekleştirilen faaliyet **2.7. Numune (Klinik Dışı):** Laboratuvarlarda deney/analizi gerçekleştirilen su, gıda, peloid ve biyosidal ve kimyasal savaş ajanlarının tanı ve doğrulamasına yönelik çevresel (su, toprak vb.) ürün çeşitleri ile doğrulama amacıyla gönderilen mikroorganizma kültürü **2.8. Numune (Klinik):** Laboratuvarlarda analizi gerçekleştirilen biyomedikal örnekler (kan, serum, plazma, idrar vb.)
+**2.3. UHSRL:** Ulusal Halk Sağlığı Referans Laboratuvarı
+
+**2.4. Üst Yönetim:** Halk Sağlığı Referans Laboratuvarları Daire Başkanı, UHSRL Sorumlusu
+
+**2.5. Müşteri:** Laboratuvarların deney/analiz hizmetlerinden yararlanmak isteyen her türlü özel, tüzel ve resmi kurum/kuruluşlar
+
+**2.6. Deney/Analiz:** Ulusal Halk Sağlığı Referans Laboratuvarında ithal izni, üretim izni, kontrol, denetim, tanı, araştırma, referans ve danışmanlık hizmetlerine yönelik laboratuvarlarda ulusal/uluslararası standart metotlar veya standart olmayan/işletme içi metotlar ile gerçekleştirilen faaliyet
+
+**2.7. Numune (Klinik Dışı):** Laboratuvarlarda deney/analizi gerçekleştirilen su, gıda, peloid ve biyosidal ve kimyasal savaş ajanlarının tanı ve doğrulamasına yönelik çevresel (su, toprak vb.) ürün çeşitleri ile doğrulama amacıyla gönderilen mikroorganizma kültürü
+
+**2.8. Numune (Klinik):** Laboratuvarlarda analizi gerçekleştirilen biyomedikal örnekler (kan, serum, plazma, idrar vb.)
 
 **2.9. Numune Dokümanları:** Numune ile ilgili tüm belgeler
 
-**2.10. Mühürlü Numune:** Kamu kurum/kuruluşlarınca deney/analiz için gönderilecek numunelerin ilgili laboratuvara kabulüne kadar güvenliğinin sağlanması amacıyla kullanılan kurşun, plastik, mum gibi malzemelerden yapılmış ve/veya ait olduğu kurumun özel işaretini taşıyan mühürlü numuneler **2.11. Özel İstek Numunesi:** Gerçek veya tüzel kişilerce getirilen numuneler
+**2.10. Mühürlü Numune:** Kamu kurum/kuruluşlarınca deney/analiz için gönderilecek numunelerin ilgili laboratuvara kabulüne kadar güvenliğinin sağlanması amacıyla kullanılan kurşun, plastik, mum gibi malzemelerden yapılmış ve/veya ait olduğu kurumun özel işaretini taşıyan mühürlü numuneler
 
-**2.12. Soğuk Zincir:** Numunenin alındığı andan deney/analize kadar geçen sürecin her aşamasında özelliklerini koruyabilmesi için sağlanması gereken muhafaza/saklama (+2 ºC ile +8 ºC arası) sıcaklık koşulları **2.13. LBYS:** Laboratuvar Bilgi Yönetim Sistemi **2.14. ÇSBYS:** Çevre Sağlığı Bilgi Yönetim Sistemi **3.SORUMLULUKLAR** 3.1. Numunelerin ekte yer alan numune kabul kriterlerine uygunluğunun kontrolü, LBYS sisteminde numunelerin kayıt edilmesi, protokol numarası verilmesi, deney/analiz parametrelerinin tanımlanması, deney/analiz ücretlerinin tespiti, ücret makbuzunun kontrol ve kabulü, numune üzerinde gerekli etiketlemelerin yapılması, numunelerin ilgili laboratuvara sevki/dağıtımının yapılmasından **Numune Kayıt Kabul Birimi,** 3.2. Numunelerin, Numune Kayıt Kabul Biriminden ilgili laboratuvarlara dağıtımı, laboratuvar personeline teslim edilmesi, numunenin evrak/dokümanlarının muhafaza ile evrak ve ofis işlemlerinin yapılması için Ofis ve Evrak İşleri Birimine teslim edilmesinden **Evrak ve Numune Dağıtım Personeli,**
+**2.11. Özel İstek Numunesi:** Gerçek veya tüzel kişilerce getirilen numuneler
+
+**2.12. Soğuk Zincir:** Numunenin alındığı andan deney/analize kadar geçen sürecin her aşamasında özelliklerini koruyabilmesi için sağlanması gereken muhafaza/saklama (+2 ºC ile +8 ºC arası) sıcaklık koşulları
+
+**2.13. LBYS:** Laboratuvar Bilgi Yönetim Sistemi
+
+**2.14. ÇSBYS:** Çevre Sağlığı Bilgi Yönetim Sistemi
+
+**3.SORUMLULUKLAR**
+
+3.1. Numunelerin ekte yer alan numune kabul kriterlerine uygunluğunun kontrolü, LBYS sisteminde numunelerin kayıt edilmesi, protokol numarası verilmesi, deney/analiz parametrelerinin tanımlanması, deney/analiz ücretlerinin tespiti, ücret makbuzunun kontrol ve kabulü, numune üzerinde gerekli etiketlemelerin yapılması, numunelerin ilgili laboratuvara sevki/dağıtımının yapılmasından **Numune Kayıt Kabul Birimi,**
+
+3.2. Numunelerin, Numune Kayıt Kabul Biriminden ilgili laboratuvarlara dağıtımı, laboratuvar personeline teslim edilmesi, numunenin evrak/dokümanlarının muhafaza ile evrak ve ofis işlemlerinin yapılması için Ofis ve Evrak İşleri Birimine teslim edilmesinden **Evrak ve Numune Dağıtım Personeli,**
 
 3.3. Laboratuvarlarda numunelerin teslim alınması ve numune kabul kriterlerine göre uygunluğunun tekrar kontrol edilmesi işlemlerinden **Analist Yardımcısı/Analist/Laboratuvar Sorumlusu,**
 
-3.4. Numunelere ait evrak/dokümanların muhafaza edilmesi, evrak ve ofis işlemlerinin yapılmasından **Ofis ve Evrak İşleri Birimi,** 3.5. Ulusal Halk Sağlığı Referans Laboratuvarına getirilen numunelerin numune kabul kriterlerine uygun olması, gerekli tüm numune evraklarının Numune Kayıt Kabul Birimine teslim edilmesi, gerekli evrak/dokümanların doldurulması ve deney/analiz ücretlerinin yatırılması işlemlerinden **Müşteri** sorumludur.
+3.4. Numunelere ait evrak/dokümanların muhafaza edilmesi, evrak ve ofis işlemlerinin yapılmasından **Ofis ve Evrak İşleri Birimi,**
+
+3.5. Ulusal Halk Sağlığı Referans Laboratuvarına getirilen numunelerin numune kabul kriterlerine uygun olması, gerekli tüm numune evraklarının Numune Kayıt Kabul Birimine teslim edilmesi, gerekli evrak/dokümanların doldurulması ve deney/analiz ücretlerinin yatırılması işlemlerinden **Müşteri** sorumludur.
 
 **4-UYGULAMALAR**
 
@@ -42,35 +66,63 @@ Resmi ve/veya özel istek talebi ile gelen numuneler kabul edilir ve numunelerin
 
 Resmi ve/veya özel istek talebi ile gelecek numune için müşteri tarafından numune kabı istenildiğinde verilen numune kabı miktarı F208-17025 Numune Kabı Takip Formu ile izlenir.
 
-Numune kabul kriterlerine uymayan ve Numune Kayıt Kabul Birimi tarafından kabul edilmeyen numunelerin, aylık olarak Numune Kayıt Kabul Birimince F136-17025 Numune Kabul Edilmeme Nedenleri Tablosu Formu ile UHSRL sorumlusu onayına sunularak kayıt altına alınır.
+Numune kabul kriterlerine uymayan ve Numune Kayıt Kabul Birimi tarafından kabul edilmeyen numuneleri, aylık olarak Numune Kayıt Kabul Birimince F136-17025 Numune Kabul Edilmeme Nedenleri Tablosu Formu ile UHSRL sorumlusu onayına sunularak kayıt altına alınır.
 
 **4.1. HSRLDB’ye gelen numune çeşitleri:**
 
- Üretim izni, ithalat izni, ruhsatlandırma, denetim ve satın alma kapsamındaki numuneler  Halk sağlığına yönelik kontrol amaçlı numuneler
+ Üretim izni, ithalat izni, ruhsatlandırma, denetim ve satın alma kapsamındaki numuneler
+
+ Halk sağlığına yönelik kontrol amaçlı numuneler
 
  Adli kontrol numuneleri/Zehirlenme vaka numuneleri
 
- Adli soruşturma kapsamında toksik madde kontrolüne yönelik gıda ve su numuneleri  Şikâyet amaçlı numuneler
+ Adli soruşturma kapsamında toksik madde kontrolüne yönelik gıda ve su numuneleri
+
+ Şikâyet amaçlı numuneler
 
  Piyasa kontrolü amaçlı numuneler
 
- Kimyasal Silah Sözleşmesi ile ilişkili kimyasal maddelerin analizine yönelik numuneler  Özel istek numuneleri
+ Kimyasal Silah Sözleşmesi ile ilişkili kimyasal maddelerin analizine yönelik numuneler
+
+ Özel istek numuneleri
 
 **4.2. Deney/Analiz Grubuna Göre Numune Çeşitleri:**
 
 **4.2.1. Mikrobiyolojik Deney/Analiz İçin Gelen Numune:**
 
-**Gıda Numunesi:** İnsanlar tarafından yenilen, içilen veya yenilmesi, içilmesi beklenen işlenmiş, kısmen işlenmiş veya işlenmemiş her türlü madde veya ürün **Su Numunesi:** İnsani tüketim amaçlı sular (içme kullanma suyu, kaynak suyu, içme suyu), doğal mineralli sular, kaplıca suları, yüzme havuzu suları, atık su, soğuk/sıcak su tankları, soğutma kule suları, musluk/ duş başlığı sürüntüleri **Peloid Numunesi:** Doğal jeolojik ve/veya biyolojik olaylar sonucu oluşan yer altı ve deniz kaynaklı organik ve/veya inorganik maddeleri içeren kaplıca çamuru **Biyosidal Ürün Numunesi:** Mikrobiyolojik etkinlik testi yapılacak olan 1. Ana Gruptaki Dezenfektanlar ve Genel Biyosidal Ürünleri **Hemodiyaliz Çözeltilerinin Dilüsyonunda Kullanılan Su Numunesi:** Standart hemodiyaliz sırasında konsantre hemodiyaliz çözeltilerinin seyreltilmesinde kullanılan arıtılmış su **Yüzme Suyu Numunesi:** İl yüzme suyu komisyonu tarafından belirlenen, yüzmeye açıkça izin verilen veya yüzmenin yasaklanmadığı ve geleneksel olarak çok sayıda insanın yüzdüğü akarsu, göl, baraj gölü ve deniz suyu vb.
+**Gıda Numunesi:** İnsanlar tarafından yenilen, içilen veya yenilmesi, içilmesi beklenen işlenmiş, kısmen işlenmiş veya işlenmemiş her türlü madde veya ürün
 
-**Sterilizasyon Suyu:** Sterilizasyon ünitesinde yıkama dezenfektörlerinin son durulama suyu, termal dezenfeksiyonda kullanılan su ve buhar sterilizatörlerde kullanılan su **4.2.2. Suyun Kimyasal Deney/Analizi İçin Gelen Numune:**
+**Su Numunesi:** İnsani tüketim amaçlı sular (içme kullanma suyu, kaynak suyu, içme suyu), doğal mineralli sular, kaplıca suları, yüzme havuzu suları, atık su, soğuk/sıcak su tankları, soğutma kule suları, musluk/ duş başlığı sürüntüleri
 
-**Su Numunesi:** İnsani tüketim amaçlı sular (içme kullanma suyu, kaynak suyu, içme suyu), doğal mineralli sular, kaplıca suları, yüzme havuzu suları, **Hemodiyaliz Çözeltilerinin Dilüsyonunda Kullanılan Su Numunesi:** Standart hemodiyaliz sırasında konsantre hemodiyaliz çözeltilerinin seyreltilmesinde kullanılan arıtılmış su **Yüzme suyu:** İl yüzme suyu komisyonu tarafından belirlenen, yüzmeye açıkça izin verilen veya yüzmenin yasaklanmadığı ve geleneksel olarak çok sayıda insanın yüzdüğü akarsu, göl, baraj gölü ve deniz suyu vb.
+**Peloid Numunesi:** Doğal jeolojik ve/veya biyolojik olaylar sonucu oluşan yer altı ve deniz kaynaklı organik ve/veya inorganik maddeleri içeren kaplıca çamuru
 
-**Sterilizasyon Suyu:** Sterilizasyon ünitesinde yıkama dezenfektörlerinin son durulama suyu, termal dezenfeksiyonda kullanılan su ve buhar sterilizatörlerde kullanılan su **4.2.3. Kimyasal Silah Sözleşmesi ile İlişkili Maddelerin Deney/Analizi İçin Gelen Numune:**
+**Biyosidal Ürün Numunesi:** Mikrobiyolojik etkinlik testi yapılacak olan 1. Ana Gruptaki Dezenfektanlar ve Genel Biyosidal Ürünleri
+
+**Hemodiyaliz Çözeltilerinin Dilüsyonunda Kullanılan Su Numunesi:** Standart hemodiyaliz sırasında konsantre hemodiyaliz çözeltilerinin seyreltilmesinde kullanılan arıtılmış su
+
+**Yüzme Suyu Numunesi:** İl yüzme suyu komisyonu tarafından belirlenen, yüzmeye açıkça izin verilen veya yüzmenin yasaklanmadığı ve geleneksel olarak çok sayıda insanın yüzdüğü akarsu, göl, baraj gölü ve deniz suyu vb.
+
+**Sterilizasyon Suyu:** Sterilizasyon ünitesinde yıkama dezenfektörlerinin son durulama suyu, termal dezenfeksiyonda kullanılan su ve buhar sterilizatörlerde kullanılan su
+
+**4.2.2. Suyun Kimyasal Deney/Analizi İçin Gelen Numune:**
+
+**Su Numunesi:** İnsani tüketim amaçlı sular (içme kullanma suyu, kaynak suyu, içme suyu), doğal mineralli sular, kaplıca suları, yüzme havuzu suları,
+
+**Hemodiyaliz Çözeltilerinin Dilüsyonunda Kullanılan Su Numunesi:** Standart hemodiyaliz sırasında konsantre hemodiyaliz çözeltilerinin seyreltilmesinde kullanılan arıtılmış su
+
+**Yüzme suyu:** İl yüzme suyu komisyonu tarafından belirlenen, yüzmeye açıkça izin verilen veya yüzmenin yasaklanmadığı ve geleneksel olarak çok sayıda insanın yüzdüğü akarsu, göl, baraj gölü ve deniz suyu vb.
+
+**Sterilizasyon Suyu:** Sterilizasyon ünitesinde yıkama dezenfektörlerinin son durulama suyu, termal dezenfeksiyonda kullanılan su ve buhar sterilizatörlerde kullanılan su
+
+**4.2.3. Kimyasal Silah Sözleşmesi ile İlişkili Maddelerin Deney/Analizi İçin Gelen Numune:**
 
 **Çevresel Numune:** Kimyasal Silah Sözleşmesi ile ilişkili kimyasal maddelerin tanı ve doğrulamasına yönelik analizler yapılmak üzere alınmış toprak, su, mühimmat parçaları, organik çözücü içerisindeki sürüntü örnekleri vb.
 
-**Klinik Numune:** Kimyasal Silah Sözleşmesi ile ilişkili kimyasal maddelerin tanı ve doğrulamasına yönelik analizler yapılmak üzere alınmış kan, plazma, serum ve idrar örnekleri **4.3. Numunelerin Teslim Alınması 4.3.1.** Numuneler kargo, posta veya resmi görevli ve/veya özel olarak müşteri tarafından ulaştırılır.
+**Klinik Numune:** Kimyasal Silah Sözleşmesi ile ilişkili kimyasal maddelerin tanı ve doğrulamasına yönelik analizler yapılmak üzere alınmış kan, plazma, serum ve idrar örnekleri
+
+**4.3. Numunelerin Teslim Alınması**
+
+**4.3.1.** Numuneler kargo, posta veya resmi görevli ve/veya özel olarak müşteri tarafından ulaştırılır.
 
 **4.3.2.** Ulusal Halk Sağlığı Referans Laboratuvarına gelen numuneler, Numune Kayıt Kabul Birimi tarafından teslim alınır.
 
@@ -118,9 +170,7 @@ Numune kabul kriterlerine uymayan ve Numune Kayıt Kabul Birimi tarafından kabu
 
 **4.7.4.** Müşteri tarafından getirilen ve numune kabul kriterlerine uygun bulunmayan numuneler için F88-17025 Numune İade Formu düzenlenerek müşteriye iade edilir.
 
-Kargo/posta ile gelen ve numune kabul kriterlerine uymayan numuneler için müşteri PR23-17025 İletişim Prosedürüne göre bilgilendirilir, F31-17025 Görüşme Tutanağına kayıt edilir.
-
-Müşteri talebi doğrultusunda F88-17025 Numune İade Formu veya F89-17025 Numune İmha Formu düzenlenerek T09-17025 Numune Muhafaza, İade ve İmha Talimatı, T14-17025 Laboratuvar Güvenliği Talimatına ve T22-17025 Tehlikeli Kimyasal, Tıbbi, Ambalaj ve Evsel Atık Bertarafı Talimatına göre iade ya da imha edilir.
+Kargo/posta ile gelen ve numune kabul kriterlerine uymayan numuneler için müşteri PR23-17025 İletişim Prosedürüne göre bilgilendirilir, F31-17025 Görüşme Tutanağına kayıt edilir. Müşteri talebi doğrultusunda F88-17025 Numune İade Formu veya F89-17025 Numune İmha Formu düzenlenerek T09-17025 Numune Muhafaza, İade ve İmha Talimatı, T14-17025 Laboratuvar Güvenliği Talimatına ve T22-17025 Tehlikeli Kimyasal, Tıbbi, Ambalaj ve Evsel Atık Bertarafı Talimatına göre iade ya da imha edilir.
 
 Numune kabul kriterleri yönünden uygun bulunan ve ÇSBYS dışında gelen numuneler için resmi yazıda/dilekçede belirtilen numune ve müşteri bilgileri ile analiz parametreleri LBYS üzerinden girişi yapılarak kayıt edilir.
 
@@ -146,75 +196,90 @@ Müşteri ile teyitleşme için ve sözleşme şartlarında belirtilen hükümle
 
 5.5. T14-17025 Laboratuvar Güvenliği Talimatı
 
-5.6. T22-17025 Tehlikeli Kimyasal, Tıbbi, Ambalaj ve Evsel Atık Bertarafı Talimatı 5.7. F31-17025 Görüşme Tutanak Formu 5.8. F51-17025 Deney Analiz Talep ve Numune Kabul Formu 5.9. F88-17025 Numune İade Formu **5.10.** F89-17025 Numune İmha Formu **5.11.** F95-17025 Kargo/Kurye Numune Kabul Defteri Formu **5.12.** F96-17025 ….Yılı …. Ayına Ait …. Laboratuvarı İcapcı Personel Listesi Formu **5.13.** F135-17025 Numune Evrak Dokuman Teslim Defteri Formu **5.14.** F136-17025 Numune Kabul Edilmeme Nedenleri Tablosu Formu **5.15.** F152-17025 Mesai Dışı Numune Teslim Alma Formu **5.16.** F185-17025 Biyosidal Ürün Deney/Analiz Talep Formu **5.17.** F189-17025 Feragat Beyanı Formu **5.18.** F208-17025 Numune Kabı Takip Formu **6-REFERANSLAR** 6.1. İnsani Tüketim Amaçlı Sular Hakkında Yönetmelik 6.2. Doğal Mineralli Sular Hakkında Yönetmelik 6.3. Yüzme Havuzlarının Tabi Olacağı Sağlık Esasları ve Şartları Hakkında Yönetmelik 6.4. Kaplıcalar Yönetmeliği 6.5. Peloidlerin Üretimi ve Satışı Hakkında Tebliğ 6.6. Biyosidal Ürünler Yönetmeliği 6.7. Biyosidal Ürün Analiz Laboratuvarlarının Çalışma Usul ve Esasları
+5.6. T22-17025 Tehlikeli Kimyasal, Tıbbi, Ambalaj ve Evsel Atık Bertarafı Talimatı
+
+5.7. F31-17025 Görüşme Tutanak Formu
+
+5.8. F51-17025 Deney Analiz Talep ve Numune Kabul Formu
+
+5.9. F88-17025 Numune İade Formu
+
+**5.10.** F89-17025 Numune İmha Formu
+
+**5.11.** F95-17025 Kargo/Kurye Numune Kabul Defteri Formu
+
+**5.12.** F96-17025 ….Yılı …. Ayına Ait …. Laboratuvarı İcapcı Personel Listesi Formu
+
+**5.13.** F135-17025 Numune Evrak Dokuman Teslim Defteri Formu
+
+**5.14.** F136-17025 Numune Kabul Edilmeme Nedenleri Tablosu Formu
+
+**5.15.** F152-17025 Mesai Dışı Numune Teslim Alma Formu
+
+**5.16.** F185-17025 Biyosidal Ürün Deney/Analiz Talep Formu
+
+**5.17.** F189-17025 Feragat Beyanı Formu
+
+**5.18.** F208-17025 Numune Kabı Takip Formu
+
+**6-REFERANSLAR**
+
+6.1. İnsani Tüketim Amaçlı Sular Hakkında Yönetmelik
+
+6.2. Doğal Mineralli Sular Hakkında Yönetmelik
+
+6.3. Yüzme Havuzlarının Tabi Olacağı Sağlık Esasları ve Şartları Hakkında Yönetmelik
+
+6.4. Kaplıcalar Yönetmeliği
+
+6.5. Peloidlerin Üretimi ve Satışı Hakkında Tebliğ
+
+6.6. Biyosidal Ürünler Yönetmeliği
+
+6.7. Biyosidal Ürün Analiz Laboratuvarlarının Çalışma Usul ve Esasları
 
 6.8. … Yılı Fiyat Tarifeleri ve Analiz Bilgileri Rehberi
 
-6.9. Lejyoner Hastalığı Kontrol Usul ve Esasları Hakkında Yönetmelik **6.10.** S.B. Türkiye Halk Sağlığı Kurumu Lejyoner Hastalığı Kontrol Programı Rehberi **6.11.** TS EN ISO 19458. Su kalitesi-Mikrobiyolojik analizler için numune alma **6.12.** TS EN ISO 5667-1. Su kalitesi-Numune alma-Bölüm 1: Numune alma programlarını hazırlama kuralları **6.13.** TS EN ISO 5667-1/AC. Su kalitesi-Numune alma-Bölüm 1: Numune alma programlarını hazırlama kuralları **6.14.** TS EN ISO 5667-3. Su kalitesi-Numune alma-Bölüm 3: Su numunelerinin muhafaza, taşıma ve depolaması için kılavuz **6.15.** www.aruplab.com **6.16.** Yüzme Suyu Kalitesinin Yönetimine Dair Yönetmelik **6.17.** Su Arıtma Sistemi Yönergesi **7-KAYITLAR** Bu prosedürün uygulanması sonucu ortaya çıkan kayıtlar, PR02-17025 Kayıtların Kontrolü Prosedürü ve Devlet Arşiv Hizmetleri Hakkındaki Yönetmelik gereklerine uygun olarak kayıt altına alınır.
+6.9. Lejyoner Hastalığı Kontrol Usul ve Esasları Hakkında Yönetmelik
+
+**6.10.** S.B. Türkiye Halk Sağlığı Kurumu Lejyoner Hastalığı Kontrol Programı Rehberi
+
+**6.11.** TS EN ISO 19458. Su kalitesi-Mikrobiyolojik analizler için numune alma
+
+**6.12.** TS EN ISO 5667-1. Su kalitesi-Numune alma-Bölüm 1: Numune alma programlarını hazırlama kuralları
+
+**6.13.** TS EN ISO 5667-1/AC. Su kalitesi-Numune alma-Bölüm 1: Numune alma programlarını hazırlama kuralları
+
+**6.14.** TS EN ISO 5667-3. Su kalitesi-Numune alma-Bölüm 3: Su numunelerinin muhafaza, taşıma ve depolaması için kılavuz
+
+**6.15.** www.aruplab.com
+
+**6.16.** Yüzme Suyu Kalitesinin Yönetimine Dair Yönetmelik
+
+**6.17.** Su Arıtma Sistemi Yönergesi
+
+**7-KAYITLAR**
+
+Bu prosedürün uygulanması sonucu ortaya çıkan kayıtlar, PR02-17025 Kayıtların Kontrolü Prosedürü ve Devlet Arşiv Hizmetleri Hakkındaki Yönetmelik gereklerine uygun olarak kayıt altına alınır.
 
 **8-REVİZYON TARİHÇESİ**
 
-**Yayın Yayın Revizyon Değiştirilen**
-
-**Değişen /Çıkan/Eklenen Metin**
-
-**Tarihi No Tarihi/No Madde No**
-
-21.02.2020 02 27.06.2022/04 03.04.2023 tarihinde yeni yayın yapılmıştır.
-
-03.04.2023 03 00 Doküman genelinde ‘Dairesi’ ‘Daire’ olarak değiştirilmiştir.
-
-**Eklenen** doğrulama amacıyla gönderilen mikroorganizma
-
-03.04.2023 03 00 2.7
-
-kültürü
-
-**Eklenen**...Numune Kayıt Kabul Birimince, ...UHSRL sorumlusu onayına sunularak,
-
-03.04.2023 03 00 4
-
-**Çıkan**ve formların bir nüshası ilgili laboratuvar sorumlularına verilir.
-
-03.04.2023 03 00 4.2.1. **Eklenen** Sterilizasyon Suyu
-
-03.04.2023 03 00 4.2.2. **Eklenen** Sterilizasyon Suyu **Eklenen**Suyun doğal yapısı bozulmuş olabileceğinden
-
-03.04.2023 03 00 4.3. son kullanma tarihi geçmiş numuneler şahit numune olarak kabul edilmez.
-
-Aşağıdaki ifadeler sadeleştirilerek paragraf içinde belirtilmiştir:
-
-03.04.2023 03 00 4.5.1.
-
-Orijinal Ambalaj, Plastik Torba, ,Bez Torba, Plastik Kutu, Kese Kâğıdı/Zarf, Cam Kavanoz, Teneke Kutu, Karton Kutu, Pet Şişe, Rafya Çuval, Ahşap, Termos, Strafor ambalaj, Kan test tüpü, Medikal plastik numune kavanozu Yukarıda belirtilen kutu/kap/torba dışında herhangi bir ambalajın kullanıldığı durumlarda malzeme LBYS kayıt edilir ve malzeme analiz raporlarında da belirtilir Eklenen İçeriği belli olmayan, personelin sağlığını ya da güvenliğini tehlikeye düşürebileceğinden şüphelenilen ve özel laboratuvar güvenliği koşullarında açılması gereken numuneler ise, numunenin sevkinin yapılacağı
-
-03.04.2023 03 00 4.6.4.
-
-laboratuvarda gerekli güvenlik önlemleri alınarak (uygun kişisel koruyucu ekipman kullanımı, çeker ocak kullanımı vb.) NKKB personeli eşliğinde ilgili laboratuvar personeli tarafından açılır.
-
-Çıkan Numune kabul kriterleri yönünden uygun bulunan ve üst yazısı bulunmayan numuneler için F51-17025 Deney/Analiz Talep Formu veya biyosidal ürünler için F185-17025 Biyosidal Ürün Deney/Analiz Talep Formu doldurulur. Müşteri tarafından getirilen üst yazı/düzenlenen F51-17025 Deney/Analiz Talep Formu veya F185-17025 Biyosidal Ürün Deney/Analiz Talep Formu, Kurum evrak biriminden giriş kaydı yaptırılır. Numune ve numuneyi gönderen müşteri ile ilgili bilgiler LBYS’ ye kayıt edilir.
-
-Eklenen Numune kabul kriterleri yönünden uygun
-
-03.04.2023 03 00 4.7.4.
-
-bulunan ve ÇSBYS dışında gelen numuneler için resmi yazıda/dilekçede belirtilen numune ve müşteri bilgileri ile analiz parametreleri LBYS üzerinden giriş yapılarak kayıt edilir.
-
-Müşteri ile teyitleşme için ve sözleşme şartlarında belirtilen hükümlerin kabul edildiğine dair, LBYS üzerinden doldurulan F51-17025 Deney/Analiz Talep Formu veya fiziki olarak doldurulan F185-17025 Biyosidal Ürün Deney/Analiz Talep Formu Numune Kayıt Kabul Birimi ve müşteri tarafından imza altına alınır.
-
-ÇıkanAmbalajlı su için
-
-03.04.2023 03 00 4.7.5.
-
-Eklenen ve deney/analiz parametreleri
-
-03.04.2023 03 00 EK 1.1.3. Eklenen Sterilizasyon Suyu EK 1.1.4. Eklenen Sterilizasyon Suyu
-
-03.04.2023 03 00
-
-Tablo 1
-
-03.04.2023 03 00 EK 2.1.1. Eklenen.Sterilizasyon Suyu
+| Yayın Tarihi | Yayın No | Revizyon Tarihi/No | Değiştirilen Madde No | Değişen /Çıkan/Eklenen Metin |
+| --- | --- | --- | --- | --- |
+| 21.02.2020 | 02 | 27.06.2022/04 | | 03.04.2023 tarihinde yeni yayın yapılmıştır. |
+| 03.04.2023 | 03 | 00 | | Doküman genelinde ‘Dairesi’ ‘Daire’ olarak değiştirilmiştir. |
+| 03.04.2023 | 03 | 00 | 2.7 | **Eklenen→** doğrulama amacıyla gönderilen mikroorganizma kültürü |
+| 03.04.2023 | 03 | 00 | 4 | **Eklenen→**...Numune Kayıt Kabul Birimince, ...UHSRL sorumlusu onayına sunularak,<br>**Çıkan→**ve formların bir nüshası ilgili laboratuvar sorumlularına verilir. |
+| 03.04.2023 | 03 | 00 | 4.2.1. | **Eklenen→** Sterilizasyon Suyu |
+| 03.04.2023 | 03 | 00 | 4.2.2. | **Eklenen→** Sterilizasyon Suyu |
+| 03.04.2023 | 03 | 00 | 4.3. | **Eklenen→**Suyun doğal yapısı bozulmuş olabileceğinden son kullanma tarihi geçmiş numuneler şahit numune olarak kabul edilmez. |
+| 03.04.2023 | 03 | 00 | 4.5.1. | Aşağıdaki ifadeler sadeleştirilerek paragraf içinde belirtilmiştir:<br>Orijinal Ambalaj, Plastik Torba, ,Bez Torba, Plastik Kutu, Kese Kâğıdı/Zarf, Cam Kavanoz, Teneke Kutu, Karton Kutu, Pet Şişe, Rafya Çuval, Ahşap, Termos, Strafor ambalaj, Kan test tüpü, Medikal plastik numune kavanozu<br>Yukarıda belirtilen kutu/kap/torba dışında herhangi bir ambalajın kullanıldığı durumlarda malzeme LBYS kayıt edilir ve malzeme analiz raporlarında da belirtilir |
+| 03.04.2023 | 03 | 00 | 4.6.4. | **Eklenen→** İçeriği belli olmayan, personelin sağlığını ya da güvenliğini tehlikeye düşürebileceğinden şüphelenilen ve özel laboratuvar güvenliği koşullarında açılması gereken numuneler ise, numunenin sevkinin yapılacağı laboratuvarda gerekli güvenlik önlemleri alınarak (uygun kişisel koruyucu ekipman kullanımı, çeker ocak kullanımı vb.) NKKB personeli eşliğinde ilgili laboratuvar personeli tarafından açılır. |
+| 03.04.2023 | 03 | 00 | 4.7.4. | **Çıkan→** Numune kabul kriterleri yönünden uygun bulunan ve üst yazısı bulunmayan numuneler için F51-17025 Deney/Analiz Talep Formu veya biyosidal ürünler için F185-17025 Biyosidal Ürün Deney/Analiz Talep Formu doldurulur. Müşteri tarafından getirilen üst yazı/düzenlenen F51-17025 Deney/Analiz Talep Formu veya F185-17025 Biyosidal Ürün Deney/Analiz Talep Formu, Kurum evrak biriminden giriş kaydı yaptırılır. Numune ve numuneyi gönderen müşteri ile ilgili bilgiler LBYS’ ye kayıt edilir.<br>**Eklenen→** Numune kabul kriterleri yönünden uygun bulunan ve ÇSBYS dışında gelen numuneler için resmi yazıda/dilekçede belirtilen numune ve müşteri bilgileri ile analiz parametreleri LBYS üzerinden giriş yapılarak kayıt edilir.<br>Müşteri ile teyitleşme için ve sözleşme şartlarında belirtilen hükümlerin kabul edildiğine dair, LBYS üzerinden doldurulan F51-17025 Deney/Analiz Talep Formu veya fiziki olarak doldurulan F185-17025 Biyosidal Ürün Deney/Analiz Talep Formu Numune Kayıt Kabul Birimi ve müşteri tarafından imza altına alınır. |
+| 03.04.2023 | 03 | 00 | 4.7.5. | **Çıkan→**Ambalajlı su için<br>**Eklenen→** ve deney/analiz parametreleri |
+| 03.04.2023 | 03 | 00 | EK 1.1.3. | **Eklenen→** Sterilizasyon Suyu |
+| 03.04.2023 | 03 | 00 | EK 1.1.4. Tablo 1 | **Eklenen→** Sterilizasyon Suyu |
+| 03.04.2023 | 03 | 00 | EK 2.1.1. | **Eklenen→**.Sterilizasyon Suyu |
 
 **EK: NUMUNE KABUL KRİTERLERİ**
 
@@ -228,17 +293,13 @@ Ulusal Halk Sağlığı Referans Laboratuvarı tarafından numune alma işlemi y
 
  Tüm su çeşitleri için kullanılacak şişeler, bu amaç için üretilmiş steril plastik (PP Polipropilen, PE Polietilen) veya cam şişeler olmalıdır. Numune şişeleri sızdırmaz özellikte olmalıdır. **Steril olmayan, kırık-çatlak ve/veya sızdırma yapan şişelere ait numuneler kabul edilmez.**
 
- Orijinal ambalajında gönderildiği belirtilen numunelerin kapak bütünlüğü korunmuş olmalıdır.
-
-**Kapak bütünlüğü bozulmuş şişelere ait numuneler kabul edilmez.**
+ Orijinal ambalajında gönderildiği belirtilen numunelerin kapak bütünlüğü korunmuş olmalıdır. **Kapak bütünlüğü bozulmuş şişelere ait numuneler kabul edilmez.**
 
  Klorlanan veya klorlu olduğundan şüphe edilen tüm su çeşitleri, sodyum tiyosülfatlı şişelere alınmalı ve sodyum tiyosülfat oranı şişe üzerinden izlenebilmelidir. **Sodyum tiyosülfatsız şişelerde gönderilen klorlanmış numuneler kabul edilmez. Virüs ve parazit araştırması için gönderilen su numunelerinde -su klorlanmış olsa dahi- sodyum tiyosülfatlı şişe olma şartı aranmaz.**
 
  Numune miktarı istenen parametrelerin çalışılması için yeterli olmalı ve buna uygun yeterli büyüklük ve/veya sayıda şişeler kullanılmalıdır. Tablo 1’de numune cinsine göre numune miktarları verilmiştir. **Yeterli miktarda gönderilmeyen numuneler kabul edilmez.**
 
- Ambalajlanmış suların kullanıldığı **sebillerden** alınan suların çeşidine göre (doğal kaynak suyu, içme suyu veya doğal mineralli su) kabul edilir. Numune miktarı istenen parametrelerin çalışılması için yeterli olmalıdır. Tablo 1’de numune cinsine göre numune miktarları verilmiştir.
-
-**Yeterli miktarda gönderilmeyen numuneler kabul edilmez.**
+ Ambalajlanmış suların kullanıldığı **sebillerden** alınan suların çeşidine göre (doğal kaynak suyu, içme suyu veya doğal mineralli su) kabul edilir. Numune miktarı istenen parametrelerin çalışılması için yeterli olmalıdır. Tablo 1’de numune cinsine göre numune miktarları verilmiştir. **Yeterli miktarda gönderilmeyen numuneler kabul edilmez.**
 
 **1.1.2. Su Numunelerinin / Sürüntü Örneklerinin Saklanması ve Taşınması**
 
@@ -250,17 +311,15 @@ Ulusal Halk Sağlığı Referans Laboratuvarı tarafından numune alma işlemi y
 
  Numunelerin donmaması için uygun sayıda buz aküsü kullanılmalı ve numunelerin buz aküleri ile teması engellenmelidir. **Bir kısmı bile donmuş olduğu tespit edilen numuneler kabul edilmez.**
 
- **Virus tespiti** deney/analizi için gönderilen su numuneleri tek bir odak için **100 L** olmalıdır.
-
-Numuneler kullanılmamış, temiz, tercihen 19 L’lik damacanalarda laboratuvara getirilmelidir. Su numunelerinin laboratuvara soğuk zincirde (+2 ºC ile +8 ºC) ulaştırılmasına dikkat edilmelidir.
-
-Virüs analizi **amacıyla alınan su numuneleri en geç 48 saat içinde laboratuvara ulaştırılmalıdır.** Atık su analizi için gönderilen numune tek odak için 2L olmalıdır. Atık su numunelerinin laboratuvara soğuk zincirde (+2 ºC ile +8 ºC) en geç 24 saat içinde ulaştırılmasına dikkat edilmelidir.
+ **Virus tespiti** deney/analizi için gönderilen su numuneleri tek bir odak için **100 L** olmalıdır. Numuneler kullanılmamış, temiz, tercihen 19 L’lik damacanalarda laboratuvara getirilmelidir. Su numunelerinin laboratuvara soğuk zincirde (+2 ºC ile +8 ºC) ulaştırılmasına dikkat edilmelidir. Virüs analizi **amacıyla alınan su numuneleri en geç 48 saat içinde laboratuvara ulaştırılmalıdır.** Atık su analizi için gönderilen numune tek odak için 2L olmalıdır. Atık su numunelerinin laboratuvara soğuk zincirde (+2 ºC ile +8 ºC) en geç 24 saat içinde ulaştırılmasına dikkat edilmelidir.
 
  **<i>Legionella</i> spp su ve sürüntü numuneleri,** aynı gün içinde laboratuvara ulaştırılmalıdır. Bu süre **soğuk zincir koşullarında en fazla 48 saattir.** Numune; steril, sızdırmaz, burgu kapaklı numune kaplarında getirilmelidir. Numune kapları steril plastik (PP, PE) veya steril cam şişeler olmalıdır. Numune kapları Sodyum tiyosülfat içermelidir. Sürüntü numunesi alınacaksa 2 (iki) adet steril eküvyon çubuğu kullanılmalı ve steril tüp içinde ulaştırılmalıdır. 1-2 ml Su içeren steril burgu kapaklı tüpe daldırılmış bir çift eküvyon çubuğu/ Trasport besiyeri içinde eküvyon örnekleri kullanılmalıdır. Sıcak su tankı, soğuk su tankı ve şebeke suyu deposu gibi noktalardan 2 (iki) örnek alınmalıdır. Tablo 1’de Legionella spp numuneleri için kriterler verilmiştir. **Belirtilen kriterde gönderilmeyen numuneler kabul edilmez.**
 
  **<i>Cyanobacteria</i> tespit ve sayımı için yüzme suyu numuneleri,** steril, sızdırmaz, ağzı sıkı kapalı kahverenkli cam şişelerde en kısa sürede laboratuvara ulaştırılmalıdır. Bu süre numunenin alındığı saatten itibaren soğuk zincirde en fazla 24 saattir. Tablo 1’de numune cinsine göre numune miktarları verilmiştir.
 
-**1.1.3. Hemodiyaliz Çözeltilerinin Dilüsyonunda Kullanılan Su/Sterilizasyon Suyu Numunelerinin Alımında Kullanılan Şişelerin Özellikleri, Saklanması ve Taşınması**  Hemodiyaliz çözeltilerinin dilüsyonunda kullanılan su/ Sterilizasyon Suyu numunelerinin mikrobiyal kontaminasyon testi içim numune alımında kullanılacak şişeler, daha önce başka amaçla kullanılmamış, dar ağızlı, ağzı sıkı kapalı, kahverenkli cam şişe veya bu amaç için üretilmiş steril plastik (PP Polipropilen, PE Polietilen) şişe veya cam şişe olmalıdır. Bakteriyal endotoksin testi için numuneler **pirojensiz** özel numune kaplarında getirilmelidir Numune şişeleri sızdırmaz özellikte olmalıdır. **Steril olmayan, kırık-çatlak ve/veya sızdırma yapan şişelere ait numuneler kabul edilmez.**
+**1.1.3. Hemodiyaliz Çözeltilerinin Dilüsyonunda Kullanılan Su/Sterilizasyon Suyu Numunelerinin Alımında Kullanılan Şişelerin Özellikleri, Saklanması ve Taşınması**
+
+ Hemodiyaliz çözeltilerinin dilüsyonunda kullanılan su/ Sterilizasyon Suyu numunelerinin mikrobiyal kontaminasyon testi içim numune alımında kullanılacak şişeler, daha önce başka amaçla kullanılmamış, dar ağızlı, ağzı sıkı kapalı, kahverenkli cam şişe veya bu amaç için üretilmiş steril plastik (PP Polipropilen, PE Polietilen) şişe veya cam şişe olmalıdır. Bakteriyal endotoksin testi için numuneler **pirojensiz** özel numune kaplarında getirilmelidir Numune şişeleri sızdırmaz özellikte olmalıdır. **Steril olmayan, kırık-çatlak ve/veya sızdırma yapan şişelere ait numuneler kabul edilmez.**
 
  Bakteriyal Endotoksin için 2 adet ve Mikrobiyolojik Analiz için 2 adet olmak üzere toplam 4 adet 100 mLlik numune olmalıdır. Numune miktarı istenen parametrelerin çalışılması için yeterli olmalı ve buna uygun yeterli büyüklük ve/veya sayıda şişeler kullanılmalıdır. Tablo 1’de numune cinsine göre numune miktarları verilmiştir. **Yeterli miktarda gönderilmeyen numuneler kabul edilmez.**
 
@@ -276,79 +335,28 @@ Virüs analizi **amacıyla alınan su numuneleri en geç 48 saat içinde laborat
 
  Numuneye ait F51-17025 Deney/Analiz Talep Formu ve/veya resmi yazı/tutanakta numunenin alındığı tarih ve saat, geliş amacı ve istenilen deney/analizler (ilgili yönetmelik madde ve/veya tablo numarası ile gerekli bilgiler) mutlaka belirtilmelidir. Bunların herhangi birisinin belirtilmediği durumlarda numuneler kabul edilmez.
 
-**Tablo 1.** Su ve Gıda Mikrobiyolojisi Laboratuvarına Gönderilen Su Numunelerinin Cinslerine Göre Numune Kabul Kriterleri **Taşıma Süresi Deney/Analiz Sıra İlgili İstenen Gerekli Numunenin Cinsi (Soğuk Süresi No Yönetmelik Deney/Analiz Miktar(1) Zincirde)** Ek-1a 2-5 iş günü İçme-Kullanma Suyu Ek-1a, c
+**Tablo 1.** Su ve Gıda Mikrobiyolojisi Laboratuvarına Gönderilen Su Numunelerinin Cinslerine Göre Numune Kabul Kriterleri
 
-1 500 mL 24 saat
-
-(çeşme, depo, kuyu vb.) Ek-2a
-
-Ek-1c
-
-İnsani Tüketim Ek-1a 2-5 iş günü
-
-7 L
-
-Amaçlı Sular Ek-1a, c
-
-2 Doğal Kaynak Suyu 12 saat(2)
-
-Hakkında Ek-1c 500 mL
-
-Yönetmelik Ek-2a 1 L
-
-Ek-1a 2-5 iş günü
-
-7 L
-
-Ek-1a,c
-
-3 İçme Suyu 12 saat(2)
-
-Ek-1c 500 mL
-
-Ek-2a 1 L
-
-Doğal Mineralli 2-5 iş günü
-
-4 Doğal Mineralli Su Sular Hakkında Madde No: 7 7 L 12 saat(2) Yönetmelik Kaplıca Suları, Kaplıcalar 2-5 iş günü
-
-5 Ek-2 ve Ek-3 500 mL 24 saat
-
-Talassoterapi Suları Yönetmeliği
-
-Yüzme 2-5 iş günü
-
-Havuzlarının
-
-Tabi Olacağı
-
-6 Yüzme Havuzu Suyu Sağlık Esasları Ek-3 500 mL 12 saat(2) ve Şartları Hakkında Yönetmelik Lejyoner Rutin Kontrol Hastalığı Kontrol Sıcak ve Soğuk Su /Vaka en az 250
-
-7 Usul ve Esasları 48 saat(3) 10 iş günü Tankları/Depo Su Numunesi bildirimi/Özel mL Hakkında başvuru Yönetmelik Lejyoner Rutin Kontrol Lavabo Musluklarından Hastalığı Kontrol /Vaka 2 adet
-
-8 Eküvyon İle Alınan Usul ve Esasları 48 saat(3) 10 iş günü bildirimi/Özel numune Numuneler Hakkında başvuru Yönetmelik Lejyoner Rutin Kontrol Hastalığı Kontrol Duş Başlıklarından Eküvyon /Vaka 2 adet
-
-9 Usul ve Esasları 48 saat(3) 10 iş günü İle Alınan Numuneler bildirimi/Özel numune Hakkında başvuru Yönetmelik Lejyoner Rutin Kontrol Musluk veya Duş Hastalığı Kontrol /Vaka en az 250
-
-10 Başlığından Doğrudan Usul ve Esasları 48 saat(3) 10 iş günü bildirimi/Özel mL Alınan Su Numuneleri Hakkında başvuru Yönetmelik Lejyoner Rutin Kontrol Air-Conditioning Soğutma Hastalığı Kontrol /Vaka en az 250
-
-11 Kulesinden Alınan Su Usul ve Esasları 48 saat(3) 10 iş günü bildirimi/Özel mL Numuneleri Hakkında başvuru Yönetmelik Lejyoner Özellik arz eden Rutin Kontrol Hastalığı Kontrol noktalardan(buz /Vaka en az 100
-
-12 Usul ve Esasları 48 saat(3) 10 iş günü makinası,respiratör,nibülizör bildirimi/Özel mL Hakkında vb.) alınan numuneler başvuru Yönetmelik Rutin Kontrol Hemodiyaliz Çözeltilerinin Su Arıtma
-
-13
-
-Dilüsyonunda Kullanılan
-
-Sistemi
-
-/Vaka en az 100
-
-24 saat 2-5 iş günü
-
-Su/ Sterilizasyon Suyu bildirimi/Özel mL Yönergesi Numuneleri başvuru Yüzme Suyu Rutin Kontrol Kalitesinin /Vaka en az 500
-
-14 Yüzme Suyu Numuneleri 24 saat 2-5 iş günü Yönetimine Dair bildirimi/Özel mL Yönetmelik başvuru
+| Sıra No | Numunenin Cinsi | İlgili Yönetmelik | İstenen Deney/Analiz | Gerekli Miktar(1) | Taşıma Süresi (Soğuk Zincirde) | Deney/Analiz Süresi |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | İçme-Kullanma Suyu (çeşme, depo, kuyu vb.) | İnsani Tüketim Amaçlı Sular Hakkında Yönetmelik | Ek-1a<br>Ek-1a, c<br>Ek-2a<br>Ek-1c | 500 mL | 24 saat | 2-5 iş günü |
+| 2 | Doğal Kaynak Suyu | ^^ | Ek-1a<br>Ek-1a, c | 7 L | 12 saat(2) | 2-5 iş günü |
+| ^^ | ^^ | ^^ | Ek-1c | 500 mL | ^^ | ^^ |
+| ^^ | ^^ | ^^ | Ek-2a | 1 L | ^^ | ^^ |
+| 3 | İçme Suyu | ^^ | Ek-1a<br>Ek-1a,c | 7 L | 12 saat(2) | 2-5 iş günü |
+| ^^ | ^^ | ^^ | Ek-1c | 500 mL | ^^ | ^^ |
+| ^^ | ^^ | ^^ | Ek-2a | 1 L | ^^ | ^^ |
+| 4 | Doğal Mineralli Su | Doğal Mineralli Sular Hakkında Yönetmelik | Madde No: 7 | 7 L | 12 saat(2) | 2-5 iş günü |
+| 5 | Kaplıca Suları, Talassoterapi Suları | Kaplıcalar Yönetmeliği | Ek-2 ve Ek-3 | 500 mL | 24 saat | 2-5 iş günü |
+| 6 | Yüzme Havuzu Suyu | Yüzme Havuzlarının Tabi Olacağı Sağlık Esasları ve Şartları Hakkında Yönetmelik | Ek-3 | 500 mL | 12 saat(2) | 2-5 iş günü |
+| 7 | Sıcak ve Soğuk Su Tankları/Depo Su Numunesi | Lejyoner Hastalığı Kontrol Usul ve Esasları Hakkında Yönetmelik | Rutin Kontrol /Vaka bildirimi/Özel başvuru | en az 250 mL | 48 saat(3) | 10 iş günü |
+| 8 | Lavabo Musluklarından Eküvyon İle Alınan Numuneler | Lejyoner Hastalığı Kontrol Usul ve Esasları Hakkında Yönetmelik | Rutin Kontrol /Vaka bildirimi/Özel başvuru | 2 adet numune | 48 saat(3) | 10 iş günü |
+| 9 | Duş Başlıklarından Eküvyon İle Alınan Numuneler | Lejyoner Hastalığı Kontrol Usul ve Esasları Hakkında Yönetmelik | Rutin Kontrol /Vaka bildirimi/Özel başvuru | 2 adet numune | 48 saat(3) | 10 iş günü |
+| 10 | Musluk veya Duş Başlığından Doğrudan Alınan Su Numuneleri | Lejyoner Hastalığı Kontrol Usul ve Esasları Hakkında Yönetmelik | Rutin Kontrol /Vaka bildirimi/Özel başvuru | en az 250 mL | 48 saat(3) | 10 iş günü |
+| 11 | Air-Conditioning Soğutma Kulesinden Alınan Su Numuneleri | Lejyoner Hastalığı Kontrol Usul ve Esasları Hakkında Yönetmelik | Rutin Kontrol /Vaka bildirimi/Özel başvuru | en az 250 mL | 48 saat(3) | 10 iş günü |
+| 12 | Özellik arz eden noktalardan(buz makinası,respiratör,nibülizör vb.) alınan numuneler | Lejyoner Hastalığı Kontrol Usul ve Esasları Hakkında Yönetmelik | Rutin Kontrol /Vaka bildirimi/Özel başvuru | en az 100 mL | 48 saat(3) | 10 iş günü |
+| 13 | Hemodiyaliz Çözeltilerinin Dilüsyonunda Kullanılan Su/ Sterilizasyon Suyu Numuneleri | Su Arıtma Sistemi Yönergesi | Rutin Kontrol /Vaka bildirimi/Özel başvuru | en az 100 mL | 24 saat | 2-5 iş günü |
+| 14 | Yüzme Suyu Numuneleri | Yüzme Suyu Kalitesinin Yönetimine Dair Yönetmelik | Rutin Kontrol /Vaka bildirimi/Özel başvuru | en az 500 mL | 24 saat | 2-5 iş günü |
 
 1: Su numunelerinde parametre bazında deney/analiz istenmesi durumunda, gönderilecek numunelerin miktarları için numunenin alındığı yıla ait .... Yılı Fiyat Tarifeleri ve Analiz Bilgileri Rehberi dikkate alınmalıdır. Laboratuvar gerektiği durumlarda daha fazla numune isteyebilir.
 
@@ -358,25 +366,31 @@ Su/ Sterilizasyon Suyu bildirimi/Özel mL Yönergesi Numuneleri başvuru Yüzme 
 
 **Şekil 1. MUSLUK VEYA POMPA ÇIKIŞINDAN NUMUNE ALMA**
 
-1. Bir çakmak, gazlı bir ocak veya alkol emdirilmiş ve
+1. Bir çakmak, gazlı bir ocak veya alkol emdirilmiş ve yakılmış bir pamuk tamponla yakarak musluğu bir dakika süreyle sterilize edilir.
 
-2. Musluğu dikkatle açılır ve 3-5 dakika suyun yakılmış bir pamuk tamponla yakarak musluğu bir dakika ortalama bir hızla akmasını beklenir. Bir kez süreyle sterilize edilir. ayarladıktan sonra musluğu tekrar ayarlamayınız.
+2. Musluğu dikkatle açılır ve 3-5 dakika suyun ortalama bir hızla akmasını beklenir. Bir kez ayarladıktan sonra musluğu tekrar ayarlamayınız.
 
-4. Kapağını aşağı doğru tutarak (numuneyi
+3. Bir numune şişesi alınır ve kapağını dikkatle açılır veya tıpası/kapağı çıkartılır.
 
-3. Bir numune şişesi alınır ve kapağını dikkatle açılır kirletebilecek toz girişini önlemek için) şişeyi hemen veya tıpası/kapağı çıkartılır. akan suyun altına tutulur ve doldurulur.
+4. Kapağını aşağı doğru tutarak (numuneyi kirletebilecek toz girişini önlemek için) şişeyi hemen akan suyun altına tutulur ve doldurulur.
 
-5. Deney/analiz öncesinde çalkalamayı kolaylaştırmak
+5. Deney/analiz öncesinde çalkalamayı kolaylaştırmak için şişede hava dolu küçük bir hacim bırakılır.
 
-6. Tıpa yerleştirilir veya kapağı kapatılır. için şişede hava dolu küçük bir hacim bırakılır.
+6. Tıpa yerleştirilir veya kapağı kapatılır.
 
 **Şekil 2. KUYU VE BENZERİ YERLERDEN NUMUNE ALMA**
 
 1. Spiral kavrama, Yarım kavrama ile taş alınır.
 
-2. Bir parça ip kullanarak temiz bir ağırlığı numune alınacak şişeye bağlanır 3. 20 metre uzunluğunda, bir sopanın etrafına dolanmış, temiz 4. Ağırlık bağlanmış şişeyi ve ipi yavaş yavaş açarak kuyuya bir ip alınır ve şişeye bağlanır indirilir. Şişenin kuyu duvarlarına değmesine izin verilmez.
+2. Bir parça ip kullanarak temiz bir ağırlığı numune alınacak şişeye bağlanır
 
-5. Şişeyi tümüyle suyun içine batırılır ve kuyunun dibine 6. Şişenin dolduğuna kanaat getirdikten sonra ipi tekrar sopaya vurmadan veya herhangi bir tortu kaldırmadan yüzeyin iyice sararak şişeyi yukarıya çekilir. Şişe tamamen dolmuşsa, hava altına indirilir. dolu bir hacim açmak için birazı dökülür. Daha önce belirtildiği gibi şişenin tıpası veya kapağı kapatılır.
+3. 20 metre uzunluğunda, bir sopanın etrafına dolanmış, temiz bir ip alınır ve şişeye bağlanır
+
+4. Ağırlık bağlanmış şişeyi ve ipi yavaş yavaş açarak kuyuya indirilir. Şişenin kuyu duvarlarına değmesine izin verilmez.
+
+5. Şişeyi tümüyle suyun içine batırılır ve kuyunun dibine vurmadan veya herhangi bir tortu kaldırmadan yüzeyin iyice altına indirilir.
+
+6. Şişenin dolduğuna kanaat getirdikten sonra ipi tekrar sopaya sararak şişeyi yukarıya çekilir. Şişe tamamen dolmuşsa, hava dolu bir hacim açmak için birazı dökülür. Daha önce belirtildiği gibi şişenin tıpası veya kapağı kapatılır.
 
 **1.2. GIDA NUMUNELERİNDE NUMUNE KABUL KRİTERLERİ:**
 
@@ -400,17 +414,16 @@ Su/ Sterilizasyon Suyu bildirimi/Özel mL Yönergesi Numuneleri başvuru Yüzme 
 
  Resmi kontroller için gönderilen numunelerin ağzı mühürlü olmalı ve resmi yazıları bulunmalıdır. **Mühürsüz numuneler kabul edilmez.**
 
-**Tablo 2:** Su ve Gıda Mikrobiyolojisi Laboratuvarına Gönderilen Gıda Numunelerin Cinslerine Göre Numune Kabul Kriterleri **Sıra İstenen Gerekli Taşıma Deney/Analiz Numunenin Cinsi İlgili Yönetmelik No Deney/Analiz Miktar Süresi Süresi** Türk Gıda Kodeksi Ek-1 500 g-mL
+**Tablo 2:** Su ve Gıda Mikrobiyolojisi Laboratuvarına Gönderilen Gıda Numunelerin Cinslerine Göre Numune Kabul Kriterleri
 
-1 Gıda numuneleri Mikrobiyolojik Kriterler 24 saat 2-5 gün Ek-3 Yönetmeliği Konserve ve UHT Türk Gıda Kodeksi Orijinal Ek-1
-
-2 ürünler (süt, meyve Mikrobiyolojik Kriterler ambalajında 3 gün 10-18 gün Ek-3 suyu, sebze suyu vb.) Yönetmeliği 5 adet(1)
+| Sıra No | Numunenin Cinsi | İlgili Yönetmelik | İstenen Deney/Analiz | Gerekli Miktar | Taşıma Süresi | Deney/Analiz Süresi |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Gıda numuneleri | Türk Gıda Kodeksi Mikrobiyolojik Kriterler Yönetmeliği | Ek-1<br>Ek-3 | 500 g-mL | 24 saat | 2-5 gün |
+| 2 | Konserve ve UHT ürünler (süt, meyve suyu, sebze suyu vb.) | Türk Gıda Kodeksi Mikrobiyolojik Kriterler Yönetmeliği | Ek-1<br>Ek-3 | Orijinal ambalajında 5 adet(1) | 3 gün | 10-18 gün |
 
 1): 5 adet numune aynı üretim/ son kullanma tarihi ve lot numarasına sahip olmalıdır.
 
-**1.3. ÖZEL TIBBİ AMAÇLI DİYET GIDA NUMUNELERİNDE NUMUNE**
-
-**KABUL KRİTERLERİ:**
+**1.3. ÖZEL TIBBİ AMAÇLI DİYET GIDA NUMUNELERİNDE NUMUNE KABUL KRİTERLERİ:**
 
 **1.3.1. Özel Tıbbi Amaçlı Diyet Gıda Numunelerinde Kullanılan Şişelerin Özellikleri**
 
@@ -430,11 +443,14 @@ Su/ Sterilizasyon Suyu bildirimi/Özel mL Yönergesi Numuneleri başvuru Yüzme 
 
  Resmi kontroller için gönderilen numunelerin ağzı mühürlü olmalı ve resmi yazıları bulunmalıdır. **Mühürsüz numuneler kabul edilmez.**
 
-**Tablo 3:** Su ve Gıda Mikrobiyolojisi Laboratuvarına Gönderilen Özel Tıbbi Amaçlı Diyet Gıda Numunelerinin Cinslerine Göre Numune Kabul Kriterleri **Sıra İstenen Gerekli Taşıma Deney/Analiz Numunenin Cinsi İlgili Yönetmelik No Deney/Analiz Miktar(1) Süresi Süresi** Türk Gıda Kodeksi Özel tıbbi amaçlı diyet Ek-1
+**Tablo 3:** Su ve Gıda Mikrobiyolojisi Laboratuvarına Gönderilen Özel Tıbbi Amaçlı Diyet Gıda Numunelerinin Cinslerine Göre Numune Kabul Kriterleri
 
-1 Mikrobiyolojik Kriterler 5 adet 3 gün 5-7 gün gıdalar Ek-3 Yönetmeliği Özel tıbbi amaçlı diyet Türk Gıda Kodeksi gıdalar (bebek Ek-1
+| Sıra No | Numunenin Cinsi | İlgili Yönetmelik | İstenen Deney/Analiz | Gerekli Miktar(1) | Taşıma Süresi | Deney/Analiz Süresi |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Özel tıbbi amaçlı diyet gıdalar | Türk Gıda Kodeksi Mikrobiyolojik Kriterler Yönetmeliği | Ek-1<br>Ek-3 | 5 adet | 3 gün | 5-7 gün |
+| 2 | Özel tıbbi amaçlı diyet gıdalar (bebek formülleri ve devam formülleri) | Türk Gıda Kodeksi Mikrobiyolojik Kriterler Yönetmeliği | Ek-1<br>Ek-3 | 10 adet | 3 gün | 5-7 gün |
 
-2 Mikrobiyolojik Kriterler 10 adet 3 gün 5-7 gün formülleri ve devam Ek-3 Yönetmeliği formülleri) (1): Numuneler orijinal ambalajında gönderilmelidir. Orijinal ambalajdaki numune miktarının 200 g-mL’den az olması durumunda mutlaka numune, miktarı 200 g-mL olacak şekilde gönderilmelidir.
+(1): Numuneler orijinal ambalajında gönderilmelidir. Orijinal ambalajdaki numune miktarının 200 g-mL’den az olması durumunda mutlaka numune, miktarı 200 g-mL olacak şekilde gönderilmelidir.
 
 **1.4. PELOİD NUMUNELERİNDE NUMUNE KABUL KRİTERLERİ:**
 
@@ -456,13 +472,15 @@ Su/ Sterilizasyon Suyu bildirimi/Özel mL Yönergesi Numuneleri başvuru Yüzme 
 
  Resmi kontroller için gönderilen numunelerin ağzı mühürlü olmalı ve resmi yazıları bulunmalıdır. Mühürsüz numuneler kabul edilmez.
 
-**Tablo 4:** Su ve Gıda Mikrobiyolojisi Laboratuvarına Gönderilen Peloid Numunelerinin Numune Kabul Kriterleri **Sıra İstenen Gerekli Taşıma Deney/Analiz Numunenin Cinsi İlgili Yönetmelik No Deney/Analiz Miktar(1) Süresi Süresi**
+**Tablo 4:** Su ve Gıda Mikrobiyolojisi Laboratuvarına Gönderilen Peloid Numunelerinin Numune Kabul Kriterleri
 
-1 Peloid Kaplıcalar Yönetmeliği Ek-4 250 g 24 saat 5-7 gün (1): Numuneler orijinal ambalajında gönderilmelidir. Orijinal ambalajdaki numune miktarının 250 g-mL’den az olması durumunda mutlaka numune, miktarı 250 g-mL olacak şekilde gönderilmelidir.
+| Sıra No | Numunenin Cinsi | İlgili Yönetmelik | İstenen Deney/Analiz | Gerekli Miktar(1) | Taşıma Süresi | Deney/Analiz Süresi |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Peloid | Kaplıcalar Yönetmeliği | Ek-4 | 250 g | 24 saat | 5-7 gün |
 
-**1.5. MİKROBİYOLOJİK ETKİNLİK TEST LABORATUVARININ NUMUNE**
+(1): Numuneler orijinal ambalajında gönderilmelidir. Orijinal ambalajdaki numune miktarının 250 g-mL’den az olması durumunda mutlaka numune, miktarı 250 g-mL olacak şekilde gönderilmelidir.
 
-**KABUL KRİTERLERİ:**
+**1.5. MİKROBİYOLOJİK ETKİNLİK TEST LABORATUVARININ NUMUNE KABUL KRİTERLERİ:**
 
 **1.5.1. Biyosidal Ürün Numunelerinin Kabulü**
 
@@ -472,9 +490,7 @@ Su/ Sterilizasyon Suyu bildirimi/Özel mL Yönergesi Numuneleri başvuru Yüzme 
 
  Numune cinsi 1. Ana Grup: Dezenfektanlar ve Genel Biyosidal Ürünler içerisinde yer alan antibakteriyel işlem görmüş plastik ve diğer gözeneksiz yüzeylerin (bazı ara ürünler de dahil) numune kabul sürecinde inşaat materyallerini, antibakteriyel işlem görmüş tekstil ürünlerini ve fotokatalitik materyalleri **içermemesi** dikkate alınmalıdır.
 
- İşlenmiş ve işlenmemiş plastik ve diğer gözeneksiz yüzey (bazı ara ürünler de dahil) malzemelerinden düz (50 ± 2) mm × (50 ± 2) mm boyutlarında örneklerin hazır olarak gelmesi tercih edilmektedir. Örneklerin kalınlığı 10 mm'den fazla olmamalıdır. Ürünü bu boyutlarda bir kareye kesmek zor veya imkansızsa, farklı boyutlarda ve şekillerde test örnekleri kabul edilebilir.
-
-Ürün yüzey alanı 400 mm2 ve 1600 mm2 arasında olmalıdır. Kullanıma sunulan son ürün formunun testte kullanılması tercih nedenidir ancak ürünün şekli buna uygun değilse şekil almamış ham hali de uygun bir formda kabul edilebilir.
+ İşlenmiş ve işlenmemiş plastik ve diğer gözeneksiz yüzey (bazı ara ürünler de dahil) malzemelerinden düz (50 ± 2) mm × (50 ± 2) mm boyutlarında örneklerin hazır olarak gelmesi tercih edilmektedir. Örneklerin kalınlığı 10 mm'den fazla olmamalıdır. Ürünü bu boyutlarda bir kareye kesmek zor veya imkansızsa, farklı boyutlarda ve şekillerde test örnekleri kabul edilebilir. Ürün yüzey alanı 400 mm² ve 1600 mm² arasında olmalıdır. Kullanıma sunulan son ürün formunun testte kullanılması tercih nedenidir ancak ürünün şekli buna uygun değilse şekil almamış ham hali de uygun bir formda kabul edilebilir.
 
  Aynı işlenmiş plastik ve diğer gözeneksiz yüzey (bazı ara ürünler de dahil) materyalin birden farklı üretim serisi aynı anda test edilecekse her bir analiz için ayrı ayrı işlenmemiş ürün kullanımına gerek yoktur.
 
@@ -498,27 +514,13 @@ Su/ Sterilizasyon Suyu bildirimi/Özel mL Yönergesi Numuneleri başvuru Yüzme 
 
  Numuneler orijinal ambalajı üzerinde belirtilen muhafaza koşullarında saklanmalı ve laboratuvara ulaştırılmalıdır.
 
-**Tablo 5:** Mikrobiyolojik Etkinlik Test Laboratuvarına Gönderilen Numunelerin Kabul Kriterleri **Sıra İstenen Deney/Analiz Numunenin Cinsi İlgili Yönetmelik Numune Miktarı No Deney/Analiz Süresi**
+**Tablo 5:** Mikrobiyolojik Etkinlik Test Laboratuvarına Gönderilen Numunelerin Kabul Kriterleri
 
-1. Ana Grup:
-
-1 Dezenfektanlar ve Genel Biyosidal Ürünler Mikrobiyolojik Orijinal Ambalajında 4 hafta Yönetmeliği Etkinlik Testi (250 mLx 4 adet) Biyosidal Ürünleri
-
-1. Ana Grup: - Orijinal ambalajında
-
-Biyosidal Ürünler Mikrobiyolojik
-
-2 en az 15 adet **işlem** 4 hafta
-
-Dezenfektanlar ve Genel Yönetmeliği Etkinlik Testi **görmüş** numune Biyosidal Ürünler - Orijinal ambalajında en az 15 adet işlem görmemiş numune
-
-- Orijinal ambalajında
-
-en az 15 adet işlem
-
-Mikrobiyolojik
-
-3 2. Ana Grup: Koruyucular Biyosidal Ürünler Etkinlik Testi görmüş numune 4 hafta Yönetmeliği - Orijinal ambalajında en az 15 adet işlem görmemiş numune
+| Sıra No | Numunenin Cinsi | İlgili Yönetmelik | İstenen Deney/Analiz | Numune Miktarı | Deney/Analiz Süresi |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1. Ana Grup: Dezenfektanlar ve Genel Biyosidal Ürünleri | Biyosidal Ürünler Yönetmeliği | Mikrobiyolojik Etkinlik Testi | Orijinal Ambalajında (250 mLx 4 adet) | 4 hafta |
+| 2 | 1. Ana Grup: Dezenfektanlar ve Genel Biyosidal Ürünler | Biyosidal Ürünler Yönetmeliği | Mikrobiyolojik Etkinlik Testi | - Orijinal ambalajında en az 15 adet **işlem görmüş** numune<br>- Orijinal ambalajında en az 15 adet **işlem görmemiş** numune | 4 hafta |
+| 3 | 2.Ana Grup: Koruyucular | Biyosidal Ürünler Yönetmeliği | Mikrobiyolojik Etkinlik Testi | - Orijinal ambalajında en az 15 adet **işlem görmüş** numune<br>- Orijinal ambalajında en az 15 adet **işlem görmemiş** numune | 4 hafta |
 
 **2. KİMYASAL SU ANALİZLERİ LABORATUVARI**
 
@@ -536,9 +538,7 @@ Mikrobiyolojik
 
 **2.1.1. Su Numunelerinin Alımında Kullanılan Şişelerin Özellikleri**
 
- Su numuneleri için kullanılan numune kapları suyun kimyasal yapısını değiştirmeyecek nitelikte olması için üretilmiş temiz, plastik (PP Polipropilen, PE Polietilen) veya cam kaplarda olmalıdır. İletkenlik parametresinin analizi için gelen su numunesi polietilen kapta olmalıdır.
-
-**Klorlu pestisitler, fosforlu pestisitler ve** PAH (polisiklik aromatik hidrokarbon), analizi için gelen numunenin kahverengi cam şişede veya üzeri ışık geçirmeyecek şekilde alüminyum folyo ile kapatılmış cam şişede getirilmesi gereklidir. Zarar **görmüş**, **kapak bütünlüğü bozulmuş, kırık- çatlak ve sızdırma yapan numune kaplarında gelen numuneler kabul edilmez.**
+ Su numuneleri için kullanılan numune kapları suyun kimyasal yapısını değiştirmeyecek nitelikte olması için üretilmiş temiz, plastik (PP Polipropilen, PE Polietilen) veya cam kaplarda olmalıdır. İletkenlik parametresinin analizi için gelen su numunesi polietilen kapta olmalıdır. **Klorlu pestisitler, fosforlu pestisitler ve** PAH (polisiklik aromatik hidrokarbon), analizi için gelen numunenin kahverengi cam şişede veya üzeri ışık geçirmeyecek şekilde alüminyum folyo ile kapatılmış cam şişede getirilmesi gereklidir. Zarar **görmüş**, **kapak bütünlüğü bozulmuş, kırık- çatlak ve sızdırma yapan numune kaplarında gelen numuneler kabul edilmez.**
 
  Hemodiyaliz çözeltilerinin dilüsyonunda kullanılan su/Sterilizasyon suyu numunelerinin alınacağı kaplar daha önce başka amaçla kullanılmamış, dar ağızlı, ağzı sıkı kapalı, kimyasal analiz için **cam/PE/PP şişe** olmalıdır. Zarar görmüş **kırık-çatlak ve sızdırma yapan numune kaplarında gelen numuneler kabul edilmez.**
 
@@ -560,9 +560,7 @@ Numune cinsine ve çalışılacak parametrelere/ analiz paketlerine bağlı olar
 
  Numuneye ait F51-17025 Analiz Talep Formu ve/veya resmi yazı/tutanakta, geliş amacı ve istenilen deney/analizler (ilgili yönetmelik madde ve/veya tablo numarası ile gerekli bilgiler) **okunabilir** şekilde mutlaka belirtilmelidir. **Bunların herhangi birisinin belirtilmediği durumlarda numuneler kabul edilmez.**
 
-**3. KİMYASAL SAVAŞ AJANLARI TANI VE DOĞRULAMA LABORATUVARINA**
-
-**GELEN NUMUNELERİN KABUL KRİTERLERİ:**
+**3. KİMYASAL SAVAŞ AJANLARI TANI VE DOĞRULAMA LABORATUVARINA GELEN NUMUNELERİN KABUL KRİTERLERİ:**
 
  Kimyasal savaş ajanlarının tanı ve doğrulaması analizlerine yönelik numuneler ile ilgili detaylı bilgi (analiz süresi, fiyat, numune kabul kriterleri vb.) …..Yılı Fiyat Tarifeleri ve Analiz Bilgileri Rehberi’nde belirtilir ve bu rehbere HSGM’nin web sayfasından ulaşılabilir.
 
@@ -580,128 +578,21 @@ Numune cinsine ve çalışılacak parametrelere/ analiz paketlerine bağlı olar
 
 **KİMYASAL SAVAŞ AJANLARI TANI VE DOĞRULAMA LABORATUVARINDA YAPILAN ANALİZLER**
 
-**NUMUNE**
-
-**PARAMETRE YÖNTEM/METOT ANALİZ SÜRESİ**
-
-**MİKTARI/TİPİ**
-
-Çevresel Örnekler
-
-(Organik Numuneler, Su
-
-Kimyasal Silahlar Sözleşmesi Eklerinden
-
-ve Sulu Çözeltiler, Toprak
-
-Liste-1, Liste-2 ve Liste-3’de yer alan İşletme içi metot SCP-
-
-Numuneleri, Diğer Katı
-
-kimyasal maddeler ve bunlarla ilgili KSA01/ İşletme içi metot 20 iş günü Materyaller) maddelerin analizleri (Ricin ve Saxitoxin SCP-KSA02 hariç) Katılar için en az 2-5 gram, Sıvılar için en az 2-
-
-5 mL
-
-Kimyasal Silahlar Sözleşmesi Eklerinden
-
-Liste-1’de yer alan Sinir Ajanlarının İşletme içi metot/ LC-
-
-İdrar/10 mL 20 iş günü
-
-serbest metabolitlerinden alkil MS/MS alkilfosfonatların analizi
-
-Kimyasal Silahlar Sözleşmesi Eklerinden
-
-Liste-1’de yer alan Sinir Ajanlarının İşletme içi metot/ GC-
-
-İdrar/10 mL 20 iş günü
-
-serbest metabolitlerinden alkil MS/MS alkilfosfonatların analizi
-
-**KİMYASAL SAVAŞ AJANLARI TANI VE DOĞRULAMA LABORATUVARINDA YAPILAN ANALİZLER**
-
-**NUMUNE**
-
-**PARAMETRE YÖNTEM/METOT ANALİZ SÜRESİ**
-
-**MİKTARI/TİPİ**
-
-Kimyasal Silahlar Sözleşmesi Eklerinden
-
-Liste-1’de yer alan Sülfür Hardallarının İşletme içi metot/ LC-
-
-İdrar/10 mL 20 iş günü
-
-serbest metabolitlerinden Tiyodiglikol MS/MS analizi Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının İşletme içi metot/ GC-
-
-İdrar/10 mL 20 iş günü
-
-serbest metabolitlerinden Tiyodiglikol ve MS/MS Tiyodiglikol sulfoksid analizi Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının İşletme içi metot/ LC-
-
-İdrar/10 mL 20 iş günü
-
-bozunma ürünleri olan beta-lyse’ların MS/MS analizi (SBMSE ve MSMTESE) Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının İşletme içi metot/ GC-
-
-İdrar/10 mL 20 iş günü
-
-bozunma ürünleri olan beta-lyse’ların MS/MS analizi (SBMTE) Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının İşletme içi metot/ GC-
-
-Plasma/Serum /5 mL 20 iş günü
-
-serbest metabolitlerinden Tiyodiglikol MS/MS (proteine bağlı) analizi Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının İşletme içi metot/ LC-
-
-Plasma/Serum /5 mL 20 iş günü
-
-albumine bağlı metabolitlerinden [S- MS/MS HETE]-Cys-Pro-Phe analizi Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının İşletme içi metot/ LC-
-
-Plasma/Serum /5 mL 20 iş günü
-
-albumine bağlı metabolitlerinden [S- MS/MS HETE]-Cys-Pro analizi Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sarin’in Tyrosine İşletme içi metot/ LC-
-
-Plasma/Serum /5 mL 20 iş günü
-
-bağlı metabolitlerinden IMPA-Tyrosine MS/MS analizi Kimyasal Silahlar Sözleşmesi Eklerinden İşletme içi metot/ LC-
-
-Liste-1’de yer alan VX’in Tyrosine bağlı Plasma/Serum /5 mL 20 iş günü
-
-MS/MS
-
-metabolitlerinden EMPA-Tyrosine analizi
-
-**KİMYASAL SAVAŞ AJANLARI TANI VE DOĞRULAMA LABORATUVARINDA YAPILAN ANALİZLER**
-
-**NUMUNE**
-
-**PARAMETRE YÖNTEM/METOT ANALİZ SÜRESİ**
-
-**MİKTARI/TİPİ**
-
-Kimyasal Silahlar Sözleşmesi Eklerinden
-
-Liste-1’de yer alan Sarin’in
-
-İşletme içi metot/ LC-
-
-FGESAGAAS nonapeptidine bağlı Plasma/Serum /5 mL 20 iş günü
-
-MS/MS
-
-metabolitlerinden IMPA-Nonapeptide
-
-analizi
-
-Kimyasal Silahlar Sözleşmesi Eklerinden
-
-Liste-1’de yer alan Sinir Ajanlarının
-
-İşletme içi metot/ LC-
-
-FGESAGAAS nonapeptidine bağlı Plasma/Serum /5 mL 20 iş günü
-
-MS/MS
-
-metabolitlerinden MPA-Nonapeptide
-
-analizi
+| PARAMETRE | YÖNTEM/METOT | NUMUNE MİKTARI/TİPİ | ANALİZ SÜRESİ |
+| --- | --- | --- | --- |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1, Liste-2 ve Liste-3’de yer alan kimyasal maddeler ve bunlarla ilgili maddelerin analizleri (Ricin ve Saxitoxin hariç) | İşletme içi metot SCP-KSA01/ İşletme içi metot SCP-KSA02 | Çevresel Örnekler (Organik Numuneler, Su ve Sulu Çözeltiler, Toprak Numuneleri, Diğer Katı Materyaller)<br>Katılar için en az 2-5 gram, Sıvılar için en az 2-5 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sinir Ajanlarının serbest metabolitlerinden alkil alkilfosfonatların analizi | İşletme içi metot/ LC-MS/MS | İdrar/10 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sinir Ajanlarının serbest metabolitlerinden alkil alkilfosfonatların analizi | İşletme içi metot/ GC-MS/MS | İdrar/10 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının serbest metabolitlerinden Tiyodiglikol analizi | İşletme içi metot/ LC-MS/MS | İdrar/10 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının serbest metabolitlerinden Tiyodiglikol ve Tiyodiglikol sulfoksid analizi | İşletme içi metot/ GC-MS/MS | İdrar/10 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının bozunma ürünleri olan beta-lyse’ların analizi (SBMSE ve MSMTESE) | İşletme içi metot/ LC-MS/MS | İdrar/10 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının bozunma ürünleri olan beta-lyse’ların analizi (SBMTE) | İşletme içi metot/ GC-MS/MS | İdrar/10 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının serbest metabolitlerinden Tiyodiglikol (proteine bağlı) analizi | İşletme içi metot/ GC-MS/MS | Plasma/Serum /5 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının albumine bağlı metabolitlerinden [S-HETE]-Cys-Pro-Phe analizi | İşletme içi metot/ LC-MS/MS | Plasma/Serum /5 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sülfür Hardallarının albumine bağlı metabolitlerinden [S-HETE]-Cys-Pro analizi | İşletme içi metot/ LC-MS/MS | Plasma/Serum /5 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sarin’in Tyrosine bağlı metabolitlerinden IMPA-Tyrosine analizi | İşletme içi metot/ LC-MS/MS | Plasma/Serum /5 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan VX’in Tyrosine bağlı metabolitlerinden EMPA-Tyrosine analizi | İşletme içi metot/ LC-MS/MS | Plasma/Serum /5 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sarin’in FGESAGAAS nonapeptidine bağlı metabolitlerinden IMPA-Nonapeptide analizi | İşletme içi metot/ LC-MS/MS | Plasma/Serum /5 mL | 20 iş günü |
+| Kimyasal Silahlar Sözleşmesi Eklerinden Liste-1’de yer alan Sinir Ajanlarının FGESAGAAS nonapeptidine bağlı metabolitlerinden MPA-Nonapeptide analizi | İşletme içi metot/ LC-MS/MS | Plasma/Serum /5 mL | 20 iş günü |
 
  Kimyasal Savaş Ajanları Tanı ve Doğrulama Laboratuvarı için numune kabul kriterleri yukarıda verilmekle birlikte, zehirlenme, salgın ve kimyasal saldırı gibi acil durumlarda numune kabul kriterleri aranmaz. Ayrıca kimyasal savaş ajanına maruziyet şüphesi ile gelen numunelerin tekrar alınma olasılığı olmadığından bu tarz numuneler için de numune kabul kriterleri (miktar, taşıma koşulları vb.) aranmaz.

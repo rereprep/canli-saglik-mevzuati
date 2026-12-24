@@ -43,11 +43,41 @@ Bu kapsamda il sağlık müdürlüklerince;
 
 5) Açma, kapatma ve adres değişikliği işlemlerinin, il sağlık müdürlüğünün talebi üzerine Halk Sağlığı Genel Müdürlüğünce gerçekleştirilmesi,
 
-6) Merkezlerin, ilin imkanları doğrultusunda asgari düzeyde bir aile sağlığı merkezi, birimlerin ise aile hekimliği birimi standartlarına (mekân, teknik donanım, tıbbi sarf malzemesi vb.) göre yapılandırılması, 7) Sağlık hizmet sunumunda, tam gün esasına göre, her bir birimde en az bir (1) hekim ile bir (1) ebe veya hemşire görevlendirilmesi, personelin hizmet içi eğitim planlarına dahil edilmesi, 8) GSM’lere sorumlusu hekim olarak Bakanlığımız personelinin görevlendirilmesi, hekim sayısının yetersiz olduğu durumlarda bir (1) hekimin birden fazla merkezde sorumluluk görevini yürütmesinin sağlanması, 9) İmkân dahilinde sağlık personeli ve başvuru sahiplerinin tercüme hizmetleri ile desteklenmesi,
+6) Merkezlerin, ilin imkanları doğrultusunda asgari düzeyde bir aile sağlığı merkezi, birimlerin ise aile hekimliği birimi standartlarına (mekân, teknik donanım, tıbbi sarf malzemesi vb.) göre yapılandırılması,
 
-10) Merkezlerde birinci basamak sağlık hizmetleri, sağlığın teşviki, koruyucu sağlık hizmetleri ile teşhis, tedavi ve rehabilitasyon hizmetlerinin sunulması, tüm tarama programlarına dahil edilmesi, yerinde ve gezici sağlık hizmetleri ile hizmetlerin desteklenmesi, 11) İhtiyaç halinde yabancıların KETEM ve SHM’lere yönlendirilmesi, 12) GSM’lerde imkân dahilinde basit görüntüleme hizmetlerinin sunulması, 13) Merkezlerde laboratuvar hizmetlerinin sunulması ve ilin mevcut birinci basamak laboratuvar ağına merkezlerin dahil edilmesi, 14) Her bir merkezde asgari bir (1) adet aşı dolabı bulundurulması, Aşı Takip Sistemine tanımlanması ve soğuk zincir şartlarının sürdürülmesi için gerekli tedbirlerin alınması, 15) Sağlık hizmetlerinin Halk Sağlığı Yönetim Sistemi/Muayene Bilgi Yönetim Sistemi (HSYS/MBYS) üzerinden yürütülmesi,
+7) Sağlık hizmet sunumunda, tam gün esasına göre, her bir birimde en az bir (1) hekim ile bir (1) ebe veya hemşire görevlendirilmesi, personelin hizmet içi eğitim planlarına dahil edilmesi,
 
-16) GSM/YUP’larda, MBYS’den “durum bildirir tek hekim raporu, evlilik öncesi sağlık raporu, istirahat raporu ve öğrenci muayene-izlem raporu” düzenlenmesi, “ehliyet, iş sağlığı ve güvenliği, işe giriş, sporcu ve ilaç kullanım raporu vb.” gibi uzman branşların değerlendirmesi gerektiren rapor taleplerinde ise başvuru sahiplerinin diğer sağlık kuruluşlarına yönlendirilmesi, 17) GSM/YUP’lara kayıt işlemlerinin; kişinin kimlik ibrazı ve başvurusu esas alınarak ikamet ilindeki İl/İlçe Sağlık Müdürlükleri veya TSM’lerde mevcut olan yetkili kişilerce, e-Nabız Sistemi üzerinden yapılması, kayıt işlemlerinde GSM’lerde “Mesleki Yetki Belgesi” ile görev yapan hekimlerin yalnızca “geçici koruma altındaki Suriyelilere” sağlık hizmeti sunabileceği hususunun göz önünde bulundurulması, 18) Kişinin öncelikle kayıtlı olduğu YUP veya GSM’den hizmet alması esas olup ihtiyaç halinde misafir hasta olarak da sağlık hizmeti sunulabilmesi, 19) Hizmete başvuruda kişinin kimlik belgesini ibraz etmesi esas olmakla birlikte kimliklendirme işlemleri henüz tamamlanmamış olanlar, engelli, yaşlı ve kronik hastalığı bulunanlar ile gebe, bebek ve çocuklara tanı, tedavi ve bağışıklama hizmetlerinin sunulması, hizmet sunumu sonrasında kişinin kimliklendirme işlemlerini tamamlamaları için il göç idaresi müdürlüğüne yönlendirilmesi, 20) GSM/YUP’lara turist veya sağlık turizmi kapsamında pasaportla başvuru yapan kişilerin, ildeki sağlık turizmi yetkisine sahip diğer sağlık kuruluşlarına yönlendirilmesi, 21) Sağlık hizmetlerinin izleme ve değerlendirme çalışmalarının il sağlık müdürlüklerince ilgili mevzuat hükümleri kapsamında yürütülmesi, 22) Merkezlerin güncel adres ve iletişim bilgilerinin il sağlık müdürlüklerinin kurumsal internet sayfasında yayımlanması ve il göç idaresi müdürlüğüne bildirilmesi, 23) Bu hükümler çerçevesinde, 17.07.2024 tarihli ve E-68289900-952.03.04-248919620 sayılı “Göçmen Sağlığı Merkezleri Çalışma Usul ve Esasları Hakkında” konulu ilgi (a) yazı ile 10.12.2024 tarihli ve E-68289900-431.24.99-261854852 sayılı “Yabancı Uyruklular Polikliniği” konulu ilgi (b) yazının yürürlükten kaldırıldığı, hususunda;
+8) GSM’lere sorumlusu hekim olarak Bakanlığımız personelinin görevlendirilmesi, hekim sayısının yetersiz olduğu durumlarda bir (1) hekimin birden fazla merkezde sorumluluk görevini yürütmesinin sağlanması,
+
+9) İmkân dahilinde sağlık personeli ve başvuru sahiplerinin tercüme hizmetleri ile desteklenmesi,
+
+10) Merkezlerde birinci basamak sağlık hizmetleri, sağlığın teşviki, koruyucu sağlık hizmetleri ile teşhis, tedavi ve rehabilitasyon hizmetlerinin sunulması, tüm tarama programlarına dahil edilmesi, yerinde ve gezici sağlık hizmetleri ile hizmetlerin desteklenmesi,
+
+11) İhtiyaç halinde yabancıların KETEM ve SHM’lere yönlendirilmesi,
+
+12) GSM’lerde imkân dahilinde basit görüntüleme hizmetlerinin sunulması,
+
+13) Merkezlerde laboratuvar hizmetlerinin sunulması ve ilin mevcut birinci basamak laboratuvar ağına merkezlerin dahil edilmesi,
+
+14) Her bir merkezde asgari bir (1) adet aşı dolabı bulundurulması, Aşı Takip Sistemine tanımlanması ve soğuk zincir şartlarının sürdürülmesi için gerekli tedbirlerin alınması,
+
+15) Sağlık hizmetlerinin Halk Sağlığı Yönetim Sistemi/Muayene Bilgi Yönetim Sistemi (HSYS/MBYS) üzerinden yürütülmesi,
+
+16) GSM/YUP’larda, MBYS’den “durum bildirir tek hekim raporu, evlilik öncesi sağlık raporu, istirahat raporu ve öğrenci muayene-izlem raporu” düzenlenmesi, “ehliyet, iş sağlığı ve güvenliği, işe giriş, sporcu ve ilaç kullanım raporu vb.” gibi uzman branşların değerlendirmesi gerektiren rapor taleplerinde ise başvuru sahiplerinin diğer sağlık kuruluşlarına yönlendirilmesi,
+
+17) GSM/YUP’lara kayıt işlemlerinin; kişinin kimlik ibrazı ve başvurusu esas alınarak ikamet ilindeki İl/İlçe Sağlık Müdürlükleri veya TSM’lerde mevcut olan yetkili kişilerce, e-Nabız Sistemi üzerinden yapılması, kayıt işlemlerinde GSM’lerde “Mesleki Yetki Belgesi” ile görev yapan hekimlerin yalnızca “geçici koruma altındaki Suriyelilere” sağlık hizmeti sunabileceği hususunun göz önünde bulundurulması,
+
+18) Kişinin öncelikle kayıtlı olduğu YUP veya GSM’den hizmet alması esas olup ihtiyaç halinde misafir hasta olarak da sağlık hizmeti sunulabilmesi,
+
+19) Hizmete başvuruda kişinin kimlik belgesini ibraz etmesi esas olmakla birlikte kimliklendirme işlemleri henüz tamamlanmamış olanlar, engelli, yaşlı ve kronik hastalığı bulunanlar ile gebe, bebek ve çocuklara tanı, tedavi ve bağışıklama hizmetlerinin sunulması, hizmet sunumu sonrasında kişinin kimliklendirme işlemlerini tamamlamaları için il göç idaresi müdürlüğüne yönlendirilmesi,
+
+20) GSM/YUP’lara turist veya sağlık turizmi kapsamında pasaportla başvuru yapan kişilerin, ildeki sağlık turizmi yetkisine sahip diğer sağlık kuruluşlarına yönlendirilmesi,
+
+21) Sağlık hizmetlerinin izleme ve değerlendirme çalışmalarının il sağlık müdürlüklerince ilgili mevzuat hükümleri kapsamında yürütülmesi,
+
+22) Merkezlerin güncel adres ve iletişim bilgilerinin il sağlık müdürlüklerinin kurumsal internet sayfasında yayımlanması ve il göç idaresi müdürlüğüne bildirilmesi,
+
+23) Bu hükümler çerçevesinde, 17.07.2024 tarihli ve E-68289900-952.03.04-248919620 sayılı “Göçmen Sağlığı Merkezleri Çalışma Usul ve Esasları Hakkında” konulu ilgi (a) yazı ile 10.12.2024 tarihli ve E-68289900-431.24.99-261854852 sayılı “Yabancı Uyruklular Polikliniği” konulu ilgi (b) yazının yürürlükten kaldırıldığı, hususunda;
 
 Bilgilerinizi ve gereğini arz/rica ederim.
 
@@ -68,11 +98,7 @@ Acil Sağlık Hizmetleri Genel Müdürlüğüne
 Hukuk Hizmetleri Genel Müdürlüğüne
 Kamu Hastaneleri Genel Müdürlüğüne
 Sağlık Bilgi Sistemleri Genel Müdürlüğüne
-
 Sağlık Hizmetleri Genel Müdürlüğüne
-
 Strateji Geliştirme Başkanlığına
-
 İÇİŞLERİ BAKANLIĞINA
-
 (Göç İdaresi Başkanlığı)

@@ -42,9 +42,11 @@ Bu Daimi Genelge ile İlgi’de belirtilen 08.05.2003 tarih ve 6481 sayılı Gen
 
 Bilgi ve gereğini rica ederim.
 
-EK : ( 11 ) Sayfa Prof. Dr. Recep AKDAĞ
+Prof. Dr. Recep AKDAĞ
 
 Sağlık Bakanı
+
+EK : ( 11 ) Sayfa
 
 DAĞITIM :
 
@@ -58,9 +60,7 @@ I. GENEL BİLGİLER :
 
 SARS – Şiddetli Akut Solunum Sendromu ilk olarak Şubat 2003 tarihinde Asya Kıtasından rapor edilen, viral kökenli solunum yolu hastalığıdır. 2003 yılı Mart ayı başında Dünya Sağlık Örgütü, SARS için Global Alarm vermiştir. Birkaç ay içinde hastalık yaklaşık 24 ülkeye yayılmıştır. 2003 yılı Temmuz ayının sonunda yeni vaka bildirimi olmamış ve hastalığın kontrol altına alındığı düşünülmüştür. Dünya Sağlık Örgütü’nün 7 Ağustos 2003 verilerine göre, toplam 8098 vaka ve 774 ölüm tespit edilmiştir. Şu anda SARS hastalığının yayılımı durmuş olup, en son 31.12.2003 itibarıyla Çin Halk Cumhuriyeti’nde bir yeni vaka tespit edilmiştir.
 
-Hastalık genellikle yüksek ateş ile başlar (>38,00 C). Ateşe bazen üşüme ve titreme eşlik eder. Halsizlik, vücut kırgınlığı ve baş ağrısı görülebilir. Bazı insanlar başlangıçta orta derecede bir solunum yolu hastalığı yaşarlar. İshal, hastaların yaklaşık %10-20’sinde görülür. SARS hastalarında 2-14 gün sonra kuru ve balgamsız bir öksürük gelişebilir. Bu öksürüğe hipoksi eşlik edebilir. %10-20 vakanın mekanik ventilasyona bağlanması gerekebilir.
-
-Hastaların çoğunda pnömoni gelişir.
+Hastalık genellikle yüksek ateş ile başlar (>38,0 °C). Ateşe bazen üşüme ve titreme eşlik eder. Halsizlik, vücut kırgınlığı ve baş ağrısı görülebilir. Bazı insanlar başlangıçta orta derecede bir solunum yolu hastalığı yaşarlar. İshal, hastaların yaklaşık %10-20’sinde görülür. SARS hastalarında 2-14 gün sonra kuru ve balgamsız bir öksürük gelişebilir. Bu öksürüğe hipoksi eşlik edebilir. %10-20 vakanın mekanik ventilasyona bağlanması gerekebilir. Hastaların çoğunda pnömoni gelişir.
 
 SARS etkeni, daha önce tanımlanmamış olan bir coronavirüs olup, SARS İlişkili Coronavirüs diye isimlendirilmiştir (SARS-CoV).
 
@@ -88,7 +88,9 @@ A. Hastalık Ortaya Çıkmadan Önce Yapılması Gerekenler:
 
 - Sağlık personelinin eğitiminin sağlanması, bu amaçla koruyucu ekipman kullanımı ve hastaya yaklaşım ile ilgili periyodik eğitimin verilmesi,
 
-- HSSGM Sağlık Denetleme Merkezlerinde teknik destek amacıyla geçici olarak görevlendirilecek İl Sağlık Müdürlüğü personelinin sahada çalışmaya uyumunu kolaylaştırmak amacıyla uygulamalı eğitime alınması -Dünyadaki olası bir salgın durumunda özellikle hudut kapılarındaki HSSGM Sağlık Denetleme Merkezleriyle ve diğer ilgili kurumlarla koordinasyonun sağlanması konularından sorumlu olacaktır.
+- HSSGM Sağlık Denetleme Merkezlerinde teknik destek amacıyla geçici olarak görevlendirilecek İl Sağlık Müdürlüğü personelinin sahada çalışmaya uyumunu kolaylaştırmak amacıyla uygulamalı eğitime alınması
+
+- Dünyadaki olası bir salgın durumunda özellikle hudut kapılarındaki HSSGM Sağlık Denetleme Merkezleriyle ve diğer ilgili kurumlarla koordinasyonun sağlanması konularından sorumlu olacaktır.
 
 3. Şüpheli vakaların incelenmesi ve izlenmesi için Hastane belirlenmesi : Şüpheli SARS vakalarının değerlendirilebilmesi için İl Müdürlüklerince bu konuda belirlenen hastanelerde özel üniteler oluşturulacaktır. Belirlenen bu hastanelerin isimleri, ilde bulunan diğer özel ve tüzel sağlık kurumlarına bildirilerek şüpheli bir vakanın sevki sırasında karmaşanın önlenmesi sağlanacaktır. Ayrıca bu hastanenin ismi ve sorumlu hekim/hekimlerin adres ve telefon numaraları ilde bulunan HSSGM Sağlık Denetleme Merkezleri ,diğer sağlık kurumlarına ve Sağlık Bakanlığı’na bildirilerek şüpheli bir vakanın sevki sırasında karmaşanın önlenmesi sağlanacaktır.
 
@@ -102,23 +104,27 @@ Ambulanslar hasta nakil işlemi sonrasında, bütün sistemlerini içerecek şek
 
 - Eller eldiven çıkarıldıktan hemen sonra su ve sabunla yıkanmalı veya alkollü mendille ovularak silinmelidir.
 
-- Sıklıkla dokunulan yüzeylerin ve havanın temizliği EPA-kayıtlı düşük veya orta seviyede kimyasal ev dezenfektanları ile üretici firmanın önerileri doğrultusunda yapılmalıdır. Nakil sırasında ambulans içindeki sağlık personeli;
+- Sıklıkla dokunulan yüzeylerin ve havanın temizliği EPA-kayıtlı düşük veya orta seviyede kimyasal ev dezenfektanları ile üretici firmanın önerileri doğrultusunda yapılmalıdır.
 
--Koruyucu gözlük, N-95 özellikli (veya daha etkin) respiratuvar maskeler ve geçirgen olmayan koruyucu tulum, galoş ve eldiven giymelidirler.
+Nakil sırasında ambulans içindeki sağlık personeli;
 
-- Ambulans içinde sürücü bölümü ile hasta bölümü birbirinden tamamen ayrılmalıdır.
+- Koruyucu gözlük, N-95 özellikli (veya daha etkin) respiratuvar maskeler ve geçirgen olmayan koruyucu tulum, galoş ve eldiven giymelidirler.
 
-Ambulans sürücüsü taşıma işlemine yardım ediyor ise aynı koruyucu ekipmanları donanmalıdır.
+- Ambulans içinde sürücü bölümü ile hasta bölümü birbirinden tamamen ayrılmalıdır. Ambulans sürücüsü taşıma işlemine yardım ediyor ise aynı koruyucu ekipmanları donanmalıdır.
 
 5. Malzeme ihtiyacının belirlenmesi ve tedariki : SARS şüpheli vakalarla temasta bulunacak sağlık personellerinin korunması amacıyla malzeme temin edilecektir. Hudut kapılarındaki Sağlık Denetleme Merkezlerinde görev alacak sağlık personelinin koruyucu ekipman ,diğer sarf malzemeleri Hudut ve Sahiller Sağlık Genel Müdürlüğü, tarafından temin edilecektir. Ambulanslarda görevli personellerin koruyucu malzemeleri, Sağlık Bakanlığı Temel Sağlık Hizmetleri Genel Müdürlüğü tarafından, seçilmiş olan hastanelerde SARS vakalarına müdahale edecek personeller için gerekli koruyucu malzemeler ise Sağlık Bakanlığı Tedavi Hizmetleri Genel Müdürlüğü’nün 10.11.2003 tarih ve 21018 – 203/133 sayılı Genelgesi doğrultusunda hastanelerin döner sermaye kaynaklarından karşılanacaktır.
 
-B. Ülkemize Enfekte Bölgelerden Gelen Kişilere Uygulanacak Tedbirler Hudut kapısı olan illerde Hudut ve Sahiller Sağlık Genel Müdürlüğü Sağlık Denetleme Merkezi görevli personeli HSSGM nün Hudut Kapıları Bulaşıcı Hastalıklar Acil Eylem Planı gereğince Enfekte Bölgelerden gelen kişiler için Ek 1 de belirtilen gerekli önlemleri alacaktır. Enfekte bölgeden gelen kişileri Şekil 1’de belirtildiği şekilde değerlendirecektir.
+B. Ülkemize Enfekte Bölgelerden Gelen Kişilere Uygulanacak Tedbirler
+
+Hudut kapısı olan illerde Hudut ve Sahiller Sağlık Genel Müdürlüğü Sağlık Denetleme Merkezi görevli personeli HSSGM nün Hudut Kapıları Bulaşıcı Hastalıklar Acil Eylem Planı gereğince Enfekte Bölgelerden gelen kişiler için Ek 1 de belirtilen gerekli önlemleri alacaktır. Enfekte bölgeden gelen kişileri Şekil 1’de belirtildiği şekilde değerlendirecektir.
 
 İl Sağlık Müdürlükleri tarafından oluşturulacak bir sağlık ekibi HSSGM Sağlık Denetleme Merkezleri tarafından kendilerine gönderilen riskli bölgelerden gelen veya şüpheli teması olan kişilere ait deklarasyon kartlarındaki bilgiler ışığında bu kişilerin il içinde kalacakları yerler ve telefon numaralarını kaydederek, bu kişileri günlük olarak telefonla arayacak ve SARS bulguları yönünden sorgulayacaktır. Kişiler, sağlıklı insanlarla temastan kaçınmaları konusunda uyarılmalı, gerekiyorsa tedbir alınmalıdır.
 
 Turizm işletmelerinde görev yapan doktorlar konu hakkında bilgilendirilerek aktif sürveyans yapmaları sağlanacaktır.
 
-C. Ülkemizden Enfekte Bölgelere Giden Kişilere Uygulanacak Tedbirler SARS Enfekte/Riskli bölgelerin listesi Sağlık Bakanlığı web sitelerinden www.saglik.gov.tr ve www.hssgm.gov.tr düzenli olarak yayınlanacaktır. SARS riskli bölgelere gidecek kişiler için herhangi bir kısıtlama olmamakla beraber, kişilerin seyahatlerini ertelemeleri tavsiye edilmektedir. Bu amaçla Hudut ve Sahiller Sağlık Genel Müdürlüğü sınır kapılarında kişilere gerekli uyarılarda bulunacak ve bilgilendirecektir.
+C. Ülkemizden Enfekte Bölgelere Giden Kişilere Uygulanacak Tedbirler
+
+SARS Enfekte/Riskli bölgelerin listesi Sağlık Bakanlığı web sitelerinden www.saglik.gov.tr ve www.hssgm.gov.tr düzenli olarak yayınlanacaktır. SARS riskli bölgelere gidecek kişiler için herhangi bir kısıtlama olmamakla beraber, kişilerin seyahatlerini ertelemeleri tavsiye edilmektedir. Bu amaçla Hudut ve Sahiller Sağlık Genel Müdürlüğü sınır kapılarında kişilere gerekli uyarılarda bulunacak ve bilgilendirecektir.
 
 D. Şüpheli SARS Vakası Tespitinde Yapılması Gerekenler
 
@@ -130,13 +136,25 @@ SARS Vaka Tanımı :
 
 Dünya Sağlık Örgütü Tarafından 1Mayıs 2003 Tarihinde Yenilenmiş Haliyle SARS Vaka Tanımı Şöyledir;
 
-Şüpheli vaka . 38 derece üzerinde ateş ile beraber · VE zor nefes alma veya öksürük · VE semptomların başlangıcından itibaren aşağıdaki maruziyetlerden biri veya daha fazlası;
+Şüpheli vaka
 
--Şüpheli veya olası SARS vakası ile yakın temas -Son zamanlarda lokal SARS yayılımının olduğu bir bölgeye ziyaret hikayesi
+. 38 derece üzerinde ateş ile beraber
 
-- Son zamanlarda lokal SARS yayılımının olduğu bir bölgede yaşıyor olmak Olası Vaka:
+· VE zor nefes alma veya öksürük
 
-1.Şüpheli vakanın akciğer filminde radyolojik olarak yoğun infiltrasyonlarla beraber pnömoni veya respiratuar distress sendromunun görülmesi, 2.Şüpheli SARS Hastasının bir veya daha fazla tahlilinde pozitif SARS coronavirus çıkması
+· VE semptomların başlangıcından itibaren aşağıdaki maruziyetlerden biri veya daha fazlası;
+
+- Şüpheli veya olası SARS vakası ile yakın temas
+
+- Son zamanlarda lokal SARS yayılımının olduğu bir bölgeye ziyaret hikayesi
+
+- Son zamanlarda lokal SARS yayılımının olduğu bir bölgede yaşıyor olmak
+
+Olası Vaka:
+
+1.Şüpheli vakanın akciğer filminde radyolojik olarak yoğun infiltrasyonlarla beraber pnömoni veya respiratuar distress sendromunun görülmesi,
+
+2.Şüpheli SARS Hastasının bir veya daha fazla tahlilinde pozitif SARS coronavirus çıkması
 
 3. Şüpheli vakanın otopsisinde tanımlanan bir sebep olmadan respiratuar distress sendromu bulgularının görülmesi.
 
@@ -146,9 +164,7 @@ Standart vaka tanımına uygun bir vaka belirlendiğinde;
 
 • Temel Sağlık Hizmetleri Genel Müdürlüğü’nün 22.04.2003 tarih ve 5573 sayılı yazısının ekinde yer alan prosedürlere uyularak, daha önceden belirlenmiş hastaneye hastanın nakli sağlanacaktır.
 
-• “Şüpheli Akut Solunum Yetersizliği Sendromu (SARS) Bildirim ve İnceleme Formu” doldurularak Temel Sağlık Hizmetleri Genel Müdürlüğü’ne faks ile gönderilecektir.
-
-Ayrıca telefonla bildirimde bulunulacaktır.
+• “Şüpheli Akut Solunum Yetersizliği Sendromu (SARS) Bildirim ve İnceleme Formu” doldurularak Temel Sağlık Hizmetleri Genel Müdürlüğü’ne faks ile gönderilecektir. Ayrıca telefonla bildirimde bulunulacaktır.
 
 • Şüpheli vakanın yakın temaslıları belirlenerek, aktif sürveyans yapılacaktır.
 
@@ -158,31 +174,26 @@ Ayrıca telefonla bildirimde bulunulacaktır.
 
 SARS vakalarının tanısı bugün klinik belirtilere göre yapılmaktadır. Laboratuar bulguları, klinik belirtilerin varlığında hastalığı doğrulayıcı özelliktedir. Temel Sağlık Hizmetleri Genel Müdürlüğü’nün 22.04.2003 tarih ve 5573 sayılı yazısının ekinde yer alan bilgilerden yararlanılarak laboratuarda incelenmek üzere hastadan numune alınacak, alınan numuneler ulusal referans laboratuarı olan Sağlık Bakanlığı Refik Saydam Hıfzısıhha Merkezi’ne “Şüpheli Akut Solunum Yetersizliği Sendromu (SARS) Bildirim ve İnceleme Formu” ile birlikte İl Sağlık Müdürlüğü tarafından gönderilecektir. Refik Saydam Hıfzısıhha Merkezi kendisine gönderilen numuneleri gerekirse uluslararası bir referans laboratuarına göndererek teyit ettirecektir.
 
-3. Yakın Temaslıların Takibi SARS şüpheli vakaların temaslılarına, sağlıklı kişiler ile yakın temastan kaçınılması ve bu uygulamayı 10 gün süresince devam etmesi önerilecektir.
+3. Yakın Temaslıların Takibi
 
-4. Tedavi SARS tedavisinde önerilen toplum kökenli atipik pnömoni tedavisi olmakla beraber, antiviral ilaçların hastalık üzerine etkileri araştırılmaktadır. Tedavi ile ilgili en son gelişmeler ve protokoller Sağlık Bakanlığı web sitesinden www.saglik.gov.tr takip edilmelidir.
+SARS şüpheli vakaların temaslılarına, sağlıklı kişiler ile yakın temastan kaçınılması ve bu uygulamayı 10 gün süresince devam etmesi önerilecektir.
+
+4. Tedavi
+
+SARS tedavisinde önerilen toplum kökenli atipik pnömoni tedavisi olmakla beraber, antiviral ilaçların hastalık üzerine etkileri araştırılmaktadır. Tedavi ile ilgili en son gelişmeler ve protokoller Sağlık Bakanlığı web sitesinden www.saglik.gov.tr takip edilmelidir.
 
 ŞEKİL 1. ÜLKEYE GİRİŞ SIRASINDA VAKA DEĞERLENDİRME AKIŞ ŞEMASI
 
 SARS RİSKLİ BÖLGEDEN Mİ YA DA BU BÖLGELERDEN TRANSİT Mİ GELİYOR ?
 
-EVET HAYIR
+- EVET → SARS BULGULARI VAR → HASTANEYE SEVK
+- EVET → SARS BULGULARI YOK → 14 GÜN EVDE GÖZLEM → SARS BULGULARI VAR → HASTANEYE SEVK
+- EVET → SARS BULGULARI YOK → 14 GÜN EVDE GÖZLEM → SARS BULGULARI YOK → SORUN YOK
+- HAYIR → SON 14 GÜN İÇİNDE ŞÜPHELİ VAKA VEYA RİSKLİ BÖLGE İLE TEMAS VAR MI ? → VAR → 14 GÜN BOYUNCA EVDE GÖZLEM → SARS BULGULARI VAR → HASTANEYE SEVK
+- HAYIR → SON 14 GÜN İÇİNDE ŞÜPHELİ VAKA VEYA RİSKLİ BÖLGE İLE TEMAS VAR MI ? → VAR → 14 GÜN BOYUNCA EVDE GÖZLEM → SARS BULGULARI YOK → SORUN YOK
+- HAYIR → SON 14 GÜN İÇİNDE ŞÜPHELİ VAKA VEYA RİSKLİ BÖLGE İLE TEMAS VAR MI ? → YOK → SORUN YOK
 
-SARS BULGULARI SARS BULGULARI SON 14 GÜN İÇİNDE ŞÜPHELİ VAKA VEYA RİSKLİ BÖLGE
-
-İLE TEMAS VAR MI ?
-
-VAR YOK
-
-VAR YOK
-
-HASTANEYE SEVK 14 GÜN EVDE GÖZLEM 14 GÜN BOYUNCA EVDE GÖZLEM
-
-SORUN YOK
-
-SARS BULGULARI SARS BULGULARI SARS BULGULARI SARS BULGULARI VAR YOK VAR YOK
-
-HASTANEYE SEVK SORUN YOK HASTANEYE SEVK SORUN YOK BİLGİ NOTU
+BİLGİ NOTU
 
 SARS Hakkında Sıkça Sorulan Sorular
 
@@ -192,7 +203,7 @@ SARS Hakkında Sıkça Sorulan Sorular
 
 • SARS’ın bulgu ve belirtileri nelerdir?
 
-Hastalık genellikle yüksek ateş ile başlar (>38,00 C). Ateşe bazen üşüme ve titreme eşlik eder. Halsizlik, vücut kırgınlığı ve baş ağrısı görülebilir. Bazı insanlar başlangıçta orta derecede bir solunum yolu hastalığı yaşarlar. İshal, hastaların yaklaşık %10-20’sinde görülür. SARS hastalarında 2-14 gün sonra kuru ve balgamsız bir öksürük gelişebilir. Bu öksürüğe hipoksi eşlik edebilir. %10-20 vakanın mekanik ventilasyona (solunum cihazı) bağlanması gerekebilir. Hastaların çoğunda pnömoni (zatürre) gelişir.
+Hastalık genellikle yüksek ateş ile başlar (>38,0 °C). Ateşe bazen üşüme ve titreme eşlik eder. Halsizlik, vücut kırgınlığı ve baş ağrısı görülebilir. Bazı insanlar başlangıçta orta derecede bir solunum yolu hastalığı yaşarlar. İshal, hastaların yaklaşık %10-20’sinde görülür. SARS hastalarında 2-14 gün sonra kuru ve balgamsız bir öksürük gelişebilir. Bu öksürüğe hipoksi eşlik edebilir. %10-20 vakanın mekanik ventilasyona (solunum cihazı) bağlanması gerekebilir. Hastaların çoğunda pnömoni (zatürre) gelişir.
 
 • SARS etkeni nedir?
 
@@ -224,11 +235,27 @@ Uluslar arası otoriteler SARS için “Toplum Kökenli Atipik Pnömoni Tedavisi
 
 • SARS Hastalığı için Vaka tanımı nasıldır?
 
-Dünya Sağlık Örgütü Tarafından 1Mayıs 2003 Tarihinde Yenilenmiş Haliyle SARS Vaka Tanımı Şüpheli vaka . 38 derece üzerinde ateş ile beraber · VE zor nefes alma veya öksürük · VE semptomların başlangıcından itibaren aşağıdaki maruziyetlerden biri veya daha fazlası; -Şüpheli veya olası SARS vakası ile yakın temas -Son zamanlarda lokal SARS yayılımının olduğu bir bölgeye ziyaret hikayesi
+Dünya Sağlık Örgütü Tarafından 1Mayıs 2003 Tarihinde Yenilenmiş Haliyle SARS Vaka Tanımı
 
-- Son zamanlarda lokal SARS yayılımının olduğu bir bölgede yaşıyor olmak Olası Vaka:
+Şüpheli vaka
 
-1.Şüpheli vakanın akciğer filminde radyolojik olarak yoğun infiltrasyonlarla beraber pnömoni veya respiratuar distress sendromunun görülmesi, 2.Şüpheli SARS Hastasının bir veya daha fazla tahlilinde pozitif SARS-CoV çıkması
+. 38 derece üzerinde ateş ile beraber
+
+· VE zor nefes alma veya öksürük
+
+· VE semptomların başlangıcından itibaren aşağıdaki maruziyetlerden biri veya daha fazlası;
+
+- Şüpheli veya olası SARS vakası ile yakın temas
+
+- Son zamanlarda lokal SARS yayılımının olduğu bir bölgeye ziyaret hikayesi
+
+- Son zamanlarda lokal SARS yayılımının olduğu bir bölgede yaşıyor olmak
+
+Olası Vaka:
+
+1.Şüpheli vakanın akciğer filminde radyolojik olarak yoğun infiltrasyonlarla beraber pnömoni veya respiratuar distress sendromunun görülmesi,
+
+2.Şüpheli SARS Hastasının bir veya daha fazla tahlilinde pozitif SARS-CoV çıkması
 
 3. Şüpheli vakanın otopsisinde tanımlanan bir sebep olmadan respiratuar distress sendromu bulgularının görülmesi.
 
@@ -240,15 +267,11 @@ SARS İLİŞKİLİ CORONAVİRÜS (SARS-CoV)
 
 • Coronavirüsler nedir?
 
-Coronavirüsler hem insanlarda hem de hayvanlarda hastalık yapan bir virüstür.
+Coronavirüsler hem insanlarda hem de hayvanlarda hastalık yapan bir virüstür. İnsanlarda yaptığı hastalık, kendini hafif veya orta derecede bir üst solunum yolları enfeksiyonu şeklinde gösterir.
 
-İnsanlarda yaptığı hastalık, kendini hafif veya orta derecede bir üst solunum yolları enfeksiyonu şeklinde gösterir.
+• Eğer Coronavirüs hafif veya orta derecede bir üst solunum enfeksiyonuna neden oluyorsa, nasıl olup ta SARS gibi hayatı tehdit eden bir hastalığın etkeni olabilir?
 
-• Eğer Coronavirüs hafif veya orta derecede bir üst solunum enfeksiyonuna neden oluyorsa, nasıl olup ta SARS gibi hayatı tehdit eden bir hastalığın etkeni olabilir? Bu konuda yeterli bilgiler şu anda bulunmamakta olup, çalışmalar devam etmektedir.
-
-Ancak unutulmamalıdır ki, hastalığa neden olan virüs yeni tanımlanmış bir virüstür.
-
-Coronavirüsler insanlarda özellikle bağışıklık sistemi baskılanmış kişilerde, nadiren de olsa pnömoni (zatürre) etkeni olabilirler. Bu virüs grubu hayvanlarda çok şiddetli hastalık tablosu yapmaktadır.
+Bu konuda yeterli bilgiler şu anda bulunmamakta olup, çalışmalar devam etmektedir. Ancak unutulmamalıdır ki, hastalığa neden olan virüs yeni tanımlanmış bir virüstür. Coronavirüsler insanlarda özellikle bağışıklık sistemi baskılanmış kişilerde, nadiren de olsa pnömoni (zatürre) etkeni olabilirler. Bu virüs grubu hayvanlarda çok şiddetli hastalık tablosu yapmaktadır.
 
 • SARS ilişkili Coronavirüs (SARS-CoV) doğada ne kadar süre canlı kalabilir?
 
@@ -310,6 +333,4 @@ Hudut ve Sahiller Sağlık Genel Müdürlüğü, hudut kapılarında SARS giriş
 
 • Gözlem odasında ki Sars Müdahale Ekibi ayrıntılı anamnez alarak tespit ettiği şüpheli vakaları önceden belirlenmiş rotadan özel donanımlı, ambulansla yine önceden belirlenmiş olan hastanenin enfeksiyon hastalıkları kliniğine naklini sağlar. Ambulans ekibi şüpheli vakayı kliniğin bu konuda ki sorumlu doktoruna teslim eder. Şüpheli vaka dışında başka bir kişi ambulansa bindirilmez.
 
-• Sağlık Denetleme Merkezlerimiz tarafından riskli bölgeden gelenlere ve şüpheli teması olanlara 10 gün süre ile evden çıkmamaları, mümkün olduğunca eve ziyaretçi kabul etmemeleri konusu kendilerine söylenir. ilk 10 gün içerisinde ülkemizde bulunacakları adreslerini değiştirmeleri halinde bu değişikliği veya ülkemize giriş yaptıkları ilk 10 gün içerisinde Sars a ait semptomları gelişirse bu gelişmeleri bulundukları ilin il Sağlık Müdürlüğüne veya en yakın Sağlık Ocağına bildirmeleri konusunda kendilerine bilgi verilir.
-
-Sağlık Denetleme Merkezlerimiz tarafından toplanan Sağlık Deklarasyon Kartları 20 gün süreyle saklanır. Riskli bölgeden tüm yolcuların deklarasyon bilgileri gününde İl Sağlık Müdürlüğü bünyesinde oluşturulan İl Sars İzleme ve Değerlendirme Ekibine iletilir.
+• Sağlık Denetleme Merkezlerimiz tarafından riskli bölgeden gelenlere ve şüpheli teması olanlara 10 gün süre ile evden çıkmamaları, mümkün olduğunca eve ziyaretçi kabul etmemeleri konusu kendilerine söylenir. ilk 10 gün içerisinde ülkemizde bulunacakları adreslerini değiştirmeleri halinde bu değişikliği veya ülkemize giriş yaptıkları ilk 10 gün içerisinde Sars a ait semptomları gelişirse bu gelişmeleri bulundukları ilin il Sağlık Müdürlüğüne veya en yakın Sağlık Ocağına bildirmeleri konusunda kendilerine bilgi verilir. Sağlık Denetleme Merkezlerimiz tarafından toplanan Sağlık Deklarasyon Kartları 20 gün süreyle saklanır. Riskli bölgeden tüm yolcuların deklarasyon bilgileri gününde İl Sağlık Müdürlüğü bünyesinde oluşturulan İl Sars İzleme ve Değerlendirme Ekibine iletilir.

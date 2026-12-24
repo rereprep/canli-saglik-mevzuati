@@ -25,13 +25,13 @@ DAĞITIM YERLERİNE
 
 Bakanlığımız tarafından kullanılan HSYS kapsamında yer alan "Beslenme ve Fiziksel Aktivite Modülü" ile "Fizyoterapi Hizmetleri Modülü"nde, sunulan hizmetlerin daha etkin, işlevsel ve kullanıcı dostu bir yapıya kavuşturulması amacıyla içeriği ve sistem yapısında çeşitli düzenlemeler gerçekleştirilmiştir. Bu kapsamda "Beslenme ve Fiziksel Aktivite Modülü"nün adı "Beslenme ve Diyetetik Modülü"; "Fizyoterapi Hizmetleri Modülü"nün adı ise "Fiziksel Aktivite Hizmetleri Modülü" olarak değiştirilecektir. Ayrıca yapılan tüm düzenlemeler ile;
 
- Beslenme danışmanlığı ve fiziksel aktivite hizmetlerinin modüller üzerinden daha etkin ve sistematik şekilde yürütülmesinin,
+- Beslenme danışmanlığı ve fiziksel aktivite hizmetlerinin modüller üzerinden daha etkin ve sistematik şekilde yürütülmesinin,
 
- Hizmet sunum sürecinin daha düzenli ve standart hale getirilmesinin,
+- Hizmet sunum sürecinin daha düzenli ve standart hale getirilmesinin,
 
- Hizmet sırasında gerçekleştirilen işlemlerin eksiksiz ve doğru olarak kayıt altına alınmasının,
+- Hizmet sırasında gerçekleştirilen işlemlerin eksiksiz ve doğru olarak kayıt altına alınmasının,
 
- Veri girişinin kolaylaştırılması ve veri kalitesinin arttırılmasının sağlanması amaçlanmaktadır.
+- Veri girişinin kolaylaştırılması ve veri kalitesinin arttırılmasının sağlanması amaçlanmaktadır.
 
 Söz konusu modüllerin 19 Ağustos 2026 tarihi itibariyle güncel haliyle kullanımına geçilecek olup, ilgili personelin bu tarih itibariyle "https://hsys2.saglik.gov.tr" adresi üzerinden sisteme giriş yaparak yeni modül yapısını kullanması gerekmektedir.
 

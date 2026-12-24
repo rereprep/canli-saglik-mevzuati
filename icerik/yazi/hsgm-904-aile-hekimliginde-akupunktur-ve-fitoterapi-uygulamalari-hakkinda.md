@@ -11,6 +11,10 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı: E-99858683-010.06-291497957 15.10.2025

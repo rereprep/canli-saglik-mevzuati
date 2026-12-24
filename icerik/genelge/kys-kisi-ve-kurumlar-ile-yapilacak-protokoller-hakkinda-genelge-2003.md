@@ -17,7 +17,7 @@ T.C.
 SAĞLIK BAKANLIĞI
 Hukuk Müşavirliği
 
-Sayı : B.10.0.HKM.0.00.00.00-92 39/6585 (6729)
+Sayı : B.10.0.HKM.0.00.00.00-92 39/6585 (3729)
 Konu : Kişi ve Kurumlar ile Yapılacak Protokoller
 
 GENELGE

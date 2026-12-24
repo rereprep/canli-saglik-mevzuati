@@ -37,7 +37,9 @@ Bu amaçla, Adalet Bakanlığı Ceza ve Tevkifevleri Genel Müdürlüğü ile y�
 
 • İlinizde bulunan ceza infaz kurumlarından iletilecek talepler doğrultusunda, tarafınızca belirlenecek Sigara Bırakma Polikliniklerinde uygun tarih ve saatler için Merkezi Hekim Randevu Sistemi (MHRS) üzerinden yeterli kontenjan ayrılarak randevu cetvellerinin oluşturulması ve randevu planlamalarının yapılması,
 
-• Çevrim içi muayene sonucunda tütün bağımlılığı tedavisi uygun görülen hükümlü ve tutuklular için reçete edilen ilaçların temininin ilgili ceza infaz kurumları ile koordinasyon içerisinde planlanması ve ilaçların ceza infaz kurumu personeli aracılığıyla ilgili kişilere ulaştırılmasının sağlanması, hususlarında gerekli planlama ve hazırlık çalışmalarının tamamlanarak uygulamanın 20 Temmuz 2026 tarihi itibarıyla kesintisiz şekilde yürütülmesi konusunda;
+• Çevrim içi muayene sonucunda tütün bağımlılığı tedavisi uygun görülen hükümlü ve tutuklular için reçete edilen ilaçların temininin ilgili ceza infaz kurumları ile koordinasyon içerisinde planlanması ve ilaçların ceza infaz kurumu personeli aracılığıyla ilgili kişilere ulaştırılmasının sağlanması,
+
+hususlarında gerekli planlama ve hazırlık çalışmalarının tamamlanarak uygulamanın 20 Temmuz 2026 tarihi itibarıyla kesintisiz şekilde yürütülmesi konusunda;
 
 Bilgilerini ve gereğini rica ederim.
 

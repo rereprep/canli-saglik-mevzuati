@@ -18,8 +18,6 @@ SAĞLIK BAKANLIĞI
 
 Sağlık Hizmetleri Genel Müdürlüğü
 
-SHGM Geleneksel ve Tamamlayıcı Tıp Uygulamaları Daire Başkanlığı
-
 Sayı : 77979112/
 
 Konu : Geleneksel ve Tamamlayıcı Tıp Uygulamaları Yönetmeliğinin Uygulanması hk.
@@ -52,18 +50,46 @@ Prof. Dr. Nurullah OKUMUŞ
 
 Bakan a.
 
-Genel Müdür EK: Dağıtım Listesi
+Genel Müdür
 
-T.C.
-
-SAĞLIK BAKANLIĞI
-
-Sağlık Hizmetleri Genel Müdürlüğü
-
-SHGM Geleneksel ve Tamamlayıcı Tıp Uygulamaları Daire Başkanlığı
+EK: Dağıtım Listesi
 
 DAĞITIM LİSTESİ
 
 Gereği:
 
-81 İl Sağlık Müdürlüğü Ankara Yıldırım Beyazıt Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Gazi Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi İstanbul Medipol Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Bezmialem Vakıf Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Cumhuriyet Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Atatürk Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Konya Necmettin Erbakan Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Fırat Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Hacettepe Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Başkent Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Balıkesir Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Adnan Menderes Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Harran Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi İstanbul Yeditepe Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Konya Selçuk Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi İzmir Katip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi GETAT Merkezi Bağcılar Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Elazığ Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Ege Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Kayseri Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Gülhane Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi İstanbul Ümraniye Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uyg. Merk. Antalya Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi İzmir Bozyaka Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Mer Karabük Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Keçiören Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Ankara Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi Niğde Ömer Halisdemir Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp U.M. Bilgi Hukuk Müşavirliği Türkiye Kamu Hastaneleri Kurumu Başkanlığı Türkiye Halk Sağlığı Kurumu Başkanlığı Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanlığı
+81 İl Sağlık Müdürlüğü
+Ankara Yıldırım Beyazıt Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Gazi Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+İstanbul Medipol Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Bezmialem Vakıf Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Cumhuriyet Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Atatürk Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Konya Necmettin Erbakan Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Fırat Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Hacettepe Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Başkent Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Balıkesir Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Adnan Menderes Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Harran Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+İstanbul Yeditepe Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Konya Selçuk Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+İzmir Katip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi GETAT Merkezi
+Bağcılar Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Elazığ Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Ege Üniversitesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Kayseri Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Gülhane Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+İstanbul Ümraniye Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uyg. Merk.
+Antalya Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+İzmir Bozyaka Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Mer
+Karabük Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Keçiören Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Ankara Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp Uygulama Merkezi
+Niğde Ömer Halisdemir Eğitim ve Araştırma Hastanesi Geleneksel ve Tamamlayıcı Tıp U.M.
+
+Bilgi
+Hukuk Müşavirliği
+Türkiye Kamu Hastaneleri Kurumu Başkanlığı
+Türkiye Halk Sağlığı Kurumu Başkanlığı
+Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanlığı

@@ -17,7 +17,11 @@ Sayı: E-86696344-289-306293829 27.02.2026
 
 Konu: SHM’lerde Madde Bağımlılığı Danışmanlık Hizmetlerinin Güçlendirilmesi
 
-DAĞITIM YERLERİNE Uyuşturucu madde kullanımının birey ve toplum sağlığı üzerindeki olumsuz etkilerinin azaltılması, bağımlılıkla mücadelede erken müdahale, danışmanlık ve yönlendirme hizmetlerinin güçlendirilmesi Bakanlığımızın öncelikli hedefleri arasında yer almaktadır. Bu kapsamda birinci basamak sağlık hizmetleri içerisinde önemli bir role sahip olan sağlıklı hayat merkezlerinde (SHM), bağımlılıklarla mücadele birimlerinde sunulan madde bağımlılığına yönelik hizmetlere erişimin artırılması önem arz etmektedir. Bakanlığımızca madde bağımlılığı ile mücadele kapsamında sunulan danışmanlık hizmetleri, Halk Sağlığı Yönetim Sistemi (HSYS) içerisinde yer alan Uyuşturucu ile Mücadele Modülü aracılığıyla izlenmekte ve kayıt altına alınmaktadır. Ancak yapılan değerlendirmelerde, bazı SHM’lerde madde bağımlılığı danışmanlığı hizmetinin sunulmadığı ve HSYS Uyuşturucu ile Mücadele Modülünün aktif olarak kullanılmadığı görülmüştür.
+DAĞITIM YERLERİNE
+
+Uyuşturucu madde kullanımının birey ve toplum sağlığı üzerindeki olumsuz etkilerinin azaltılması, bağımlılıkla mücadelede erken müdahale, danışmanlık ve yönlendirme hizmetlerinin güçlendirilmesi Bakanlığımızın öncelikli hedefleri arasında yer almaktadır. Bu kapsamda birinci basamak sağlık hizmetleri içerisinde önemli bir role sahip olan sağlıklı hayat merkezlerinde (SHM), bağımlılıklarla mücadele birimlerinde sunulan madde bağımlılığına yönelik hizmetlere erişimin artırılması önem arz etmektedir.
+
+Bakanlığımızca madde bağımlılığı ile mücadele kapsamında sunulan danışmanlık hizmetleri, Halk Sağlığı Yönetim Sistemi (HSYS) içerisinde yer alan Uyuşturucu ile Mücadele Modülü aracılığıyla izlenmekte ve kayıt altına alınmaktadır. Ancak yapılan değerlendirmelerde, bazı SHM’lerde madde bağımlılığı danışmanlığı hizmetinin sunulmadığı ve HSYS Uyuşturucu ile Mücadele Modülünün aktif olarak kullanılmadığı görülmüştür.
 
 Bu kapsamda;
 
@@ -31,7 +35,9 @@ Bu kapsamda;
 
  SHM’lerde madde bağımlılığı danışmanlığı hizmeti sunan psikososyal destek birimi personelinin (psikolog, sosyal çalışmacı, çocuk gelişimci) HSYS Uyuşturucu ile Mücadele Modülüne tanımlanmasının sağlanması; veri kaybı ve istatistiksel sorunların önüne geçilmesi amacıyla tüm danışan kayıtlarının eksiksiz biçimde uyuşturucu modülüne işlenmesi ve danışanlara sunulan hizmetlerin gizlilik esasına dayalı olarak yürütüldüğü konusunda bilgilendirme yapılması,
 
- Halihazırda SHM’lerde görev yapan ve uyuşturucu ile mücadele konusunda eğitim almamış personelin; Bakanlığımızca düzenlenen bağımlılıkla mücadele eğitimlerini almış personelin koordinasyonunda, ilinizde görev yapan psikiyatri hekimleri tarafından eğitimlerinin tamamlanması, hususlarında gerekli hassasiyetin gösterilmesi ve işlemlerin ivedilikle yerine getirilmesi önem arz etmektedir.
+ Halihazırda SHM’lerde görev yapan ve uyuşturucu ile mücadele konusunda eğitim almamış personelin; Bakanlığımızca düzenlenen bağımlılıkla mücadele eğitimlerini almış personelin koordinasyonunda, ilinizde görev yapan psikiyatri hekimleri tarafından eğitimlerinin tamamlanması,
+
+hususlarında gerekli hassasiyetin gösterilmesi ve işlemlerin ivedilikle yerine getirilmesi önem arz etmektedir.
 
 Bilgilerinizi ve gereğini rica ederim.
 

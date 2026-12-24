@@ -53,9 +53,7 @@ Ek:
 
 3 - Ek-3 18 Aydan Büyük Çocuk ve Erişkinlerde Önerilen Doğrulama Testi Tanı Algoritması.docx
 
-4 - Ek-4 Ceza İnfaz Kurumlarında Hepatit B, Hepatit C ve HIV Serolojileri, Bağışıklama ve Eğitim Sayıları
-
-Tablosu.xlsx
+4 - Ek-4 Ceza İnfaz Kurumlarında Hepatit B, Hepatit C ve HIV Serolojileri, Bağışıklama ve Eğitim Sayıları Tablosu.xlsx
 
 5 - Ek-5 Çalışma Prosedürü
 

@@ -2,6 +2,8 @@
 id: "hsgm-980-mevsimlik-tarim-iscilerine-sunulacak-saglik-hizmetleri"
 baslik: "Mevsimlik Tarım işçilerine Sunulacak Sağlık Hizmetleri"
 tur: "yazi"
+tarih: "2015-06-08"
+sayi: "49654233/010.07.01/520"
 birim: "Toplum Sağlığı Hizmetleri ve Eğitim Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Mevsimlik_Tarim_Iscilerine_Sunulacak_Saglik_Hizmetleri-2.pdf"
@@ -29,13 +31,13 @@ Ancak, yapılan çalışmalar, mevsimlik tarım işgücü göçüne katılan ail
 
 2) Mevsimsel gezici tarım işçisi gönderen ve alan her il ve ilçede, 24 Mart 2010 tarihli ve 27531 sayılı Resmî Gazete'de yayımlanan “Mevsimlik Gezici Tarım İşçilerinin Çalışma ve Sosyal Hayatlarının İyileştirilmesi” konulu 2010/6 sayılı Başbakanlık Genelgesi gereğince, mülki idare amirinin başkanlığında, o ildeki ve ilçedeki ilgili kurum ve kuruluş, işçi, aracı ve işveren (toprak sahibi/işleyen) temsilcilerinin katılımı ile oluşturulan, mevsimlik çalışma döneminin başında ve sonunda toplanması öngörülen “İl/İlçe Mevsimlik Gezici Tarım İşçileri İzleme Kurulu” çalışmalarına azami katkı verilecek ve işbirliği gerektiren konuların planlaması bu kurullar aracılığıyla yapılacaktır.
 
-3) Gerekli hallerde konular, Umumi Hıfzıssıhha Kanunu gereğince oluşturulan Hıfzıssıhha Kurulu gündemine taşınacaktır.
+3) Gerekli hallerde konular, Umumi Hıfzıssıhha Kanunu gereğince oluşturulan “İl/İlçe Hıfzısıhha Kurulu” gündemine taşınacaktır.
 
 4) İlde bulunan mevsimsel gezici tarım işçilerinin ve ailelerinin sayısının tespit edilmesi, hizmetin planlanabilmesi için öncelikli iş olarak kabul edilecektir. Bunun gerçekleştirilebilmesi için;
 
 a) İlgili kamu kurum ve kuruluşları ile işbirliği içerisinde mevsimsel gezici tarım işçilerinin yoğun yaşadığı ilçe/mahalle/köyler belirlenecek; aile hekimliği sistemine kayıt oranının düşük olduğu yerlerde, mevsimsel gezici tarım işçileri ve ailelerinin verileri muhtarlıklar üzerinden toplanacak; bu kişilerin, ilgili mevzuat hükümlerine göre aile hekimliği sistemine kaydı yapılacaktır.
 
-b) Göç alan ve veren illerdeki aile hekimliklerinin konu hakkındaki farkındalıkları artırılacak; aile hekimlerinin, kendilerine kayıtlı olan mevsimsel gezici tarım işçileri ve aileleri ile bunlardan riskli grupta olanların (gebe, loğusa, yaşlı, kronik hastalığı olanlar vb.) listelerini, ilden ayrılmayı planladıkları dönemlerde, bağlı oldukları toplum sağlığı merkezlerine bildirmeleri hususu yakından takip edilecek; Kurumumuz web sayfasında adresinde yer alan eğitim dokümanlarından faydalanılarak mevsimsel gezici tarım işçileri ve ailelerinin, aile hekimliği personeli tarafından eğitilmeleri sağlanacaktır.
+b) Göç alan ve veren illerdeki aile hekimliklerinin konu hakkındaki farkındalıkları artırılacak; aile hekimlerinin, kendilerine kayıtlı olan mevsimsel gezici tarım işçileri ve aileleri ile bunlardan riskli grupta olanların (gebe, loğusa, yaşlı, kronik hastalığı olanlar vb.) listelerini, ilden ayrılmayı planladıkları dönemlerde, bağlı oldukları toplum sağlığı merkezlerine bildirmeleri hususu yakından takip edilecek; Kurumumuz web sayfasında www.mevsimliktarimiscileri.com adresinde yer alan eğitim dokümanlardan faydalanılarak mevsimsel gezici tarım işçileri ve ailelerinin, aile hekimliği personeli tarafından eğitilmeleri sağlanacaktır.
 
 c) Göç alan iller, göç veren illerin halk sağlığı müdürlüklerinden gelen verilerin yanı sıra, illerinin gıda tarım ve hayvancılık il müdürlüğü ile işbirliğiyle çiftçi üzerinden, tarım sezonunda ise kolluk kuvvetlerinin kimlik bildirim kayıtlarından faydalanarak mevsimsel gezici tarım işçilerinin sayısını ve yaşam alanlarını tespit edeceklerdir.
 
@@ -51,16 +53,16 @@ c) Gerekli hallerde, hizmetlerin sunumunun, mevsimlik gezici tarım işçilerini
 
 6) Sağlık eğitimleri kapsamında;
 
-a) Eylül-Ekim aylarında mevsimsel gezici tarım işçilerinin yoğun olarak yaşadıkları yerleşim yerlerine hizmet sunan toplum ve aile sağlığı merkezi çalışanlarının konu hakkında eğitimleri yapılacak; Kasım ve Mart ayları arasında ise mevsimsel gezici tarım işçileri ve aileleri ile tarım iş aracıların sağlık eğitimleri gerçekleştirilecektir.
+a) Eylül-Ekim aylarında mevsimsel gezici tarım işçilerinin yoğun olarak yaşadıkları yerleşim yerlerine hizmet sunan toplum ve aile sağlığı merkezi çalışanlarının konu hakkında eğitimleri yapılacak; Kasım ve Mart ayları arasında ise mevsimsel gezici tarım işçileri ve aileleri ile tarım iş aracılarının sağlık eğitimleri gerçekleştirilecektir.
 
 b) İlgili kurum ve kuruluşların idarecileri ile personelinin (öğretmenler, din görevlileri gibi) konu hakkındaki farkındalığı artırılacaktır.
 
 c) Su dezenfeksiyonu, arazi tipi tuvalet yapımı, kimyasalların uzaklaştırılması ve güvenli pestisit uygulamaları, üreme sağlığı, acil durumlarda ulaşılacak telefon numaraları, sağlık hizmetlerine ulaşma, bulaşıcı hastalıklar ve bağışıklama gibi mevsimlik gezici tarım işçileri için özellik arz eden konular hakkında farkındalık ve/veya eğitim çalışmaları yapılacaktır.
 
-Mevsimlik gezici tarım işçilerine, birinci basamak sağlık hizmetlerinin, yazıda açıklanan ilkeler doğrultusunda planlanarak sunulması, verilerin Nisan ve Kasım aylarında Kurumumuz ile paylaşılması hususunda;
+Mevsimlik gezici tarım işçilerine, birinci basamak sağlık hizmetlerinin, yazıda açıklanan ilkeler doğrultusunda planlanarak sunulması, verilerin Nisan ve Kasım aylarında Kurumumuz ile paylaşılması hususunda,
 
 Bilgilerini ve gereğini rica ederim.
 
 Dağıtım:
 
-81 İl Valiliği
+81 İl Valiliği (Halk Sağlığı Müdürlüğü)

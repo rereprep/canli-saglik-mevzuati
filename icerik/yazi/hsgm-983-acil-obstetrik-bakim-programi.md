@@ -49,10 +49,6 @@ Bakan a.
 
 Halk Sağlığı Genel Müdürü
 
-Çankaya/Ankara 06800 Ebe
-
-1/2
-
 Ek:
 
 1 - 1- AOB İl Eylem Planı
@@ -76,7 +72,3 @@ Ek:
 Dağıtım:
 
 81 İL VALİLİĞİNE (İl Sağlık Müdürlüğü)
-
-Çankaya/Ankara 06800 Ebe
-
-2/2

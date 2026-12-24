@@ -27,9 +27,7 @@ Doğumdan hemen önce tarama testi ile HIV pozitifliği tespit edilen ve doğrul
 
 İlaçların acil durumlarda hızlı bir şekilde ihtiyaç sahiplerine ulaştırılması amacıyla belirlenen on üç merkez İl Sağlık Müdürlüğünden (İSM) bağlı İSM’lere ulaştırılabilmesi için ilaç dağıtımı yapılmaktadır.
 
-Söz konusu şuruplar, Ek-1’de yer alan 02.10.2025 tarihli E-13588366-020-290092036 sayılı Genel
-
-Müdürlük Onayına istinaden Ek-2’de yer alan dağıtım planına göre belirlenen merkez İSM’lere gönderilecek, Adı geçen ilaçlar sosyal güvenlik uygulaması kapsamında reçete ile de temin edilebilmekte olup, gönderilen şurup miktarları acil durumlarda kullanım için planlanmalıdır. İhtiyaç halinde bağlı olunan merkez İSM’ler ile bağlantıya geçilerek, bebek için doğumdan sonra en geç on iki saat içerisinde şurupların ihtiyaç sahibine ulaşması sağlanmalıdır.
+Söz konusu şuruplar, Ek-1’de yer alan 02.10.2025 tarihli E-13588366-020-290092036 sayılı Genel Müdürlük Onayına istinaden Ek-2’de yer alan dağıtım planına göre belirlenen merkez İSM’lere gönderilecek, Adı geçen ilaçlar sosyal güvenlik uygulaması kapsamında reçete ile de temin edilebilmekte olup, gönderilen şurup miktarları acil durumlarda kullanım için planlanmalıdır. İhtiyaç halinde bağlı olunan merkez İSM’ler ile bağlantıya geçilerek, bebek için doğumdan sonra en geç on iki saat içerisinde şurupların ihtiyaç sahibine ulaşması sağlanmalıdır.
 
 İlaçlar, merkez seçilen İSM’ler tarafından diğer İSM’lere Taşınır İşlem Fişi (TİF) karşılığında ulaştırılacaktır. Bahsi geçen protokolün gereği olarak; İSM’ler tarafından ilaca ihtiyaç duyan Kamu Hastaneleri Genel Müdürlüğü’ ne bağlı kurumlara/hastanelere ilaç TİF karşılığında verilecektir. Diğer kurumlara/hastanelere ise bahse konu ilaçların Merkezi Yönetim Bütçe kaynağından alınmış olması nedeniyle ilaç bedeli işlemleri aynı bütçe kaynağına aktarılacak şekilde yürütülecektir.
 

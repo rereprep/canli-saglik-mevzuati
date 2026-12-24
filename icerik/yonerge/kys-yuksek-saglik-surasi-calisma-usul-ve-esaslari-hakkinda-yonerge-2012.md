@@ -103,7 +103,9 @@ f) Adlî makamlardan intikal eden adlî dosyalar hazırlanırken;
 
 3) Suçlanan kişilerin ifadeleri, varsa Adlî Tıp Raporu, otopsi tutanağı ve bilirkişi raporları,
 
-(g) Tespit edilen toplantı tarihi, gündemi ve ilgili belgeler üyelere iletilir.
+incelenir ve dosyanın özeti çıkarılır.
+
+g) Tespit edilen toplantı tarihi, gündemi ve ilgili belgeler üyelere iletilir.
 
 h) Dosya görüşüldükten sonra “Sonuç ve Karar” kısmına alınan karar, varsa kusur dereceleri ile birlikte yazılır.
 
@@ -141,7 +143,7 @@ k) Sekretarya Şûranın verdiği kararları ve görüşülen dosyaların arşiv
 Çeşitli Hükümler
 
 #### Dosyalarda öncelik tanıma
-**MADDE 10 –** (1) Yüksek Sağlık Şûrasına incelenmek üzere gönderilen dosyalar geliş sırasına konularak incelemeye alınır. Ancak;
+**MADDE 10 –** (1) Yüksek Sağlık Şûrasına incelenmek üzere gönderilen dosyalar geliş sırasına konularak incelenmeye alınır. Ancak;
 
 a) Zamanaşımı yaklaşmış olduğu bildirilen dava dosyaları,
 

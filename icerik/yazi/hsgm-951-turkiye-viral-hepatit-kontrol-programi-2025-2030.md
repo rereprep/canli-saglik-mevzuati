@@ -18,9 +18,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-13588366-149-291159452 10.10.2025
 
-Konu : Türkiye Viral Hepatit Kontrol Programı
-
-(2025-2030)
+Konu : Türkiye Viral Hepatit Kontrol Programı (2025-2030)
 
 DAĞITIM YERLERİNE
 
@@ -47,9 +45,6 @@ Sağlık Hizmetleri Genel Müdürlüğüne
 Kamu Hastaneleri Genel Müdürlüğüne
 Sağlık Bilgi Sistemleri Genel Müdürlüğüne
 Acil Sağlık Hizmetleri Genel Müdürlüğüne
-
 Sağlığın Geliştirilmesi Genel Müdürlüğüne
-
 Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanlığına
-
 Yükseköğretim Kurulu Başkanlığına

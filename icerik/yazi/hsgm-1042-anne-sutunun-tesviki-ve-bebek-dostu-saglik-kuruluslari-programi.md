@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı: E-67414668-235.01.01-248859741 18.07.2024
 
-Konu: Anne Sütünün Teşviki ve Bebek Dostu
-
-Sağlık Kuruluşları Programı
+Konu: Anne Sütünün Teşviki ve Bebek Dostu Sağlık Kuruluşları Programı
 
 DAĞITIM YERLERİNE
 
@@ -29,9 +27,7 @@ DAĞITIM YERLERİNE
 
 Program kapsamında, Komitenin değerlendirmesi sonucunda, başarılı uygulamalar yapan hastaneler "Bebek Dostu Hastane", uygulamalarını il geneline yaygınlaştıran ve çeşitli faaliyetler ile zenginleştiren iller ise "Bebek Dostu İl" ve "Altın Bebek Dostu İl" unvanını almakta ve "Plaket" ile ödüllendirilmektedir.
 
-- Bebek Dostu İl Kriterleri; İl merkezinde bulunan Çocuk Hastaneleri ile Doğum Yaptırılan
-
-Hastanelerin tamamının BDH olmasının sağlanması, İlde mama kodu uygulamaları ile ilgili çalışmalar yapılması ve İlde 1.Basamak sağlık hizmeti veren sağlık kuruluşlarının en az %50’sinin Bebek Dostu olmasının sağlanması,
+- Bebek Dostu İl Kriterleri; İl merkezinde bulunan Çocuk Hastaneleri ile Doğum Yaptırılan Hastanelerin tamamının BDH olmasının sağlanması, İlde mama kodu uygulamaları ile ilgili çalışmalar yapılması ve İlde 1.Basamak sağlık hizmeti veren sağlık kuruluşlarının en az %50’sinin Bebek Dostu olmasının sağlanması,
 
 - Altın Bebek Dostu İl Kriterleri; İl merkezindeki tüm hastanelerin BDH olması, İlçelerde bulunan doğum yapılan ya da çocuk hastanelerinin %75’inin BDH olması, İl genelindeki birinci basamak sağlık kuruluşlarının %75 inin bebek dostu olmasının sağlanmasıdır.
 
@@ -51,7 +47,8 @@ Genel Müdür
 
 Ek:
 
-1 - Bebek ve Küçük Çocuk Beslenme Programları Uygulama Rehberi 2 - Liste
+1 - Bebek ve Küçük Çocuk Beslenme Programları Uygulama Rehberi
+2 - Liste
 
 Dağıtım:
 

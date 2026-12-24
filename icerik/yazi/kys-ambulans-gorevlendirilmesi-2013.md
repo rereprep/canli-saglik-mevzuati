@@ -17,7 +17,7 @@ T.C.
 SAĞLIK BAKANLIĞI
 Acil Sağlık Hizmetleri Genel Müdürlüğü
 
-Sayı : 99050341/[?]
+Sayı : 99050341/301.99/2932
 Konu : Ambulans Görevlendirilmesi
 
 VALİLİĞİNE

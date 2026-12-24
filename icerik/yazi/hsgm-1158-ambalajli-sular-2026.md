@@ -11,7 +11,13 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-T.C. SAĞLIK BAKANLIĞI Halk Sağlığı Genel Müdürlüğü GÜNLÜDÜR
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Halk Sağlığı Genel Müdürlüğü
+
+GÜNLÜDÜR
 
 Sayı: E-19020089-115.02.04-304538485 12.02.2026
 
@@ -19,7 +25,11 @@ Konu: Ambalajlı Sular
 
 DAĞITIM YERLERİNE
 
-İlgi: 11.07.2025 tarihli ve E-19020089-115.02.04-280972719 sayılı yazımız. İlgi yazı ile sağlıklı ve güvenli suyun tüketime sunulması açısından ambalajlı sular ve ambalajlı su tesisleri ile ilgili çalışmalarda dikkat edilmesi gereken hususlar belirtilmiş, özellikle ambalajlı su piyasa gözetimi ve denetimi (PGD) çalışmalarının Çevre Sağlığı Bilgi Sisteminde (ÇSBS) yer alan sayıda numuneler alınması, uygunsuzluk tespit edilmesi halinde gerekli işlemlerin ivedilikle yürütülmesi gibi konular maddeler halinde bildirilmiştir. Ancak ambalajlı sularla ilgili yapılan çalışmalarda gerek Bakanlığımıza iletilen yazışmalarda gerekse sistemde yapılan incelemelerde ilgi yazıda belirtilen konuların yanında bazı hususlara daha dikkat edilmesi gerektiği kanaati hasıl olmuştur;
+İlgi: 11.07.2025 tarihli ve E-19020089-115.02.04-280972719 sayılı yazımız.
+
+İlgi yazı ile sağlıklı ve güvenli suyun tüketime sunulması açısından ambalajlı sular ve ambalajlı su tesisleri ile ilgili çalışmalarda dikkat edilmesi gereken hususlar belirtilmiş, özellikle ambalajlı su piyasa gözetimi ve denetimi (PGD) çalışmalarının Çevre Sağlığı Bilgi Sisteminde (ÇSBS) yer alan sayıda numuneler alınması, uygunsuzluk tespit edilmesi halinde gerekli işlemlerin ivedilikle yürütülmesi gibi konular maddeler halinde bildirilmiştir.
+
+Ancak ambalajlı sularla ilgili yapılan çalışmalarda gerek Bakanlığımıza iletilen yazışmalarda gerekse sistemde yapılan incelemelerde ilgi yazıda belirtilen konuların yanında bazı hususlara daha dikkat edilmesi gerektiği kanaati hasıl olmuştur;
 
 **Bu kapsamda;**
 
@@ -39,7 +49,9 @@ DAĞITIM YERLERİNE
 
 8. Orijinal ambalajında satın alınan suların kapakları açıldıktan sonra koku ve tat gibi fiziksel yönden uygunsuz sulara rastlandığına ilişkin son dönemlerde tüketicilerden şikayetler gelmekte olup buna istinaden denetimlerde imlahanelerin sıkı şekilde kontrol edilerek gerek görülmesi halinde ilave parametrelere yönelik analizler talep edilmesi,
 
-9. Numunelerin numune alma kriterlerine uygun, orijinal ambalajlı ve mühürlü şekilde usulüne uygun olarak alınması ve numune alma tutanağının eksiksiz ve hatasız doldurulmasına dikkat edilmesi, laboratuvara soğuk zincirle, zamanında ve uygun koşullarda gönderilmesinin sağlanması gerekmektedir. Bu kapsamda ambalajlı sularla ilgili çalışmaların ilgili mevzuatlar doğrultusunda yukarıda belirtilen hususlar dikkate alınarak titizlikle yürütülmesi hususunda;
+9. Numunelerin numune alma kriterlerine uygun, orijinal ambalajlı ve mühürlü şekilde usulüne uygun olarak alınması ve numune alma tutanağının eksiksiz ve hatasız doldurulmasına dikkat edilmesi, laboratuvara soğuk zincirle, zamanında ve uygun koşullarda gönderilmesinin sağlanması gerekmektedir.
+
+Bu kapsamda ambalajlı sularla ilgili çalışmaların ilgili mevzuatlar doğrultusunda yukarıda belirtilen hususlar dikkate alınarak titizlikle yürütülmesi hususunda;
 
 Bilgilerini ve gereğini rica ederim.
 

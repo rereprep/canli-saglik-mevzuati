@@ -34,9 +34,7 @@ Konu : Verilerin Yedeklenmesi
 
 21.06.2019 tarihli ve 30808 sayılı Resmî Gazete'de yayımlanan Kişisel Sağlık Verileri Hakkında Yönetmeliğin yürürlüğe girmesi ile birlikte Kişisel Sağlık Verilerinin İşlenmesi ve Mahremiyetinin Sağlanması Hakkında Yönetmelik yürürlükten kaldırılmıştır.
 
-6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 12 nci maddesinin birinci fıkrası uyarınca veri sorumlusu; kişisel verilerin hukuka aykırı işlenmesini önlemek, kişisel verilere hukuka aykırı erişilmesini önlemek ve kişisel verilerin muhafazasını sağlamak amacıyla uygun güvenlik düzeyini temin etmeye yönelik gerekli her türlü teknik ve idari tedbirleri almak [?]
-
-Kişisel Veri Güvenliği Rehberi'nde (Teknik ve İdari Tedbirler) alınması gereken teknik tedbirler arasında "yedekleme" de bulunmaktadır. Kişisel Sağlık Verileri Hakkında Yönetmeliğin 18 inci maddesinin birinci fıkrasında da bu Rehber'e atıf yapılmaktadır.
+6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 12 nci maddesinin birinci fıkrası uyarınca veri sorumlusu; kişisel verilerin hukuka aykırı işlenmesini önlemek, kişisel verilere hukuka aykırı erişilmesini önlemek ve kişisel verilerin muhafazasını sağlamak amacıyla uygun güvenlik düzeyini temin etmeye yönelik gerekli her türlü teknik ve idari tedbirleri almak zorundadır. Bu madde kapsamında Kişisel Verileri Koruma Kurumu tarafından hazırlanan Kişisel Veri Güvenliği Rehberi'nde (Teknik ve İdari Tedbirler) alınması gereken teknik tedbirler arasında "yedekleme" de bulunmaktadır. Kişisel Sağlık Verileri Hakkında Yönetmeliğin 18 inci maddesinin birinci fıkrasında da bu Rehber'e atıf yapılmaktadır.
 
 Yukarıda anılan mevzuat hükümleri çerçevesinde, verilerin yedeklenmesi işleminin mevzuat hükümlerine aykırılık teşkil etmediği değerlendirilmektedir.
 

@@ -32,9 +32,7 @@ Bilindiği üzere ayrı meslek Kanunu olmayan tabip, Tıpta Uzmanlık Mevzuatın
 
 22.05.2014 tarihli ve 29007 sayılı Resmî Gazete'de yayımlanan Sağlık Meslek Mensupları İle Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensuplarının İş Ve Görev Tanımlarına Dair Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (b) bendinde Sağlık meslek mensupları: “Tabip, diş tabibi, eczacı, hemşire, ebe ve optisyen ile 1219 sayılı Kanunun ek 13 üncü maddesinde tanımlanan diğer meslek mensuplarını,” şeklinde tanımlanmıştır.
 
-Ancak 1219 sayılı Kanunun 47 nci maddesinde 2/1/2014 tarihli ve 6514 sayılı Kanunun 22 nci maddesi ile yapılan değişiklik ile daha evvel ebelik mesleğini icra edebilmek
-
- için zorunlu olan “Türk olma” şartı kaldırılmıştır. Bu nedenle yabancı ebeler ilgili mevzuatta belirtilen şartları taşımaları ve gerekli izinleri almaları halinde ülkemizde çalışabilmektedirler.
+Ancak 1219 sayılı Kanunun 47 nci maddesinde 2/1/2014 tarihli ve 6514 sayılı Kanunun 22 nci maddesi ile yapılan değişiklik ile daha evvel ebelik mesleğini icra edebilmek için zorunlu olan “Türk olma” şartı kaldırılmıştır. Bu nedenle yabancı ebeler ilgili mevzuatta belirtilen şartları taşımaları ve gerekli izinleri almaları halinde ülkemizde çalışabilmektedirler.
 
 22.02.2012 tarihli ve 28212 sayılı Resmî Gazete'de yayımlanan “Yabancı Sağlık Meslek Mensuplarının Türkiye'de Özel Sağlık Kuruluşlarında Çalışma Usul Ve Esaslarına Dair Yönetmeliğin 2 nci maddesinin ikinci fıkrasında “Türk soylu diş hekimi, eczacı, ebe ve hastabakıcılar hakkında 25/9/1981 tarihli ve 2527 sayılı Türk Soylu Yabancıların Türkiye'de Meslek ve Sanatlarını Serbestçe Yapabilmelerine, Kamu, Özel Kuruluş veya İşyerlerinde Çalıştırılabilmelerine İlişkin Kanun uygulanır.” hükmü yer almaktadır.
 

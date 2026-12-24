@@ -47,11 +47,15 @@ Numune Lab. Sevk Tarihi - Saati / Alınış Neden -
 
 Numune Grubu
 
-Numunenin Cinsi / Adı / Markası / Üret. Firma Adı --- Numunenin Ambalaj Şekli / Etiketi / Miktarı
+Numunenin Cinsi / Adı / Markası / Üret. Firma Adı ---
+
+Numunenin Ambalaj Şekli / Etiketi / Miktarı
 
 Numunenin Üret. Tar. / Son Kul. Tar. / Parti No / Seri
 
-Mühür Durumu / Tutanak-Sözleşme Tarihi / No --- --- --- Fatura Edilecek Kişi/Kurum/Kuruluş
+Mühür Durumu / Tutanak-Sözleşme Tarihi / No --- --- ---
+
+Fatura Edilecek Kişi/Kurum/Kuruluş
 
 Makbuz Tarih ve No / Dekont Tarih ve No --- ---
 
@@ -72,32 +76,6 @@ Raporlama Tarihi
 **KİMYASAL ANALİZLER**
 
 Çalışılan Analizler Birim Yöntem Tayin Limiti (LOQ) Mevzuat Limiti Analiz Sonucu
-
-T.C
-
-**SAĞLIK BAKANLIĞI**
-
-**HALK SAĞLIĞI GENEL MÜDÜRLÜĞÜ**
-
-**HALK SAĞLIĞI REFERANS LABORATUVARLARI DAİRE BAŞKANLIĞI**
-
-AB-0949-T
-
-**ULUSAL HALK SAĞLIĞI REFERANS LABORATUVARI**
-
-**ANALİZ RAPORU**
-
-İlgi Yazı Tarih ve Sayısı /
-
-Numunenin Alındığı Tarih/Saat /
-
-Numunenin Laboratuvara Geliş Tarihi/Saati /
-
-Protokol No / Numune Barkod No - /
-
-CSBYS No
-
-Rapor Sayfa Sayısı
 
 **Değerlendirme :**
 
@@ -141,8 +119,14 @@ Uygun Değil - ölçülen değer kabul limitinin (mevzuat değeri) üstündedir.
 
 - TÜRKAK Akreditasyon Markasını, müşteriler veya herhangi bir üçüncü taraf kullanamaz.
 
-**ONAYLAYAN ONAYLAYAN ONAYLAYAN**
+**ONAYLAYAN**
 
-Mikrobiyolojik Analiz Laboratuvarları Kimyasal Su Analizleri Laboratuvarı Ulusal Halk Sağlığı Referans
+Mikrobiyolojik Analiz Laboratuvarları Laboratuvar Sorumlusu
 
-Laboratuvar Sorumlusu Laboratuvar Sorumlusu Laboratuvarları Sorumlusu
+**ONAYLAYAN**
+
+Kimyasal Su Analizleri Laboratuvarı Laboratuvar Sorumlusu
+
+**ONAYLAYAN**
+
+Ulusal Halk Sağlığı Referans Laboratuvarları Sorumlusu

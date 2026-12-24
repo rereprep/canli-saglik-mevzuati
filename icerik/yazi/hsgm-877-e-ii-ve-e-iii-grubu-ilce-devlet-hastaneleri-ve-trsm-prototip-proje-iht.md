@@ -35,7 +35,3 @@ Bakan a.
 DAĞITIM:
 Gereği :
 81 İl Valiliğine
-
-Türkiye Halk Sağlığı Kurumu Başkanlığı                                      Bilgi için: S.ÖZYIKILMAZ
-Birinci Basamak Sağlık Kuruluşları Planlama ve Organizasyon Daire Başkanlığı
-Tel: 0 (312) 565 5951     Faks: 0 (312) 565 59 24     e-posta: birincibasplanlamaadb@thsk.gov.tr

@@ -35,6 +35,10 @@ Halk Sağlığı Genel Müdür Yardımcısı
 
 Dağıtım:
 
-Gereği: 81 İl Sağlık Müdürlüğü
+Gereği:
+81 İl Sağlık Müdürlüğü
 
-Bilgi: Halk Sağlığı Genel Müdürlüğüne (Mali İşler ve Stok Yönetimi Daire Başkanlığı); Halk Sağlığı Genel Müdürlüğüne (Göç Sağlığı Daire Başkanlığına); Göç İdaresi Başkanlığına
+Bilgi:
+Halk Sağlığı Genel Müdürlüğüne (Mali İşler Ve Stok Yönetimi Daire Başkanlığı)
+Halk Sağlığı Genel Müdürlüğü (Göç Sağlığı Daire Başkanlığına)
+Göç İdaresi Başkanlığına

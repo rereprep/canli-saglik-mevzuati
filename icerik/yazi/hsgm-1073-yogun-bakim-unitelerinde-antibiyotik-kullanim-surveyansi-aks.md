@@ -41,6 +41,12 @@ Ek:
 
 Dağıtım:
 
-Gereği: 81 İl Valiliğine (İl Sağlık Müdürlüğü)
+Gereği:
+81 İl Valiliğine (İl Sağlık Müdürlüğü)
 
-Bilgi: Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanlığına; Sağlık Hizmetleri Genel Müdürlüğüne; Kamu Hastaneleri Genel Müdürlüğüne; Sağlığın Geliştirilmesi Genel Müdürlüğüne; Halk Sağlığı Genel Müdürlüğü (Mikrobiyoloji Referans Laboratuvarı ve Biyolojik Ürünler Daire Başkanlığına)
+Bilgi:
+Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanlığına
+Sağlık Hizmetleri Genel Müdürlüğüne
+Kamu Hastaneleri Genel Müdürlüğüne
+Sağlığın Geliştirilmesi Genel Müdürlüğü
+Halk Sağlığı Genel Müdürlüğü (Mikrobiyoloji Referans Laboratuvarı ve Biyolojik Ürünler Daire Başkanlığına)

@@ -11,13 +11,15 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-19831278-679-283446727 29.07.2025
 
-Konu : REDES Aile Hekimlerinin Mesaiye
-
-Riayet Ekranı
+Konu : REDES Aile Hekimlerinin Mesaiye Riayet Ekranı
 
 DAĞITIM YERLERİNE
 
@@ -30,3 +32,7 @@ Bilgilerinizi ve gereğini rica ederim.
 Doç. Dr. Muhammed Emin DEMİRKOL
 
 Halk Sağlığı Genel Müdürü
+
+Dağıtım:
+
+81 İl Valiliğine (İl Sağlık Müdürlüğü)

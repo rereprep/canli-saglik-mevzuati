@@ -18,11 +18,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-10712557-136.99-267819978 07.02.2025
 
-Konu : Sağlık Kuruluşlarında Sahipsiz
-
-Hayvanlarla İlgili Alınması Gereken
-
-Tedbirler
+Konu : Sağlık Kuruluşlarında Sahipsiz Hayvanlarla İlgili Alınması Gereken Tedbirler
 
 DAĞITIM YERLERİNE
 
@@ -51,7 +47,8 @@ Halk Sağlığı Genel Müdürü
 Dağıtım:
 
 Gereği:
+81 İl Valiliğine (Belediyelere Dağıtımı Valiliklerce Gerçekleştirilecektir)
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
 
 Bilgi:
-81 İl Tarım ve Orman Müdürlüğüne (Belediyelere Dağıtımı Valiliklerce Gerçekleştirilecektir) 81 İl Valiliğine
+81 İl Tarım ve Orman Müdürlüğüne

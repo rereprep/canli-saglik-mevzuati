@@ -13,9 +13,7 @@ kontrol_edildi: true
 
 Sayı : E-60949272-719-296834782 03.12.2025
 
-Konu : Merkezi Hekim Randevu Sistemi
-
-(MHRS)
+Konu : Merkezi Hekim Randevu Sistemi (MHRS)
 
 DAĞITIM YERLERİNE
 

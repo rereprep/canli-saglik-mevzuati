@@ -11,19 +11,15 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-HSGM AİLE HEKİMLİĞİ UYGULAMA VE GELİSTİRME DAİRE
+T.C.
 
-BAŞKANLIĞI
-
-SAĞLIK BAKANLIĞI 281583757
+SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-99858683-045.01-281583757 09.07.2025
 
-Konu : Sağlık Basamakları Arasında Entegrasyon
-
-(Tetkik Listesi Güncelleme)
+Konu : Sağlık Basamakları Arasında Entegrasyon (Tetkik Listesi Güncelleme)
 
 DAĞITIM YERLERİNE
 
@@ -42,3 +38,11 @@ Bakan a.
 Halk Sağlığı Genel Müdürü
 
 Ek: Tetkik Listesi ve SUT Kodları
+
+Dağıtım:
+
+Gereği:
+81 İl Valiliğine (İl Sağlık Müdürlüğü)
+
+Bilgi:
+A PLANI (Merkez Teşkilat ve Bağlı Kuruluşlar)

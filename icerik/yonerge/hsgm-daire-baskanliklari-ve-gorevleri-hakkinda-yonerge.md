@@ -208,7 +208,7 @@ m) Genişletilmiş Bağışıklama Programı kapsamında oluşturulan bilim kuru
 
 a) Birinci basamak sağlık kuruluşlarının coğrafi erişim ve nüfus kapsayıcılığı göstergelerini belirlemek, nüfus ve hizmet ihtiyacı öngörülerine dayalı orta ve uzun vadeli tesis gereksinimini değerlendirmek.
 
-b) Hizmet binası ihtiyacı olan sağlıklı hayat merkezleri, aile sağlığı merkezleri, sağlık evleri gibi birinci basamak sağlık kuruluşlarının yerlerinin tespitini yapmak, illerden gelen yatırım taleplerini değerlendirerek oluşturulacak Genel Müdürlük görüşünü Bakanlığın ilgili birimine bildirmek.
+b) Hizmet binası ihtiyacı olan sağlıklı hayat merkezleri, aile sağlığı merkezleri, sağlık evleri gibi birinci basamak sağlık kuruluşlarının yerlerinin tespitini yapmak, illerden gelen yatırım taleplerini değerlendirerek oluşturulacak Genel Müdürlük görüşünü Bakanlığın ilgili birimlerine bildirmek.
 
 c) Birinci basamak sağlık kuruluşlarının hizmet sunumuna ilişkin asgari fiziki ve işlevsel ihtiyaçları ile erişilebilirlik ve enfeksiyon kontrolüne uygun tasarım ölçütlerini belirlemek, yapı teknik standartlarına ilişkin Genel Müdürlük görüşünü ilgili hizmet birimleri ile koordineli olarak oluşturmak, uygulanmasını izlemek.
 
@@ -483,7 +483,7 @@ m) Ulusal Kanser Danışma Kurulunun sekretarya iş ve işlemlerini yürütmek, 
 
 a) Genel Müdürlük bütçesinin hazırlık, uygulama ve izleme süreçlerine ilişkin iş ve işlemleri ilgili hizmet birimleri ile koordineli olarak yürütmek.
 
-b) Genel Müdürlüğün mal ve hizmet alımları ile ilgili daire başkanlıklarınca teknik kapsamı belirlenen araştırma ve geliştirme çalışmaları, yurt içi ve yurt dışı kaynaklı hibe, kredi ve Dünya Bankası dâhil projeler kapsamında gerçekleştirilecek alımların; ayrıca Genel Müdürlük laboratuvarlarının kit, cihaz, serum, antiserum, deney hayvanı ve sarf malzemesi gereksinimleri ile ulusal programlar kapsamında merkezi olarak sağlanması gereken aşı, antiserum, ilaç, kit ve benzeri malzemelerin ihale, satın alma, muayene ve kabulü ile ödemeye esas iş ve işlemlerini yürütmek.
+b) Genel Müdürlüğün mal ve hizmet alımları ile ilgili daire başkanlıklarınca teknik kapsamı belirlenen araştırma ve geliştirme çalışmaları, yurt içi ve yurt dışı kaynaklı hibe, kredi ve Dünya Bankası dâhil projeler kapsamında gerçekleştirilecek alımların; ayrıca Genel Müdürlük laboratuvarlarının kit, cihaz, serum, antiserum, deney hayvanı ve sarf malzemesi gereksinimleri ile ulusal programlar kapsamında merkezî olarak sağlanması gereken aşı, antiserum, ilaç, kit ve benzeri malzemelerin ihale, satın alma, muayene ve kabulü ile ödemeye esas iş ve işlemlerini yürütmek.
 
 c) İlgili daire başkanlıklarınca belirlenen program ve hizmet ihtiyaçları ile iletilen stok, tüketim ve miat verilerini esas alarak daire başkanlıklarından ve illerden gelen mal ve hizmet taleplerini standart ürün tanımları, bütçe imkânları ve program öncelikleri çerçevesinde değerlendirmek ve satın alma planına dönüştürmek.
 
@@ -537,9 +537,7 @@ m) Görev alanına giren konularda ulusal ve uluslararası gelişmeleri inceleme
 
 #### Laboratuvarlar Daire Başkanlığı
 
-**MADDE 18 –** (1) Genel Müdürlüğün yetki ve sorumluluğunda yer alan laboratuvarlara
-
-ilişkin Laboratuvarlar Daire Başkanlığının görevleri şunlardır:
+**MADDE 18 –** (1) Genel Müdürlüğün yetki ve sorumluluğunda yer alan laboratuvarlara ilişkin Laboratuvarlar Daire Başkanlığının görevleri şunlardır:
 
 a) Halk sağlığını tehdit eden ve insanlarda hastalığa yol açan bakteriyel, viral, paraziter ve mantar kaynaklı etkenlerin klinik ve klinik dışı örneklerden tanı, doğrulama, tiplendirme ve ileri karakterizasyonuna yönelik incelemeleri referans laboratuvarları düzeyinde yapmak, bu alandaki laboratuvar kapasitesini geliştirmek ve elde edilen bulguların epidemiyolojik verilerle birlikte değerlendirilmesini ilgili daire başkanlıkları ile koordineli olarak sağlamak.
 
@@ -599,9 +597,7 @@ y) Laboratuvar hizmetlerine ilişkin performans göstergelerini belirlemek, faal
 
 #### Proje Yönetimi, Araştırma ve Geliştirme Daire Başkanlığı
 
-**MADDE 19 –** (1) Proje Yönetimi, Araştırma ve Geliştirme Daire Başkanlığının görevleri
-
-şunlardır:
+**MADDE 19 –** (1) Proje Yönetimi, Araştırma ve Geliştirme Daire Başkanlığının görevleri şunlardır:
 
 a) Genel Müdürlüğün görev alanına giren projelerin geliştirilmesi ve teknik olarak yürütülmesine ilişkin koordinasyonu sağlamak, yurt içi ve yurt dışı kaynaklı projelerde Genel Müdürlüğün sorumluluğundaki proje, bileşen veya faaliyetlerin ilerlemesini, risklerini ve sonuçlarını ilgili daire başkanlıklarıyla birlikte izlemek, bunlara ilişkin raporları hazırlamak ve projede belirlenen görev dağılımına göre fon sağlayıcıya sunmak veya sunulmak üzere ilgili birime iletmek.
 

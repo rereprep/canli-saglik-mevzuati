@@ -71,7 +71,7 @@ Kurum Başkanı
 
 OLUR
 …/…/2013
-Prof. Dr. Nihat TOSUN
+Prof. Dr. Nihat Tosun
 Müsteşar
 
 EKLER:
@@ -97,7 +97,7 @@ a) Kurum veya kuruluşun eğitim sorumlusu ve Başkanlıkça eğitim için göre
 
 b) Eğitim programı sonunda başarılı olan katılımcılar için eğitimi düzenleyen kurum veya kuruluşlar tarafından hazırlanan ve bir örneği Ek-2'de yer alan katılımcı belgeleri,
 
-eğitimin bitiş tarihini takip eden 15 gün içerisinde eğitimi yapan ilgili kurum veya kuruluş tarafından Başkanlığa gönderilir.
+Eğitimin bitiş tarihini takip eden 15 gün içerisinde eğitimi yapan ilgili kurum veya kuruluş tarafından Başkanlığa gönderilir.
 
 3- Tütün bağımlılığı tedavisi eğitimi programında başarılı olanlara Türkiye Halk Sağlığı Kurumu Başkanlığınca onaylanmış Katılımcı Belgesi verilir.
 
@@ -404,7 +404,9 @@ yerine getirilir.
 **4. Eğitim Materyalleri ve Değerlendirme Süreci**
 
 - Eğitim programına ait sunumlar ve sınav soruları, eğitim öncesinde Bakanlığımız tarafından İl Sağlık Müdürlüklerine gönderilecektir.
-- Yerinde eğitim sırasında; imza föyü katılımcılar tarafından imzalanacaktır. Eğitim ve eğitimci değerlendirme formları da katılımcılarca doldurulacaktır.
+- Yerinde eğitim sırasında;
+  - İmza föyü katılımcılar tarafından imzalanacaktır.
+  - Eğitim ve eğitimci değerlendirme formları da katılımcılarca doldurulacaktır.
 - Eğitimin ardından, sınav kağıtları, imza föyü ve değerlendirme formları, Daire Başkanlığımıza gönderilecektir.
 
 **5. Sertifika Süreci**
@@ -417,7 +419,9 @@ yerine getirilir.
 - Kamu kurum ve kuruluşlarında görev yapan sağlık personeli, doğrudan USES sistemi üzerinden eğitime giriş yapabilecektir.
 - Özel sağlık kurumlarında çalışan personelin sisteme tanımlamaları, görevlendirilen koordinatörler tarafından yapılacaktır.
 - Koordinatörler, özel sağlık çalışanlarının T.C. kimlik numaralarını temin ederek https://egitimadmin.saglik.gov.tr/ adresinden tanımlama işlemlerini gerçekleştirecektir.
-- Eğitime tanımlanan personel, https://egitim.saglik.gov.tr/ adresinden e-Devlet girişi yaparak önce profil bilgilerini güncelleyecek, ardından TUBATEB eğitimine erişim sağlayacaktır.
+- Eğitime tanımlanan personel, https://egitim.saglik.gov.tr/ adresinden e-Devlet girişi yaparak:
+  - Önce profil bilgilerini güncelleyecek,
+  - Ardından TUBATEB eğitimine erişim sağlayacaktır.
 - Tüm katılımcıların, durum raporlarında ve eğitim katılımcı listelerinde görünebilmeleri için profil güncelleme işlemini tamamlamış ve eğitime giriş yapmış olmaları gerekmektedir.
 
 ## İLGİLİ YAZI: KOORDİNATÖR LİSTESİ (23.06.2025)

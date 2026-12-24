@@ -18,8 +18,6 @@ SAĞLIK BAKANLIĞI
 
 Sağlık Hizmetleri Genel Müdürlüğü
 
-Geleneksel, Tamamlayıcı, Alternatif Tıp Uygulamaları Daire Başkanlığı
-
 Sayı : 77979112/
 
 Konu : Geleneksel ve Tamamlayıcı Tıp Uygulamaları Yönetmeliği
@@ -34,17 +32,11 @@ Uygulama merkezleri sadece yetkilendirildiği Yönetmelik’te belirlenen uygula
 
 3) Bakanlıkça izin verilen uygulama merkezi veya üniteler, mezkur Yönetmelik’in Ek-3 ünde yer alan uygulamaları Bakanlıktan izin almak kaydıyla yapabilecektir. Uygulama merkezi veya ünitelerin, Ek-3’te yer alan her yeni uygulama için Bakanlıktan ayrı ayrı izin almaları zorunludur. Ünitelerde, Ek-3’te sayılı listede, ünitelerde yapılabileceği belirtilen uygulamalardan başka işlem yapılamaz. Uygulama merkezleri ise, Ek-3’te sayılı listede üniteler ve uygulama merkezleri tarafından yapılabileceği belirtilen uygulamaların tümünü yapabilecektir.
 
-Uygulamalar Yönetmelik’e göre, Bakanlıkça yetkilendirilmiş ünite ile uygulama merkezlerinde ve ilgili alanda “uygulama sertifikası” bulunan tabip ve sadece diş hekimliği alanında olmak üzere diş tabibi tarafından yapılabilecektir. Uygulama merkezleri ve üniteler Bakanlıkça tescil edilmiş sertifikaya sahip tabip veya yetkili olduğu alanlarda diş tabibinin sorumluluğunda faaliyet gösterebilecektir. Ancak başvuru sırasında uygulamaya yetkili sertifika sahibi tabip veya diş tabibi bulunmayan sağlık kuruluşlarına uygulamalar ile ilgili izin verilmeyecektir. Başvuru sırasında uygulamaya yetkili sertifika sahibi tabip veya diş tabibi bulunmayan sağlık kuruluşlarının başvuruları İl Sağlık Müdürlüğünce reddedilecektir. Uygulama merkezi veya ünite açmak isteyen kamu ve özel hukuk tüzel kişileri ile gerçek kişilere ait sağlık kuruluşları mezkur Yönetmelik ekinde yer alan Ek-1’deki belgelerle birlikte İl Sağlık Müdürlüğüne başvuracaktır.
+Uygulamalar Yönetmelik’e göre, Bakanlıkça yetkilendirilmiş ünite ile uygulama merkezlerinde ve ilgili alanda “uygulama sertifikası” bulunan tabip ve sadece diş hekimliği alanında olmak üzere diş tabibi tarafından yapılabilecektir. Uygulama merkezleri ve üniteler Bakanlıkça tescil edilmiş sertifikaya sahip tabip veya yetkili olduğu alanlarda diş tabibinin sorumluluğunda faaliyet gösterebilecektir. Ancak başvuru sırasında uygulamaya yetkili sertifika sahibi tabip veya diş tabibi bulunmayan sağlık kuruluşlarına uygulamalar ile ilgili izin verilmeyecektir. Başvuru sırasında uygulamaya yetkili sertifika sahibi tabip veya diş tabibi bulunmayan sağlık kuruluşlarının başvuruları İl Sağlık Müdürlüğünce reddedilecektir.
 
-4) Başvuru üzerine; İl Sağlık Müdürlüğü yerinde inceleme yaparak proje inceleme raporu ve müşterek teknik rapor tanzim edecektir. Ek-1’de belirtilen başvuru belgelerinin birer sureti
+Uygulama merkezi veya ünite açmak isteyen kamu ve özel hukuk tüzel kişileri ile gerçek kişilere ait sağlık kuruluşları mezkur Yönetmelik ekinde yer alan Ek-1’deki belgelerle birlikte İl Sağlık Müdürlüğüne başvuracaktır.
 
-T.C.
-
-SAĞLIK BAKANLIĞI
-
-Sağlık Hizmetleri Genel Müdürlüğü
-
-Geleneksel, Tamamlayıcı, Alternatif Tıp Uygulamaları Daire Başkanlığı
+4) Başvuru üzerine; İl Sağlık Müdürlüğü yerinde inceleme yaparak proje inceleme raporu ve müşterek teknik rapor tanzim edecektir. Ek-1’de belirtilen başvuru belgelerinin birer sureti onaylanarak üst yazı ile veya EBYS’ye geçmiş illerde EBYS üzerinden Bakanlığımıza gönderilecektir. Belgelerin aslı İl Sağlık Müdürlüklerinde muhafaza edilecektir.
 
 5) Başvuru yapan kamu ve özel hukuk tüzel kişileri ile gerçek kişilere ait sağlık kuruluşlarının başvuru dilekçelerinde “Uygulama merkezi açma, ünite açma veya sertifikalı eğitim verme yetkisi” talepleri açık şekilde belirtilecektir. Dilekçede talep edilmeyen bir yetki için herhangi bir işlem tesis edilmeyecektir.
 
@@ -56,21 +48,13 @@ Geleneksel, Tamamlayıcı, Alternatif Tıp Uygulamaları Daire Başkanlığı
 
 9) “Uygulama merkezi açma, ünite açma veya sertifikalı eğitim verme yetkisi” taleplerinin tamamı Valilik tarafından, değerlendirilmek üzere Bakanlığa gönderilecektir.
 
-10) Valilik aracılığıyla Bakanlığımıza gönderilen başvurular; bilim komisyonuna sunulacaktır. Bakanlıkça izin verilen Uygulama merkezi veya ünite açma başvuruları, Bakanlıkça yapılacak bildirim üzerine sağlık kuruluşunun faaliyet izin belgesine veya ruhsatına yapabileceği uygulamalar işlenecektir. Her bir uygulama için ayrı ayrı başvurulabileceği gibi birden fazla uygulama için eğer şartlar mevcut ise tek bir başvuru da yapabilecektir. Özel Hastane Faaliyet İzin Belgesi II- Müdürlükçe düzenlenecek bölüm “Hastane Bünyesinde Ruhsatlandırılan Diğer Tıbbi Birim ve Merkezler” kısmına İl sağlık müdürlüğü tarafından işlenecektir. Tıp Merkezi, Poliklinik ve Muayenehanelerin ise faaliyet izin belgesine işlenecektir. Bakanlıkça izin verildikten sonra kamu tüzel kişilerine ait ruhsata işlenmesi işlemi Bakanlığımızca yerine getirilecek olup İl Sağlık Müdürlüklerince herhangi bir işlem yapılmayacaktır.
+10) Valilik aracılığıyla Bakanlığımıza gönderilen başvurular; bilim komisyonuna sunulacaktır.
+
+Bakanlıkça izin verilen Uygulama merkezi veya ünite açma başvuruları, Bakanlıkça yapılacak bildirim üzerine sağlık kuruluşunun faaliyet izin belgesine veya ruhsatına yapabileceği uygulamalar işlenecektir. Her bir uygulama için ayrı ayrı başvurulabileceği gibi birden fazla uygulama için eğer şartlar mevcut ise tek bir başvuru da yapabilecektir. Özel Hastane Faaliyet İzin Belgesi II- Müdürlükçe düzenlenecek bölüm “Hastane Bünyesinde Ruhsatlandırılan Diğer Tıbbi Birim ve Merkezler” kısmına İl sağlık müdürlüğü tarafından işlenecektir. Tıp Merkezi, Poliklinik ve Muayenehanelerin ise faaliyet izin belgesine işlenecektir. Bakanlıkça izin verildikten sonra kamu tüzel kişilerine ait ruhsata işlenmesi işlemi Bakanlığımızca yerine getirilecek olup İl Sağlık Müdürlüklerince herhangi bir işlem yapılmayacaktır.
 
 11) Sağlık kuruluşunun yetki aldığı bir uygulama ile ilgili yetkisini kaybetmesi veya uygulamanın yapılmasından vazgeçilmesi veya uygulama merkezi/ünitenin kapatılması gibi bir durumlarda İl Sağlık Müdürlüğüne mesul müdür veya kuruluş yetkilisi tarafından 5 iş günü içerisinde bildirim yapılması gerekmektedir. Bildirim üzerine İl sağlık müdürlüğünce özel sağlık kuruluşlarının faaliyet izin belgesin veya ruhsatından çıkarılması, kamu kuruluşları için ise Bakanlığa üst yazı ile bildirilmesi gerekir.
 
-12) Ünite ve uygulama merkezinde, yapılan tüm uygulamalar ile ilgili olarak hastalara ait hasta dosyası hazırlanır. Yapılan uygulamalara bağlı olarak hastalarda ortaya çıkan her türlü istenmeyen etki, her ay düzenli olarak İl Sağlık Müdürlüğüne bildirilir ve bu bilgiler
-
-T.C.
-
-SAĞLIK BAKANLIĞI
-
-Sağlık Hizmetleri Genel Müdürlüğü
-
-Geleneksel, Tamamlayıcı, Alternatif Tıp Uygulamaları Daire Başkanlığı
-
-Bakanlığa gönderilir. Uygulamalar için 1/8/1998 tarihli ve 23420 sayılı Resmî Gazete’de yayımlanan Hasta Hakları Yönetmeliği’ne uygun “Bilgilendirme ve Rıza Formu” hazırlanır ve uygulama yapılacak tüm hastalardan rıza alınır.
+12) Ünite ve uygulama merkezinde, yapılan tüm uygulamalar ile ilgili olarak hastalara ait hasta dosyası hazırlanır. Yapılan uygulamalara bağlı olarak hastalarda ortaya çıkan her türlü istenmeyen etki, her ay düzenli olarak İl Sağlık Müdürlüğüne bildirilir ve bu bilgiler Bakanlığa gönderilir. Uygulamalar için 1/8/1998 tarihli ve 23420 sayılı Resmî Gazete’de yayımlanan Hasta Hakları Yönetmeliği’ne uygun “Bilgilendirme ve Rıza Formu” hazırlanır ve uygulama yapılacak tüm hastalardan rıza alınır.
 
 13) Mezkur Yönetmelik kapsamındaki sertifikalı eğitimler, 4/2/2014 tarihli ve 28903 sayılı Resmî Gazete’de yayımlanan Sağlık Bakanlığı Sertifikalı Eğitim Yönetmeliği kapsamında, Bakanlıkça eğitim vermek üzere yetkilendirilmiş merkezler tarafından verilir.
 
@@ -98,14 +82,7 @@ EKLER: 1- Muayenehane Ünite Yetki Belgesi
 
 DAĞITIM:
 
-Gereği 81 İl Valiliği (İl Sağlık Müdürlükleri)
-
-T.C.
-
-SAĞLIK BAKANLIĞI
-
-Sağlık Hizmetleri Genel Müdürlüğü
-
-Geleneksel, Tamamlayıcı, Alternatif Tıp Uygulamaları Daire Başkanlığı
+Gereği
+81 İl Valiliği (İl Sağlık Müdürlükleri)
 
 Ek için resmî kaynağa bakınız.

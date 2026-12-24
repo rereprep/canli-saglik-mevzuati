@@ -23,16 +23,18 @@ Konu : Öğrenci Stajlarına İlişkin Usul ve Esaslar
 
 BAŞKANLIK MAKAMINA
 
-Kurumumuz merkez ve taşra teşkilatlarında staj yapacak ortaöğretim ve yükseköğretim öğrencilerinin stajlarına ilişkin usul ve esaslar hazırlanmıştır. Uygun görüldüğü takdirde; ekte sunulan Kurumumuz Merkez ve Taşra Teşkilatında Yapılacak Öğrenci Stajlarına İlişkin Usul ve Esasların uygulamaya konulmasını tensiplerinize arz ederim.
+Kurumumuz merkez ve taşra teşkilatında staj yapacak ortaöğretim ve yükseköğretim öğrencilerinin stajlarına ilişkin usul ve esaslar hazırlanmıştır.
+
+Uygun görüldüğü takdirde; ekte sunulan Kurumumuz Merkez ve Taşra Teşkilatında Yapılacak Öğrenci Stajlarına İlişkin Usul ve Esasların uygulamaya konulmasını tensiplerinize arz ederim.
 
 Ek:
 1- Öğrenci Stajlarına İlişkin Usul ve Esaslar (2 sayfa, 25 Madde).
 2- Stajyer Öğrenci Başvuru Formu (2 adet).
 
 Uygun görüşle arz ederim.
+…/05/2015
 
 [?]
 
 OLUR
-
-[?]
+…/05/2015

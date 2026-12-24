@@ -33,7 +33,11 @@ GENELGE
 
 Bakanlığımıza bağlı yataklı tedavi kurumlarında yapılan inceleme sonucu düzenlenen inceleme raporları ve Bakanlığımıza ulaşan bilgilerden, tedavi amacıyla hastanelere başvuran acil hastalardan, ilk müdahalesi yapılarak durumunun ağır olması sebebiyle daha donanımlı bir hastaneye sevk edilmesi zorunlu görülenlerin sevki için koordinasyon sağlanan hastane yöneticilerinin;
 
--Hastanede mevcut olması ve kullanılır olmasına rağmen boş yatak olmadığı, -Branşında yeterli uzman hekim bulunmadığı, -Cihazlarının arızalı olduğu vb. gerekçelerle hastayı kabul etmeyerek geri çevirdikleri ve bunun sonucu olarak da olumsuz sonuçlara sebebiyet verdikleri anlaşılmaktadır.
+-Hastanede mevcut olması ve kullanılır olmasına rağmen boş yatak olmadığı,
+
+-Branşında yeterli uzman hekim bulunmadığı,
+
+-Cihazlarının arızalı olduğu vb. gerekçelerle hastayı kabul etmeyerek geri çevirdikleri ve bunun sonucu olarak da olumsuz sonuçlara sebebiyet verdikleri anlaşılmaktadır.
 
 İlgi Genelgemizle acil hizmetlerde yatakların nasıl kullanılacağı konusunda düzenleme yapılması ve bu hususlara hassasiyetle uyulması istenmiştir.
 
@@ -55,9 +59,11 @@ EKLER:
 
 Dağıtım:
 
-81 İl Valiliğine 73 - 434 42 58 Not : Cevabi yazılarınızda yazımızın tarih ve sayısı ile dosya numaralarını belirtiniz.
+81 İl Valiliğine
 
-.......................................................................... HASTANESİ ACİL KOMUTA MERKEZİNE YATAK BİLDİRİM FORMU
+.......................................................................... HASTANESİ
+
+ACİL KOMUTA MERKEZİNE YATAK BİLDİRİM FORMU
 
 İli :
 
@@ -65,9 +71,21 @@ Kurumu :
 
 Form Bildirim Saati :
 
-YATAK TIBBİ CİHAZ
+| YATAK |  |  |  | TIBBİ CİHAZ |  |
+| --- | --- | --- | --- | --- | --- |
+| Hasta Yatağı | Sayısı | Yoğun Bakım Yatağı | Sayısı | Faal Cihaz Adı | Sayısı |
+| Toplam Hasta Yatağı |  | Toplam Yoğun Bakım Yatağı |  | Ventilatör |  |
+| Toplam Boş Yatak |  | Toplam Boş Yoğun Bak.Yat. |  | Magnetik Rezonans |  |
+| Yatan Hasta |  | Yoğun Bakımda Yatan Hasta |  | Bilgisayarlı Tomografi |  |
+|  |  | Yenidoğan Y.Bak.Boş Küvöz |  | Ultrasonografi |  |
 
-Hasta Yatağı Sayısı Yoğun Bakım Yatağı Sayısı Faal Cihaz Adı Sayısı Toplam Hasta Yatağı Toplam Yoğun Bakım Yatağı Ventilatör Toplam Boş Yatak Toplam Boş Yoğun Bak.Yat. Magnetik Rezonans Yatan Hasta Yoğun Bakımda Yatan Hasta Bilgisayarlı Tomografi Yenidoğan Y.Bak.Boş Küvöz Ultrasonografi Uygundur İdari Nöbetçi Hekim Tarih - İmza veya Baştabip Yardımcısı Not :
+İdari Nöbetçi Hekim veya Baştabip Yardımcısı
+
+Uygundur
+
+Tarih - İmza
+
+Not :
 
 1- Form elektronik ortamda her gün akşam 16.00 ve sabah 08.00 saatlerinde sorumlusu tarafından Acil Komuta Merkezine bildirilecektir.
 

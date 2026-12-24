@@ -11,27 +11,21 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-DAİRE BAŞKANLIĞI
-
 T.C.
 
-SAĞLIK BAKANLIĞI 297703366
+SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-21001706-131.10.02-297703366 11.12.2025
 
-Konu : Kızamık, Kızamıkçık ve Konjenital
-
-Kızamıkçık Sendromu sürveyansı Ortak
+Konu : Kızamık, Kızamıkçık ve Konjenital Kızamıkçık Sendromu sürveyansı Ortak E-posta Hesabı Hk.
 
 DAĞITIM YERLERİNE
 
 Dünya Sağlık Örgütü (DSÖ) Avrupa Bölgesi’nin kızamık eliminasyon hedefine uyum doğrultusunda ülkemizde 2002 yılından itibaren Kızamık Eliminasyon Programı yürütülmektedir. “Kızamık ve Kızamıkçığın Eliminasyonu ile Konjenital Kızamıkçık Sendromu’nun Önlenmesi Programı” kapsamında; Türkiye’de kızamık ve kızamıkçığın elimine edilmesi, konjenital kızamıkçık sendromunun önlenmesi ve bu durumun sürdürülebilirliğinin sağlanması amaçlanmaktadır.
 
-Aşı ile Önlenebilir Hastalıklar ve Bağışıklama Dairesi Genişletilmiş Bağışıklama Programı (GBP)
-
-Hastalık Kontrol Programları Birimi tarafından yürütülen Kızamık, Kızamıkçık ve Konjenital Kızamıkçık Sendromu sürveyansı kapsamında, illerden iletilen bildirimler, saha raporları ve laboratuvar sonuçları hâlihazırda sorumlu personelin bireysel “@saglik.gov.tr” uzantılı e-posta adreslerine gönderilmektedir.
+Aşı ile Önlenebilir Hastalıklar ve Bağışıklama Dairesi Genişletilmiş Bağışıklama Programı (GBP) Hastalık Kontrol Programları Birimi tarafından yürütülen Kızamık, Kızamıkçık ve Konjenital Kızamıkçık Sendromu sürveyansı kapsamında, illerden iletilen bildirimler, saha raporları ve laboratuvar sonuçları hâlihazırda sorumlu personelin bireysel “@saglik.gov.tr” uzantılı e-posta adreslerine gönderilmektedir.
 
 Sürveyans çalışmalarının birden fazla personel tarafından yürütülmesi nedeniyle bildirimlerin farklı kişilere yönlendirilebildiği görülmekte olup, iş akışının düzenli, koordineli ve izin dönemlerinde kesintisiz biçimde sürdürülebilmesi için yazışmaların tek bir iletişim kanalı üzerinden toplanmasına ihtiyaç duyulmuştur.
 
@@ -57,7 +51,9 @@ b) Ön değerlendirme/bilgi notları
 
 a) Seroloji ve PCR sonuçları
 
-b) Numune yetersizliği/tekrarı talepleri için kullanılmak üzere **hsgm.kizamik@saglik.gov.tr** adlı ortak e-posta adresi oluşturulmuştur. Söz konusu e-posta adresinin, ilinizde birinci, ikinci ve üçüncü basamak sağlık kuruluşlarında sürveyans faaliyetlerinde görev yapan ilgili personele duyurulması hususunda;
+b) Numune yetersizliği/tekrarı talepleri için
+
+kullanılmak üzere **hsgm.kizamik@saglik.gov.tr** adlı ortak e-posta adresi oluşturulmuştur. Söz konusu e-posta adresinin, ilinizde birinci, ikinci ve üçüncü basamak sağlık kuruluşlarında sürveyans faaliyetlerinde görev yapan ilgili personele duyurulması hususunda;
 
 Gereğini rica ederim.
 

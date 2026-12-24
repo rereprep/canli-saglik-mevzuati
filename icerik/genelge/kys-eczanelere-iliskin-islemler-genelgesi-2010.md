@@ -20,7 +20,9 @@ GENELGE
 
 2010/ 47
 
-Eczanelerin açılış, nakil, devir ve ruhsat iptali işlemleri; 13/10/1992 tarih ve 21374 sayılı Resmi Gazete’de yayımlanan Eczaneler ve Eczane Hizmetleri Hakkında Yönetmeliğin 6 ve 7. maddelerinde değişiklik öngören ve 09/03/2003 tarih ve 25043 sayılı Resmi Gazete’de yayımlanan Yönetmelik değişikliği gereği Valilikler / İl Sağlık Müdürlüklerine devredilmiştir. Eczaneler ve Eczane Hizmetleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik 23/06/2010 tarihli ve 27620 sayılı Resmi Gazete’de yayımlanarak yürürlüğe girmiştir. İlgili Yönetmelik ile mevcut Yönetmeliğin 5/h maddesinde değişiklik yapılması sebebiyle muvazaa değerlendirmesine ilişkin kısım değiştirilerek eczanelere ilişkin iş ve işlemler yönünden güncelleme yapılması gerekliliği doğmuştur. Eczaneler ve Eczane Hizmetleri Hakkında Yönetmelik gereği yeni eczane açılması devir veya nakil ve eczaneler ile ilgili diğer işlemler için müracaat İl Sağlık Müdürlüklerine yapılacaktır. İl Sağlık Müdürlüklerince alınan müracaatta öncelikle ilk değerlendirme yapılacak ve eksik olan belge var ise tamamlatılmasını müteakip, oda üyelik kaydı, kroki onayı ve muvazaa değerlendirmesi için eczanenin bağlı bulunduğu Bölge Eczacı Odasına gönderilecektir.
+Eczanelerin açılış, nakil, devir ve ruhsat iptali işlemleri; 13/10/1992 tarih ve 21374 sayılı Resmi Gazete’de yayımlanan Eczaneler ve Eczane Hizmetleri Hakkında Yönetmeliğin 6 ve 7. maddelerinde değişiklik öngören ve 09/03/2003 tarih ve 25043 sayılı Resmi Gazete’de yayımlanan Yönetmelik değişikliği gereği Valilikler / İl Sağlık Müdürlüklerine devredilmiştir. Eczaneler ve Eczane Hizmetleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik 23/06/2010 tarihli ve 27620 sayılı Resmi Gazete’de yayımlanarak yürürlüğe girmiştir. İlgili Yönetmelik ile mevcut Yönetmeliğin 5/h maddesinde değişiklik yapılması sebebiyle muvazaa değerlendirmesine ilişkin kısım değiştirilerek eczanelere ilişkin iş ve işlemler yönünden güncelleme yapılması gerekliliği doğmuştur.
+
+Eczaneler ve Eczane Hizmetleri Hakkında Yönetmelik gereği yeni eczane açılması devir veya nakil ve eczaneler ile ilgili diğer işlemler için müracaat İl Sağlık Müdürlüklerine yapılacaktır. İl Sağlık Müdürlüklerince alınan müracaatta öncelikle ilk değerlendirme yapılacak ve eksik olan belge var ise tamamlatılmasını müteakip, oda üyelik kaydı, kroki onayı ve muvazaa değerlendirmesi için eczanenin bağlı bulunduğu Bölge Eczacı Odasına gönderilecektir.
 
 Bölge Eczacı Odası tarafından yapılacak işlemlerle ilgili olarak;
 
@@ -44,11 +46,17 @@ Prof.Dr. Nihat TOSUN
 
 Bakan a.
 
-Müsteşar EKİ:Liste (6 sayfa)
+Müsteşar
+
+EKİ:Liste (6 sayfa)
 
 DAĞITIM:
 
-81 İl Valiliği Türk Eczacıları Birliği Merkez Heyeti YENİ ECZANE AÇILIşINDA GEREKLİ BELGELER
+81 İl Valiliği
+
+Türk Eczacıları Birliği Merkez Heyeti
+
+YENİ ECZANE AÇILIŞINDA GEREKLİ BELGELER
 
 A. Müracaat Sırasında Eczacıdan İstenilecek Belgeler:
 
@@ -190,7 +198,9 @@ NOT:
 
 B. Bölge Eczacı Odasından İstenilecek Belgeler:
 
-1- Oda üyelik kaydı VERESELİ ECZANE İşLEMLERİNDE GEREKLİ BELGELER
+1- Oda üyelik kaydı
+
+VERESELİ ECZANE İŞLEMLERİNDE GEREKLİ BELGELER
 
 A. Müracaat Sırasında Eczacıdan İstenilecek Belgeler:
 

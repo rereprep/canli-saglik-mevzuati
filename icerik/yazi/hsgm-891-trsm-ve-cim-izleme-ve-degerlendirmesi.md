@@ -15,7 +15,9 @@ T.C.
 
 SAĞLIK BAKANLIĞI
 
-Halk Sağlığı Genel Müdürlüğü Sayı : E-19831278-661.01
+Halk Sağlığı Genel Müdürlüğü
+
+Sayı : E-19831278-661.01
 
 Konu : TRSM ve ÇİM İzleme Değerlendirmesi
 

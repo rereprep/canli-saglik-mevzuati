@@ -9,7 +9,7 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-Başbakanlık Mevzuatı Geliştirme ve Yayın Genel Müdürlüğü 30.01.2015 03:15 10 Ekim 2012 ÇARŞAMBA **Resmî&Gazete** Sayı : 28437
+10 Ekim 2012 ÇARŞAMBA **Resmî Gazete** Sayı : 28437
 
 **BAKANLAR KURULU KARARI**
 
@@ -69,7 +69,7 @@ OKUL SÜTÜ PROGRAMI UYGULAMA ESASLARI HAKKINDA KARAR
 
 (4) Okul sütü sevkiyatları, il içinde il milli eğitim müdürlüklerinin organizasyonu ve kontrolünde yüklenici tarafından yapılır.
 
-Başbakanlık Mevzuatı Geliştirme ve Yayın Genel Müdürlüğü 30.01.2015 03:15 (5) UHT içme sütü; 17/12/2011 tarihli ve 28145 sayılı Resmî Gazete’de yayımlanan Gıda İşletmelerinin Kayıt ve Onay İşlemlerine Dair Yönetmelik kapsamında, ülke içinde UHT içme sütü üretimi yapan gıda işletmelerinden, 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanunu çerçevesinde temin edilir.
+(5) UHT içme sütü; 17/12/2011 tarihli ve 28145 sayılı Resmî Gazete’de yayımlanan Gıda İşletmelerinin Kayıt ve Onay İşlemlerine Dair Yönetmelik kapsamında, ülke içinde UHT içme sütü üretimi yapan gıda işletmelerinden, 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanunu çerçevesinde temin edilir.
 
 **Görev, sorumluluk ve organizasyon**
 

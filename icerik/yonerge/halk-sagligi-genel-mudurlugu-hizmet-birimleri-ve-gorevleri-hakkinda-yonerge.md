@@ -196,7 +196,7 @@ b) Toplu iskân, göç ve mülteci kabulü gibi durumlarda gereken sağlık hizm
 
 c) Toplu göç, iltica ve bunlara yönelik acil durumlarla ilgili sağlık hizmet planlarını hazırlamak, ihtiyaçları tespit ederek ilgili birimlerle koordinasyon içerisinde karşılanmasını temin etmek.
 
-ç) Ulusal, uluslararası kuruluşlar ve sivil toplum örgütlerinin göç sağlığı ve insani yardım faaliyetlerine katkı ve/veya katılım sağlamak, sivil toplum kuruluşlarının göç sağlığıyla ilgili yürüttüğü faaliyetleri koordine etmek, izlemek ve değerlendirmek.
+ç) Ulusal, uluslararası kuruluşlar ve sivil toplum örgütlerinin göç sağlığı ve insanî yardım faaliyetlerine katkı ve/veya katılım sağlamak, sivil toplum kuruluşlarının göç sağlığıyla ilgili yürüttüğü faaliyetleri koordine etmek, izlemek ve değerlendirmek.
 
 d) Görev ve sorumluluk alanıyla ilgili konularda veri toplamak, bu verilerin analiz ve raporlama çalışmalarını yapmak ve/veya yaptırmak.
 
@@ -334,7 +334,7 @@ m) **(Değişik 24/03/2023 tarihli ve E-43252159-010.04-212141014)** Sürveyans 
 
 n) **(Değişik 24/03/2023 tarihli ve E-43252159-010.04-212141014)** Uygulamalı epidemiyoloji eğitimleri ve eğitici eğitimleri yapmak.
 
-o) Erken Uyarı-Cevap ve Saha epidemiyolojisi konularında ulusal ve uluslararası bilimsel kurumlarla iş birliğini koordine etmek.
+o) Erken Uyarı-Cevap ve Saha Epidemiyolojisi konularında ulusal ve uluslararası bilimsel kurumlarla iş birliğini koordine etmek.
 
 ö) Genel Müdürlük içindeki tüm birimlere epidemiyoloji alanında destek sağlamak.
 
@@ -494,7 +494,7 @@ g) Toplum tabanlı kanser taramalarında aile hekimliği ve birinci basamak sağ
 
 ğ) Koruyucu kanser hizmetleri konusunda, halkın eğitimi için gerekli çalışmaları diğer kurum ve kuruluşlarla iş birliği içinde yürütmek, koordine etmek ve denetlemek, farkındalık ve sağlık okuryazarlık seviyesinin geliştirilmesini sağlamak.
 
-h) Kanserle ilgili her türlü istatistiki bilgilerin toplanması, araştırma ve incelemelerin yapılması, kalite ve tamlığının uluslararası kurallar doğrultusunda değerlendirilmesi faaliyetlerini yürütmek.
+h) Kanserle ilgili her türlü istatistikî bilgilerin toplanması, araştırma ve incelemelerin yapılması, kalite ve tamlığının uluslararası kurallar doğrultusunda değerlendirilmesi faaliyetlerini yürütmek.
 
 ı) Kanserojen veya kanserojen olduğu düşünülen etkenlerin insanlara etkilerini takip etmek, gerekli önleme çalışmalarını ilgili kurum ve kuruluşlarla birlikte yapmak ve kamuoyunu bilgilendirmek.
 
@@ -685,10 +685,7 @@ d) Aile hekimi ve aile sağlığı çalışanlarının ilgili dairelerle iş bir
 
 e) Aile Hekimliği Bilgi Sistemleri (AHBS) uygulamalarının güncelleme çalışmalarını ilgili birimlerle koordineli olarak yürütmek.
 
-f) Aile hekimliği uygulaması kapsamındaki sağlık kuruluşları ve hekimlerin rollerinde oluşan değişikliklerin değerlendirilmesi amacıyla izleme ve değerlendirme ölçüm metotlarının geliştirilmesi
-
-
-ve standardizasyonu için çalışmalar yapmak.
+f) Aile hekimliği uygulaması kapsamındaki sağlık kuruluşları ve hekimlerin rollerinde oluşan değişikliklerin değerlendirilmesi amacıyla izleme ve değerlendirme ölçüm metotlarının geliştirilmesi ve standardizasyonu için çalışmalar yapmak.
 
 g) Aile hekimliği uygulaması sürecinde ilgili verileri toplamak, incelemek, istatistik raporlama ve analiz faaliyetlerini yapmak.
 
@@ -751,7 +748,7 @@ a) Tüketici güvenliğine dair politikaların ve mevzuatın kanıta dayalı ola
 
 b) Genel Müdürlüğün görev alanıyla ilgili mevzuatta yer alan tüketici ürünlerinin sağlık etkileri yönüyle fiziksel, kimyasal, mikrobiyolojik ve toksikolojik analizleri (Değişik 24/03/2023 tarihli ve E-43252159-010.04-212141014) ile biyosidal ürün analizleri, kimyasal silah sözleşmesi ile ilişkili kimyasal maddelerin çevresel ve biyolojik örneklerdeki tanı ve doğrulamasına yönelik analizler ile "C" tipi muayene kuruluşu olarak akredite ve/veya yetkin olduğu testlerde performans nitelendirilmesi ölçümlerini referans laboratuvarları düzeyinde ilgili mevzuatlar çerçevesinde yapmak.
 
-c) **(Değişik 24/03/2023 tarihli ve E-43252159-010.04-212141014)** Tarama Programları kapsamında gerçekleştirilen laboratuvar hizmetlerini yürütmek, yürütülmesini sağlamak.
+c) **(Değişik 24/03/2023 tarihli ve E-43252159-010.04-212141014)** Tarama Programları kapsamında gerçekleştirilen laboratuvar hizmetlerini yürütmek, yürütülmesini sağlamak
 
 ç) Genel Müdürlüğün görev alanıyla ilgili mevzuatta yer alan tüketici ürünlerine ilişkin şikâyetlere, adli soruşturmalara yönelik analizleri yapmak ve görüş bildirmek.
 
@@ -765,7 +762,7 @@ g) Laboratuvar hizmetlerinin iyileştirilmesini ve geliştirilmesini sağlayacak
 
 ğ) Laboratuvarların izleme ve değerlendirme çalışmalarını yapmak, veri tabanı oluşturmak, rapor haline getirmek.
 
-h) Görev alanlarıyla ilgili analiz/üretim metotlarının geliştirilmesi, standardizasyonunun sağlanması için araştırma, geliştirme faaliyetlerini yürütmek.
+h) Görev alanlarıyla ilgili analiz/üretim metotlarının geliştirilmesi, standardizasyonunun sağlanması için araştırma, geliştirme faaliyetlerini yürütmek
 
 ı) Laboratuvarlarda kalite sistemlerinin kurulması ve kalite alt yapılarının güçlendirilmesi için gerekli desteği vermek, kalite sistemlerini ve akreditasyon süreçlerini izlemek, değerlendirmek ve bu konuda koordinasyonu sağlamak.
 
@@ -789,10 +786,7 @@ p) Kurumca yetkilendirilecek yüzme havuz suyu analizi yapan kamu/özel laboratu
 
 r) Laboratuvarların çalışma konularına yönelik rehber dökümanlar hazırlamak ve yayımlamak.
 
-s) Faaliyet alanlarıyla ilgili eğitim, sempozyum, panel, çalıştay, seminer vs. etkinlikleri
-
-
-düzenlemek ve düzenlenen ulusal ve uluslararası etkinliklere katkı sağlamak.
+s) Faaliyet alanlarıyla ilgili eğitim, sempozyum, panel, çalıştay, seminer vs. etkinlikleri düzenlemek ve düzenlenen ulusal ve uluslararası etkinliklere katkı sağlamak.
 
 #### (Değişik 19/07/2023- E-20986060-010.04-220260953) İdari İşler Dairesi Başkanlığı
 
@@ -806,7 +800,7 @@ c) Genel Müdürlükçe oluşturulan bilimsel kurullarda görevli kurul üyeleri
 
 ç) **(Değişik 19/07/2023- E-20986060-010.04-220260953)** Genel Müdürlüğün kreş hizmetlerini yürütmek.
 
-d) **(Değişik 19/07/2023- E-20986060-010.04-220260953)** Genel Müdürlüğün teknik, temizlik, sekreterlik ve güvenlik hizmetlerini koordine etmek.
+d) **(Değişik 19/07/2023- E-20986060-010.04-220260953)** Genel Müdürlüğün teknik, temizlik, sekreterlik ve güvenlik hizmetlerini koordine etmek
 
 e) **(Değişik 19/07/2023- E-20986060-010.04-220260953)** Sağlık müzesine ilişkin iş ve işlemleri yürütmek.
 
@@ -856,10 +850,7 @@ h) **(Değişik 18/11/2022 tarihli ve E-43252159-020-2915)** Maliyet analizlerin
 
 ı) **(Değişik 18/11/2022 tarihli ve E-43252159-020-2915)** Genel Müdürlüğün görev alanına giren konularda, Bakanlık ve bağlı kuruluşları ile iş birliği yaparak bilgi toplama, işleme ve paylaşma yetkisini mevzuata ve e-devlet uygulamalarına uygun olarak daha etkin ve hızlı biçimde yerine getirmek.
 
-i) **(Değişik 18/11/2022 tarihli ve E-43252159-020-2915)** Bakanlık ve bağlı kuruluşlarının ilgili
-
-
-birimleriyle iş birlıği yaparak Genel Müdürlüğün faaliyet alanlarında; sağlık verileri ile ülke düzeyinde sağlık hizmetlerine ilişkin veri ve bilgi akışını denetlemek, takip etmek ve önerilerde bulunmak.
+i) **(Değişik 18/11/2022 tarihli ve E-43252159-020-2915)** Bakanlık ve bağlı kuruluşlarının ilgili birimleriyle iş birliği yaparak Genel Müdürlüğün faaliyet alanlarında; sağlık verileri ile ülke düzeyinde sağlık hizmetlerine ilişkin veri ve bilgi akışını denetlemek, takip etmek ve önerilerde bulunmak.
 
 j) **(Değişik 18/11/2022 tarihli ve E-43252159-020-2915)** Genel Müdürlük tarafından üretilen istatistiklerin ulusal ve uluslararası standartlara uygunluğunu sağlamak.
 

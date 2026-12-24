@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-68289900-952.03.04-248919620 17.07.2024
 
-Konu : Göçmen Sağlığı Merkezleri Çalışma Usul
-
-ve Esasları Hakkında
+Konu : Göçmen Sağlığı Merkezleri Çalışma Usul ve Esasları Hakkında
 
 DAĞITIM YERLERİNE
 
@@ -35,9 +33,7 @@ Bakanlığımızca, Ülkemizde göçmen sayısının ve yoğunluğunun yüksek o
 
 4) Göçmen sağlığı merkezlerinde çalışanlar, proje kapsamında 4857 Sayılı İş Kanunu çerçevesinde belirli süreli iş sözleşmesi ile istihdam edilebilir.
 
-5) Göçmen sağlığı merkezinde Proje kapsamında çalışanlarının mobil sağlık, dış erişim ve sağlık okuryazarlığı kapsamındaki hizmetleri de sağlık hizmetlerinden sayılır ve haftalık mesai süresine dâhil edilir.
-
-Gerekli hallerde bu çalışmalar için esnek ve/veya fazla mesai süreleri uygulanarak planlamalar, 4857 sayılı İş Kanunu’nda belirlenen haftalık azami çalışma saatini aşmayacak şekilde yapılır.
+5) Göçmen sağlığı merkezinde Proje kapsamında çalışanlarının mobil sağlık, dış erişim ve sağlık okuryazarlığı kapsamındaki hizmetleri de sağlık hizmetlerinden sayılır ve haftalık mesai süresine dâhil edilir. Gerekli hallerde bu çalışmalar için esnek ve/veya fazla mesai süreleri uygulanarak planlamalar, 4857 sayılı İş Kanunu’nda belirlenen haftalık azami çalışma saatini aşmayacak şekilde yapılır.
 
 6) Göçmen sağlığı merkezinde proje kapsamında çalışanlar; deprem, sel felaketi ve salgın gibi olağandışı durumlarda çalışma saatlerine bağlı kalınmaksızın çalıştırılabilir.
 
@@ -45,9 +41,9 @@ Gerekli hallerde bu çalışmalar için esnek ve/veya fazla mesai süreleri uygu
 
 8) Geçici barınma merkezleri içerisinde sağlık hizmeti sunan göçmen sağlığı merkezlerinde yirmi dört saat esasına uygun olarak hizmet sunulur.
 
-9) Göçmen Sağlığı Merkezlerinde birim sorumlusu hekim olarak Sağlık Bakanlığı personeli görevlendirilir.
+9) Göçmen Sağlığı Merkezlerinde birim sorumlusu hekim olarak Sağlık Bakanlığı personeli görevlendirilir. Hekim sayısına bağlı olarak bir kaç merkezde görevlendirme yapılabilir.
 
-Hekim sayısına bağlı olarak bir kaç merkezde görevlendirme yapılabilir.
+10) Göçmen Sağlığı Merkezlerinde, Türkiye'de mesleğini icra etmeye yetkili olan hekimler e-Rapor Sistemi üzerinden Genel Tıbbi Değerlendirme bölümü ile sınırlı olacak şekilde durum bildirir tek hekim sağlık raporu düzenleyebilir. Merkezlerde Türkiye'de mesleğini icra etmeye yetkili hekim bulunmadığı durumlarda tek hekim raporu birim sorumlusu hekim tarafından düzenlenir.
 
 Bilgilerini ve gereğini arz/rica ederim.
 

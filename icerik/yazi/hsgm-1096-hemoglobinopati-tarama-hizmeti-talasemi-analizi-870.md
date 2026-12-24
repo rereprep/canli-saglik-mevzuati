@@ -1,6 +1,6 @@
 ---
 id: "hsgm-1096-hemoglobinopati-tarama-hizmeti-talasemi-analizi-870"
-baslik: "Hemoglobinopati Tarama Hizmeti (Talasemi Analizi)-870"
+baslik: "Hemoglobinopati Tarama Programı"
 tur: "yazi"
 tarih: "2025-10-31"
 sayi: "E-67414668-233.02-292423826"
@@ -30,7 +30,7 @@ Genel Müdürlüğümüzce yapılan çalışmalar ve illerden alınan geri bildi
 • Taramaya erkek eş adayından başlaması,
 • Erkek eş/eş adayının sonucunun şüpheli, taşıyıcı veya hasta çıkması durumunda kadın eş adayından numune alması,
 • Erkek eş adayı için istem yapılırken kadın eş adayının T.C. kimlik numarası ve iletişim bilgilerini de kaydetmesi,
-• Tarama testine ait tüm sonuçları Aile Hekimliği Bilgi Sistemine (AHBS) girerek e-Nabız’a göndermesi gerekmektedir.
+• Tarama testine ait tüm sonuçları Aile Hekimliği Bilgi Sistemine (AHBS) girerek e-Nabız’a göndermesi gerekmektedir
 
 Tarama programının "Evlilik Öncesi Hemoglobinopati Tarama Programı Saha Rehberi" ve ilgili talimatlar doğrultusunda yürütülmesinin sağlanması hususunda;
 

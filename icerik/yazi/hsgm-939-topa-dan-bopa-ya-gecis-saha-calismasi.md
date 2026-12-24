@@ -34,7 +34,7 @@ Yukarıda belirtilen sürecin, doğru işlemesi ve bu konudaki çalışmaların 
 
 Sürecin sağlıklı yürütüldüğünü gözlemlemek amacıyla, Ulusal düzeyde “Geçiş Yönetimi ve tOPA İmha Komitesi” ile “Ulusal Geçiş Doğrulama Komitesi” kurulmuştur. Geçişi doğrulayacak tek gösterge; soğuk zincirde “0” tOPA bulunması veya soğuk zincir dışında her seviyede (DSÖ Saha Rehberine göre) alınan tedbirler yerine getirilmiş ve torbalar içerisinde etiketlenmemiş (Örneğin, “Kullanmayınız/İmha şeklinde üzerleri yazılı olacak, vb..) tOPA bulunmamasıdır. Tüm kurumlarımızda bOPA ve 5’li karma aşı (içeriğinde IPA olduğundan dolayı) bulunmalıdır.
 
-Geçişin Doğrulanması için kurumumuzca belirlenecek bir tarih aralığında, örnekleme seçilecek iller düzeyinde yapılacak gözlem çalışmaları sonucu, oluşturulacak “Geçiş Doğrulama Raporu” DSÖ’ne iletilecektir.
+Geçişin Doğrulanması için, kurumumuzca belirlenecek bir tarih aralığında, örnekleme seçilecek iller düzeyinde yapılacak gözlem çalışmaları sonucu, oluşturulacak “Geçiş Doğrulama Raporu” DSÖ’ne iletilecektir.
 
 Sürecin hızlı, hatasız ve eksiksiz olarak yürütülmesi hususunda;
 Gereğini rica ederim.
@@ -60,7 +60,7 @@ Form 1: Bağımsız İzlem Veri Toplama Örnek Formu
 
 |  | Deponun yeri veya Adı | tOPA Soğuk zincirde (Var = 1 Yok = 0) | tOPA Soğuk zincir dışında “lütfen kullanmayınız” etiketli (Var = 1 Yok = 0) | bOPA Soğuk zincirde (Var = 1 Yok = 0) | 5’li karma aşı Soğuk zincirde (Var = 1 Yok = 0) | # İzlem sırasında flakonlar imha edilmiş veya imha edilmek için bekliyor | İmha yöntemi (Birden fazla kod kullanılabilir)* | Alınan Gerekli Tedbirler** (Birden fazla kod kullanılabilir) | Durum (süreç devam ediyor / tamamlanmış) | Eğer süreç devam ediyorsa, son tarih |
 |---|---|---|---|---|---|---|---|---|---|---|
-| A | B | C | D | E | F | H | I | J | K | L |
+|  | A | B | C | D | E | F | H | I | J | K |
 | 1 |  |  |  |  |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |  |  |  |  |
 | 3 |  |  |  |  |  |  |  |  |  |  |
@@ -71,7 +71,7 @@ Form 1: Bağımsız İzlem Veri Toplama Örnek Formu
 | 8 |  |  |  |  |  |  |  |  |  |  |
 | 9 |  |  |  |  |  |  |  |  |  |  |
 | 10 |  |  |  |  |  |  |  |  |  |  |
-| İzlemlenen TOPLAM DEPO SAYISI # |  |  |  |  |  |  |  |  |  |  |
+|  | İzlemlenen TOPLAM DEPO SAYISI # |  |  |  |  |  |  |  |  |  |
 
 *İmha yöntemi kodları: (1): Otoklav (2): Kaynatma (3): Fırında yakma (4): Flakonların açılıp dökülmesi (5): Gömme (6): Açıkta yakma (7): Diğer <i>(Bakanlığa gönderildi</i> ise)
 
@@ -85,10 +85,11 @@ Tablo 1: BAĞIMSIZ İZLEM en alt seviyedeki aşı depolarında (uygulama yerleri
 
 | Uygulama Seviyesi | Toplam # Depo sayısı | İzlem için ziyaret edilen Aşı depoları sayısı (# depolar) | % | Soğuk zincirde bulunan tOPA sayısı (# depolarda) | %* | Soğuk zincirden çıkarılmış “Lütfen Kullanmayınız” etiketli tOPA sayısı (# depolarda) | % | bOPA’nın mevcut olduğu depo sayısı (# depolarda) | %* | 5’li karma aşı (IPA)’nın mevcut olduğu depo sayısı (# depolarda) | %* | # RAPOR tarihinden önce imha için tOPA’nın soğuk zincirden çıkarıldığı depo sayısı | tOPA’nın imhası: İmha yöntemi (Birden fazla kod kullanılabilir)** |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| A | B | C | D | E | F | G | H | I | J | K | L | M | N |
 | Primer (İl Merkez soğuk depo) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Sekonder (İlçe düzeyi veya en alt dağıtım seviyesi soğuk depolar) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-*İzlenen soğuk hava depolarının yüzdesini ifade eder
+*izlenen soğuk hava depolarının yüzdesini ifade eder
 
 **İmha yöntemi kodları: (1): Otoklav (2): Kaynatma (3): Fırında yakma (4): Flakonların açılıp dökülmesi (5): Gömme (6): Açıkta yakma (7): Diğer <i>(Bakanlığa gönderildi</i> ise)
 
@@ -96,6 +97,7 @@ Tablo 2: Alınan önlemler (En alt dağıtım seviyesine kadar, uygulama noktala
 
 | Soğuk hava deposu düzeyi | Soğuk Hava deposunun konumu | Uygulanan önlem tedbirleri*** (Birden fazla kod kullanılabilir) | Durum (devam ediyor veya tamamlanmış) | Eğer süreç devam ediyorsa, son tarih |
 |---|---|---|---|---|
+| 1 | 2 | 3 | 4 | 5 |
 | 1. |  |  |  |  |
 | 2. |  |  |  |  |
 | 3. |  |  |  |  |
@@ -111,16 +113,18 @@ Tablo 3: Bölge bölge hizmet dağıtım noktaları için “Bağımsız İZLEM�
 
 | Bölgeler | Toplam sayı # | İzlem için ziyaret edilen Aşı hizmeti sunulan yerlerin sayısı (# Yerlerin sayısı) | % | Aşı hizmeti sunulan noktalarda Soğuk zincirde bulunan tOPA sayısı (# yer sayısı) | %* | Soğuk zincirden çıkarılmış (dışında) “Lütfen Kullanmayınız” etiketli tOPA sayısı (# yer sayısı) | % | bOPA mevcut Aşı hizmeti sunulan yerlerin sayısı (# yerlerin sayısı) | %* | 5’li karma aşı (IPA)’nın mevcut olduğu aşı hizmeti veren yerlerin sayısı (# yer sayısı) | %* | tOPA’nın imhası: # raporlama tarihinden önce imha için soğuk zincirden çıkarılmış flakon sayısı | # Rapor tarihinden önce aşı dağıtım noktalarında imha edilmiş flakonların sayısı |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| A | B | C | D | E | F | G | H | I | J | K | L | M | N |
 | İl merkez düzeyi |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | TSM’ler |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ASM’ler |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-*İzlenen hizmet verilen yerlerin oranını ifade eder
+*izlenen hizmet verilen yerlerin oranını ifade eder
 
 Tablo 4: Eğer ilçelerde tOPA için süpürme tarzı tarama gerekirse, alınan tedbirler listesi:
 
 | İlçe | Süpürülen uygulama yerlerinin sayısı | Uygulanan alınması gerekli bulunan tedbirler | Durum (devam ediyor veya tamamlanmış) | Eğer süreç devam ediyorsa, son tarih |
 |---|---:|---|---|---|
+| [?] | [?] | C | D | [?] |
 | 1. |  |  |  |  |
 | 2. |  |  |  |  |
 | 3. |  |  |  |  |
@@ -140,13 +144,19 @@ A Sütunu: Tüm Soğuk hava depolarının sırayla yerleri yazılacak
 
 B Sütunu: Soğuk zincirde tOPA bulunursa “1” bulunmazsa “0” olarak kodlanacak
 
-C Sütunu: Soğuk zincir dışında tOPA bulunursa “1” bulunmazsa “0” olarak kodlanacak D Sütunu: Soğuk zincirde bOPA bulunursa “1” bulunmazsa “0” olarak kodlanacak
+C Sütunu: Soğuk zincir dışında tOPA bulunursa “1” bulunmazsa “0” olarak kodlanacak
 
-E Sütunu: Soğuk zincirde IPA (5’li karma) bulunursa “1” bulunmazsa “0” olarak kodlanacak F Sütunu: İzlem yapıldığı gün Soğuk Zincir dışında flakonlar “İmha edilmiş veya bekliyor”sa, “Evet / Hayır” olarak belirtilecek
+D Sütunu: Soğuk zincirde bOPA bulunursa “1” bulunmazsa “0” olarak kodlanacak
+
+E Sütunu: Soğuk zincirde IPA (5’li karma) bulunursa “1” bulunmazsa “0” olarak kodlanacak
+
+F Sütunu: İzlem yapıldığı gün Soğuk Zincir dışında flakonlar “İmha edilmiş veya bekliyor”sa, “Evet / Hayır” olarak belirtilecek
 
 H Sütunu: İmha yöntemi * ‘da kayıtlı kodlara göre belirtilecek Şayet “Bakanlığa gönderildi ise “7 Diğer” kodlanacak
 
-I Sütunu: Alınan tedbirler (soğuk zincir durumu ile ilgili) **’da kayıtlı kodlara göre belirtilecek J Sütunu: Aşının durumu Soğuk zincirden tOPA çıkarılmış ise “Tamamlanmış”, henüz soğuk zincirde ise “Süreç devam ediyor” olarak belirtilecek
+I Sütunu: Alınan tedbirler (soğuk zincir durumu ile ilgili) **’da kayıtlı kodlara göre belirtilecek
+
+J Sütunu: Aşının durumu Soğuk zincirden tOPA çıkarılmış ise “Tamamlanmış”, henüz soğuk zincirde ise “Süreç devam ediyor” olarak belirtilecek
 
 K Sütunu: Şayet “Süreç devam ediyorsa”, ziyaret edilen depo sorumlusu tarafından beyan edilen sürecin sonlanacağı “Tarih” yazılacak.
 
@@ -158,7 +168,9 @@ Tablo – 1: Bağımsız İzlem veri toplama formu
 
 Sütun A: Primer ve Sekonder ildeki soğuk hava depoları (aşı depoları), hepsinin yerleri sırayla alt alta yazılacak
 
-Sütun B: İl merkez ve İlçe aşı depoları sayıları seviyelerine göre toplam sayıları yazılacak Sütun C: İzlem için ziyaret edilen aşı depolarının sayısı yazılacak (hepsinin ziyaret edilmesi beklenmektedir)
+Sütun B: İl merkez ve İlçe aşı depoları sayıları seviyelerine göre toplam sayıları yazılacak
+
+Sütun C: İzlem için ziyaret edilen aşı depolarının sayısı yazılacak (hepsinin ziyaret edilmesi beklenmektedir)
 
 Sütun D: Ziyaret edilen aşı depolarının yüzdesi (C/B*100, %100 olması beklenmektedir)
 
@@ -192,7 +204,7 @@ Bölüm -2: Hizmet Dağıtım Noktaları (örneğin, sabit aşılama hizmeti ver
 
 Tablo – 3: Hizmet dağıtım noktaları için “Bağımsız İZLEM” verilerinin bir araya toplanması (veya ilçe, en alt uygulama noktaları düzeyi)
 
-A Sütunu: İl ve ilçe düzeyinde kurum isimleri yazılacak (İzlem örneklemine seçilen, en az il toplamında %10 seçilecek)
+A Sütunu: İl ve ilçe düzeyinde kurum isimleri yazılacak (izlem örneklemine seçilen, en az il toplamında %10 seçilecek)
 B Sütunu: İl, ilçe ve diğer tüm aşı uygulama hizmeti veren kurumların sayısı (seviyelerine göre sırayla belirtilecek)
 C Sütunu: Bağımsız olarak izlenen aşı uygulama hizmeti veren kurumların sayısı
 D Sütunu: Bağımsız olarak izlenen aşı uygulama hizmeti veren kurumların yüzdesi: (C/B)*100

@@ -35,7 +35,7 @@ d) 6245 Sayılı Harcırah Kanunu.
 e) 5362 Sayılı Esnaf ve Sanatkârlar Meslek Kuruluşları Kanunu.
 f) 6502 Sayılı Tüketicinin Korunması Hakkında Kanun.
 g) Tarım ve Orman Bakanlığının 05.02.2013 tarihli ve 28550 sayılı Resmî Gazete’de yayımlanan Okul Kantinlerine Dair Özel Hijyen Kuralları Yönetmeliği.
-ğ) Tarım ve Orman Bakanlığının 17.12.2011 tarihli ve 28145 sayılı Resmî Gazete’de yayımlanan Gıda İşletmelerinin Kayıt ve Onay İşlemlerine Dair Yönetmelik.
+ğ) Tarım ve Orman Bakanlığının 17.12.2011 tarihli ve 28145 sayılı Resmî Gazete’de yayınlanan Gıda İşletmelerinin Kayıt ve Onay İşlemlerine Dair Yönetmelik.
 h) Millî Eğitim Bakanlığının 07.09.2013 tarihli ve 28758 sayılı Resmî Gazete’de yayımlanan Ortaöğretim Kurumları Yönetmeliği.
 ı) Millî Eğitim Bakanlığının 09.02.2012 tarihli ve 28199 sayılı Resmî Gazete’de yayımlanan Okul-Aile Birliği Yönetmeliği.
 i) Sağlık Bakanlığının 29.07.2015 tarihli ve 29429 sayılı Resmî Gazete’de yayımlanan İlkyardım Yönetmeliği.
@@ -48,7 +48,7 @@ Bakanlığımıza bağlı resmî ve özel okul/kurumların bünyesinde faaliyet 
 
 Temel eğitim ve ortaöğretim yaş grubundaki çocuklarda kontrolsüz bir şekilde tüketilen enerji değeri yüksek, besin değeri düşük yiyecek ve içeceklerin yetersiz, dengesiz beslenmeye bağlı olarak şişmanlık (obezite), zayıflık, kemik/diş sağlığı bozuklukları, çeşitli vitamin ve mineral yetersizliklerine neden olduğu ve yetişkinlik döneminde görülen bazı kronik hastalıklara (kardiyovasküler hastalıklar, diyabet, bazı kanser türleri vb.) zemin oluşturduğu bilinmektedir. Bazı bulaşıcı hastalıklar ile gıda zehirlenmelerinin kaynağını gıda güvenilirliği kurallarına uyulmadan üretilen, satışa veya tüketime sunulan gıda maddeleri teşkil etmektedir.
 
-Öğrenci, kursiyer ve çalışanlara (kantin/kooperatif, yemekhane, kafeterya, büfe, çay ocağı gibi gıda işletmelerinde) doğru beslenme alışkanlıkları kazandırılması, sağlıklı beslenme ortamları oluşturulması ve bunların güvenilir gıdaya erişimleri konusunda bazı önlemlerin alınması zorunluluk haline gelmiştir.
+Öğrenci, kursiyer ve çalışanlara (kantin/kooperatif yemekhane, kafeterya, büfe, çay ocağı gibi gıda işletmelerinde) doğru beslenme alışkanlıkları kazandırılması, sağlıklı beslenme ortamları oluşturulması ve bunların güvenilir gıdaya erişimleri konusunda bazı önlemlerin alınması zorunluluk haline gelmiştir.
 
 Bu kapsamda; gıda işletmelerinde Sağlık Bakanlığı Bilim Kurulu tavsiye kararlarına uygun olarak belirlenen okul gıdası kriterlerine uyum sağlanması ve İlgi (g)’de kayıtlı Yönetmelik’e göre güvenilir gıda üretimi için gerekli olan hijyen şartlarının (personel, ekipman, ham madde, ortam hijyeni vb.) oluşturulması, üretim ve servis aşaması da dâhil olmak üzere öğrencilerin sağlığı açısından risk oluşturabilecek nedenlerin ortadan kaldırılması amacıyla aşağıda belirtilen esaslara göre denetim, gözetim ve sistem yönetimi uygun görülmektedir.
 
@@ -110,17 +110,41 @@ g) Denetimler, yolluk ve yevmiye gerektirmeyecek şekilde, İl Millî Eğitim M�
 
 **1. Gıda İşletmeleri ile İlgili Genel Hususlar:**
 
-a) Bakanlığımıza bağlı resmî ve özel okul/kurumların bünyesinde faaliyet gösteren kantin/kooperatif, kafeterya, büfe, çay ocağı gibi gıda işletmelerinin iş sağlığı ve güvenliği ile ilgili yükümlülüklerini yerine getirmesi, b) Gıda işletmeleri çalışanlarının mevzuatlarda belirtilen ve yaptıkları işe özgü eğitimleri almalarının sağlanması, c) Gıda işletmelerinde İlgi (i)’de kayıtlı Yönetmelik’te belirtilen uygun sayıda ilk yardımcı bulundurulması, ç) Gıda işletmelerinin İlgi (ğ)’de kayıtlı Yönetmelik gereğince gerekli onay/kayıt işlemlerini tamamlamış olması, d) Gıda işletmelerinin yetkilisi ve çalışanların “Okul Kantinlerine Dair Özel Hijyen Kuralları Yönetmeliği Eğitimi”ne katılım sağlamaları,
+a) Bakanlığımıza bağlı resmî ve özel okul/kurumların bünyesinde faaliyet gösteren kantin/kooperatif, kafeterya, büfe, çay ocağı gibi gıda işletmelerinin iş sağlığı ve güvenliği ile ilgili yükümlülüklerini yerine getirmesi,
 
-e) Okul/kurumların bünyesinde faaliyet gösteren gıda işletmelerinde çalışanların yaka kartı takması, f) Gıda işletmelerinin yetkilisi ve çalışanlarının, öğrenciye ve diğer personele karşı nezaket kurallarına uygun davranması, İlgi (ı)’de kayıtlı Yönetmelik'in 22’nci maddesi kapsamında yer alan uygunsuz davranışlar konusunda okul/kurum yönetimlerince gerekli izleme ve değerlendirmelerin yapılması,
+b) Gıda işletmeleri çalışanlarının mevzuatlarda belirtilen ve yaptıkları işe özgü eğitimleri almalarının sağlanması,
 
-g) Gıda işletmeleri tarafından Tarım ve Orman Bakanlığına ait Alo 174 Gıda Hattı ile ilgili bilgilendirme afişlerinin asılması, ğ) Gıda işletmelerinde satılan gıdalardan kaynaklı enfeksiyon veya zehirlenmeye maruz kalmış birden çok tüketiciden şikâyet alınması veya kişilerin zehirlendiğine dair rapor bulunması durumunda, ilgili gıda maddesinin satıştan ve tüketimden kaldırılarak okul/kurum yönetimlerince İl Tarım ve Orman Müdürlüklerine ivedilikle bildirim yapılması,
+c) Gıda işletmelerinde İlgi (i)’de kayıtlı Yönetmelik’te belirtilen uygun sayıda ilk yardımcı bulundurulması,
 
-h) Gıda işletmelerinde, yetersiz ve dengesiz beslenmeye neden olabilecek gıdaların tüketimini özendirici her türlü reklam, promosyon ve tanıtım amaçlı afiş, poster, broşür vb. materyallerin kullanılmaması, bu materyallerin öğrencilerin sağlıklı beslenmelerini olumlu yönde etkileyecek nitelikte olmasına özen gösterilmesi ve bu materyallerin kullanımı konusunda okul/kurum yönetiminden izin alınması, ı) Gıda işletmelerinde öğrenci/kursiyerlerin yemek dağıtımı ve benzeri işlerde görevlendirilmemesi, i) Gıda işletmelerinin satışını yapacağı ürünlerin ilgili meslek kuruluşunca İlgi (e)’de kayıtlı Kanun'a göre belirlenen tavan fiyatların İlgi (f)’de kayıtlı Kanun gereğince gıda işletmelerinin görünür bir yerinde ilan edilmesi, j) Gıda işletmelerinin görünür bir yerinde ilan edilen tavan fiyat listesinin okul/kurum yönetimince takip edilerek tavan fiyat üzerinde satışa izin verilmemesi, k) Okul/kurum yönetimince öğrencilerin, kontrol ve denetimi olmayan işletmelerden (seyyar satıcılar vb.) yiyecek satın almamaları konusunda bilgilendirilmesi ile okul/kurumu etkileyen kontrol ve denetimi olmayan gıda satışı konusunda önleyici gerekli tedbirlerin alınması, l) Gıda işletmelerinde İlgi (j)’de kayıtlı Yönetmelik'e uygun olarak ilk yardım malzemelerinin eksiksiz bulundurulması, m) Kantin, kafeterya, büfe, çay ocağı gibi gıda işletmelerinde kayıt dışı personel çalıştırılmaması gerekmektedir.
+ç) Gıda işletmelerinin İlgi (ğ)’de kayıtlı Yönetmelik gereğince gerekli onay/kayıt işlemlerini tamamlamış olması,
+
+d) Gıda işletmelerinin yetkilisi ve çalışanların “Okul Kantinlerine Dair Özel Hijyen Kuralları Yönetmeliği Eğitimi”ne katılım sağlamaları,
+
+e) Okul/kurumların bünyesinde faaliyet gösteren gıda işletmelerinde çalışanların yaka kartı takması,
+
+f) Gıda işletmelerinin yetkilisi ve çalışanlarının, öğrenciye ve diğer personele karşı nezaket kurallarına uygun davranması, İlgi (ı)’de kayıtlı Yönetmelik'in 22’nci maddesi kapsamında yer alan uygunsuz davranışlar konusunda okul/kurum yönetimlerince gerekli izleme ve değerlendirmelerin yapılması,
+
+g) Gıda işletmeleri tarafından Tarım ve Orman Bakanlığına ait Alo 174 Gıda Hattı ile ilgili bilgilendirme afişlerinin asılması,
+
+ğ) Gıda işletmelerinde satılan gıdalardan kaynaklı enfeksiyon veya zehirlenmeye maruz kalmış birden çok tüketiciden şikâyet alınması veya kişilerin zehirlendiğine dair rapor bulunması durumunda, ilgili gıda maddesinin satıştan ve tüketimden kaldırılarak okul/kurum yönetimlerince İl Tarım ve Orman Müdürlüklerine ivedilikle bildirim yapılması,
+
+h) Gıda işletmelerinde, yetersiz ve dengesiz beslenmeye neden olabilecek gıdaların tüketimini özendirici her türlü reklam, promosyon ve tanıtım amaçlı afiş, poster, broşür vb. materyallerin kullanılmaması, bu materyallerin öğrencilerin sağlıklı beslenmelerini olumlu yönde etkileyecek nitelikte olmasına özen gösterilmesi ve bu materyallerin kullanımı konusunda okul/kurum yönetiminden izin alınması,
+
+ı) Gıda işletmelerinde öğrenci/kursiyerlerin yemek dağıtımı ve benzeri işlerde görevlendirilmemesi,
+
+i) Gıda işletmelerinin satışını yapacağı ürünlerin ilgili meslek kuruluşunca İlgi (e)’de kayıtlı Kanun'a göre belirlenen tavan fiyatların İlgi (f)’de kayıtlı Kanun gereğince gıda işletmelerinin görünür bir yerinde ilan edilmesi,
+
+j) Gıda işletmelerinin görünür bir yerinde ilan edilen tavan fiyat listesinin okul/kurum yönetimince takip edilerek tavan fiyat üzerinde satışa izin verilmemesi,
+
+k) Okul/kurum yönetimince öğrencilerin, kontrol ve denetimi olmayan işletmelerden (seyyar satıcılar vb.) yiyecek satın almamaları konusunda bilgilendirilmesi ile okul/kurumu etkileyen kontrol ve denetimi olmayan gıda satışı konusunda önleyici gerekli tedbirlerin alınması,
+
+l) Gıda işletmelerinde İlgi (j)’de kayıtlı Yönetmelik'e uygun olarak ilk yardım malzemelerinin eksiksiz bulundurulması,
+
+m) Kantin, kafeterya, büfe, çay ocağı gibi gıda işletmelerinde kayıt dışı personel çalıştırılmaması gerekmektedir.
 
 **2. Gıda Güvenilirliği ve Beslenme ile İlgili Hususlar:**
 
-a) Bakanlığımıza bağlı resmî ve özel okul/kurumların bünyesinde faaliyet gösteren kantin/kooperatif, kafeterya, büfe, çay ocağı gibi gıda işletmelerinde satışı uygun olan/satışı uygun olmayan gıda ve içecekler ile belirlenen kriterleri sağladıklarında satışı uygun olan gıda ve içecekler Sağlık Bakanlığı Bilim Kurulu önerileri doğrultusunda Sağlık Bakanlığınca belirlenir. Belirlenen tüm esaslar **http://merkezisgb.meb.gov.tr/www/gida-isletmeleri-denetimi/dosya/40** sayfasında yayımlanır, gerekli hâllerde güncellenir. Satışa sunulacak tüm gıdaların İlgi (l)’de kayıtlı Yönetmelik'e ve Yönetmelik'e bağlı ikincil mevzuata uygun olması,
+a) Bakanlığımıza bağlı resmî ve özel okul/kurumların bünyesinde faaliyet gösteren kantin/kooperatif, kafeterya, büfe, çay ocağı gibi gıda işletmelerinde satışı uygun olan/satışı uygun olmayan gıda ve içecekler ile belirlenen kriterleri sağladıklarında satışı uygun olan gıda ve içecekler Sağlık Bakanlığı Bilim Kurulu önerileri doğrultusunda Sağlık Bakanlığınca belirlenir. Belirlenen tüm esaslar **http://merkezisgb.meb.gov.tr/www/gida-isletmeleri-denetimi/dosya/40** sayfasında yayınlanır, gerekli hâllerde güncellenir. Satışa sunulacak tüm gıdaların İlgi (l)’de kayıtlı Yönetmelik'e ve Yönetmelik'e bağlı ikincil mevzuata uygun olması,
 
 b) Kriterleri karşılaması hâlinde satışına izin verilen hazır ambalajlı gıdalarda okul gıdası logosu bulunması, logo bulunmayan gıdaların satışının yapılmaması,
 

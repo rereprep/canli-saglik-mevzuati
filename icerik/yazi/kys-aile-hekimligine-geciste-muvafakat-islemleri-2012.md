@@ -24,11 +24,13 @@ Konu : Aile hekimliğine geçişte muvafakat işlemleri
 
 İlgi: 28/03/2011 tarihli ve B.10.0.THS.0.20.00.01/11017 sayılı yazı.
 
-5258 sayılı Aile Hekimliği Kanunu’nun 3 üncü maddesinin birinci fıkrası ile Bakanlığımız “Bakanlık veya diğer kamu kurum ve kuruluşları personeli olan uzman tabip, tabip ve aile sağlığı elemanı olarak çalıştırılacak sağlık personelini, kendilerinin talebi ve kurumlarının veya Bakanlığın muvafakati üzerine 657 sayılı Devlet Memurları Kanunu ile diğer kanunların sözleşmeli personel çalıştırılması hakkındaki hükümlerine bağlı olmaksızın, sözleşmeli olarak çalıştırmaya veya bu nitelikteki Bakanlık personelini aile hekimliği uygulamaları için görevlendirmeye yetkili” kılınmış olup ilgi yazı ile aile hekimliğine geçişte muvafakat işlemlerine ilişkin usul ve esaslar belirlenmiş idi.
+5258 sayılı Aile Hekimliği Kanunu’nun 3 üncü maddesinin birinci fıkrası ile Bakanlığımız “Bakanlık veya diğer kamu kurum veya kuruluşları personeli olan uzman tabip, tabip ve aile sağlığı elemanı olarak çalıştırılacak sağlık personelini, kendilerinin talebi ve kurumlarının veya Bakanlığın muvafakati üzerine 657 sayılı Devlet Memurları Kanunu ile diğer kanunların sözleşmeli personel çalıştırılması hakkındaki hükümlerine bağlı olmaksızın, sözleşmeli olarak çalıştırmaya veya bu nitelikteki Bakanlık personelini aile hekimliği uygulamaları için görevlendirmeye yetkili” kılınmış olup ilgi yazı ile aile hekimliğine geçişte muvafakat işlemlerine ilişkin usul ve esaslar belirlenmiş idi.
 
 02/11/2011 tarihli ve 28103 (Mükerrer) sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren 663 sayılı Sağlık Bakanlığı ve Bağlı Kuruluşlarının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname ile Sağlık Bakanlığı ile bağlı kuruluşlarının yeniden yapılandırılması amaçlanmış olup mezkûr Kanun Hükmünde Kararname ile Bakanlık teşkilat yapısında değişikliğe gidilmiştir.
 
-Bu itibarla, gerek teşkilat yapısındaki değişim gerekse uygulamada karşılaşılan bir takım hususlara açıklık getirilmesi amacıyla aşağıdaki açıklamaların yapılması gerekli görülmüştür. Bu çerçevede;
+Bu itibarla, gerek teşkilat yapısındaki değişim gerekse uygulamada karşılaşılan bir takım hususlara açıklık getirilmesi amacıyla aşağıdaki açıklamaların yapılması gerekli görülmüştür.
+
+Bu çerçevede;
 
 1) Sağlık Bakanlığı ve bağlı kuruluşları dışındaki diğer kamu kurum ve kuruluşlarından sözleşmeli aile hekimi/aile sağlığı elemanı olmak üzere müracaat eden personel, kurumlarınca muvafakat verilmesi halinde yerleştirme işlemine alınacaktır.
 
@@ -42,7 +44,7 @@ Bu itibarla, gerek teşkilat yapısındaki değişim gerekse uygulamada karşıl
 
 6) Bir sertifikaya sahip olması nedeniyle özellikli birimlerde görev yapan (diyaliz sertifikası, yoğun bakım hemşireliği sertifikası v.b) ve aile hekimliği uygulamasına geçmek isteyen personel için, ilin hizmet ihtiyacı göz önünde bulundurularak muvafakat verilip verilmeyeceğine personelin kadrosunun bulunduğu Kuruma göre il sağlık müdürlüğü, halk sağlığı müdürlüğü veya kamu hastane birliği genel sekreterliğince karar verilecektir.
 
-7) Aile hekimliği uygulamasında görev almak için başvuruda bulunanlar arasında hizmetin ifasından kaynaklı veya hekimlik mesleğiyle bağdaşmayan suçlar ile 657 sayılı Devlet Memurları Kanununun 48 inci maddesinin (A) bendinin beşinci fıkrasına göre adli yönden incelemesi devam eden ve bu nedenle de aile hekimliği uygulamasında görev almasında sakınca bulunan personelin dosyaları Türkiye Halk Sağlığı Kurumuna gönderilecek. Kurumca muvafakat verilmesi halinde yerleştirmeye alınacaktır.
+7) Aile hekimliği uygulamasında görev almak için başvuruda bulunanlar arasında hizmetin ifasından kaynaklı veya hekimlik mesleğiyle bağdaşmayan suçlar ile 657 sayılı Devlet Memurları Kanununun 48 inci maddesinin (A) bendinin beşinci fıkrasına göre adli yönden incelemesi devam eden ve bu nedenle de aile hekimliği uygulamasında görev almasında sakınca bulunan personelin dosyaları Türkiye Halk Sağlığı Kurumuna gönderilecek, Kurumca muvafakat verilmesi halinde yerleştirmeye alınacaktır.
 
 8) Bakanlık ve bağlı kuruluşları taşra teşkilatında görev yapmakta olup yukarıda sayılan maddelere girmeyen tüm personele aile hekimliği uygulamasında görev alabilmesi için muvafakat verilmiştir.
 

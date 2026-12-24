@@ -31,9 +31,7 @@ b) 18.06.2026 tarihli ve E-19020089-101-318178558 sayılı yazımız.
 
 İklim değişikliğinin etkisiyle Dünya’da görülen aşırı hava olayları nedeniyle, özellikle yaz aylarında sıcak hava dalgalarının sıklığı, şiddeti ve süresi artış göstermektedir. Bu durum kalp-damar, beyin-damar, solunum sistemi ve böbrek hastalıkları gibi bulaşıcı olmayan (kronik) hastalığı bulunan bireyler, 65 yaş ve üzeri yaşlılar, beş yaşından küçük çocuklar, gebeler, emziren anneler, açık alanda çalışanlar ve tek başına yaşayıp bakıma ihtiyacı olan kişiler başta olmak üzere toplumun tüm kesimlerinin sağlığını olumsuz yönde etkileyebilmektedir. Yürütülen çalışmalar, halk sağlığını tehdit eden bu olayların sağlık üzerindeki etkileri, yerel iklim değişikliği stratejisi kapsamında, meteorolojik uyarılar düzenli izlendiği ve gerekli tedbirler önceden planlanarak zamanında uygulandığı takdirde büyük ölçüde önlenebilmektedir
 
-Dünya genelinde aşırı sıcakların olumsuz etkilerinin artması nedeniyle, İklim Değişikliği ve Sağlık Bilimsel Danışma Kurulumuz ile Kronik Hastalık Programları Danışma Kurullarımız tarafından yapılan yeniden değerlendirme neticesinde hazırlanan ekli dokümanlarda; aşırı sıcaklar ve sıcak hava dalgalarının halk sağlığı üzerindeki olumsuz etkilerinin önlenmesi, risk altındaki grupların korunması, il ve ilçe düzeyindeki sağlık kurum ve kuruluşlarının hazırlıklı olmalarının sağlanması ve kurumlar arası koordinasyonun güçlendirilmesine yönelik esaslar belirlenmiştir. Bu çerçevede;
-
-yazımız eklerinde yer alan dokümanlarda belirtilen hususların ilgili tüm sağlık kurum ve kuruluşlarına duyurulması, gerekli tedbirlerin eklerde belirtilen esaslar doğrultusunda eksiksiz uygulanması, halkın bilinçlendirilmesi ve uygulamaların titizlikle takip edilmesi gerekmektedir. Ayrıca daha önce yayınlanan ilgi (a) ve (b) yazılarımız yürürlükten kaldırılarak, mevcut yazı doğrultusunda yapılan çalışmalarla ilgili olarak hazırlanacak faaliyet raporunun 2026 yılı Ekim ayının ilk haftasına kadar Genel Müdürlüğümüze gönderilmesi hususunda;
+Dünya genelinde aşırı sıcakların olumsuz etkilerinin artması nedeniyle, İklim Değişikliği ve Sağlık Bilimsel Danışma Kurulumuz ile Kronik Hastalık Programları Danışma Kurullarımız tarafından yapılan yeniden değerlendirme neticesinde hazırlanan ekli dokümanlarda; aşırı sıcaklar ve sıcak hava dalgalarının halk sağlığı üzerindeki olumsuz etkilerinin önlenmesi, risk altındaki grupların korunması, il ve ilçe düzeyindeki sağlık kurum ve kuruluşlarının hazırlıklı olmalarının sağlanması ve kurumlar arası koordinasyonun güçlendirilmesine yönelik esaslar belirlenmiştir. Bu çerçevede; yazımız eklerinde yer alan dokümanlarda belirtilen hususların ilgili tüm sağlık kurum ve kuruluşlarına duyurulması, gerekli tedbirlerin eklerde belirtilen esaslar doğrultusunda eksiksiz uygulanması, halkın bilinçlendirilmesi ve uygulamaların titizlikle takip edilmesi gerekmektedir. Ayrıca daha önce yayınlanan ilgi (a) ve (b) yazılarımız yürürlükten kaldırılarak, mevcut yazı doğrultusunda yapılan çalışmalarla ilgili olarak hazırlanacak faaliyet raporunun 2026 yılı Ekim ayının ilk haftasına kadar Genel Müdürlüğümüze gönderilmesi hususunda;
 
 Bilgilerini ve gereğini rica ederim.
 
@@ -235,9 +233,7 @@ Aşırı sıcaklar, sıcaklık ve nem artışına bağlı olarak vücut ısısı
 
 **<i>a) Güneş veya Sıcak Çarpması</i>**
 
-Aşırı sıcağa maruz kalma sonucu terleme mekanizmasının bozulmasına bağlı olarak vücut ısısının düşürülememesi ile karakterize, hayatı tehdit eden bir tablodur. Vücut ısısı 10-15 dakika içinde 40-41°C üzerine çıkabilir. Acil tedavi edilmezse kalıcı hasara veya ölüme neden olabilir.
-
-Bilinç kaybından önce tedaviye başlanması durumunda iyileşme şansı yüksektir.
+Aşırı sıcağa maruz kalma sonucu terleme mekanizmasının bozulmasına bağlı olarak vücut ısısının düşürülememesi ile karakterize, hayatı tehdit eden bir tablodur. Vücut ısısı 10-15 dakika içinde 40-41°C üzerine çıkabilir. Acil tedavi edilmezse kalıcı hasara veya ölüme neden olabilir. Bilinç kaybından önce tedaviye başlanması durumunda iyileşme şansı yüksektir.
 
 Belirtiler: Ateş 39,4°C üzerindedir; deri kuru, kırmızı ve sıcaktır, terleme yoktur; bulantı, kusma, baş ağrısı, baş dönmesi, görme bulanıklığı ve komaya kadar gidebilen şuur bulanıklığı görülebilir.
 
@@ -245,17 +241,13 @@ Belirtiler: Ateş 39,4°C üzerindedir; deri kuru, kırmızı ve sıcaktır, ter
 
 **<i>b) Sıcak Bitkinliği</i>**
 
-Uzun süre aşırı sıcağa maruz kalma ve yetersiz sıvı alımına bağlı su ve mineral kaybıyla meydana gelir; yaşlılarda, hipertansiflerde ve güneş altında çalışanlarda daha sık görülür. Aşırı terleme, yorgunluk, halsizlik, bayılma hissi, nabız hızlanması ve ateş yükselmesiyle kendini gösterir. Deri soğuk ve nemli, nabız hızlı ve zayıf, solunum hızlı ve yüzeyseldir; şuur açıktır.
-
-Güneş çarpmasının daha hafif şeklidir, genellikle hayati tehlike taşımaz.
+Uzun süre aşırı sıcağa maruz kalma ve yetersiz sıvı alımına bağlı su ve mineral kaybıyla meydana gelir; yaşlılarda, hipertansiflerde ve güneş altında çalışanlarda daha sık görülür. Aşırı terleme, yorgunluk, halsizlik, bayılma hissi, nabız hızlanması ve ateş yükselmesiyle kendini gösterir. Deri soğuk ve nemli, nabız hızlı ve zayıf, solunum hızlı ve yüzeyseldir; şuur açıktır. Güneş çarpmasının daha hafif şeklidir, genellikle hayati tehlike taşımaz.
 
 İlk yardım: Hasta serin bir yerde istirahate alınır, giysileri gevşetilir, sırt üstü yatırılarak bacakları yükseltilir. Islak havlu veya bezle serinletilir. Bol sıvı, özellikle tuzlu ayran verilir (hipertansiflerde dikkatli olunmalıdır). Genel durumun kötüleşmesi ya da yaklaşık 1 saat içinde genel durumun düzelmemesi halinde en yakın sağlık kuruluşuna başvurulmalıdır.
 
 **<i>c) Sıcak Krampları</i>**
 
-Aşırı aktivite sonucu terlemeye bağlı hızlı su ve tuz kaybı, kaslarda krampla sonuçlanabilir.
-
-Genellikle karın, bacak ve kol kaslarında fiziksel aktivite sırasında ağrılı spazmlar şeklinde görülür.
+Aşırı aktivite sonucu terlemeye bağlı hızlı su ve tuz kaybı, kaslarda krampla sonuçlanabilir. Genellikle karın, bacak ve kol kaslarında fiziksel aktivite sırasında ağrılı spazmlar şeklinde görülür.
 
 İlk yardım: Aktivite durdurulmalı, kişi sakin ve serin bir yere oturtulmalı, meyve suyu veya mineralli içecek verilmelidir. Kramptan sonra, en az birkaç saat fiziksel aktiviteden uzak durulmalı; bir saat içinde geçmezse sağlık kuruluşuna başvurulmalıdır.
 
@@ -287,8 +279,55 @@ Sıcak hava dalgaları süresince elde edilen sağlık verileri düzenli olarak 
 
 Aşağıdaki tablo, hava sıcaklığı ve bağıl nem değerlerine göre hissedilen sıcaklığı (ısı indeksini) göstermektedir.
 
+| Hava Sıcaklığı (°C) / Bağıl Nem (%) | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 | 55 | 60 | 65 | 70 | 75 | 80 | 85 | 90 | 95 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **50** | 45 | 48 | 53 | 58 | 66 | 69 | 76 | 83 | 91 | 99 |  |  |  |  |  |  |  |  |  |
+| **49** | 44 | 47 | 51 | 55 | 61 | 66 | 72 | 79 | 86 | 94 |  |  |  |  |  |  |  |  |  |
+| **48** | 43 | 46 | 49 | 53 | 58 | 63 | 68 | 75 | 81 | 88 | 96 |  |  |  |  |  |  |  |  |
+| **47** | 42 | 45 | 48 | 51 | 55 | 60 | 65 | 70 | 76 | 83 | 90 | 98 |  |  |  |  |  |  |  |
+| **46** | 41 | 43 | 46 | 49 | 53 | 57 | 62 | 67 | 72 | 78 | 85 | 91 | 99 |  |  |  |  |  |  |
+| **45** | 41 | 43 | 45 | 48 | 52 | 56 | 62 | 65 | 70 | 76 | 82 | 88 | 96 |  |  |  |  |  |  |
+| **44** | 40 | 42 | 44 | 46 | 49 | 52 | 57 | 61 | 66 | 71 | 77 | 83 | 89 | 96 |  |  |  |  |  |
+| **43** | 39 | 40 | 42 | 44 | 47 | 50 | 54 | 58 | 62 | 67 | 72 | 77 | 83 | 90 | 97 |  |  |  |  |
+| **42** | 38 | 39 | 41 | 43 | 45 | 48 | 51 | 54 | 58 | 62 | 67 | 72 | 78 | 83 | 90 | 96 |  |  |  |
+| **41** | 37 | 38 | 39 | 41 | 43 | 45 | 48 | 51 | 55 | 59 | 63 | 67 | 72 | 78 | 83 | 89 | 96 |  |  |
+| **40** | 36 | 37 | 38 | 39 | 41 | 43 | 46 | 48 | 51 | 55 | 59 | 63 | 67 | 72 | 77 | 83 | 88 | 95 |  |
+| **39** | 35 | 36 | 37 | 38 | 39 | 41 | 43 | 46 | 48 | 51 | 55 | 58 | 62 | 67 | 71 | 76 | 81 | 87 | 93 |
+| **38** | 35 | 35 | 36 | 37 | 38 | 40 | 42 | 44 | 47 | 50 | 53 | 56 | 60 | 64 | 68 | 73 | 78 | 83 | 89 |
+| **37** | 34 | 34 | 35 | 36 | 37 | 38 | 40 | 42 | 44 | 46 | 49 | 52 | 56 | 59 | 63 | 67 | 72 | 76 | 81 |
+| **36** | 33 | 33 | 34 | 34 | 35 | 36 | 38 | 39 | 41 | 43 | 46 | 48 | 51 | 55 | 58 | 62 | 66 | 70 | 74 |
+| **35** | 32 | 32 | 33 | 33 | 34 | 35 | 36 | 37 | 39 | 41 | 43 | 45 | 48 | 50 | 53 | 57 | 60 | 64 | 68 |
+| **34** | 31 | 31 | 32 | 32 | 32 | 33 | 34 | 35 | 37 | 38 | 40 | 42 | 44 | 46 | 49 | 52 | 55 | 58 | 61 |
+| **33** | 31 | 31 | 31 | 31 | 32 | 32 | 33 | 34 | 36 | 37 | 39 | 40 | 42 | 45 | 47 | 49 | 52 | 55 | 58 |
+| **32** | 30 | 30 | 30 | 30 | 31 | 31 | 32 | 33 | 34 | 35 | 36 | 38 | 39 | 41 | 43 | 45 | 47 | 50 | 53 |
+| **31** | 29 | 29 | 29 | 29 | 29 | 30 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 38 | 40 | 41 | 43 | 45 | 47 |
+| **30** | 28 | 28 | 28 | 28 | 28 | 29 | 29 | 30 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 38 | 39 | 41 | 42 |
+| **29** | 27 | 27 | 27 | 27 | 28 | 28 | 28 | 28 | 29 | 30 | 30 | 31 | 32 | 32 | 33 | 34 | 36 | 37 | 38 |
+| **28** | 26 | 26 | 26 | 27 | 27 | 27 | 27 | 27 | 28 | 28 | 29 | 29 | 30 | 30 | 31 | 32 | 32 | 33 | 34 |
+| **27** | 26 | 26 | 26 | 26 | 26 | 27 | 27 | 27 | 27 | 28 | 28 | 28 | 29 | 29 | 30 | 30 | 31 | 31 | 32 |
+| **26** | 25 | 25 | 25 | 26 | 26 | 26 | 26 | 26 | 26 | 27 | 27 | 27 | 27 | 27 | 28 | 28 | 28 | 28 | 29 |
+| **25** | 25 | 25 | 25 | 25 | 25 | 26 | 26 | 26 | 26 | 26 | 26 | 26 | 27 | 27 | 27 | 27 | 27 | 27 | 27 |
+
+|  |  |  |
+|---|---|---|
+| (-1) – 26 | Soğuk –Serin |  |
+| 27 – 32 | Sıcak | Fiziksel etkinliğe ve etkilenme süresine bağlı olarak oluşan termal stresten dolayı halsizlik, sinirlilik, dolaşım ve solunum sisteminde bir çok rahatsızlık meydana gelebilir. |
+| 33 – 41 | Çok Sıcak | Fiziksel etkinliğe ve etkilenme süresine bağlı olarak kuvvetli termal stres ile birlikte ısı çarpması ısı krampları ve ısı yorgunlukları oluşabilir. |
+| 42 – 54 | Tehlikeli Sıcak | Güneş çarpması, ısı krampları veya ısı bitkinliği meydana gelebilir. |
+| > 55 | Tehlikeli Sıcak | Isı veya güneş çarpması tehlikesi oluşur. Termal şok an meselesidir. |
+
 **EK-6**
 
 **UV İNDEKS TABLOSU**
 
 UV İndeks; gün içerisinde, güneş tam tepede iken yer yüzeyine ulaşması beklenen ve insan sağlığına zararlı olabilecek UV radyasyon miktarının, 0’dan 15’e kadar uzanan bir ölçek üzerinde sınıflandırılmasına 'UV İndeksi' denir. 1 UV I = 0.025 W/ m2’dir.
+
+**Ultraviyole İndeks Değeri ve Derecesi**
+
+| Ultraviyole İndeks Değeri | Ultraviyole İndeks Derecesi | Anlamı ve Alınması Gereken Önlemler |
+|---|---|---|
+| < 2 | DÜŞÜK (LOW) | Ultraviyole indeks değeri 0 ile 2 aralığında ise; bu güneşin ultraviyole ışınlarının asgari değerde zararlı olduğunu gösterir. Beyaz, kırmızı saçlı ve çok açık tenli hassas cilt yapısına sahip insanlar dışında, genellikle pek çok kimse, güneşin ekstrem değerlere ulaştığı saat 10.00 – 16.00 arasında ve bu indeks değerlerinde yanmaksızın bir saat güneşte kalabilir. |
+| 3 - 5 | ORTA (MODERATE) | Bu değerler, düşük risk olasılığını işaret eder. İnsanlar 20 dakika zarar görmeksizin güneşe maruz kalabilirler. Ancak geniş siperlikli şapka ve güneş gözlükleri takmaları önerilmektedir. |
+| 6 - 7 | YÜKSEK (HIGH) | İndeksin bu değerleri orta şiddette ultraviyole radyasyonu temsil eder. Olağan cilde sahip insanlar 15 dakika kadar güneşte kalabilirler. Ancak şapka ve gözlük kullanımı şiddetle önerilir. Diğer taraftan, güneşe maruz kalacak olan burun ve kulaklar mutlaka korunmalı, dudaklara koruyucu kremler sürülmelidir. |
+| 8 - 10 | ÇOK YÜKSEK (VERY HIGH) | Oldukça yüksek ultraviyole radyasyonu temsil eder. Ultraviyole radyasyona maruz kalarak, olası muhtemel zararlar için risk faktörü bu değerlerde fazladır. 10 dakikadan daha az bir süre güneşte kalınabilir. Şapka ve güneş gözlüğü gibi temel korunma araçlarının yanı sıra, dışarı çıkma zorunluluğu olan insanlar mutlaka gölgelerden yararlanmalı ve pantolon ile beraber uzun kollu giyecekler tercih edilmelidir. İndeksin bu değerlerinde her türlü açık hava sporlarından uzak durulmalıdır. |
+| 11 + | AŞIRI (EXTREME) | İndeksin bu aralıktaki değerleri, ultraviyole radyasyonun canlılar üzerinde, olası en yüksek risklerini işaret etmektedir. Güneşte kalma süresi 5 dakika ile sınırlı olmalı ve mümkünse dışarı çıkılmamalıdır. Dışarı çıkılmasının kaçınılmaz olduğu durumlarda ise, olabildiğince güneşten korunmalı ve bu amaç doğrultusunda önlemler alınmalıdır. |

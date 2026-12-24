@@ -59,11 +59,15 @@ g) Kurum Başkanı: Türkiye Kamu Hastaneleri Kurumu Başkanını,
 
 ğ) Sağlık Tesisi: Birliğe bağlı ikinci ve üçüncü basamak sağlık hizmetlerini veren hastaneler ve bağlı birimlerini, üniversiteler ile ortak/birlikte kullanılan hastaneler de dâhil olmak üzere, ağız ve diş sağlığı merkezleri ve hastaneleri ile benzeri sağlık kuruluşlarını,
 
-h) Uzman: Kurumca belirlenen alan ve vasıflarda özel bir meslek bilgisi, tecrübe veya ihtisas gerektiren hizmetlerde istihdam edilen sözleşmeli personeli, ifade eder.
+h) Uzman: Kurumca belirlenen alan ve vasıflarda özel bir meslek bilgisi, tecrübe veya ihtisas gerektiren hizmetlerde istihdam edilen sözleşmeli personeli,
+
+ifade eder.
 
 ### İKİNCİ BÖLÜM
 
-#### Temel İlkeler Temel ilkeler
+Temel İlkeler
+
+#### Temel ilkeler
 
 **MADDE 5 –** (1) Kurum taşra teşkilatında görevli her derece ve unvandaki personel, kendi yetkileri dâhilindeki iş ve işlemlerin yürütülmesinde ve hizmet sunumunda, hasta ve çalışan hakları ile güvenliği mevzuatı ilkeleri çerçevesinde, kaynak israfı ve atıl kapasiteye yol açılmaksızın, performans hedeflerine uygun, etkin, verimli ve kaliteli sağlık hizmeti sunulmasını sağlamakla görevlidir.
 
@@ -99,7 +103,9 @@ Birliklerin Kuruluşu ve Teşkilatlanması
 
 ### İKİNCİ BÖLÜM
 
-#### Genel Sekreterlik Genel Sekreterliğin görevleri
+Genel Sekreterlik
+
+#### Genel Sekreterliğin görevleri
 
 **MADDE 9 –** (1) Genel Sekreterlik birliğin en üst karar ve yürütme organıdır.
 
@@ -207,9 +213,7 @@ c) Sağlık tesislerinin tıbbi hizmetler dışındaki destek hizmetleri ile tı
 
 d) Olağanüstü hallerde uygulanmak üzere hazırlanan acil afet planlarının birlik ve sağlık tesisi düzeyinde organizasyonunu ve ilgili birimlerle koordinasyonunu sağlamak.
 
-e) Sağlık hizmeti sunumunda gerekli olan hastane otelcilik hizmetlerini yürütmek.
-
-Hastane otelcilik hizmetleri teminine ve ihtiyaç tespitine ilişkin hazırlıkları yürütmek.
+e) Sağlık hizmeti sunumunda gerekli olan hastane otelcilik hizmetlerini yürütmek. Hastane otelcilik hizmetleri teminine ve ihtiyaç tespitine ilişkin hazırlıkları yürütmek.
 
 f) Birlik dâhilinde verilen hizmetlerin hizmet kalite standartlarına uygun şekilde verilmesi için gerekli çalışmaları yapmak, uygulanmasını sağlamak.
 
@@ -255,7 +259,9 @@ b) Genel Sekreterin, başkanların ve sözleşmeli uzmanların verdiği diğer g
 
 ### ÜÇÜNCÜ BÖLÜM
 
-#### Hastane Yöneticiliği Hastane yöneticisi
+Hastane Yöneticiliği
+
+#### Hastane yöneticisi
 
 **MADDE 16 –** (1) Hasta ve çalışan hakları, güvenliği, memnuniyeti ile sosyal ihtiyaçlarına yönelik hizmetlerin geliştirilmesinden ve sağlık tesislerinin yönetiminden sorumludur.
 
@@ -367,7 +373,7 @@ d) Binaların tadilat, bakım ve onarımlarının zamanında yapılması için g
 
 e) Gerekli her türlü ilaç, tıbbi cihaz, laboratuvar malzemelerinin yeterli miktarda ve ihtiyaç duyulduğunda kullanıma hazır olarak bulundurulmasını, eksik bulunan malzemelerin zamanında ve yeteri miktarda talep edilmesini sağlayarak, temini için gerekli hazırlıkları yürütmek.
 
-f) Deprem ve yangın gibi doğal afetlere karşı acil yardım ve güvenlik hizmetleri kapsamında sağlık tesisinde gerekli her türlü emniyet tedbirlerini alıp, deprem ve yangın 1 Bu madde başlığı “İdari ve mali hizmetler müdürü” iken 15/07/2014 tarihli ve 5518 sayılı Bakan Onayı ile yürürlüğe giren Yönerge Değişikliği ile metne işlendiği şekilde değiştirilmiştir. tatbikatlarının yapılması çalışmalarını yürütmek.
+f) Deprem ve yangın gibi doğal afetlere karşı acil yardım ve güvenlik hizmetleri kapsamında sağlık tesisinde gerekli her türlü emniyet tedbirlerini alıp, deprem ve yangın tatbikatlarının yapılması çalışmalarını yürütmek.
 
 g) Arşiv hizmetlerini planlamak, uygulamak ve denetlemek.
 
@@ -397,7 +403,7 @@ p) Hastane yöneticisi tarafından verilen diğer görevleri yapmak.
 
 #### Sağlık otelciliği müdürü2
 
-**MADDE 19 –** /A- (15/07/2014 tarihli ve 5518 sayılı Bakan Onayı ile ek) (1) Sağlık tesisi nezdinde sağlık otelciliği müdürü pozisyonunda sözleşme imzalanması halinde, bu Yönergenin 18 inci maddesinin ikinci fıkrasının (f) bendi ile 19 uncu maddesinin ikinci fıkrasının (d), (f), (i), (o) ve (ö) bentlerinde sağlık bakım hizmetleri müdürü ile idari ve mali işler müdürü tarafından yürütüleceği belirtilen görevler, gerektiğinde ve ilgisine göre sivil savunma birimleri ile de işbirliği yapmak suretiyle sağlık otelciliği müdürü tarafından yürütülür.
+**MADDE 19/A –** (15/07/2014 tarihli ve 5518 sayılı Bakan Onayı ile ek) (1) Sağlık tesisi nezdinde sağlık otelciliği müdürü pozisyonunda sözleşme imzalanması halinde, bu Yönergenin 18 inci maddesinin ikinci fıkrasının (f) bendi ile 19 uncu maddesinin ikinci fıkrasının (d), (f), (i), (o) ve (ö) bentlerinde sağlık bakım hizmetleri müdürü ile idari ve mali işler müdürü tarafından yürütüleceği belirtilen görevler, gerektiğinde ve ilgisine göre sivil savunma birimleri ile de işbirliği yapmak suretiyle sağlık otelciliği müdürü tarafından yürütülür.
 
 #### Başhekim yardımcısı
 
@@ -405,9 +411,7 @@ p) Hastane yöneticisi tarafından verilen diğer görevleri yapmak.
 
 #### Müdür yardımcısı
 
-**MADDE 21 –** (1) (15/07/2014 tarihli ve 5518 sayılı Bakan Onayı ile değişik) Bağlı bulunduğu müdürün görev alanlarıyla ilgili iş ve işlemler hususunda vereceği görevleri yerine getirmekle yükümlü ve bu müdüre karşı sorumludur. Görevlerin usulüne uygun, zamanında ve 2 Bu madde başlığı 15/07/2014 tarihli ve 5518 sayılı Bakan Onayı ile yürürlüğe giren Yönerge Değişikliği ile eklenmiştir.
-
-düzenli olarak yürütülmesinde bağlı bulunduğu müdüre yardımcı olur.
+**MADDE 21 –** (1) (15/07/2014 tarihli ve 5518 sayılı Bakan Onayı ile değişik) Bağlı bulunduğu müdürün görev alanlarıyla ilgili iş ve işlemler hususunda vereceği görevleri yerine getirmekle yükümlü ve bu müdüre karşı sorumludur. Görevlerin usulüne uygun, zamanında ve düzenli olarak yürütülmesinde bağlı bulunduğu müdüre yardımcı olur.
 
 #### Ortak hükümler
 
@@ -425,7 +429,9 @@ düzenli olarak yürütülmesinde bağlı bulunduğu müdüre yardımcı olur.
 
 ### BİRİNCİ BÖLÜM
 
-#### İmza Yetkisi ve Yazışma Usulü İmza yetkisi
+İmza Yetkisi ve Yazışma Usulü
+
+#### İmza yetkisi
 
 **MADDE 23 –** (1) Kurum taşra teşkilatında imzaya yetkili makamlar şunlardır.
 
@@ -459,9 +465,7 @@ g) Başhekim yardımcısı, müdür yardımcısı,
 
 ### İKİNCİ BÖLÜM
 
-#### Atama,
-
-Görevlendirme ve Özlük İşlemleri
+Atama, Görevlendirme ve Özlük İşlemleri
 
 #### Atama işlemleri
 
@@ -477,9 +481,7 @@ Görevlendirme ve Özlük İşlemleri
 
 (2) Kurum Başkanı gerektiğinde bu yetkisini sınırlarını açıkça belirlemek suretiyle merkez teşkilatında alt kademelere devredebilir.
 
-(3) Birden fazla birlik kurulan illerde bu birlikler arasında yapılacak geçici görevlendirme işlemleri, ilgili birlik Genel Sekreterlerinin uygun görüşü üzerine koordinatör birlik Genel Sekreteri tarafından; aynı birlik içerisinde yer alan sağlık tesisleri arasında yapılacak geçici görevlendirme işlemleri ise birlik Genel Sekreteri tarafından yapılır.
-
-Gerektiğinde bu yetki sınırları açıkça belirlenmek suretiyle tıbbi hizmetler ya da idari hizmetler başkanına devredilebilir.
+(3) Birden fazla birlik kurulan illerde bu birlikler arasında yapılacak geçici görevlendirme işlemleri, ilgili birlik Genel Sekreterlerinin uygun görüşü üzerine koordinatör birlik Genel Sekreteri tarafından; aynı birlik içerisinde yer alan sağlık tesisleri arasında yapılacak geçici görevlendirme işlemleri ise birlik Genel Sekreteri tarafından yapılır. Gerektiğinde bu yetki sınırları açıkça belirlenmek suretiyle tıbbi hizmetler ya da idari hizmetler başkanına devredilebilir.
 
 #### Özlük işlemleri
 
@@ -487,11 +489,13 @@ Gerektiğinde bu yetki sınırları açıkça belirlenmek suretiyle tıbbi hizme
 
 ### ÜÇÜNCÜ BÖLÜM
 
-#### Hukuk ve Muhakemat Hizmetleri Hukuk hizmetleri
+Hukuk ve Muhakemat Hizmetleri
 
-**MADDE 28 –** (1) 659 sayılı Genel Bütçe Kapsamındaki Kamu İdareleri ve Özel Bütçeli İdarelerde Hukuk Hizmetlerinin Yürütülmesine İlişkin Kanun Hükmünde Kararname uyarınca Kurum hukuk danışmanlığına ilişkin iş ve işlemler Hukuk Müşavirliğince yürütülür. (2)Hukuk danışmanlığına yönelik iş ve işlemlerin yürütülmesi şekline ilişkin usul ve esaslar, I.
+#### Hukuk hizmetleri
 
-Hukuk müşavirinin teklifi ve Kurum Başkanının onayı ile belirlenir
+**MADDE 28 –** (1) 659 sayılı Genel Bütçe Kapsamındaki Kamu İdareleri ve Özel Bütçeli İdarelerde Hukuk Hizmetlerinin Yürütülmesine İlişkin Kanun Hükmünde Kararname uyarınca Kurum hukuk danışmanlığına ilişkin iş ve işlemler Hukuk Müşavirliğince yürütülür.
+
+(2) Hukuk danışmanlığına yönelik iş ve işlemlerin yürütülmesi şekline ilişkin usul ve esaslar, I. Hukuk müşavirinin teklifi ve Kurum Başkanının onayı ile belirlenir
 
 #### Muhakemat hizmetleri
 
@@ -513,9 +517,11 @@ Hukuk müşavirinin teklifi ve Kurum Başkanının onayı ile belirlenir
 
 (9) Kurum hukuk müşavirliği ile taşra teşkilatı avukatlık hizmetleri biriminin çalışma usul ve esasları Kurum Başkanlığı tarafından belirlenir ve uygulanır.
 
-DÖRDÜNCÜ BOLUM
+### DÖRDÜNCÜ BOLUM
 
-#### Denetim Hizmetleri Birlik denetimi
+Denetim Hizmetleri
+
+#### Birlik denetimi
 
 **MADDE 30 –** (1) Denetim Hizmetleri Daire Başkanlığı, doğrudan Kurum Başkanı’na bağlı olarak, kurum merkez ve taşra teşkilatının iş ve işlemleri üzerinde, ilgili mevzuat çerçevesinde her türlü rehberlik, denetim, ölçme ve değerlendirme, inceleme ve soruşturma faaliyetlerini, Kurum Başkanı tarafından verilecek emir çerçevesinde sağlık denetçileri eliyle yerine getirir. Bu konularla ilgili olarak düzenlenecek raporlar başkanlık makamına sunulur.
 
@@ -523,7 +529,9 @@ DÖRDÜNCÜ BOLUM
 
 ### DÖRDÜNCÜ KISIM
 
-#### Malî İşlemler Üst yönetici
+Malî İşlemler
+
+#### Üst yönetici
 
 **MADDE 31 –** (1) Kurumun üst yöneticisi Kurum Başkanıdır.
 
@@ -563,7 +571,7 @@ DÖRDÜNCÜ BOLUM
 
 (5) Genel Sekreter tarafından uygun görülmesi halinde muayene kabul işlemleri ile kontrol işlemleri ilgili sağlık tesisince de yürütülebilir.3
 
-(6) Kurum tarafından kamu hastane birliklerinin merkezi olarak satın alınmasında fayda görülen mal ve hizmet alımları bedeli her bir birliğin kendi bütçesinden karşılanmak üzere toplu olarak yapılabilir. Bu kapsamda gerçekleştirilecek toplu alımlarda, kurum başkanı tarafından birlik Genel Sekreterlerinden birine toplu alım yetkisi verilebilir.
+(6) Kurum tarafından kamu hastane birliklerinin merkezi olarak satın alınmasında fayda görülen mal ve hizmet alımları bedeli her bir birliğin kendi bütçesinden karşılanmak üzere toplu olarak yapılabilir. Bu kapsamda gerçekleştirilecek toplu alımlarda, kurum başkanı tarafından birlik Genel Sekreterlerinden birine toplu alım yetkisi verilebilir.4
 
 #### Görevle bağdaşmazlık
 
@@ -575,11 +583,15 @@ b) Genel Sekreter, başkan, hastane yöneticisi ve hastane yöneticiliği görev
 
 c) Başkanlar, idari ve mali işler müdürü ile sözleşmeli uzman dışındaki birlik personeline gerçekleştirme görevliliği,
 
-ç) Başhekim ve kamu hastaneleri birliklerinde görevli avukatlara ihale komisyonu, muayene kabul komisyonu ve kontrol teşkilatı başkanlığı veya üyeliği, Yetki ve görevi verilemez.
+ç) Başhekim ve kamu hastaneleri birliklerinde görevli avukatlara ihale komisyonu, muayene kabul komisyonu ve kontrol teşkilatı başkanlığı veya üyeliği,
+
+Yetki ve görevi verilemez.
 
 ### BEŞİNCİ KISIM
 
-#### Çeşitli ve Son Hükümler Genel yönetim ilkesi
+Çeşitli ve Son Hükümler
+
+#### Genel yönetim ilkesi
 
 **MADDE 36 –** (1) Kamu hastaneleri birliklerinin genel yönetim ve işleyişi Kurumun denetim ve gözetiminde Genel Sekreter tarafından planlanır ve uygulanır.
 
@@ -596,6 +608,10 @@ c) Başkanlar, idari ve mali işler müdürü ile sözleşmeli uzman dışındak
 #### Yürütme
 
 **MADDE 38 –** Bu Yönerge hükümlerini Kurum Başkanı yürütür.
+
+1 Bu madde başlığı “İdari ve mali hizmetler müdürü” iken 15/07/2014 tarihli ve 5518 sayılı Bakan Onayı ile yürürlüğe giren Yönerge Değişikliği ile metne işlendiği şekilde değiştirilmiştir.
+
+2 Bu madde başlığı 15/07/2014 tarihli ve 5518 sayılı Bakan Onayı ile yürürlüğe giren Yönerge Değişikliği ile eklenmiştir.
 
 3 15/07/2014 tarihli ve 5518 sayılı Bakan Onayı ile yürürlüğe giren Yönerge Değişikliği ile mevcut dördüncü fıkra beşinci fıkra olarak teselsül ettirilmiştir.
 

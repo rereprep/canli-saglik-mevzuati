@@ -46,9 +46,13 @@ Bakan a.
 
 Müsteşar
 
-EK: 1- ASM tabelaları ve AH kaşelerine ilişkin talimatname
+EK:
 
-DAĞITIM: 81 İl Valiliğine
+1- ASM tabelaları ve AH kaşelerine ilişkin talimatname (..... sayfa)
+
+DAĞITIM:
+
+81 İl Valiliğine
 
 ### EK-1: ASM TABELALARI VE AH KAŞELERİNE İLİŞKİN TALİMATNAME (kitapta yer alan bölümler)
 
@@ -58,13 +62,25 @@ b) Giriş Tabelası: En az 30x50 cm olmalıdır. Tabeladaki yazılar aynı büy�
 
 ÖRNEK 1: Valilikçe belirlenen mesai saatlerine göre hizmet sunan aile sağlığı merkezi için tabela örneği.
 
-ÖRNEK 2: Esnek mesai uygulamasına göre hizmet sunan aile sağlığı merkezi için tabela örneği. Tabela A ve B bir bütün olarak tek parça halinde yapılabileceği gibi iki parça halinde de yapılabilir.
+ÖRNEK 2: Esnek mesai uygulamasına göre hizmet sunan aile sağlığı merkezi için tabela örneği:
 
-c) İç Tabela 1 (Aile Hekimi Tabelası): En fazla 25x40 cm ebadında, tabeladaki yazı karakterleri beyaz zeminde siyah renkte olmalı, aile hekiminin ve aile sağlığı elemanının adı, soyadı, unvanı, aile hekimliği biriminin adı ve telefon numarası eklenmelidir. Aile hekimi isterse cep telefonu numarasını da ekleyebilir. İç tabela yerden 160 cm yükseklikte ve kullanılan odanın giriş kapısının sağ tarafına asılmalıdır. (Örnekler: aile hekimliği uzmanları, aile hekimliği yapan pratisyen hekimler ve aile hekimliği uzmanı dışındaki diğer uzman hekimler için tabela örnekleri.)
+Tabela A ve B bir bütün olarak tek parça halinde yapılabileceği gibi iki parça halinde de yapılabilir.
 
-d) İç Tabela 2 (Aile Hekimliği Birimi Çalışma Planı Tabelası): Birden fazla aile hekiminin görev yaptığı aile sağlığı merkezlerinde en fazla 25x40 cm ebadında, tabeladaki yazı karakterleri beyaz zeminde siyah renkte olmalıdır. Söz konusu tabela aile hekimi tabelasının altına veya kapısına asılmalıdır. Bu tabelanın üzerine yazılan yazılar silinebilir mahiyette olmalı, aile hekiminin çalışma planını göstermelidir.
+c) İç Tabela 1 (Aile Hekimi Tabelası): En fazla 25x40 cm ebadında, tabeladaki yazı karakterleri beyaz zeminde siyah renkte olmalı, aile hekiminin ve aile sağlığı elemanının adı, soyadı, unvanı, aile hekimliği biriminin adı ve telefon numarası eklenmelidir. Aile hekimi isterse cep telefonu numarasını da ekleyebilir. İç tabela yerden 160 cm yükseklikte ve kullanılan odanın giriş kapısının sağ tarafına asılmalıdır.
 
-e) İç Tabela 3: En fazla 25x40 cm ebadında, tabeladaki yazı karakterleri beyaz zeminde siyah renkte ve yerden 160 cm yükseklikte olmalıdır. Kullanılan odanın giriş kapısının sol tarafına asılır ve odanın kullanım amacını gösterir olmalıdır. (Örnek: TIBBİ MÜDAHALE ODASI)
+ÖRNEK 1: Aile hekimliği uzmanları için tabela örneği.
+
+ÖRNEK 2: Aile hekimliği yapan pratisyen hekimler için tabela örneği.
+
+ÖRNEK 3: Aile hekimliği yapan aile hekimliği uzmanı dışındaki diğer uzman hekimler için tabela örneği.
+
+d) İç Tabela 2 (Aile Hekimliği Birimi Çalışma Planı Tabelası): Birden fazla aile hekiminin görev yaptığı aile sağlığı merkezlerinde en fazla 25x40 cm ebadında, tabeladaki yazı karakterleri beyaz zeminde siyah renkte olmalıdır. Söz konusu tabela aile hekimi tabelasının altına veya kapısına asılmalıdır. Bu tabelanın üzerine yazılan yazılar silinebilir mahiyette olmalı aile hekiminin çalışma planını göstermelidir.
+
+e) İç Tabela 3: En fazla 25x40 cm ebadında, tabeladaki yazı karakterleri beyaz zeminde siyah renkte ve yerden 160 cm yükseklikte olmalıdır. Kullanılan odanın giriş kapısının sol tarafına asılır ve odanın kullanım amacını gösterir olmalıdır.
+
+ÖRNEK 1: MUAYENE ODASI
+
+ÖRNEK 2: TIBBİ MÜDAHALE ODASI
 
 #### 2) KAŞELER
 

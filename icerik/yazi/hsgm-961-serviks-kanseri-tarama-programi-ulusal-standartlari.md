@@ -2,6 +2,8 @@
 id: "hsgm-961-serviks-kanseri-tarama-programi-ulusal-standartlari"
 baslik: "Serviks Kanseri Tarama Programı Ulusal Standartları"
 tur: "yazi"
+tarih: "2012"
+sayi: "1662/010"
 birim: "Kanser Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Serviks_Kanseri_Tarama_Programi_Ulusal_Standartlari.pdf"
@@ -32,7 +34,7 @@ Yrd. Doç. Dr. Mustafa AKSOY
 Kurum Başkanı
 
 EK: Serviks Kanseri Tarama Programı Ulusal Standartları
-— 3 (Üç) sayfa
+3 (Üç) sayfa
 
 DAĞITIM: 81 İl Valiliği
 
@@ -61,7 +63,7 @@ Kurum Başkanı
 
 # SERVİKS KANSERİ TARAMA PROGRAMI ULUSAL STANDARTLARI
 
-**TANIM:** Bu program, Türkiye Halk Sağlığı Kurumu tarafından yürütülen toplum tabanlı serviks kanseri tarama programı çalışmaları sırasında uyulması gereken ulusal standartları kapsamaktadır.
+**TANIM:** Bu program, Türkiye Halk Sağlığı Kurumu tarafınca yürütülen toplum tabanlı serviks kanseri tarama programı çalışmaları sırasında uyulması gereken ulusal standartları kapsamaktadır.
 
 **GEREKÇE:** Serviks kanseri kadınlarda önemli bir sağlık sorunudur. Preinvazif lezyonların varlığı ve kolay erişilebilir bir organ olması nedeniyle de erken teşhise uygun bir hastalıktır. Serviks kanseri tarama yöntemleri invazif kanser insidansını ve mortalitesini azalttığı düşünülen ve bu açıdan etkinliği kanıtlanmış az sayıdaki tarama yönteminden biridir. Risk altındaki hastaları saptayabilmek amacıyla önerilen aralıklarla düzenli olarak tarama yapılmalıdır. Tarama yapılan ve anormal sonuç saptanan hastalarda ileri inceleme sonuçlarına göre, gerekli tedavileri yapılmalıdır. Çünkü serviks kanserinin insidans ve mortalitesindeki azalma sadece taramayla değil, taramanın uygun tedaviyle birleştirilmesiyle sağlanabilir.
 
@@ -93,7 +95,7 @@ Alınan materyaller Türkiye Halk Sağlığı Kurumu veya Halk Sağlığı Müd�
 
 **TESTLERİN DEĞERLENDİRİLMESİ:** Toplum tabanlı serviks kanseri tarama test sonuçları ASM’lerde AHBS’ye, TSM Birimlerinde ise haftada bir Bulaşıcı Olmayan Hastalıklar, Programlar ve Kanser Birimi’nce AHBS’ye kaydedilmek üzere ASM’lere bildirir. PAP-smear yöntemiyle yapılan taramalarda Bethesda raporlama sistemi (2001) kullanılır. İncelenen negatif lamlar 5 yıl, pozitif lamlar 20 yıl olmak üzere arşivlenir. Kişiler, en geç 20 gün içinde sonuç ve bundan sonraki süreç hakkında bilgilendirilir, gerekli yönlendirmeler yapılır.
 
-**NORMAL SONUCU OLAN HASTALARDA UYGULANACAK YÖNETİM:** HPV testinin negatif olması veya Pap-smearin patoloji raporunun normal gelmesi durumunda kişi bilgilendirilir. HPV testine göre, serviks kanseri yapan virusu taşımadıkları, Pap-smear testine göre, alınan sürüntü de kanser öncülü hücrelerin olmadığı söylenir. Bu sonuçlar serviks kanseri olmadığını veya ileride asla olmayacağını garantilemez. Kişiye, 5 yıl sonra tekrar serviks kanseri taraması yaptırması söylenir. Yetersiz örnek alım durumunda bireylerin tarama testleri tekrar edilir.
+**NORMAL SONUCU OLAN HASTALARDA UYGULANACAK YÖNETİM:** HPV testinin negatif olması veya Pap-smearin patoloji raporunun normal gelmesi durumunda kişi bilgilendirilir. HPV testine göre, serviks kanseri yapan virusu taşımadıkları, Pap-smear testine göre, alınan sürüntü de kanser öncülü hücrelerin olmadığı söylenir. Bu sonuçlar serviks kanseri olmadığını veya ileride asla olmayacağını garantilemez. Kişiye, 5 yıl sonra tekrar serviks kanseri taraması yaptırması söylenir. Yetersiz örnek alımı durumunda bireylerin tarama testleri tekrar edilir.
 
 **ANORMAL SONUCU OLAN HASTALARDA UYGULANACAK YÖNETİM:** Anormal sonuç HPV testinin pozitif olması veya Pap-smear’de anormal hücrelerin görülmesidir (ASC-US, ASC-H, LSIL, HSIL, Atipik glandüler hücreler vb). Bu sonuçlar, kanser tanısı değildir, ancak kişinin tekrar değerlendirilmesi gerektiğini gösterir. HPV testi pozitif çıkarsa Pap-smear testi yaptırmak için, Pap-smear sonucu anormal çıkarsa, tedavi gerektiren bir sorun olup olmadığını belirlemek için serviksin daha ayrıntılı bir şekilde muayene edilmesi gerekir. Bunun için birey ileri merkezlerdeki kadın doğum uzmanlarına yönlendirilir. Sevk edilecek ileri merkezler ve kolposkopi çekim merkezleri (kamu ya da özel merkezlere ait merkezler), Türkiye Halk Sağlığı Kurumu, Kanser Daire Başkanlığı’nca belirlenir ve kalite standartları açısından denetlenir.
 
@@ -115,6 +117,6 @@ Bu konu ile ilgili standartlar hastanelere bildirilir, eğitim ve halkın bilgil
 
 **KİŞİSEL VERİLERİN GİZLİLİĞİ:** Taramanın her aşamasında kişisel verilerin gizliliği ile ilgili mevzuat çerçevesince güvence altına alınmalıdır.
 
-**EĞİTİMLER ve DÖKÜMANLAR:** Bu hizmetlerin verileceği merkezlerdeki personelin eğitimi Türkiye Halk Sağlığı Kurumu Kanser Dairesi’nce veya hazırlanan programlar çerçevesinde, Halk Sağlığı Müdürlüklerince verilir.
+**EĞİTİMLER ve DÖKÜMANLAR:** Bu hizmetlerin verileceği merkezlerdeki personelin eğitimi Türkiye Halk Sağlığı Kurumu Kanser Dairesi’nce veya hazırlanılan programlar çerçevesinde, Halk Sağlığı Müdürlüklerince verilir.
 
 **TANITIM:** Taramanın tanıtımı medya kampanyaları düzenlenerek, sivil toplum kuruluşları işbirliği ile yapılarak, azami katılımın gerçekleşmesi sağlanır. Medya kampanyaları içeriği Türkiye Halk Sağlığı Kurumu Kanser Dairesi ve Sağlığın Geliştirilmesi Genel Müdürlüğü’nce belirlenir.

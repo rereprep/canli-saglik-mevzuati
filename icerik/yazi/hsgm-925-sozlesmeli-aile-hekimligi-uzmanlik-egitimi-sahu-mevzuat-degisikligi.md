@@ -17,6 +17,8 @@ SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
+Sayı : E-19831278-422.99-284858507 12.08.2025
+
 Konu : Sözleşmeli Aile Hekimliği Uzmanlık
 
 Eğitimi (SAHU) Mevzuat Değişikliği
@@ -57,10 +59,10 @@ Dağıtım:
 
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
+Yüksek Öğretim Kurulu Başkanlığına
 
 Bilgi:
 Sağlık Hizmetleri Genel Müdürlüğüne
 Yönetim Hizmetleri Genel Müdürlüğüne
-Yüksek Öğretim Kurulu Başkanlığına
 Kamu Hastaneleri Genel Müdürlüğüne
 Sağlık Bilgi Sistemleri Genel Müdürlüğüne

@@ -19,7 +19,11 @@ Konu: Birinci Basamak Sağlık Kuruluşlarında Görev Yapan Personelin Kıyafet
 
 DAĞITIM YERLERİNE
 
-İlgi: 12.01.2026 tarihli ve E-99858683-045.01-300941021 sayılı yazı. İlgi yazımızda; Bakanlığımıza bağlı birinci basamak sağlık tesislerinde görev yapmakta olan sağlık personelinin kurumsal kıyafetlerinin standardize edilerek kurumsal aidiyetin artırılması amacıyla, Kurumsal Kimlik Kılavuzu kapsamında kıyafet standartlarına ilişkin Bakanlığımızca yürütülen çalışmalar dikkate alınarak birinci basamak sağlık tesislerinde görev yapan personelin kıyafet standartlarına ilişkin hazırlanan örnek asgari teknik şartnameleri gönderilmişti. İlgide yer alan "Halk Sağlığı Genel Müdürlüğü İlçe Sağlık Müdürlüğü / Toplum Sağlığı Merkezi ve Bağlı Birimlerinde Görev Yapan Personel Kıyafeti Teknik Şartnamesi" nin “Sağlık Kuruluşu Dışında Halk Sağlığı Hizmetlerinde Görev Yapan Personel Kıyafet Teknik Şartnamesi” bölümünde değişiklik yapılarak ekte sunulmuştur. Bakanlığımıza bağlı birinci basamak sağlık tesislerinde görev yapan sağlık personelinin kıyafetlerine ilişkin olarak yukarıda yer alan düzenlemeler çerçevesinde işlem tesis edilmesi hususunda;
+İlgi: 12.01.2026 tarihli ve E-99858683-045.01-300941021 sayılı yazı.
+
+İlgi yazımızda; Bakanlığımıza bağlı birinci basamak sağlık tesislerinde görev yapmakta olan sağlık personelinin kurumsal kıyafetlerinin standardize edilerek kurumsal aidiyetin artırılması amacıyla, Kurumsal Kimlik Kılavuzu kapsamında kıyafet standartlarına ilişkin Bakanlığımızca yürütülen çalışmalar dikkate alınarak birinci basamak sağlık tesislerinde görev yapan personelin kıyafet standartlarına ilişkin hazırlanan örnek asgari teknik şartnameleri gönderilmişti. İlgide yer alan "Halk Sağlığı Genel Müdürlüğü İlçe Sağlık Müdürlüğü / Toplum Sağlığı Merkezi ve Bağlı Birimlerinde Görev Yapan Personel Kıyafeti Teknik Şartnamesi" nin “Sağlık Kuruluşu Dışında Halk Sağlığı Hizmetlerinde Görev Yapan Personel Kıyafet Teknik Şartnamesi” bölümünde değişiklik yapılarak ekte sunulmuştur.
+
+Bakanlığımıza bağlı birinci basamak sağlık tesislerinde görev yapan sağlık personelinin kıyafetlerine ilişkin olarak yukarıda yer alan düzenlemeler çerçevesinde işlem tesis edilmesi hususunda;
 
 Bilgilerinizi ve gereğini arz/rica ederim.
 

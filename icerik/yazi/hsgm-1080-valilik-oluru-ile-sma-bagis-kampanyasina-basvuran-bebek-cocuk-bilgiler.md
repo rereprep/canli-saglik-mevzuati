@@ -1,6 +1,6 @@
 ---
 id: "hsgm-1080-valilik-oluru-ile-sma-bagis-kampanyasina-basvuran-bebek-cocuk-bilgiler"
-baslik: "Valilik Oluru İle SMA Bağış Kampanyasına Başvuran Bebek/Çocuk Bilgiler"
+baslik: "Valilik Oluru İle SMA Bağış Kampanyasına Başvuran Bebek/Çocuk Bilgileri"
 tur: "yazi"
 tarih: "2025-02-25"
 sayi: "E-67414668-234.01.02-269424196"
@@ -18,11 +18,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-67414668-234.01.02-269424196 25.02.2025
 
-Konu : Valilik Oluru İle SMA Bağış
-
-Kampanyasına Başvuran Bebek/Çocuk
-
-Bilgileri
+Konu : Valilik Oluru İle SMA Bağış Kampanyasına Başvuran Bebek/Çocuk Bilgileri
 
 DAĞITIM YERLERİNE
 

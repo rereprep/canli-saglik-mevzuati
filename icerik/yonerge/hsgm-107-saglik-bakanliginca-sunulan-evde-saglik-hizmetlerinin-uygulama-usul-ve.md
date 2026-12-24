@@ -33,15 +33,43 @@ kontrol_edildi: true
 
 **MADDE 4-** (1) Bu Yönerge’ de geçen tanımlardan;
 
-a) Aile hekimi: Kişiye yönelik koruyucu sağlık hizmetleri ile birinci basamak teşhis, tedavi ve rehabilite edici sağlık hizmetlerini, yaş, cinsiyet ve hastalık ayrımı yapmaksızın, her kişiye kapsamlı ve devamlı olarak belli bir mekanda vermekle yükümlü, gerektiği ölçüde gezici sağlık hizmeti veren ve tam gün esasına göre çalışan aile hekimliği uzmanı veya Bakanlığın öngördüğü eğitimleri alan uzman tabip veya tabipleri, b) Aile sağlığı elamanı: aile hekimi ile birlikte hizmet veren, sözleşmeli çalıştırılan hemşire, ebe, sağlık memurunu (toplum sağlığı), c) Aile sağlığı merkezi: Bir veya daha fazla aile hekimi ile aile sağlığı elemanlarınca aile hekimliği hizmetinin verildiği sağlık kuruluşunu, ç) Bakan: Sağlık Bakanını, d) Bakanlık: Sağlık Bakanlığını, e) Birim: Evde sağlık hizmeti vermek üzere Bakanlığa bağlı sağlık kurum ve kuruluşları bünyesinde kurulan ve bu hizmete uygun olarak gerekli personel araç gereç tahsisinin yapıldığı ve idari ve teknik desteğin sağlandığı evde sağlık hizmetleri birimini, f) Evde sağlık hizmeti: Çeşitli hastalıklara bağlı olarak evde sağlık hizmeti sunumuna ihtiyacı olan bireylere evinde ve aile ortamında sosyal ve psikolojik danışmanlık hizmetlerini de kapsayacak şekilde verilen muayene, tetkik, tahlil, tedavi, tıbbi bakım, takip ve rehabilitasyon hizmetlerini, g) Genel müdürlük: Tedavi Hizmetleri Genel Müdürlüğünü, ğ) Grup başkanlığı: İlçe sağlık grup başkanlığını, h) Komisyon: Müdürlük bünyesinde, evde sağlık hizmetlerinin etkin bir şekilde sunumunu ve koordinasyonu sağlamak üzere bu Yönergenin 6’ncı maddesine göre oluşturulan inceleme ve değerlendirme komisyonunu, ı) Koordinasyon merkezi: Telefon ile doğrudan yapılan başvuruların karşılandığı ve kayda alındığı, ildeki tüm evde sağlık hizmet birimleri, toplum sağlığı merkezi, aile sağlığı merkezi ve aile hekimlikleri ile irtibatlandırılmış santral donanımı ve özel telefon hattı bulunan, evde sağlık hizmetinin hangi seviyede verileceğini belirleyen ve buna göre yönlendirmesini yapan, evde sağlık birimleri arasındaki organizasyon ve koordinasyonu sağlayan ve aynı zamanda hastaları ilgili diğer kuruluşlara yönlendiren ve gerektiğinde bu kuruluşlarla ilişkilendiren, sağlık müdürlüğü bünyesinde oluşturulan evde sağlık hizmetleri iletişim ve koordinasyon merkezini, i) Kurum amiri: Evde sağlık hizmeti vermeye yetkili sağlık kurumunun baştabibini, j) Mobil birim: Yataklı sağlık kurumu bulunmayan veya bünyesinde evde sağlık birimi kurulmamış sağlık kurumu bulunan yerleşim yerleri ile yataklı sağlık kurumunun bağlı bulunduğu belediyenin mücavir alanı dışında kalan yerleşim yerlerinde, evde sağlık hizmeti vermek üzere sağlık müdürlükleri tarafından oluşturulan gezici birimleri, k) Müdürlük: İl sağlık müdürlüğünü, l) Sağlık kurumu: Evde sağlık hizmeti vermek üzere bu Yönerge usul ve esaslarına uygun olarak yetkilendirilen Bakanlığa ait yataklı tedavi kurumlarını, m) Sorumlu tabip: Evde sağlık hizmetlerinin bir ekip anlayışı içerisinde planlaması ve uygulanması amacıyla ilgili kurum amirince görevlendirilen evde sağlık hizmetleri biriminden sorumlu olan tabibi, n) Toplum sağlığı merkezi: Bölgesinde yaşayan kişilerin ve toplumun sağlık hizmetlerini organize eden, topluma koruyucu hekimlik hizmetlerini sunan, birinci basamak sağlık hizmeti veren kurumların kendi arasında ve diğer kurumlar arasında eşgüdümünü sağlayan, idari hizmetler ile sağlık eğitimi ve denetim faaliyetlerini yürüten sağlık merkezini, ifade eder.
+a) Aile hekimi: Kişiye yönelik koruyucu sağlık hizmetleri ile birinci basamak teşhis, tedavi ve rehabilite edici sağlık hizmetlerini, yaş, cinsiyet ve hastalık ayrımı yapmaksızın, her kişiye kapsamlı ve devamlı olarak belli bir mekanda vermekle yükümlü, gerektiği ölçüde gezici sağlık hizmeti veren ve tam gün esasına göre çalışan aile hekimliği uzmanı veya Bakanlığın öngördüğü eğitimleri alan uzman tabip veya tabipleri,
 
-**İKİNCİ BÖLÜM Hizmetlerin Teşkilatlanması ve Komisyon**
+b) Aile sağlığı elamanı: aile hekimi ile birlikte hizmet veren, sözleşmeli çalıştırılan hemşire, ebe, sağlık memurunu (toplum sağlığı),
 
-**Oluşturulması Hizmetlerin teşkilatlanması**
+c) Aile sağlığı merkezi: Bir veya daha fazla aile hekimi ile aile sağlığı elemanlarınca aile hekimliği hizmetinin verildiği sağlık kuruluşunu,
 
-**MADDE 5-** (1) Evde sağlık hizmetleri, Bakanlığa bağlı olarak faaliyet gösteren eğitim ve araştırma hastaneleri ile genel veya dal hastaneleri bünyesinde kurulan evde sağlık hizmeti birimleri ile toplum sağlığı merkezi, aile sağlığı merkezi ve aile hekimleri vasıtası ile sunulur. Hizmetin yönetimi, birimler arasındaki iletişim ve koordinasyon müdürlük bünyesinde oluşturulan koordinasyon merkezi tarafından sağlanır. Koordinasyon merkezinin sorumluluğunu müdürün görevlendireceği bir sağlık müdür yardımcısı yürütür.
+ç) Bakan: Sağlık Bakanını,
 
-Koordinasyon merkezi sorumlusu müdür yardımcısı aynı zamanda komisyonun da başkanıdır.
+d) Bakanlık: Sağlık Bakanlığını,
+
+e) Birim: Evde sağlık hizmeti vermek üzere Bakanlığa bağlı sağlık kurum ve kuruluşları bünyesinde kurulan ve bu hizmete uygun olarak gerekli personel araç gereç tahsisinin yapıldığı ve idari ve teknik desteğin sağlandığı evde sağlık hizmetleri birimini,
+
+f) Evde sağlık hizmeti: Çeşitli hastalıklara bağlı olarak evde sağlık hizmeti sunumuna ihtiyacı olan bireylere evinde ve aile ortamında sosyal ve psikolojik danışmanlık hizmetlerini de kapsayacak şekilde verilen muayene, tetkik, tahlil, tedavi, tıbbi bakım, takip ve rehabilitasyon hizmetlerini,
+
+g) Genel müdürlük: Tedavi Hizmetleri Genel Müdürlüğünü,
+
+ğ) Grup başkanlığı: İlçe sağlık grup başkanlığını,
+
+h) Komisyon: Müdürlük bünyesinde, evde sağlık hizmetlerinin etkin bir şekilde sunumunu ve koordinasyonu sağlamak üzere bu Yönergenin 6’ncı maddesine göre oluşturulan inceleme ve değerlendirme komisyonunu,
+
+ı) Koordinasyon merkezi: Telefon ile doğrudan yapılan başvuruların karşılandığı ve kayda alındığı, ildeki tüm evde sağlık hizmet birimleri, toplum sağlığı merkezi, aile sağlığı merkezi ve aile hekimlikleri ile irtibatlandırılmış santral donanımı ve özel telefon hattı bulunan, evde sağlık hizmetinin hangi seviyede verileceğini belirleyen ve buna göre yönlendirmesini yapan, evde sağlık birimleri arasındaki organizasyon ve koordinasyonu sağlayan ve aynı zamanda hastaları ilgili diğer kuruluşlara yönlendiren ve gerektiğinde bu kuruluşlarla ilişkilendiren, sağlık müdürlüğü bünyesinde oluşturulan evde sağlık hizmetleri iletişim ve koordinasyon merkezini,
+
+i) Kurum amiri: Evde sağlık hizmeti vermeye yetkili sağlık kurumunun baştabibini,
+
+j) Mobil birim: Yataklı sağlık kurumu bulunmayan veya bünyesinde evde sağlık birimi kurulmamış sağlık kurumu bulunan yerleşim yerleri ile yataklı sağlık kurumunun bağlı bulunduğu belediyenin mücavir alanı dışında kalan yerleşim yerlerinde, evde sağlık hizmeti vermek üzere sağlık müdürlükleri tarafından oluşturulan gezici birimleri,
+
+k) Müdürlük: İl sağlık müdürlüğünü,
+
+l) Sağlık kurumu: Evde sağlık hizmeti vermek üzere bu Yönerge usul ve esaslarına uygun olarak yetkilendirilen Bakanlığa ait yataklı tedavi kurumlarını,
+
+m) Sorumlu tabip: Evde sağlık hizmetlerinin bir ekip anlayışı içerisinde planlaması ve uygulanması amacıyla ilgili kurum amirince görevlendirilen evde sağlık hizmetleri biriminden sorumlu olan tabibi,
+
+n) Toplum sağlığı merkezi: Bölgesinde yaşayan kişilerin ve toplumun sağlık hizmetlerini organize eden, topluma koruyucu hekimlik hizmetlerini sunan, birinci basamak sağlık hizmeti veren kurumların kendi arasında ve diğer kurumlar arasında eşgüdümünü sağlayan, idari hizmetler ile sağlık eğitimi ve denetim faaliyetlerini yürüten sağlık merkezini, ifade eder.
+
+**İKİNCİ BÖLÜM Hizmetlerin Teşkilatlanması ve Komisyon Oluşturulması Hizmetlerin teşkilatlanması**
+
+**MADDE 5-** (1) Evde sağlık hizmetleri, Bakanlığa bağlı olarak faaliyet gösteren eğitim ve araştırma hastaneleri ile genel veya dal hastaneleri bünyesinde kurulan evde sağlık hizmeti birimleri ile toplum sağlığı merkezi, aile sağlığı merkezi ve aile hekimleri vasıtası ile sunulur. Hizmetin yönetimi, birimler arasındaki iletişim ve koordinasyon müdürlük bünyesinde oluşturulan koordinasyon merkezi tarafından sağlanır. Koordinasyon merkezinin sorumluluğunu müdürün görevlendireceği bir sağlık müdür yardımcısı yürütür. Koordinasyon merkezi sorumlusu müdür yardımcısı aynı zamanda komisyonun da başkanıdır.
 
 (2) İlde evde sağlık hizmeti sunan tüm birimler, toplum sağlığı merkezi, aile sağlığı merkezi ve aile hekimleri, iletişim ve haberleşme yönünden koordinasyon merkezi ile irtibatlandırılır.
 
@@ -55,9 +83,7 @@ Koordinasyon merkezi sorumlusu müdür yardımcısı aynı zamanda komisyonun da
 
 (3) Komisyon oy çokluğu ile karar alır. Kararlar tutanağa bağlanır. Oylarda eşitlik olması halinde başkanın taraf olduğu karar geçerlidir. Komisyonun sekretaryası koordinasyon merkezince yürütülür.
 
-**ÜÇÜNCÜ BÖLÜM Birim Kurulması, Asgari Araç, Gereç ve Tıbbi Cihaz**
-
-**Standardı ile Ulaşım Araçlarının Tahsisi**
+**ÜÇÜNCÜ BÖLÜM Birim Kurulması, Asgari Araç, Gereç ve Tıbbi Cihaz Standardı ile Ulaşım Araçlarının Tahsisi**
 
 **Birim kurulması**
 
@@ -81,11 +107,7 @@ Koordinasyon merkezi sorumlusu müdür yardımcısı aynı zamanda komisyonun da
 
 (3) Ulaşım ve hasta nakil hizmetleri, ilgili mevzuatına uygun olarak hizmet alımı yolu ile de gerçekleştirilebilir.
 
-**DÖRDÜNCÜ BÖLÜM Personel Görevlendirilmesi ve Asgari Personel**
-
-**Standardı, Sorumlu Tabip ile Personelin Görev Yetki ve**
-
-**Sorumlulukları Personel görevlendirilmesi ve asgari personel standardı**
+**DÖRDÜNCÜ BÖLÜM Personel Görevlendirilmesi ve Asgari Personel Standardı, Sorumlu Tabip ile Personelin Görev Yetki ve Sorumlulukları Personel görevlendirilmesi ve asgari personel standardı**
 
 **MADDE 10-** (1) Evde sağlık hizmetleri biriminde görevlendirilecek sorumlu tabip ve diğer personel ilgili kurum amirince belirlenir.
 
@@ -99,7 +121,9 @@ a) Kişinin kapsamlı olarak tıbbi değerlendirmesini yapar,
 
 b) Var ise tanıyı koyup tedaviyi planlayan müdavi tabibin, bulunmaması halinde ilgili dal uzmanının konsültasyonunu sağlayarak alacağı bilgi ve öneriler doğrultusunda tedavi planını hazırlar.
 
-c) Evde sağlık hizmeti alan kişileri belirli aralıklarla ziyaret eder, bakım ve takip sonuçlarını değerlendirir ve sonuçlara göre ortaya çıkan ihtiyaçlarla ilgili müdavi tabip veya konsültan tabip ile de görüşerek yeni tedavi planını düzenler, ç) Evde sağlık hizmetleri sırasında kullanılacak ilaç, tıbbi cihaz ve malzemelerin sağlanması, uygun koşullarda saklanması, kulanım şekli, tıbbi atıkların toplanması ve muhafaza edilmesi, enfeksiyonlardan ve bulaşıcı hastalıklardan korunma gibi konularda kişi ve aile bireylerini bilgilendirir, danışmanlık hizmeti verir.
+c) Evde sağlık hizmeti alan kişileri belirli aralıklarla ziyaret eder, bakım ve takip sonuçlarını değerlendirir ve sonuçlara göre ortaya çıkan ihtiyaçlarla ilgili müdavi tabip veya konsültan tabip ile de görüşerek yeni tedavi planını düzenler,
+
+ç) Evde sağlık hizmetleri sırasında kullanılacak ilaç, tıbbi cihaz ve malzemelerin sağlanması, uygun koşullarda saklanması, kulanım şekli, tıbbi atıkların toplanması ve muhafaza edilmesi, enfeksiyonlardan ve bulaşıcı hastalıklardan korunma gibi konularda kişi ve aile bireylerini bilgilendirir, danışmanlık hizmeti verir.
 
 d) Evde sağlık hizmetleri ile ilgili kayıtların zamanında ve noksansız olarak tutulmasını ve muhafaza edilmesini sağlar.
 
@@ -125,21 +149,25 @@ A- Hemşire/sağlık memuru (toplum sağlığı):
 
 2) Evde sağlık hizmetleri kapsamında uygulanan işlemlerde tabibe ve ekibin diğer üyelerine destek sağlar.
 
-3) Hastanın yaşamsal bulgularını alır, kaydeder, değişiklikleri tabibe bildirir, 4) Tedavi planına uygun olarak oral, paranteral ve haricen uygulanması gereken ilaçları verir ve verilen ilaçları kaydeder, etki ve yan etkilerini gözlemler, kayıt altına alır ve tabibe bildirir. Tabip de Advers Etki Bildirim Formunu doldurarak Türkiye Farmakovijilans Merkezine (TÜFAM) bildirir.
+3) Hastanın yaşamsal bulgularını alır, kaydeder, değişiklikleri tabibe bildirir,
+
+4) Tedavi planına uygun olarak oral, paranteral ve haricen uygulanması gereken ilaçları verir ve verilen ilaçları kaydeder, etki ve yan etkilerini gözlemler, kayıt altına alır ve tabibe bildirir. Tabip de Advers Etki Bildirim Formunu doldurarak Türkiye Farmakovijilans Merkezine (TÜFAM) bildirir.
 
 5) Evde sağlık hizmeti alan kişiye ve aile bireylerine müdavi tabibin belirlediği sınırlar içerisinde hastalığı ve tedavisi ile ilgili bilgilendirmeler yapar, kendi kendine veya yardımla bakım ve genel sağlık konularında eğitim verir.
 
-6) Evde sağlık hizmetleri sırasında kullanılan malzemelerin temizliğini ve dezenfeksiyonunu yapar gerekli olanları sterilizasyon için hazırlar, 7) Tek kullanımlık malzemelerin ve atık materyallerin Tıbbi Atıkların Kontrolü Yönetmeliği ile Ambalaj ve Ambalaj Atıkları Kontrolü Yönetmeliği hükümlerine uygun olarak toplanması ve imha edilmesi konusunda kişi ve aile bireylerini bilgilendirir.
+6) Evde sağlık hizmetleri sırasında kullanılan malzemelerin temizliğini ve dezenfeksiyonunu yapar gerekli olanları sterilizasyon için hazırlar,
+
+7) Tek kullanımlık malzemelerin ve atık materyallerin Tıbbi Atıkların Kontrolü Yönetmeliği ile Ambalaj ve Ambalaj Atıkları Kontrolü Yönetmeliği hükümlerine uygun olarak toplanması ve imha edilmesi konusunda kişi ve aile bireylerini bilgilendirir.
 
 8) Sorumlu tabip tarafından iş akış planında belirlenen diğer görevleri yapar.
 
 B- Laboratuar teknisyeni:
 
-1) Evde sağlık hizmetleri kapsamındaki laboratuar hizmetleri, sağlık kurumu bünyesindeki merkezi laboratuar veya hizmet alımı yoluyla temin edilen laboratuarlar vasıtasıyla verilir. Bu hizmetler, sağlık kurum baştabibinin onayı alınarak, laboratuar sorumlusu tabip ile birim sorumlusu tabibin ortaklaşa belirleyeceği yönteme uygun olarak ve işbirliği içerisinde yürütülür. Evde sağlık hizmetleri verecek ekipte laboratuar teknisyeni görevlendirilmesi zorunluluğu bulunmamaktadır. Bu hizmetler ekipte görevli hemşire veya sağlık memuru tarafından yerine getirilebilir. İhtiyaç duyulması halinde bu
+1) Evde sağlık hizmetleri kapsamındaki laboratuar hizmetleri, sağlık kurumu bünyesindeki merkezi laboratuar veya hizmet alımı yoluyla temin edilen laboratuarlar vasıtasıyla verilir. Bu hizmetler, sağlık kurum baştabibinin onayı alınarak, laboratuar sorumlusu tabip ile birim sorumlusu tabibin ortaklaşa belirleyeceği yönteme uygun olarak ve işbirliği içerisinde yürütülür. Evde sağlık hizmetleri verecek ekipte laboratuar teknisyeni görevlendirilmesi zorunluluğu bulunmamaktadır. Bu hizmetler ekipte görevli hemşire veya sağlık memuru tarafından yerine getirilebilir. İhtiyaç duyulması halinde bu Yönergenin 10’uncu maddesinin ikinci fıkrasına uygun olarak bir laboratuar teknisyeni ekibe dahil edilebilir. Bu takdirde laboratuar teknisyeni aşağıdaki görevleri yapmakla yükümlüdür.
 
-Yönergenin 10’uncu maddesinin ikinci fıkrasına uygun olarak bir laboratuar teknisyeni ekibe dahil edilebilir. Bu takdirde laboratuar teknisyeni aşağıdaki görevleri yapmakla yükümlüdür.
+(a) Hizmet sırasında yapılabilecek tetkikleri yapar, sonuçlarını kayıt ve muhafaza eder,
 
-(a) Hizmet sırasında yapılabilecek tetkikleri yapar, sonuçlarını kayıt ve muhafaza eder, (b) Tetkik için alınan kan ve numunelerin muhafazasından sorumludur. Elde edilen tetkik ve tahlil sonuçlarını kayıt altına alır ve tabibe bildirir.
+(b) Tetkik için alınan kan ve numunelerin muhafazasından sorumludur. Elde edilen tetkik ve tahlil sonuçlarını kayıt altına alır ve tabibe bildirir.
 
 (c) Gerektiğinde tetkik için numune alır.
 
@@ -157,17 +185,11 @@ D- Ekipte görevlendirilen diğer personelin görev, yetki ve sorumlulukları ş
 
 2) Kayıt ve arşivleme işlemleri için görevlendirilen personel; evde bakım hizmetleri ile ilgili kayıtların doğru, okunaklı ve noksansız tutulmasından muhafazasından, kayıtlara ilişkin bilgi, belge ve dokümanların arşivlenmesinden ve muhafazasından,
 
-3) Haberleşme ve iletişimin sağlanması amacıyla görevlendirilen personel;
-
-evde sağlık hizmeti ekibinin birbirleriyle olan iletişimini ve evde sağlık hizmeti alacak kişi ve aile bireyleri ile iletişimlerini, randevu ve danışma hizmetlerini düzenler, yürüttüğü hizmetlerin kayıt altına alınması ve muhafazasından, görevli ve sorumludur.
+3) Haberleşme ve iletişimin sağlanması amacıyla görevlendirilen personel; evde sağlık hizmeti ekibinin birbirleriyle olan iletişimini ve evde sağlık hizmeti alacak kişi ve aile bireyleri ile iletişimlerini, randevu ve danışma hizmetlerini düzenler, yürüttüğü hizmetlerin kayıt altına alınması ve muhafazasından, görevli ve sorumludur.
 
 4) Ekipte görevlendirilen ve bunların dışında kalan diğer personel ise sorumlu tabibin belirlediği görev dağılımı ve iş akış planına uygun olarak görev yapmakla yükümlüdür.
 
-**BEŞİNCİ BÖLÜM Birimin Çalışması, Hizmetin Kapsamı ve**
-
-**Konsültasyon, Başvurular ve Başvuruların Değerlendirilmesi, Kabul ve**
-
-**Sevk Esasları Birimin çalışması**
+**BEŞİNCİ BÖLÜM Birimin Çalışması, Hizmetin Kapsamı ve Konsültasyon, Başvurular ve Başvuruların Değerlendirilmesi, Kabul ve Sevk Esasları Birimin çalışması**
 
 **MADDE 13-** (1) Evde sağlık hizmetleri sağlık kurum veya kuruluşunun bulunduğu il veya ilçenin belediye mücavir alanı ile sınırlıdır. Memuriyet mahalli dışına çıkılmasını gerektiren zorunlu hallerde o yerin en büyük mülki amirinin onayı ve 6245 sayılı Harcırah Kanunu gereği işlem yapılması gerekir.
 
@@ -185,9 +207,7 @@ evde sağlık hizmeti ekibinin birbirleriyle olan iletişimini ve evde sağlık 
 
 **MADDE 15-** (1) Evde sağlık hizmeti verilen kişilerin mevcut durumları hariç, yeni oluşan acil haller birimin görev alanına girmez. Bu durumlarda 112 İl Ambulans Servisi ya da doğrudan sağlık kuruluşlarının acil servislerine başvuru esastır.
 
-(2) Evde sağlık hizmeti alan kişiler, tıbbi zorunluluk hallerinde sorumlu tabibin gördüğü lüzum üzerine en uygun sağlık kurum veya kuruluşuna sevk edilir.
-
-Sevkine karar verilen hastanın sevk edildiği sağlık kurumuna veya gerektiğinde sağlık kurumundan eve nakli evde bakım hizmetleri için tahsis edilen veya ilgili sağlık kurumuna ait hasta nakil aracı ile yapılır. Nakil işlemi için yeterli sayıda yardımcı personel görevlendirilir. Nakille ilgili giderler hastaya fatura edilemez
+(2) Evde sağlık hizmeti alan kişiler, tıbbi zorunluluk hallerinde sorumlu tabibin gördüğü lüzum üzerine en uygun sağlık kurum veya kuruluşuna sevk edilir. Sevkine karar verilen hastanın sevk edildiği sağlık kurumuna veya gerektiğinde sağlık kurumundan eve nakli evde bakım hizmetleri için tahsis edilen veya ilgili sağlık kurumuna ait hasta nakil aracı ile yapılır. Nakil işlemi için yeterli sayıda yardımcı personel görevlendirilir. Nakille ilgili giderler hastaya fatura edilemez
 
 **Evde sağlık hizmetleri başvurusu**
 
@@ -199,21 +219,15 @@ Sevkine karar verilen hastanın sevk edildiği sağlık kurumuna veya gerektiği
 
 **Başvuruların değerlendirilmesi ve evde sağlık hizmetine kabul**
 
-**MADDE 17-** (1) Telefon veya Ek-2’deki form ile yapılan başvurular ilgisine göre, birim sorumlusu tabibe havale edilir. Başvurular kayıt altına alınarak en kısa zamanda duruma göre, tabip, hemşire veya sosyal çalışmacı tarafından ikametine gidilerek vaka yerinde değerlendirilir. Evde sağlık hizmeti almak için başvuran kişi veya aile bireylerine değerlendirme sonucu konusunda, menfi veya müspet olup olmadığına bakılmaksızın, en kısa sürede bilgi verilir.
-
-Başvurusu olumsuz neticelenenler sebepleri konusunda ayrıntılı olarak bilgilendirilir. Hastanın evde sağlık hizmetine kabul edilip edilmediği koordinasyon merkezine ve kayıtlı olduğu aile hekimine de bildirilir.
+**MADDE 17-** (1) Telefon veya Ek-2’deki form ile yapılan başvurular ilgisine göre, birim sorumlusu tabibe havale edilir. Başvurular kayıt altına alınarak en kısa zamanda duruma göre, tabip, hemşire veya sosyal çalışmacı tarafından ikametine gidilerek vaka yerinde değerlendirilir. Evde sağlık hizmeti almak için başvuran kişi veya aile bireylerine değerlendirme sonucu konusunda, menfi veya müspet olup olmadığına bakılmaksızın, en kısa sürede bilgi verilir. Başvurusu olumsuz neticelenenler sebepleri konusunda ayrıntılı olarak bilgilendirilir. Hastanın evde sağlık hizmetine kabul edilip edilmediği koordinasyon merkezine ve kayıtlı olduğu aile hekimine de bildirilir.
 
 (2) Aile sağlığı merkezi veya aile hekimi kendisine kayıtlı hastalardan evde sağlık hizmeti alması gerektiğine karar verdiği hastanın tıbbi durumunu değerlendirerek hizmetin seviyesini belirler. Evde sağlık hizmeti birinci basamak sağlık hizmetleri kapsamında kendisi tarafından verilecek ise hasta veya yakınının da muafakatını alarak doldurduğu Ek-2’deki başvuru formunu, hizmetin kapsamı ve hastanın durumunu belirtir bilgi ve belgeler ile birlikte koordinasyon merkezine iletir.
 
-(4) Aile hekimi hizmetin sağlık kurumu bünyesinde kurulu birim vasıtası ile verilmesini gerektirdiği kanaatinde ise başvuru formunu doldurarak koordinasyon merkezine gönderir. Başvuru, komisyon tarafından ekli bilgi ve belgeler doğrultusunda değerlendirilir ve gerekçeleri de belirtilerek hizmetin hangi seviyede verilmesi gerektiğini karara bağlar. Komisyonun kararı doğrultusunda başvuru gerekçeli kararı ile birlikte ya birim sorumlusu tabibe havale edilir ya da başvuruyu yapan aile hekimine gönderilir. Karar hizmetin birim tarafından verilmesi yönünde ise aile hekimine de ayrıca bilgi verilir.
-
-Birim veya aile hekimi karar doğrultusunda işlem yapmakla yükümlüdür.
+(4) Aile hekimi hizmetin sağlık kurumu bünyesinde kurulu birim vasıtası ile verilmesini gerektirdiği kanaatinde ise başvuru formunu doldurarak koordinasyon merkezine gönderir. Başvuru, komisyon tarafından ekli bilgi ve belgeler doğrultusunda değerlendirilir ve gerekçeleri de belirtilerek hizmetin hangi seviyede verilmesi gerektiğini karara bağlar. Komisyonun kararı doğrultusunda başvuru gerekçeli kararı ile birlikte ya birim sorumlusu tabibe havale edilir ya da başvuruyu yapan aile hekimine gönderilir. Karar hizmetin birim tarafından verilmesi yönünde ise aile hekimine de ayrıca bilgi verilir. Birim veya aile hekimi karar doğrultusunda işlem yapmakla yükümlüdür.
 
 (5) Hizmetin seviyesi, kapsamı, süresi ve benzeri konularda birim ile aile hekimliği arasında itilafa düşülmesi halinde koordinasyon merkezi itilaf konusunu, komisyon marifetiyle karara bağlar. Koordinasyon merkezinin kararı kesindir.
 
-**ALTINCI BÖLÜM Çalışma düzeni ve İş Planları, Randevu Sistemi ve**
-
-**Kayıtların Tutulması Çalışma düzeni ve iş planları**
+**ALTINCI BÖLÜM Çalışma düzeni ve İş Planları, Randevu Sistemi ve Kayıtların Tutulması Çalışma düzeni ve iş planları**
 
 **MADDE 18-** (1) Evde sağlık hizmetlerinde çalışma düzeni ve saatleri birim sorumlu tabibi tarafından hazırlanan ve ilgili kurum amirince uygun görülerek onaylanan çalışma ve iş planına göre yürütülür.
 
@@ -231,15 +245,11 @@ Birim veya aile hekimi karar doğrultusunda işlem yapmakla yükümlüdür.
 
 **Kayıtların tutulması**
 
-**MADDE 20-** (1) Bu Yönergenin 15 inci maddesine uygun olarak başvurusu değerlendirilen ve kabulü uygun görülen kişiler için hasta kayıt dosyası açılır.
-
-Bu dosyada, hastanın kimlik bilgileri, adresi, iletişim telefonları, sosyal güvencesi, sosyal durumu, var ise alkol sigara ve benzeri alışkanlıkları, hastalığı, konulan tanı, uygulanan tedaviler, sürekli kullandığı ilaçlar, kullandığı tıbbi cihaz, ortez ve protezlere ilişkin bilgiler ile evde bakım hizmeti veren sağlık ekibinin takip notları, advers etki bildirim formu ve görüşleri yer alır.
+**MADDE 20-** (1) Bu Yönergenin 15 inci maddesine uygun olarak başvurusu değerlendirilen ve kabulü uygun görülen kişiler için hasta kayıt dosyası açılır. Bu dosyada, hastanın kimlik bilgileri, adresi, iletişim telefonları, sosyal güvencesi, sosyal durumu, var ise alkol sigara ve benzeri alışkanlıkları, hastalığı, konulan tanı, uygulanan tedaviler, sürekli kullandığı ilaçlar, kullandığı tıbbi cihaz, ortez ve protezlere ilişkin bilgiler ile evde bakım hizmeti veren sağlık ekibinin takip notları, advers etki bildirim formu ve görüşleri yer alır.
 
 (2) Evde bakım hizmetleri birimince yürütülen iş ve işlemler için gerekli kayıtlar sağlık kurum veya kuruluşu kayıtlarından ayrı olarak tutulur ve hizmet süresince hastanın yanında muhafaza edilir. Hastaya ait bilgileri içeren formlar ve hizmet planının bir sureti de birimde bulundurulur. Tüm kayıtlar evde sağlık hizmetinin sona ermesinden sonra birim veya kurum arşivine kaldırılır. Bilgisayar ortamında tutulan kayıtların yetkisiz olarak değiştirilmesine ve silinmesine yönelik gerekli idari ve teknik tedbirler alınır.
 
-**YEDİNCİ BÖLÜM Çeşitli Hükümler Ev ziyaretlerinde uyulacak**
-
-**ilkeler MADDE 21- (1)** Evde sağlık hizmetlerinin sunumunda aşağıda belirtilen ilke ve kurullara uyulması zorunludur.
+**YEDİNCİ BÖLÜM Çeşitli Hükümler Ev ziyaretlerinde uyulacak ilkeler MADDE 21- (1)** Evde sağlık hizmetlerinin sunumunda aşağıda belirtilen ilke ve kurullara uyulması zorunludur.
 
 1 İlgili mevzuatı gereği evde sağlık hizmeti alması uygun görülen kişilerin rızasının alınması zorunludur. Kişinin tıbbi durumunun onay vermeye elverişli olmaması halinde kanuni temsilcisinin bilgilendirilmiş onam formu ile rızası alınır.
 
@@ -251,7 +261,17 @@ Bu dosyada, hastanın kimlik bilgileri, adresi, iletişim telefonları, sosyal g
 
 **MADDE 22-** (1) Kişiye verilen evde sağlık hizmeti aşağıdaki hallerde sonlandırılır:
 
-a) Evde sağlık hizmeti verilen hastanın uygulanan tedavi ile iyileşerek tedavi ihtiyacının ortadan kalkması, b) Evde sağlık hizmeti sunulan hasta için uygulanacak sağlık bakım ve tedavinin, belli bir aşamadan sonra sağlık personeli gerektirmeden uygulanabilecek hale gelmesi, c) Evde sağlık hizmeti sunulan hastanın, sağlık kurumuna yatırılarak tedavi edilmesini gerektiren tıbbi endikasyonun oluşması, ç) Hastanın kendisi veya kanuni temsilcilerinin hizmeti sonlandırmayı talep etmesi, d) Hastanın vefat etmesi, e) Hasta veya yakınlarının tedaviye uyumsuz davranışları, direnç göstermeleri, önerilere uymamaları halinde verilen hizmetin faydası sorumlu tabip tarafından sorgulanır ve hizmetin sonlandırılmasına karar verilebilir.
+a) Evde sağlık hizmeti verilen hastanın uygulanan tedavi ile iyileşerek tedavi ihtiyacının ortadan kalkması,
+
+b) Evde sağlık hizmeti sunulan hasta için uygulanacak sağlık bakım ve tedavinin, belli bir aşamadan sonra sağlık personeli gerektirmeden uygulanabilecek hale gelmesi,
+
+c) Evde sağlık hizmeti sunulan hastanın, sağlık kurumuna yatırılarak tedavi edilmesini gerektiren tıbbi endikasyonun oluşması,
+
+ç) Hastanın kendisi veya kanuni temsilcilerinin hizmeti sonlandırmayı talep etmesi,
+
+d) Hastanın vefat etmesi,
+
+e) Hasta veya yakınlarının tedaviye uyumsuz davranışları, direnç göstermeleri, önerilere uymamaları halinde verilen hizmetin faydası sorumlu tabip tarafından sorgulanır ve hizmetin sonlandırılmasına karar verilebilir.
 
 **Denetim ve sorumluluk**
 
@@ -265,9 +285,7 @@ a) Evde sağlık hizmeti verilen hastanın uygulanan tedavi ile iyileşerek teda
 
 **GEÇİCİ MADDE 1-** (1) Ülke genelinde aile hekimliği uygulamasına geçilene kadar, aile hekimliği uygulanmayan illerde kişiye yönelik birinci basamak koruyucu sağlık, tanı, tedavi, rehabilitasyon ve danışmanlık hizmetleri birinci basamak sağlık kuruluşları bünyesinde kurulan evde sağlık birimleri veya mücavir alan dışında müdürlükçe oluşturulacak gezici sağlık ekipleri vasıtasıyla, bu Yönerge hükümleri çerçevesinde verilir.
 
-**SEKİZİNCİ BÖLÜM Son Hükümler Yürürlük MADDE 25-** (1) Bu Yönerge,
-
-Bakan Onayını takiben yürürlüğe girer.
+**SEKİZİNCİ BÖLÜM Son Hükümler Yürürlük MADDE 25-** (1) Bu Yönerge, Bakan Onayını takiben yürürlüğe girer.
 
 **Yürütme**
 
@@ -301,7 +319,23 @@ Bakan Onayını takiben yürürlüğe girer.
 
 10-Pulsioksimetre cihazı,
 
-11-Laboratuar tetkikleri için alınacak kan ve numuneler için gerekli kan setleri, kültür tüp ve kapları, 12-İdrar stikleri, 13-Değişik ebatlarda sondalar (NG, İdrar), 14-Pansuman ve yara bakım malzemeleri, 15-Değişik ebatlarda enjektör, 16-Steril ve non-steril eldiven, 17-Alkollü ped, dezenfektan, galoş, serum seti ve askısı, idrar torbası, turnike, maske, alkol, bistirü vb, 18-Tıbbi atık kutusu, poşet, 19-Kayıt, reçete yazımı ve benzeri işlemler için gerekli basılı form, kırtasiye ve malzemeler.
+11-Laboratuar tetkikleri için alınacak kan ve numuneler için gerekli kan setleri, kültür tüp ve kapları,
+
+12-İdrar stikleri,
+
+13-Değişik ebatlarda sondalar (NG, İdrar),
+
+14-Pansuman ve yara bakım malzemeleri,
+
+15-Değişik ebatlarda enjektör,
+
+16-Steril ve non-steril eldiven,
+
+17-Alkollü ped, dezenfektan, galoş, serum seti ve askısı, idrar torbası, turnike, maske, alkol, bistirü vb,
+
+18-Tıbbi atık kutusu, poşet,
+
+19-Kayıt, reçete yazımı ve benzeri işlemler için gerekli basılı form, kırtasiye ve malzemeler.
 
 20-Vakanın durumuna göre verilecek tıbbi hizmetin gerektirdiği, ekip tarafından lüzumlu görülen diğer tıbbi malzemeler sorumlu tabibin talebi üzerine ayrıca ilave edilir.
 
@@ -347,15 +381,13 @@ Bakan Onayını takiben yürürlüğe girer.
 
 **Ek-2**
 
-……………..(Sağlık Kurumu/ Kuruluşu/Aile sağlığı Merkezi/Aile Hekimi
-
-Adı)…………………
+……………..(Sağlık Kurumu/ Kuruluşu/Aile sağlığı Merkezi/Aile Hekimi Adı)…………………
 
 **EVDE SAĞLIK HİZMETİ BAŞVURU FORMU**
 
 **KİMLİK BİLGİLERİ İLETİŞİM**
 
-**BİLGİLERİ Adı :**………………………………… Ev
+**BİLGİLERİ Adı :**………………………………… **Ev Tel:**……….....**Gsm**:………….
 
 **Soyadı :**…………………………………. E-
 

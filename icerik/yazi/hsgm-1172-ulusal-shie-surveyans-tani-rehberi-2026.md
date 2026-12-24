@@ -23,9 +23,7 @@ Konu : Ulusal SHİE Sürveyans Tanı Rehberi 2026
 
 DAĞITIM YERLERİNE
 
-Ülkemizde sağlık hizmeti ile ilişkili enfeksiyonlar (SHİE) sürveyansı, uluslararası tanım ve kriterler esas alınarak ve adapte edilerek yürütülmektedir. Bu kapsamda, uluslararası güncellemeler doğrultusunda Bakanlığımız tarafından hazırlanan Ulusal Sağlık Hizmeti ile İlişkili Enfeksiyonlar (SHİE) Sürveyans Tanı Rehberi de düzenli olarak gözden geçirilmekte ve gerekli görülen durumlarda güncellenmektedir. Bu çerçevede Ulusal Sağlık Hizmeti ile İlişkili Enfeksiyonlar (SHİE) Sürveyans Tanı Rehberi, 2026 yılı için yapılan değerlendirmeler sonucunda minimal revizyonlar ile güncellenmiş olup güncel rehber ekte gönderilmektedir.
-
-İlinizde bulunan tüm yataklı tedavi kurumlarında SHİE sürveyans faaliyetlerinin güncel rehber doğrultusunda yürütülmesi ve gerekli bilgilendirmenin yapılması hususunda;
+Ülkemizde sağlık hizmeti ile ilişkili enfeksiyonlar (SHİE) sürveyansı, uluslararası tanım ve kriterler esas alınarak ve adapte edilerek yürütülmektedir. Bu kapsamda, uluslararası güncellemeler doğrultusunda Bakanlığımız tarafından hazırlanan Ulusal Sağlık Hizmeti ile İlişkili Enfeksiyonlar (SHİE) Sürveyans Tanı Rehberi de düzenli olarak gözden geçirilmekte ve gerekli görülen durumlarda güncellenmektedir. Bu çerçevede Ulusal Sağlık Hizmeti ile İlişkili Enfeksiyonlar (SHİE) Sürveyans Tanı Rehberi, 2026 yılı için yapılan değerlendirmeler sonucunda minimal revizyonlar ile güncellenmiş olup güncel rehber ekte gönderilmektedir. İlinizde bulunan tüm yataklı tedavi kurumlarında SHİE sürveyans faaliyetlerinin güncel rehber doğrultusunda yürütülmesi ve gerekli bilgilendirmenin yapılması hususunda;
 
 Gereğini rica ederim.
 

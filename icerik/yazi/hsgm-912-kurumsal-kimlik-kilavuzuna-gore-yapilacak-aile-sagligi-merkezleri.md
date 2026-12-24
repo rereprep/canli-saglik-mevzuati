@@ -11,13 +11,15 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-ORGANİZASYON DAİRE BAŞKANLIĞI
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Halk Sağlığı Genel Müdürlüğü
 
 Sayı: E-58271140-602.99-286062481 23.08.2025
 
-Konu: Kurumsal Kimlik Kılavuzuna Göre
-
-Yapılacak Aile Sağlığı Merkezleri
+Konu: Kurumsal Kimlik Kılavuzuna Göre Yapılacak Aile Sağlığı Merkezleri
 
 DAĞITIM YERLERİNE
 
@@ -41,9 +43,7 @@ Bu talimat doğrultusunda illerinizde hizmet veren aile sağlığı merkezlerini
 
 6) Yeni açılan tüm aile sağlığı merkezlerinde kurumsal kimlik uygulanacaktır.
 
-7) Kurumsal kimliğe uygun hale getirilen aile sağlığı merkezleri listesi ve kurumsal kimliği en güzel şekilde yansıtacak şekilde içten ve dıştan çekilmiş en az ikişer adet fotoğraf (kurumsal kimlik öncesi ve sonrası)
-
-ile birlikte **bir sonraki ayın beşine (5) kadar** ekteki tabloya (excell formatında) uygun olarak hsgm.yatirim@saglik.gov.tr elektronik posta adresine ve resmi yazı ile Bakanlığımıza bildirilecektir.
+7) Kurumsal kimliğe uygun hale getirilen aile sağlığı merkezleri listesi ve kurumsal kimliği en güzel şekilde yansıtacak şekilde içten ve dıştan çekilmiş en az ikişer adet fotoğraf (kurumsal kimlik öncesi ve sonrası) ile birlikte **bir sonraki ayın beşine (5) kadar** ekteki tabloya (excell formatında) uygun olarak hsgm.yatirim@saglik.gov.tr elektronik posta adresine ve resmi yazı ile Bakanlığımıza bildirilecektir.
 
 Yukarıda yer verilen kurallar doğrultusunda aile sağlığı merkezlerinde kurumsal kimlik uygulamasının ivedilikle sağlanması hususunda;
 

@@ -18,7 +18,7 @@ SAĞLIK BAKANLIĞI
 Ana Çocuk Sağlığı ve Aile Planlaması
 Genel Müdürlüğü
 
-Sayı : B100AÇS0110000-9216 24.01.2002
+Sayı : B100AÇS0110000-9216-227 24.01.2002
 Konu : RİA tazeleme eğitimleri
 
 VALİLİĞİNE
@@ -52,12 +52,23 @@ g. Tazeleme eğitimi sonrasında, başarılı olamayan personel için Aile Planl
 
 Bilgilerinizi, yukarıda belirtilen konuların herhangi bir aksaklığa neden olmadan yerine getirilmesini, bu genelgenin ildeki tüm sağlık kuruluşlarına ve ilgili personele duyurulması için ilgililere emirlerinizi rica ederim.
 
-Doç. Dr. Sefer AYcan
+Doç. Dr. Sefer AYCAN
 Müsteşar
+
+Ekler:
+Ek-1: Öğrenim rehberleri
+1.a- Aile Planlaması Danışmanlık Becerisi Öğrenim Rehberi
+1.b- RİA Kullanacaklarda Değerlendirme ve Yöntem Sunumu Öğrenim Rehberi
+Ek-2: Ön değerlendirme soru formu ve cevap anahtarı
+Ek-3: Örnek tazeleme eğitimi programı
+Ek-4: Son değerlendirme soru formu ve cevap anahtarı
+Ek-5: Aile Planlaması Beceri Kursu Formu ve doldurma klavuzu
 
 Ek için resmî kaynağa bakınız.
 
 Dağıtım:
+APEM olan 50 il Valiliği ve il Listesi
+
 Genelge dağıtımı: APEM olan 50 il
 
 1- Adana

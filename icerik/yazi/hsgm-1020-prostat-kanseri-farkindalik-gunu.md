@@ -118,8 +118,8 @@ E- Posta:
 | RADYO-TV KONUŞMASI | SAYISI |
 | YAYINLANAN HABER (web, gazete, dergi vb.) | SAYISI |
 | SOSYAL MEDYA (facebook, twitter, instagram vb.) MESAJ | SAYISI |
-| DAĞITILAN MATERYAL (CD, Video.bilboard vb.) | GÖSTERİMİ SAYISI; AFİŞ; BROŞÜR |
-| GÖRSEL MATERYAL | |
+| DAĞITILAN MATERYAL | SAYISI: AFİŞ; BROŞÜR |
+| GÖRSEL MATERYAL (CD, Video.bilboard vb.) | GÖSTERİMİ SAYISI |
 | REKLAM (Sinema, maç, konser vb.) | SAYISI |
 | KURULAN STAND | SAYISI |
 | FARKINDALIK YÜRÜYÜŞÜ | SAYISI |

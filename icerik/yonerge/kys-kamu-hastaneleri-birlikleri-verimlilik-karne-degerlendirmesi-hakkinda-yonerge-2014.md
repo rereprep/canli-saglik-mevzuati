@@ -61,7 +61,9 @@ j) Sağlık Tesisi Yöneticileri: Hastane yöneticisini, başhekim ve yardımcı
 
 k) Verimlilik Gözlemcisi: Birliğe bağlı sağlık tesislerini yerinde izleyip değerlendirmek üzere Kurum tarafından görevlendirilen kişiyi,
 
-l) Verimlilik Karnesi: Altı aylık ve/veya yıllık sürelerle değerlendirmeler sonucunda Kurum tarafından birlik ve sağlık tesisleri için düzenlenen karneyi, ifade eder.
+l) Verimlilik Karnesi: Altı aylık ve/veya yıllık sürelerle değerlendirmeler sonucunda Kurum tarafından birlik ve sağlık tesisleri için düzenlenen karneyi,
+
+ifade eder.
 
 ### İKİNCİ BÖLÜM
 
@@ -107,7 +109,9 @@ b) Mali Hizmetler Yönetimi,
 
 c) İdari Hizmetler Yönetimi,
 
-ç) Verimlilik Yerinde Değerlendirme, olmak üzere dört boyutta değerlendirilen karne göstergeleri esas alınır.
+ç) Verimlilik Yerinde Değerlendirme,
+
+olmak üzere dört boyutta değerlendirilen karne göstergeleri esas alınır.
 
 (2) Sağlık tesisi karne puanı hesaplanırken sağlık hizmetleri yönetim boyutu 2000 puan diğer boyutlar ise 1000’ er puan üzerinden değerlendirilir.
 
@@ -117,79 +121,70 @@ c) İdari Hizmetler Yönetimi,
 
 a) Göstergenin Bakanlık veya Kurum tarafından belirlenen hedefler ya da bulunduğu hizmet sınıf ortalaması ile mukayesesi,
 
-b) Sağlık tesisi değerlerindeki değişim ve/veya kabul edilebilir değerlerdeki artış ve azalışlar, esas alınır.
+b) Sağlık tesisi değerlerindeki değişim ve/veya kabul edilebilir değerlerdeki artış ve azalışlar,
+
+esas alınır.
 
 (5) Sağlık tesislerinin verimlilik karne puanı hesaplanırken;
 
 a) Boyut puanlarının ağırlıklı ortalaması,
 
-b) Değerlendirmeye esas verimlilik karne puanları ile bir önceki döneme ait verimlilik karne puanlarındaki değişim, esas alınır.
+b) Değerlendirmeye esas verimlilik karne puanları ile bir önceki döneme ait verimlilik karne puanlarındaki değişim,
+
+esas alınır.
 
 (6) Sağlık tesisi karne puanı hesaplanma yöntemi Tablo 1’de ve Sağlık Tesisi Karne Puanı Değişim Katsayı Hesaplanma yöntemi Tablo 2’de gösterilmiştir.
 
-Tablo-1: Sağlık Tesisi Karne Puanının Hesaplanması Boyutlara ait kısaltmalar:
+**Tablo-1: Sağlık Tesisi Karne Puanının Hesaplanması**
 
-: Sağlık tesisinin sağlık hizmetleri boyutundan aldığı toplam puan : Sağlık tesisi için belirlenen sağlık hizmetleri boyutunun toplam puanı : Sağlık tesisinin mali hizmetler boyutundan aldığı toplam puan : Sağlık tesisi için belirlenen mali hizmetler boyutunun toplam puanı : Sağlık tesisinin idari hizmetler boyutundan aldığı toplam puan : Sağlık tesisi için belirlenen idari hizmetler boyutunun toplam puanı : Sağlık tesisinin verimlilik yerinde değerlendirme boyutunun aldığı toplam puan : Sağlık tesisinin verimlilik yerinde değerlendirme boyutunun toplam puanı : Karne puanı değişim katsayısı (Tablo – 2 de hesaplanmaktadır.)
+Boyutlara ait kısaltmalar:
+
+| Kısaltma | Açıklama |
+|---|---|
+| SHYp | Sağlık tesisinin sağlık hizmetleri boyutundan aldığı toplam puan |
+| SHYg | Sağlık tesisi için belirlenen sağlık hizmetleri boyutunun toplam puanı |
+| MHYp | Sağlık tesisinin mali hizmetler boyutundan aldığı toplam puan |
+| MHYg | Sağlık tesisi için belirlenen mali hizmetler boyutunun toplam puanı |
+| İHYp | Sağlık tesisinin idari hizmetler boyutundan aldığı toplam puan |
+| İHYg | Sağlık tesisi için belirlenen idari hizmetler boyutunun toplam puanı |
+| VYDp | Sağlık tesisinin verimlilik yerinde değerlendirme boyutunun aldığı toplam puan |
+| VYDg | Sağlık tesisinin verimlilik yerinde değerlendirme boyutunun toplam puanı |
+| KPDK | Karne puanı değişim katsayısı (Tablo – 2 de hesaplanmaktadır.) |
 
 Sağlık tesisi karne puanı:
 
-= [ (
+= [ ( SHYp / SHYg x 0,35 + MHYp / MHYg x 0,20 + İHYp / İHYg x 0,20 + VYDp / VYDg x 0,25 ) x 1000 ] ∓ KPDK
 
-Tablo-2: Birlik ve Sağlık Tesisi Karne Puanı Değişim Katsayı Hesaplanması TP : Telafi Puanı ( Bir önceki dönem karne başarı grubu taban puanı ile ilgili döneme ait karne puanı arasındaki fark)
+**Tablo-2: Birlik ve Sağlık Tesisi Karne Puanı Değişim Katsayı Hesaplanması**
 
-TS : Telafi Sınırı ( Bir önceki dönem karne başarı puanı x 0,05 ) : Puan Fark Aralığı ( Başarı grupları arasındaki puan Aralığı ( 150 ) ) KPDK : Karne Puanı Değişim Katsayı : Karneler Arası Fark ( Bir önceki dönem karne başarı puanı ile ilgili döneme ait karne başarı puanı arasındaki fark )
+| Kısaltma | Açıklama |
+|---|---|
+| TP | Telafi Puanı ( Bir önceki dönem karne başarı grubu taban puanı ile ilgili döneme ait karne puanı arasındaki fark) |
+| TS | Telafi Sınırı ( Bir önceki dönem karne başarı puanı x 0,05 ) |
+| PFA | Puan Fark Aralığı ( Başarı grupları arasındaki puan Aralığı ( 150 ) ) |
+| KPDK | Karne Puanı Değişim Katsayı |
+| KF | Karneler Arası Fark ( Bir önceki dönem karne başarı puanı ile ilgili döneme ait karne başarı puanı arasındaki fark ) |
 
-Tablo 2-1
-
-Karne Puanı Değişim Katsayı
-
-( KPDK )
-
-KF ≥
-
-KF 0,10
-
-> KF ≥
-
-KF 0,05
-
-> KF ≥
-
-KF 0,025
+| Tablo 2-1 | Karne Puanı Değişim Katsayı ( KPDK ) |
+|---|---|
+| KF ≥ PFA / 2 | KF × 0,10 |
+| PFA / 2 > KF ≥ PFA / 3 | KF × 0,05 |
+| PFA / 3 > KF ≥ PFA / 6 | KF × 0,025 |
 
 Puan artışında bulunan Birlik ve Sağlık Tesisleri için hesaplanır.
 
-Tablo 2-2
+| Tablo 2-2 | Karne Puanı Değişim Katsayı ( KPDK ) |
+|---|---|
+| PFA > KF ≥ PFA / 2 | - ( İlgili Dönem Karne Puanı – Bir alt başarı grubu tavan puanı ) |
+| PFA / 2 > KF ≥ PFA / 3 | - ( KF × 0,10 ) ( Not: Yönetici bir sonraki dönem Başarı grubunu düşürürse Telafi Puanı verilmez.) |
+| PFA / 3 > KF ≥ PFA / 6 | - ( KF × 0,05 ) ( Not: Yönetici bir sonraki dönem Başarı grubunu düşürürse Telafi Puanı verilmez.) |
 
-Karne Puanı Değişim Katsayı
+Aynı başarı grubunda puan kaybı bulunan Birlik ve Sağlık Tesisleri için hesaplanır.
 
-( KPDK )
-
-PFA > KF ≥
-
-- ( İlgili Dönem Karne Puanı – Bir alt başarı grubu tavan puanı ) > KF ≥
-
-- ( KF 0,10 )
-
-( Not: Yönetici bir sonraki dönem Başarı grubunu düşürürse Telafi Puanı verilmez.)
-
-> KF ≥
-
-- ( KF 0,05 )
-
-( Not: Yönetici bir sonraki dönem Başarı grubunu düşürürse Telafi Puanı verilmez.)
-
-Aynı başarı grubunda puan kaybı bulunan Birlik ve Sağlık Tesisleri için hesaplanır. Tablo 2-3
-
-Karne Puanı Değişim Katsayı
-
-( KPDK )
-
-KF < TS TP
-
-KF TS 0
-
-( Not: TP verilmez.)
+| Tablo 2-3 | Karne Puanı Değişim Katsayı ( KPDK ) |
+|---|---|
+| KF < TS | TP |
+| KF ≥ TS | 0 ( Not: TP verilmez.) |
 
 Sadece Başarı Grubunu Düşüren Birlik ve Sağlık Tesisleri için hesaplanır
 
@@ -211,37 +206,44 @@ Sadece Başarı Grubunu Düşüren Birlik ve Sağlık Tesisleri için hesaplanı
 
 (8) Birlik değerlendirme komisyonu tarafından verimlilik değerlendirmesinden muaf tutulmasına karar verilen sağlık tesisi katsayısı 0 olarak kabul edilir.
 
-Tablo-3: Birlik Karne Puanının Hesaplanması BH : Birlik hedefini gerçekleştirme başarısı : Sağlık tesisinin karne puanı (i=1,2,3,….n) k : Sağlık tesisinin rolüne göre katsayısı : Sağlık tesislerinin karne puanlarının ağırlıklı ortalaması : Karne puanı değişim katsayısı (Tablo – 2 de hesaplanmaktadır.)
+**Tablo-3: Birlik Karne Puanının Hesaplanması**
 
-( (
+| Kısaltma | Açıklama |
+|---|---|
+| BH | Birlik hedefini gerçekleştirme başarısı |
+| STi | Sağlık tesisinin karne puanı (i=1,2,3,….n) |
+| k | Sağlık tesisinin rolüne göre katsayısı |
+| STort | Sağlık tesislerinin karne puanlarının ağırlıklı ortalaması |
+| KPDK | Karne puanı değişim katsayısı (Tablo – 2 de hesaplanmaktadır.) |
 
-Tablo-4: Verimlilik Karnesi Sağlık Tesisi Ağırlık Katsayıları Sağlık Tesisi Rolü Ağırlık Katsayısı
+STort = ( ST1 . kST1 + ST2 . kST2 + …… STn . kSTn ) / ( kST1 + kST2 + …. kSTn )
 
-A1 6,0
+Birlik karne puanı = ( 80 x STort + 20 x BH ) / 1000 ∓ KPDK
 
-A1-Dal 5,5
+**Tablo-4: Verimlilik Karnesi Sağlık Tesisi Ağırlık Katsayıları**
 
-A2 5,0
-
-A2-Dal 4,5
-
-B 4,0
-
-C 3,0
-
-D 2,0
-
-E1 1,0
-
-ADSH 1,5
-
-ADSM 1,0
+| Sağlık Tesisi Rolü | Ağırlık Katsayısı |
+|---|---|
+| A1 | 6,0 |
+| A1-Dal | 5,5 |
+| A2 | 5,0 |
+| A2-Dal | 4,5 |
+| B | 4,0 |
+| C | 3,0 |
+| D | 2,0 |
+| E1 | 1,0 |
+| ADSH | 1,5 |
+| ADSM | 1,0 |
 
 (9) Birlik ve sağlık tesisi karne puanı belirlenirken herhangi bir göstergede;
 
 a) Bakanlık veya Kurum planlamasının bulunmaması,
 
-b) Birliğin veya sağlık tesisinin ilgili göstergeden Kurum tarafından muaf tutulması, c)Yönergenin 10 uncu maddesinin ikinci fıkrasının (a), (b), (c) bentlerine göre değerlendirmenin yapılamaması, hallerinde hesaplamaya dâhil edilmez.
+b) Birliğin veya sağlık tesisinin ilgili göstergeden Kurum tarafından muaf tutulması,
+
+c) Yönergenin 10 uncu maddesinin ikinci fıkrasının (a), (b), (c) bentlerine göre değerlendirmenin yapılamaması,
+
+hallerinde hesaplamaya dâhil edilmez.
 
 ### DÖRDÜNCÜ BÖLÜM
 
@@ -249,11 +251,25 @@ Başarı Gruplarının Belirlenmesi
 
 #### Birlik ve Sağlık tesislerinin başarı gruplarının belirlenmesi
 
-**MADDE 10 –** (1) Karne puanları dikkate alınarak birlik ve sağlık tesisleri için (A), (B), (C), (D) ve (E) şeklinde başarı grupları belirlenir. Başarı gruplarının belirlenmesinde tablo5’de belirlenen puan aralıkları dikkate alınır. Tablo 5: Karne Başarı Grupları Puan Aralığı Başarı Grubu 850 ≤ karne puanı ≤ 1.000 A 700 ≤ karne puanı < 850 B 550 ≤ karne puanı < 700 C 400 ≤ karne puanı < 550 D karne puanı < 400 E
+**MADDE 10 –** (1) Karne puanları dikkate alınarak birlik ve sağlık tesisleri için (A), (B), (C), (D) ve (E) şeklinde başarı grupları belirlenir. Başarı gruplarının belirlenmesinde tablo-5’de belirlenen puan aralıkları dikkate alınır.
+
+**Tablo 5: Karne Başarı Grupları**
+
+| Puan Aralığı | Başarı Grubu |
+|---|---|
+| 850 ≤ karne puanı ≤ 1.000 | A |
+| 700 ≤ karne puanı < 850 | B |
+| 550 ≤ karne puanı < 700 | C |
+| 400 ≤ karne puanı < 550 | D |
+| karne puanı < 400 | E |
 
 2) Aşağıdaki şartların varlığı halinde birlik ve/veya sağlık tesislerinin değerlendirme usul ve esasları Birlik Değerlendirme Komisyonu tarafından belirlenir:
 
-a)Doğal afet ve olağanüstü hâller, b)Hizmete yeni açılan sağlık tesisleri, c)Hizmet bütünlüğünü sağlamak amacıyla birleştirilen sağlık tesisleri,
+a) Doğal afet ve olağanüstü hâller,
+
+b) Hizmete yeni açılan sağlık tesisleri,
+
+c) Hizmet bütünlüğünü sağlamak amacıyla birleştirilen sağlık tesisleri,
 
 #### Sözleşmeli Yöneticilerin Sözleşmelerinin Sonlandırılması
 
@@ -265,7 +281,9 @@ a)Doğal afet ve olağanüstü hâller, b)Hizmete yeni açılan sağlık tesisle
 
 (4) Başarısız olarak değerlendirilen sağlık tesislerinde ise sağlık tesisi yöneticilerinin sözleşmeleri sona erer.
 
-(5) Değerlendirme sırasında görevlerinde altı ayını doldurmayan genel sekreter, birlik başkanları ve sağlık tesisi yöneticileri, bir sonraki değerlendirme dönemine tabi tutulur. BEşİNCİ BÖLÜM
+(5) Değerlendirme sırasında görevlerinde altı ayını doldurmayan genel sekreter, birlik başkanları ve sağlık tesisi yöneticileri, bir sonraki değerlendirme dönemine tabi tutulur.
+
+### BEŞİNCİ BÖLÜM
 
 Birlik Değerlendirme Komisyonu
 
@@ -277,9 +295,7 @@ Birlik Değerlendirme Komisyonu
 
 ### ALTINCI BÖLÜM
 
-#### Son Hükümler,
-
-Yürürlük ve Yürütme
+Son Hükümler, Yürürlük ve Yürütme
 
 #### Yürürlükten kaldırılan yönerge
 

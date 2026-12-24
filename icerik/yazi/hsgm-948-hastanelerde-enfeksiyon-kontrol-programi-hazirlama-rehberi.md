@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-13588366-771-290549542 06.10.2025
 
-Konu : Hastanelerde Enfeksiyon Kontrol
-
-Programı Hazırlama Rehberi
+Konu : Hastanelerde Enfeksiyon Kontrol Programı Hazırlama Rehberi
 
 DAĞITIM YERLERİNE
 
@@ -48,5 +46,3 @@ Sağlık Hizmetleri Genel Müdürlüğüne
 Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanlığına
 Sağlık Bilgi Sistemleri Genel Müdürlüğüne
 Kamu Hastaneleri Genel Müdürlüğüne
-
-Çankaya/Ankara 06800 Hemşire

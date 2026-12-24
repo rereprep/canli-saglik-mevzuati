@@ -35,7 +35,7 @@ Bu genelgenin özel sağlık kuruluşları ve üniversiteler dahil tüm sağlık
 
 Ekler:
 1- Vaka tanımları ve vaka yönetimi akış şeması bilgi notu (5 sayfa)
-2- Olası Vaka Bildirim ve Laboratuvar Formu (2 sayfa)
+2- Olası Vaka Bildirim ve Laboratuvar Formu (1 sayfa)
 3- İl Planı Kontrol listesi (3 sayfa)
 4- Laboratuvara Numune Gönderecek İllerin Listesi ve Harita
 5- Domuz Gribi Vaka Yönetim Şeması
@@ -68,7 +68,7 @@ Tüm olası vakalardan aşağıda belirtilen şekilde numune alınmalı ve ilgil
 - Son yedi gün içinde domuz gribi A(H1N1) virüsü enfeksiyonu olan bir kişi ile yakın temasta bulunmak ya da,
 - Son yedi gün içinde insandan insana geçtiği saptanan domuz gribi A(H1N1) vakasının olduğu bir ülkede bulunmak.
 
-**Klinik Tanımlama:** Başka bir nedenle açıklanamayan 38 C dereceyi (koltuk altı) geçen ateş veya ölçülen ateş hikayesi ile birlikte aşağıdaki şikâyetlerden en az birinin olması:
+**Klinik Tanımlama:** Başka bir nedenle açıklanamayan 38 C dereceyi (koltuk altı) geçen ateş veya ölçülen ateş hikayesi ile birlikte ve aşağıdaki şikâyetlerden en az birinin olması:
 
 - Yaygın vücut ağrısı
 - Boğaz ağrısı
@@ -103,17 +103,19 @@ Kesin vaka ile son yedi gün içinde yakın teması olan ancak klinik semptomlar
 
 Tablo 1: Domuz gribinde antiviral tedavi doz önerileri
 
-| İlaç/grup | Tedavi dozu | Profilaksi dozu |
+| Etken Madde | Tedavi dozu | Profilaksi dozu |
 |---|---|---|
+| **Oseltamivir**\* | | |
 | Yetişkin | 75 mg kapsül beş gün, günde iki kez | 75 mg kapsül günde bir kez |
 | Çocuk (bir yaş ve üstündekilere), 15 kg veya altı | 60 mg günde, iki doza bölünerek verilecek | 30 mg günde bir kez |
 | 15–23 kg | 90 mg günde, iki doza bölünerek verilecek | 45 mg günde bir kez |
 | 24–40 kg | 120 mg günde, iki doza bölünerek verilecek | 60 mg günde bir kez |
 | >40 kg | 150 mg günde, iki doza bölünerek verilecek | 75 mg günde bir kez |
+| **Zanamivir**\* | | |
 | Yetişkin | 2 defa 5 mg inhaler (toplam 10 mg) günde iki kez | 2 defa 5 mg inhaler (toplam 10 mg) günde bir kez |
 | Çocuk | 2 defa 5 mg inhaler (toplam 10 mg) günde iki kez (7 yaş ve üzerindekilere) | 2 defa 5 mg inhaler (toplam 10 mg) günde bir kez (5 yaş ve üzerindekilere) |
 
-(http://www.cdc.gov/swflu/recommendations.htm) (Erişim: 30.04.2009)
+\* (http://www.cdc.gov/swinflu/recommendations.htm) (Erişim: 30.04.2009)
 
 ##### 5. HASTA İZLEM PROTOKOLÜ
 
@@ -144,7 +146,12 @@ Sağlık personeli;
 - Gözlük,
 - Eldiven ve önlük kullanarak kişisel korunma önlemleri alacaklardır.
 - Koruyucu materyal giyilirken eller bol su ve sabun ile en az 30 saniye yıkanacaktır.
-- Koruyucu ekipman çıkarılırken ilk önce eldivenler, daha sonra önlük çıkarılır; eller yıkanır veya dekontamine edilir; gözlük çıkarılır; maske çıkarılır; eller yeniden yıkanır veya alkol bazlı el dezenfektanı ile ovulur.
+- Koruyucu ekipman çıkarılırken;
+  - İlk önce eldivenler, daha sonra önlük çıkarılır.
+  - Eller yıkanır veya dekontamine edilir,
+  - Gözlük çıkarılır,
+  - Maske çıkarılır,
+  - Eller yeniden yıkanır veya alkol bazlı el dezenfektanı ile ovulur.
 
 ##### 9. DEZENFEKSİYON İŞLEMLERİ
 

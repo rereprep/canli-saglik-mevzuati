@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-67414668-234.01.02-256277527 10.10.2024
 
-Konu : Yenidoğan Tarama Programı SMA
-
-Taraması
+Konu : Yenidoğan Tarama Programı SMA Taraması
 
 DAĞITIM YERLERİNE
 

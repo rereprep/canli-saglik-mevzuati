@@ -11,9 +11,17 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Halk Sağlığı Genel Müdürlüğü
+
 Sayı : E-13588366-134.02-297474570 09.12.2025
 
 Konu : COVİD-19 (SARS-CoV-2 Enfeksiyonu) Tanı ve Tedavi Rehberi
+
+DAĞITIM YERLERİNE
 
 Yakın tarihte SARS-CoV-2 virüsünün neden olduğu COVID-19 (Koronavirüs) enfeksiyonu, solunum yolu ile bulaşarak 2020-2023 yılları arasında dünyada ciddi sorunları da beraberinde getiren bir pandemiye neden olmuştur. Zaman içerisinde dünyada artan toplumsal bağışıklık neticesinde günümüzde SARS-CoV-2 enfeksiyonu pandemi dönemini tamamlamış olsa da dünyada ve ülkemizde endemik olarak görülmeye devam etmektedir. Bu kapsamda güncellenen COVİD-19 (SARS-CoV-2 Enfeksiyonu) Tanı ve Tedavi Rehberi Ek’te gönderilmekte olup ayrıca Halk Sağlığı Genel Müdürlüğü ve Bulaşıcı Hastalıklar ve Erken Uyarı Daire Başkanlığı web sayfalarında da yayımlanmıştır. COVİD-19’a yönelik yürütülecek olan tanı, tedavi ve korunma önlemleri faaliyetlerinin söz konusu rehber doğrultusunda yapılması hususunda;
 
@@ -31,6 +39,4 @@ Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
 
-Yükseköğretim Kurulu Başkanlığına (Tüm Üniversite
-
-Hastaneleri)
+Yükseköğretim Kurulu Başkanlığına (Tüm Üniversite Hastaneleri)

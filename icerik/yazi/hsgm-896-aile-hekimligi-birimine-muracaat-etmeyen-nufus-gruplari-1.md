@@ -19,23 +19,17 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-99858683-045.01-284158696 05.08.2025
 
-Konu : Aile hekimliği birimine müracaat etmeyen
-
-nüfus grupları
+Konu : Aile hekimliği birimine müracaat etmeyen nüfus grupları
 
 DAĞITIM YERLERİNE
 
 İlgi : 22.07.2025 tarihli ve E-99858683-045.01-282671095 sayılı yazı.
 
-Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği’nin 18 inci ve 21 inci maddelerinin ikinci fıkrasının (a)
-
-bendinin birinci alt bendinde “<i>Ancak son on iki ayda birime müracaat etmeyen nüfus grupları için belirtilen</i> <i>katsayının yarısı esas alınır. Bu süre, daha sık hizmet sunumu gereken sağlık programları kapsamındaki nüfus</i> <i>grupları için on iki aydan fazla olmamak üzere Bakanlıkça belirlenir.”</i> hükmü yer almaktadır.
+Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği’nin 18 inci ve 21 inci maddelerinin ikinci fıkrasının (a) bendinin birinci alt bendinde “<i>Ancak son on iki ayda birime müracaat etmeyen nüfus grupları için belirtilen</i> <i>katsayının yarısı esas alınır. Bu süre, daha sık hizmet sunumu gereken sağlık programları kapsamındaki nüfus</i> <i>grupları için on iki aydan fazla olmamak üzere Bakanlıkça belirlenir.”</i> hükmü yer almaktadır.
 
 Bu kapsamda Bakanlık Makamının 21/07/2025 tarihli ve E-99858683-020-282666627 sayılı Onayı ile daha sık hizmet sunumu gereken sağlık programları kapsamındaki nüfus grupları için katsayıya esas müracaat süresi belirlenmiş, ilgi yazımız ile bildirim yapılmıştı.
 
-Bakanlık Makamının 4/8/2025 tarihli ve E-99858683-020-284154031 sayılı Onayı ile mezkur Makam Oluru’nun ikinci paragrafının “<i>Bu kapsamda birime başvurmayan nüfus gruplarının puan hesaplamasında;</i>
-
-<i>Hastalık Yönetim Platformu Tarama ve Takip Kılavuzu çerçevesinde yılda birden daha sık başvuru gerektiren</i> <i>hizmet periyotlarının, altı aydan az olmamak kaydıyla esas alınmasını;”</i> şeklinde değiştirilmesi uygun görülmüştür.
+Bakanlık Makamının 4/8/2025 tarihli ve E-99858683-020-284154031 sayılı Onayı ile mezkur Makam Oluru’nun ikinci paragrafının “<i>Bu kapsamda birime başvurmayan nüfus gruplarının puan hesaplamasında;</i> <i>Hastalık Yönetim Platformu Tarama ve Takip Kılavuzu çerçevesinde yılda birden daha sık başvuru gerektiren</i> <i>hizmet periyotlarının, altı aydan az olmamak kaydıyla esas alınmasını;”</i> şeklinde değiştirilmesi uygun görülmüştür.
 
 Mezkûr düzenlemelerin aile hekimliği çalışanlarına duyurulması ve konuya ilişkin iş ve işlemlerin söz konusu düzenlemelere uygun şekilde yürütülmesi konusunda gerekli hassasiyetin gösterilmesi hususunda;
 
@@ -51,9 +45,9 @@ Dağıtım:
 
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
+Sağlık Bilgi Sistemleri Genel Müdürlüğüne
+Strateji Geliştirme Başkanlığına
 
 Bilgi:
 Hukuk Hizmetleri Genel Müdürlüğüne
-Sağlık Bilgi Sistemleri Genel Müdürlüğüne
 Teftiş Kurulu Başkanlığına
-Strateji Geliştirme Başkanlığına

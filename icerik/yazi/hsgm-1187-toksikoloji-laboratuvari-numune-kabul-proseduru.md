@@ -22,15 +22,43 @@ Toksikoloji Laboratuvarı bu prosedürde ve Numune Kabul işlerinde HSRLDB’da 
 
 **2.1. HSGM:** Halk Sağlığı Genel Müdürlüğü
 
-**2.2. HSRLDB:** Halk Sağlığı Referans Laboratuvarları Daire Başkanlığı, **2.3. UHSRL Sorumlusu:** Ulusal Halk Sağlığı Referans Laboratuvarı Sorumlusu **2.4. TOK:** Toksikoloji Laboratuvarı **2.5. TOK Sorumlusu:** Toksikoloji Laboratuvarı Sorumlusu **2.6. Üst Yönetim:** Halk Sağlığı Referans Laboratuvarları Daire Başkanı, UHSRL Sorumlusu
+**2.2. HSRLDB:** Halk Sağlığı Referans Laboratuvarları Daire Başkanlığı,
 
-**2.7. Müşteri:** Laboratuvarların deney/analiz hizmetlerinden yararlanmak isteyen her türlü resmi kurum/kuruluşlar **2.8. Deney/Analiz:** Ulusal Halk Sağlığı Referans Laboratuvarında kontrol, tanı, araştırma, referans ve danışmanlık hizmetlerine yönelik laboratuvarlarda ulusal/uluslararası standart metotlar veya standart olmayan/işletme içi metotlar ile gerçekleştirilen faaliyet **2.9. Numune (Klinik Dışı):** Toksikoloji Laboratuvarında deney/analizi gerçekleştirilen (su ve gıda) klinik dışı örnekler **2.10. Numune (Klinik):** Laboratuvarlarda analizi gerçekleştirilen biyolojik örnekler (kan, serum, plazma, idrar)
+**2.3. UHSRL Sorumlusu:** Ulusal Halk Sağlığı Referans Laboratuvarı Sorumlusu
+
+**2.4. TOK:** Toksikoloji Laboratuvarı
+
+**2.5. TOK Sorumlusu:** Toksikoloji Laboratuvarı Sorumlusu
+
+**2.6. Üst Yönetim:** Halk Sağlığı Referans Laboratuvarları Daire Başkanı, UHSRL Sorumlusu
+
+**2.7. Müşteri:** Laboratuvarların deney/analiz hizmetlerinden yararlanmak isteyen her türlü resmi kurum/kuruluşlar
+
+**2.8. Deney/Analiz:** Ulusal Halk Sağlığı Referans Laboratuvarında kontrol, tanı, araştırma, referans ve danışmanlık hizmetlerine yönelik laboratuvarlarda ulusal/uluslararası standart metotlar veya standart olmayan/işletme içi metotlar ile gerçekleştirilen faaliyet
+
+**2.9. Numune (Klinik Dışı):** Toksikoloji Laboratuvarında deney/analizi gerçekleştirilen (su ve gıda) klinik dışı örnekler
+
+**2.10. Numune (Klinik):** Laboratuvarlarda analizi gerçekleştirilen biyolojik örnekler (kan, serum, plazma, idrar)
 
 **2.11. Numune Dokümanları:** Numune ile ilgili tüm belgeler
 
-**2.12. Mühürlü Numune:** Kamu kurum/kuruluşlarınca deney/analiz için gönderilecek numunelerin ilgili laboratuvara kabulüne kadar güvenliğinin sağlanması amacıyla kullanılan kurşun, plastik, mum gibi malzemelerden yapılmış ve/veya ait olduğu kurumun özel işaretini taşıyan mühürlü numuneler **2.13. Soğuk Zincir:** Numunenin alındığı andan deney/analize kadar geçen sürecin her aşamasında özelliklerini koruyabilmesi için sağlanması gereken muhafaza/saklama (+2 ºC ile +8 ºC arası) sıcaklık koşulları **2.14. LBYS:** Laboratuvar Bilgi Yönetim Sistemi **3.SORUMLULUKLAR** 3.1. Numunelerin ekte yer alan numune kabul kriterlerine uygunluğunun kontrolü, LBYS sisteminde numunelerin kayıt edilmesi, protokol numarası verilmesi, deney/analiz parametrelerinin tanımlanması, numune üzerinde gerekli etiketlemelerin yapılması, numunelerin ilgili laboratuvara sevki/dağıtımının yapılmasından **Numune Kayıt Kabul Birimi,** 3.2. Numunelerin, Numune Kayıt Kabul Biriminden ilgili laboratuvarlara dağıtımı, numune ile birlikte evrak/dokümanlarının bir nüshasının laboratuvar personeline teslim edilmesi, numunenin evrak/dokümanlarının muhafaza ile evrak ve ofis işlemlerinin yapılması için Ofis ve Evrak İşleri Birimine teslim edilmesinden **Evrak ve Numune Dağıtım Personeli,** 3.3. Laboratuvarlarda numunelerin teslim alınması ve numune kabul kriterlerine göre uygunluğunun tekrar kontrol edilmesi işlemlerinden **Analist Yardımcısı/Analist/Laboratuvar Sorumlusu,**
+**2.12. Mühürlü Numune:** Kamu kurum/kuruluşlarınca deney/analiz için gönderilecek numunelerin ilgili laboratuvara kabulüne kadar güvenliğinin sağlanması amacıyla kullanılan kurşun, plastik, mum gibi malzemelerden yapılmış ve/veya ait olduğu kurumun özel işaretini taşıyan mühürlü numuneler
 
-3.4. Numunelere ait evrak/dokümanların muhafaza edilmesi, evrak ve ofis işlemlerinin yapılmasından **Ofis ve Evrak İşleri Birimi,** 3.5. Halk Sağlığı Referans Laboratuvarı Toksikoloji Laboratuvarına getirilen numunelerin numune kabul kriterlerine uygun olması, gerekli tüm numune evraklarının Numune Kayıt Kabul Birimine teslim edilmesi, gerekli evrak/dokümanların doldurulması ve deney/analiz ücretlerinin yatırılması işlemlerinden **Müşteri** sorumludur.
+**2.13. Soğuk Zincir:** Numunenin alındığı andan deney/analize kadar geçen sürecin her aşamasında özelliklerini koruyabilmesi için sağlanması gereken muhafaza/saklama (+2 ºC ile +8 ºC arası) sıcaklık koşulları
+
+**2.14. LBYS:** Laboratuvar Bilgi Yönetim Sistemi
+
+**3.SORUMLULUKLAR**
+
+3.1. Numunelerin ekte yer alan numune kabul kriterlerine uygunluğunun kontrolü, LBYS sisteminde numunelerin kayıt edilmesi, protokol numarası verilmesi, deney/analiz parametrelerinin tanımlanması, numune üzerinde gerekli etiketlemelerin yapılması, numunelerin ilgili laboratuvara sevki/dağıtımının yapılmasından **Numune Kayıt Kabul Birimi,**
+
+3.2. Numunelerin, Numune Kayıt Kabul Biriminden ilgili laboratuvarlara dağıtımı, numune ile birlikte evrak/dokümanlarının bir nüshasının laboratuvar personeline teslim edilmesi, numunenin evrak/dokümanlarının muhafaza ile evrak ve ofis işlemlerinin yapılması için Ofis ve Evrak İşleri Birimine teslim edilmesinden **Evrak ve Numune Dağıtım Personeli,**
+
+3.3. Laboratuvarlarda numunelerin teslim alınması ve numune kabul kriterlerine göre uygunluğunun tekrar kontrol edilmesi işlemlerinden **Analist Yardımcısı/Analist/Laboratuvar Sorumlusu,**
+
+3.4. Numunelere ait evrak/dokümanların muhafaza edilmesi, evrak ve ofis işlemlerinin yapılmasından **Ofis ve Evrak İşleri Birimi,**
+
+3.5. Halk Sağlığı Referans Laboratuvarı Toksikoloji Laboratuvarına getirilen numunelerin numune kabul kriterlerine uygun olması, gerekli tüm numune evraklarının Numune Kayıt Kabul Birimine teslim edilmesi, gerekli evrak/dokümanların doldurulması ve deney/analiz ücretlerinin yatırılması işlemlerinden **Müşteri** sorumludur.
 
 **4-UYGULAMALAR**
 
@@ -52,7 +80,13 @@ Numune kabul kriterlerine uymayan ve Numune Kayıt Kabul Birimi tarafından kabu
 
 **4.2.2. Toksikolojik Deney/Analizi İçin Gelen Numune:**
 
-**Klinik Dışı Numune:** Toksikolojik analiz amaçla gönderilen su ve gıda numuneleri **Klinik Numune:** Toksikolojik analiz amaçla (ağır metal analizleri, alkol ve metabolit analizleri, ilaç etken madde analizleri, pestisit analizi) gönderilen biyolojik (kan, serum, idrar) numuneler **4.3. Numunelerin Teslim Alınması 4.3.1.** Numuneler kargo veya resmi görevli müşteri tarafından Numune Kayıt Kabul Birimine ulaştırılır.
+**Klinik Dışı Numune:** Toksikolojik analiz amaçla gönderilen su ve gıda numuneleri
+
+**Klinik Numune:** Toksikolojik analiz amaçla (ağır metal analizleri, alkol ve metabolit analizleri, ilaç etken madde analizleri, pestisit analizi) gönderilen biyolojik (kan, serum, idrar) numuneler
+
+**4.3. Numunelerin Teslim Alınması**
+
+**4.3.1.** Numuneler kargo veya resmi görevli müşteri tarafından Numune Kayıt Kabul Birimine ulaştırılır.
 
 **4.3.2.** Halk Sağlığı Referans Laboratuvarı Toksikoloji Laboratuvarına gelen numuneler, Numune Kayıt Kabul Birimi tarafından teslim alınır.
 
@@ -98,7 +132,9 @@ Mesai dışı çalışma süresi F105/15189 icapçı Çalışma ve İzin Formuyl
 
 ✓ Biyolojik örnek İkili Taşıma Kabı (Kısa mesafe)
 
-✓ Biyolojik örnek Üçlü Taşıma Kabı (Kargo ve uzun mesafe) Yukarıda belirtilen kutu/kap/torba dışında herhangi bir ambalajın kullanıldığı durumlarda malzeme LBYS kayıt edilir ve malzeme analiz raporlarında belirtilir.
+✓ Biyolojik örnek Üçlü Taşıma Kabı (Kargo ve uzun mesafe)
+
+Yukarıda belirtilen kutu/kap/torba dışında herhangi bir ambalajın kullanıldığı durumlarda malzeme LBYS kayıt edilir ve malzeme analiz raporlarında belirtilir.
 
 **4.6. Mühür Kontrolü**
 
@@ -190,7 +226,19 @@ Raporlanan ve analizi biten numuneler raporu onaylandıktan sonra analiz sonras�
 
 5.5. F30- Görüşme Tutanak Formu
 
-5.6. F136-17025 Numune Kabul Edilmeme Nedenleri Tablosu Formu 5.7. F152-17025 Mesai Dışı Numune Teslim Alma Formu 5.8. F106-15189 Feragat Beyanı Formu 5.9. F74-15189 Numune İade Formu **5.10.** F95-17025 Kargo/Kurye Numune Kabul Defteri Formu **5.11.** F135-17025 Numune/ Evrak/ Doküman Teslim Defteri Formu **5.12.** CT18/TOK Tehlikeli Kimyasal, Tıbbi, Ambalaj ve Evsel Atık Bertarafı Çalışma Talimatı
+5.6. F136-17025 Numune Kabul Edilmeme Nedenleri Tablosu Formu
+
+5.7. F152-17025 Mesai Dışı Numune Teslim Alma Formu
+
+5.8. F106-15189 Feragat Beyanı Formu
+
+5.9. F74-15189 Numune İade Formu
+
+**5.10.** F95-17025 Kargo/Kurye Numune Kabul Defteri Formu
+
+**5.11.** F135-17025 Numune/ Evrak/ Doküman Teslim Defteri Formu
+
+**5.12.** CT18/TOK Tehlikeli Kimyasal, Tıbbi, Ambalaj ve Evsel Atık Bertarafı Çalışma Talimatı
 
 **5.13.** F104-15189 …. Yılı …. Ayı İçapcı Listesi Formu
 
@@ -208,8 +256,6 @@ Bu prosedürün uygulanması sonucu ortaya çıkan kayıtlar, PR04/TOK Kayıtlar
 
 **8-REVİZYON TARİHÇESİ**
 
-**Yayın Yayın Revizyon Değiştirilen**
-
-**Değişen /Çıkan/Eklenen Metin**
-
-**Tarihi No Tarihi/No Madde No**
+| Yayın Tarihi | Yayın No | Revizyon Tarihi/No | Değiştirilen Madde No | Değişen /Çıkan/Eklenen Metin |
+|---|---|---|---|---|
+|  |  |  |  |  |

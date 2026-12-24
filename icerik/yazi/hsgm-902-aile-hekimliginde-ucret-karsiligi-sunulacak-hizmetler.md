@@ -11,6 +11,10 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı: E-43252159-659-278834618 12.06.2025
@@ -55,10 +59,10 @@ Dağıtım:
 
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
+Sağlık Bilgi Sistemleri Genel Müdürlüğüne
+Strateji Geliştirme Başkanlığına
+Sağlık Hizmetleri Genel Müdürlüğüne
 
 Bilgi:
 Teftiş Kurulu Başkanlığına
-Sağlık Bilgi Sistemleri Genel Müdürlüğüne
 Hukuk Hizmetleri Genel Müdürlüğüne
-Strateji Geliştirme Başkanlığına
-Sağlık Hizmetleri Genel Müdürlüğüne

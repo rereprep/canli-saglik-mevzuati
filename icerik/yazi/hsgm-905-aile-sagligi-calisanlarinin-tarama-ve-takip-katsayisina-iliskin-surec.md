@@ -11,7 +11,13 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
 Halk Sağlığı Genel Müdürlüğü
+
+ACELE
 
 Sayı: E-99858683-869-284752150 12.08.2025
 

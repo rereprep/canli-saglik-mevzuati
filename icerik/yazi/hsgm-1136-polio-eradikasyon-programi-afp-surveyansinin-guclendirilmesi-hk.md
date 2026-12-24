@@ -48,7 +48,11 @@ Halk Sağlığı Genel Müdürü
 
 Ek:
 
-1 - AFP/KIZAMIK/KIZAMIKÇIK/KKS/MNT Sürveyansı Vaka İzlem Yapılan Hastaneler 2 - Akut Flask Paralizi (AFP) Pasif Sürveyansı Vaka İzlem Formu 3 - Akut Flask Paralizi (AFP) Aktif Sürveyansı İl İzlem Formu (HSGM)
+1 - AFP/KIZAMIK/KIZAMIKÇIK/KKS/MNT Sürveyansı Vaka İzlem Yapılan Hastaneler
+
+2 - Akut Flask Paralizi (AFP) Pasif Sürveyansı Vaka İzlem Formu
+
+3 - Akut Flask Paralizi (AFP) Aktif Sürveyansı İl İzlem Formu (HSGM)
 
 Dağıtım:
 

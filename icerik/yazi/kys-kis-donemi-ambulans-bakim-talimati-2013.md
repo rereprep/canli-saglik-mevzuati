@@ -17,7 +17,7 @@ T.C.
 SAĞLIK BAKANLIĞI
 Acil Sağlık Hizmetleri Genel Müdürlüğü
 
-Sayı : 99050341/[?]
+Sayı : 99050341/301.01/208
 Konu : Kış Dönemi Ambulans Bakım Talimatları
 
 VALİLİĞİNE

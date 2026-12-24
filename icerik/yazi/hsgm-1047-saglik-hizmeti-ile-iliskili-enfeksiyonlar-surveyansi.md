@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-13588366-771-252094631 23.08.2024
 
-Konu : Sağlık Hizmeti ile İlişkili Enfeksiyonlar
-
-Sürveyansı
+Konu : Sağlık Hizmeti ile İlişkili Enfeksiyonlar Sürveyansı
 
 DAĞITIM YERLERİNE
 

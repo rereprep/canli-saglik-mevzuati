@@ -17,7 +17,7 @@ T.C.
 SAĞLIK BAKANLIĞI
 Sağlık Hizmetleri Genel Müdürlüğü
 
-Sayı : E-21835301-929-[?]
+Sayı : E-21835301-929-3607
 Konu : Sağlık Meslek Mensubu Diploma Tescili
 
 DAĞITIM YERLERİNE

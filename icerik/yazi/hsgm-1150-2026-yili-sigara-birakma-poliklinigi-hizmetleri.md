@@ -27,15 +27,15 @@ Bu doğrultuda, 2026 yılı için ülke genelinde sigara bırakma poliklinikleri
 
 Bu kapsamda, sigara bırakma polikliniklerine yönelik toplam 1 milyon başvuru hedefi, illerimizin nüfuslarına oranlanarak belirlenmiş olup ekte yer alan il bazlı hedeflere ulaşılabilmesi amacıyla;
 
- Sigara bırakma polikliniklerinin aktif ve etkin şekilde çalışmasının sağlanması,
+- Sigara bırakma polikliniklerinin aktif ve etkin şekilde çalışmasının sağlanması,
 
- Mevcut polikliniklerin görünürlüğünün artırılması ve yeni açılan birimlerin vatandaşlara etkin biçimde duyurulması,
+- Mevcut polikliniklerin görünürlüğünün artırılması ve yeni açılan birimlerin vatandaşlara etkin biçimde duyurulması,
 
- Aile hekimleri, hastaneler ve diğer sağlık kuruluşları aracılığıyla sigara bırakma hizmetlerine yönlendirmenin güçlendirilmesi,
+- Aile hekimleri, hastaneler ve diğer sağlık kuruluşları aracılığıyla sigara bırakma hizmetlerine yönlendirmenin güçlendirilmesi,
 
- Yerel düzeyde yazılı, görsel ve dijital mecralar kullanılarak farkındalık ve bilgilendirme faaliyetlerinin planlanması ve yürütülmesi,
+- Yerel düzeyde yazılı, görsel ve dijital mecralar kullanılarak farkındalık ve bilgilendirme faaliyetlerinin planlanması ve yürütülmesi,
 
- Kamu kurumları, yerel yönetimler ve ilgili paydaşlarla iş birliği içinde başvuruları artırmaya yönelik çalışmaların güçlendirilmesi hususunda,
+- Kamu kurumları, yerel yönetimler ve ilgili paydaşlarla iş birliği içinde başvuruları artırmaya yönelik çalışmaların güçlendirilmesi hususunda,
 
 Bilgilerini ve gereğini rica ederim.
 

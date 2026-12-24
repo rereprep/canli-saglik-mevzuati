@@ -52,7 +52,3 @@ Valilikler
 
 Bilgi:
 Sağlık Hizmetleri Genel Müdürlüğüne
-
-Çankaya/Ankara 06800 Hemşire
-
-Çankaya/Ankara 06800 Hemşire

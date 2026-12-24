@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-99858683-010.07-291497833 16.10.2025
 
-Konu : Aile Hekimlerine Randevu Kapasitesinin
-
-Oluşturulması
+Konu : Aile Hekimlerine Randevu Kapasitesinin Oluşturulması
 
 DAĞITIM YERLERİNE
 

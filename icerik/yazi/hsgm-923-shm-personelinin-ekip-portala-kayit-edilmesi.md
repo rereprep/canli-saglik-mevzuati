@@ -11,19 +11,15 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-BAŞKANLIĞI
-
 T.C.
 
-SAĞLIK BAKANLIĞI 288771391
+SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-49654233-431.12.99-288771391 19.09.2025
 
-Konu : SHM Personelinin EKİP Portala Kayıt
-
-Edilmesi
+Konu : SHM Personelinin EKİP Portala Kayıt Edilmesi
 
 DAĞITIM YERLERİNE
 

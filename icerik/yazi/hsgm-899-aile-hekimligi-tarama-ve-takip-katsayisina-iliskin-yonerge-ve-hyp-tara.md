@@ -24,11 +24,9 @@ DAĞITIM YERLERİNE
 
 Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği 30.06.2021 tarihli ve 31527 sayılı Resmî Gazete’de yayımlanarak yürürlüğe girmiştir. Mezkûr Yönetmeliğin 18 inci ve 21 inci maddelerinin ikinci fıkralarının (a) bendinin altıncı alt bentlerinde, tarama ve takip katsayısına dahil edilecek olan hastalıklar ile bu hastalıkların tarama, takip ve takip sonucunda meydana gelecek değişimlerin oranları, bu oranların hesaplanması ile ilgili usul ve esasların Hazine ve Maliye Bakanlığının uygun görüşü üzerine Bakanlığımızca belirleneceği hüküm altına alınmıştır.
 
-Söz konusu hükümlere istinaden bilimsel gelişmeler doğrultusunda uygulama esaslarının güncellenmesi ve hizmet standardizasyonunun artırılması amacıyla hazırlanan “Aile Hekimliği Tarama ve Takip Katsayısına İlişkin Yönerge” 29/5/2025 tarihli ve 277723519 sayılı Makam Oluru ile, “Hastalık Yönetim Platformu (HYP) Tarama ve Takip Kılavuzu” ise 29/5/2025 tarihli ve 277723681 sayılı Makam Oluru ile yürürlüğe konulmuştur.
+Söz konusu hükümlere istinaden bilimsel gelişmeler doğrultusunda uygulama esaslarının güncellenmesi ve hizmet standardizasyonunun artırılması amacıyla hazırlanan “Aile Hekimliği Tarama ve Takip Katsayısına İlişkin Yönerge” 29/5/2025 tarihli ve 277723519 sayılı Makam Oluru ile, “Hastalık Yönetim Platformu (HYP) Tarama ve Takip Kılavuzu” ise 29/5/2025 tarihli ve 277723681 sayılı Makam Oluru ile yürürlüğe konulmuştur. Yönerge ve kılavuz yazımız ekinde sunulmakta ayrıca www.hsgm.gov.tr internet adresinde de yer almaktadır.
 
-Yönerge ve kılavuz yazımız ekinde sunulmakta ayrıca www.hsgm.gov.tr internet adresinde de yer almaktadır.
-
-Mezkûr düzenlemeler 1/6/2025 tarihi itibarı ile yürürlüğe girmiş olup, ilgililerin bilgilendirilmesi, konuya ilişkin iş ve işlemlerin söz konusu düzenlemelere uygun şekilde yürütülmesi hususunda;
+Mezkûr düzenlemeler 1/6/2025 tarihi itibari ile yürürlüğe girmiş olup, ilgililerin bilgilendirilmesi, konuya ilişkin iş ve işlemlerin söz konusu düzenlemelere uygun şekilde yürütülmesi hususunda;
 
 Bilgi ve gereğini arz/rica ederim.
 

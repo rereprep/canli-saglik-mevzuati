@@ -19,19 +19,15 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-67414668-233.02-252317238 27.08.2024
 
-Konu : Evlilik Öncesi SMA Taşıyıcı Tarama
-
-Programı-Düzeltme Talepleri
+Konu : Evlilik Öncesi SMA Taşıyıcı Tarama Programı-Düzeltme Talepleri
 
 DAĞITIM YERLERİNE
 
 Bakanlığımız tarafından yürütülmekte olan Evlilik Öncesi Spinal Musküler Atrofi Taşıyıcı Tarama Programı kapsamında sehven yapılan veya güncellenmesi gereken kayıtlarla ilgili talepler İl Sağlık Müdürlükleri tarafından Halk Sağlığı Genel Müdürlüğüne resmi yazı ile gönderilmektedir. Gelen talepler ilgili Genel Müdürlükler arasında resmi yazı ile çözüme kavuşturulmakta olup, sürecin uzadığı ve gereksiz iş yükü oluşturduğu değerlendirilmiştir. Başvuruların çok olmasından dolayı özel bir değerlendirme gerektirmeyen ve tekrarlayan durumların resmi yazışmaya gerek olmadan yazılım destek üzerinden yapılması kararı alınmıştır. Bu kapsamda;
 
- Mahkeme kararıyla yapılan ve Kimlik Paylaşım Sisteminde (KPS) düzeltilmiş olan ad-soyad değişiklikleri ve numune istemi aşamasında sehven yanlış girilen eş/eş adayı T.C. kimlik veya pasaport bilgileri için düzeltme taleplerinin tutanak ile yazılım destek sistemi üzerinden yapılması,
+- Mahkeme kararıyla yapılan ve Kimlik Paylaşım Sisteminde (KPS) düzeltilmiş olan ad-soyad değişiklikleri ve numune istemi aşamasında sehven yanlış girilen eş/eş adayı T.C. kimlik veya pasaport bilgileri için düzeltme taleplerinin tutanak ile yazılım destek sistemi üzerinden yapılması,
 
- Numune alımı sonrasında oluşan karışıklıklara ilişkin düzeltme taleplerinin ve numunesi sonuçlanmış eş/eş adayı ile ilgili düzeltme taleplerinin resmi yazı ile Halk Sağlığı Genel Müdürlüğü Çocuk ve Ergen
-
-Sağlığı Dairesi Başkanlığına bildirilmeye devam edilmesi hususlarında;
+- Numune alımı sonrasında oluşan karışıklıklara ilişkin düzeltme taleplerinin ve numunesi sonuçlanmış eş/eş adayı ile ilgili düzeltme taleplerinin resmi yazı ile Halk Sağlığı Genel Müdürlüğü Çocuk ve Ergen Sağlığı Dairesi Başkanlığına bildirilmeye devam edilmesi hususlarında;
 
 Bilgilerinizi ve gereğini arz/rica ederim.
 

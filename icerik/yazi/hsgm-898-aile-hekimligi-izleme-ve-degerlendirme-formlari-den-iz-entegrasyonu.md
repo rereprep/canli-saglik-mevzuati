@@ -13,8 +13,6 @@ kontrol_edildi: true
 
 T.C.
 
-282572013
-
 SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
@@ -23,15 +21,11 @@ GÜNLÜDÜR
 
 Sayı : E-19831278-660-282572013 21.07.2025
 
-Konu : Aile Hekimliği İzleme ve Değerlendirme
-
-Formları Den-İz Entegrasyonu
+Konu : Aile Hekimliği İzleme ve Değerlendirme Formları Den-İz Entegrasyonu
 
 DAĞITIM YERLERİNE
 
-Bilindiği üzere sağlık hizmetlerinin ülke genelinde etkin, hızlı, şeffaf ve dijital ortamda denetlenmesini sağlamak amacıyla geliştirilen Sağlık Tesisleri Denetim ve İzleme Sistemi (Den-İz) üzerinden Aile Hekimliği Birimleri (AHB) ve Aile Sağlığı Merkezlerine (ASM) ait “Aile Sağlığı Merkezi (ASM) İzleme ve Değerlendirme Formu” ile “Aile Hekimliği Birimi (AHB) İzleme ve Değerlendirme Formu”nun entegre edilmesi süreci 01
-
-Temmuz 2025 tarihi itibariyle başlatılmıştır.
+Bilindiği üzere sağlık hizmetlerinin ülke genelinde etkin, hızlı, şeffaf ve dijital ortamda denetlenmesini sağlamak amacıyla geliştirilen Sağlık Tesisleri Denetim ve İzleme Sistemi (Den-İz) üzerinden Aile Hekimliği Birimleri (AHB) ve Aile Sağlığı Merkezlerine (ASM) ait “Aile Sağlığı Merkezi (ASM) İzleme ve Değerlendirme Formu” ile “Aile Hekimliği Birimi (AHB) İzleme ve Değerlendirme Formu”nun entegre edilmesi süreci 01 Temmuz 2025 tarihi itibariyle başlatılmıştır.
 
 Değişen ve güncellenen mevzuat hükümleri çerçevesinde revize edilen izleme ve değerlendirme formları ile 01.07.2025 tarihinden itibaren gerçekleştirilecek olan izleme ve değerlendirme faaliyetlerinde, sistemde aksaklık yaşanmaması adına denetim yapılacak birimlerin ikinci altı aylık denetim planlarının 15 Ağustos 2025 tarihine kadar sisteme girişinin yapılması gerekmektedir. Konunun ilgili personele tebliği hususunda;
 

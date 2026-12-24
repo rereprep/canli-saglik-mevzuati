@@ -63,23 +63,33 @@ VAKA TANIMI
 
 Klinik tanımlama:
 
-Kişide başka bir nedenle açıklanamayan; ani başlangıçlı ateş (>38°C) ve öksürük ve/veya boğaz ağrısı ile karakterize hastalık Tanı için laboratuvar kriterleri:
+Kişide başka bir nedenle açıklanamayan; ani başlangıçlı ateş (>38°C) ve öksürük ve/veya boğaz ağrısı ile karakterize hastalık
 
-■ Nazofaringeal sürüntü veya aspirasyon örneğinden influenza virüs izolasyonu veya viral antijenin gösterilmesi, Vaka sınıflaması:
+Tanı için laboratuvar kriterleri:
 
-Olası Vaka : Klinik tanımlama ile uyumlu vaka Kesin Vaka : Laboratuvar kriterleri ile doğrulanmış olası vaka
+■ Nazofaringeal sürüntü veya aspirasyon örneğinden influenza virüs izolasyonu veya viral antijenin gösterilmesi,
+
+Vaka sınıflaması:
+
+Olası Vaka : Klinik tanımlama ile uyumlu vaka
+
+Kesin Vaka : Laboratuvar kriterleri ile doğrulanmış olası vaka
 
 SÜRVEYANS TİPİ
 
 Bildirim:
 
-• Vaka bildirimleri yalnızca Adana, Ankara, Antalya, Bursa, Diyarbakır, Edirne, Erzurum, İstanbul, İzmir, Konya, Malatya, Samsun, Trabzon ve Van illerinde seçilmiş olan Yataklı Tedavi Kurumlan ve hekimler tarafından yapılacaktır. Vaka bildirimleri, tanımlanan sağlık kurumlarından ve hekimlerden İl Sağlık Müdürlüğüne olası vaka şeklinde,
+• Vaka bildirimleri yalnızca Adana, Ankara, Antalya, Bursa, Diyarbakır, Edirne, Erzurum, İstanbul, İzmir, Konya, Malatya, Samsun, Trabzon ve Van illerinde seçilmiş olan Yataklı Tedavi Kurumlan ve hekimler tarafından yapılacaktır.
+
+Vaka bildirimleri, tanımlanan sağlık kurumlarından ve hekimlerden İl Sağlık Müdürlüğüne olası vaka şeklinde,
 
 • İl Sağlık Müdürlüğü tarafından Sağlık Bakanlığı'na olası vaka şeklinde yapılacaktır.
 
 Olası vaka incelemesi için laboratuvara numune gönderilirken ilgili sağlık birimi tarafından vaka inceleme formu doldurulacaktır.
 
-• Kesin vaka bildirimleri, olası vakalardan alınan numuneleri değerlendiren yetkili laboratuvarlar tarafından Sağlık Bakanlığı TSHGM ne yapılacaktır. İhbar:
+• Kesin vaka bildirimleri, olası vakalardan alınan numuneleri değerlendiren yetkili laboratuvarlar tarafından Sağlık Bakanlığı TSHGM ne yapılacaktır.
+
+İhbar:
 
 Salgın durumunda İVEDİ olarak telefon ile İl Sağlık Müdürlüğüne ihbarı yapılacaktır.
 
@@ -103,29 +113,31 @@ E. İl Sağlık Müdürlükleri:
 
 • İl Sağlık Müdürlüğü Form 014'lerin icmalini yaparak AYLIK olarak Form 017/C ile Sağlık Bakanlığı TSHGM'ne gönderecektir.
 
-• Tanımlanan sağlık kurumlarından ve İlçe Grup Başkanlıklarından gelen bildirimleri (Form 014) bilgi için ilgili sağlık ocaklarına gönderecektir. C05. İNFLUENZA [grip]
+• Tanımlanan sağlık kurumlarından ve İlçe Grup Başkanlıklarından gelen bildirimleri (Form 014) bilgi için ilgili sağlık ocaklarına gönderecektir.
+
+C05. İNFLUENZA [grip]
 
 İncelenecek klinik örneklerin cinsi:
 
-Kültürden izolasyon için: Boğaz sürüntüsü, Burun sürüntüsü, Nazofaringeal aspirat Serolojik tanı için: Serum [NOT: Sürveyans sistemi içinde influenza enfeksiyonunun laboratuvar tanısı epidemiyolojik olarak bölgesel izolatların belirlenmesi ve aşı üretim çalışmalarını desteklemek amacını taşır. Örnekler gönderilmeden önce mutlaka laboratuvar bilgilendirilmelidir.] DOĞRU ÖRNEK ALMA METODU Miktar Uygun örnek alma zamanı Hastadan klinik örneklerin alınması:
+Kültürden izolasyon için: Boğaz sürüntüsü, Burun sürüntüsü, Nazofaringeal aspirat
 
-Boğaz sürüntüsü: Örnek klinisyen tarafından alınmalıdır.
+Serolojik tanı için: Serum
 
-Boğaz iyice aydınlatılıp, dil basacağı ile dil bastırılarak tükrük karışması önlenmelidir. Ardından posterior farinks, tonsiller ve inflamasyonlu bölgelere bir steril eküvyonun (tercihen dacron eküvyon) kuvvetlice sürtülmesi ile örnek alınır. Eküvyon hemen 7-10 ml kadar VTM içeren tüpe konur.
+[NOT: Sürveyans sistemi içinde influenza enfeksiyonunun laboratuvar tanısı epidemiyolojik olarak bölgesel izolatların belirlenmesi ve aşı üretim çalışmalarını desteklemek amacını taşır. Örnekler gönderilmeden önce mutlaka laboratuvar bilgilendirilmelidir.]
 
-Burun sürüntüsü: Esnek, ince saplı bir steril eküvyon ile (tercihen dacron eküvyon) bir burun deliğinden girilir.
+Hastadan klinik örneklerin alınması:
 
-Sekresyonların yeterince emilmesi için 5 sn süreyle eküvyon içerde döndürülür, geri çekilir ve 7-10 ml kadar VTM içeren tüpe konur. Diğer burun deliğinden yeni bir eküvyonla işlem tekrarlanır. Bir önceki eküvyonla aynı transport tüpüne konur.
+| DOĞRU ÖRNEK ALMA METODU | Miktar | Uygun örnek alma zamanı |
+| --- | --- | --- |
+| Boğaz sürüntüsü: Örnek klinisyen tarafından alınmalıdır. Boğaz iyice aydınlatılıp, dil basacağı ile dil bastırılarak tükrük karışması önlenmelidir. Ardından posterior farinks, tonsiller ve inflamasyonlu bölgelere bir steril eküvyonun (tercihen dacron eküvyon) kuvvetlice sürtülmesi ile örnek alınır. Eküvyon hemen 7-10 ml kadar VTM içeren tüpe konur. | - | Semptomların başlagıcından sonraki en geç 5 gün içinde |
+| Burun sürüntüsü: Esnek, ince saplı bir steril eküvyon ile (tercihen dacron eküvyon) bir burun deliğinden girilir. Sekresyonların yeterince emilmesi için 5 sn süreyle eküvyon içerde döndürülür, geri çekilir ve 7-10 ml kadar VTM içeren tüpe konur. Diğer burun deliğinden yeni bir eküvyonla işlem tekrarlanır. Bir önceki eküvyonla aynı transport tüpüne konur. | - | Semptomların başlagıcından sonraki en geç 5 gün içinde |
+| Nazofaringeal aspirat: Burundan ince bir kateterle nazofarinkse ulaşılır; şırınga yardımı ile aspirasyon yapılır. Eğer materyal aspire edilemiyorsa hastanın başı geriye itilerek 4-7 ml VTM verilip aspire edilir ve steril bir tüpe aktarılır. Materyal <2 ml ise üzerine VTM eklenir. >2 ml ise ekleme yapmaya gerek yoktur. | >2ml | Semptomların başlagıcından sonraki en geç 5 gün içinde |
 
-Nazofaringeal aspirat: Burundan ince bir kateterle nazofarinkse ulaşılır; şırınga yardımı ile aspirasyon yapılır.
+Örneklerin laboratuvara gönderilmesi:
 
-Eğer materyal aspire edilemiyorsa hastanın başı geriye itilerek 4-7 ml VTM verilip aspire edilir ve steril bir tüpe aktarılır. Materyal <2 ml ise üzerine VTM eklenir. >2 ml ise ekleme yapmaya gerek yoktur.
-
-- - >2ml Semptomların başlagıcından sonraki en geç 5 gün içinde Semptomların başlagıcından sonraki en geç 5 gün içinde Semptomların başlagıcından sonraki en geç 5 gün içinde UYGUN TRANSPORT KOŞULLARI Şehir-içi Şehirlerarası transport Örneklerin laboratuvara gönderilmesi: Boğaz/Burun sürüntüsü, Nazofaringeal aspirat:
-
-Ornekler/eküvyonlar hemen VTM içeren tüpe konur. Tüp sızdırmaz, vida kapaklı olmalıdır (asla ağzı pamuk veya flasterle kapatılmış tüpe konmaz) <48 saat, soğuk zincirde lab.a ulaştırılır.
-
-<48 saat, soğuk zincirde, kurye/kargo ile lab.a ulaştırılır.
+| UYGUN TRANSPORT KOŞULLARI | Şehir-içi | Şehirlerarası transport |
+| --- | --- | --- |
+| Boğaz/Burun sürüntüsü, Nazofaringeal aspirat: Ornekler/eküvyonlar hemen VTM içeren tüpe konur. Tüp sızdırmaz, vida kapaklı olmalıdır (asla ağzı pamuk veya flasterle kapatılmış tüpe konmaz) | <48 saat, soğuk zincirde lab.a ulaştırılır. | <48 saat, soğuk zincirde, kurye/kargo ile lab.a ulaştırılır. |
 
 Örnek saklama koşulları:
 
@@ -135,16 +147,34 @@ Tanı için geçerli laboratuvar teknikleri:
 
 HÜCRE KÜLTÜRÜNDEN VİRÜS İZOLASYONU:
 
-Hücre serileri: Madin-Darby canine kidney cell lines (MDCK) İnkübasyon: 36°C'da, %5-10 CO2'li atmosferde inkübasyon İdentifikasyon: Hücre kültürleri 2-3 günlük aralıklarla invert mikroskopta CPE veya kontaminasyon varlığı açısından incelenir (bazı influenza virusları CPE gösterir) —»CPE negatif olsa bile 2-3 gün aralıklarla—» insan tip O, tavuk veya hindi eritrositleri ile HA testi—»HA pozitif ise—»tip spesifik antikor içeren antiserumlarla HI veya DFA ile pozitif bulgu —»Kesin tanı Süre: Tüpler 48. saatten itibaren okunur. 10. günde halen negatif bulunan kültürler 14. güne kadar izlenirler.
+Hücre serileri: Madin-Darby canine kidney cell lines (MDCK)
+
+İnkübasyon: 36°C'da, %5-10 CO2'li atmosferde inkübasyon
+
+İdentifikasyon: Hücre kültürleri 2-3 günlük aralıklarla invert mikroskopta CPE veya kontaminasyon varlığı açısından incelenir (bazı influenza virusları CPE gösterir) —»CPE negatif olsa bile 2-3 gün aralıklarla—» insan tip O, tavuk veya hindi eritrositleri ile HA testi—»HA pozitif ise—»tip spesifik antikor içeren antiserumlarla HI veya DFA ile pozitif bulgu —»Kesin tanı
+
+Süre: Tüpler 48. saatten itibaren okunur. 10. günde halen negatif bulunan kültürler 14. güne kadar izlenirler.
 
 KLİNİK ÖRNEKLERDE VİRAL KOMPONENTLERİN GÖSTERİLMESİ
 
-MAbs kullanılmış ticari DFA kitleri ile llinik örneklerden hazırlanan preparatların incelenmesi veya spesifik antiserumlar veya tip spesifik Mab'ların kullanıldığı ELISA kitleri ile klinik örneklerde antijen aranması—» pozitif bulgu—»Kesin tan Süre: Kullanılan teste/kite göre 20 dk.dan birkaç saate kadar değişir. Gerekli Hücre kültür laboratuvarı temel altyapısı, Floresan mikroskop minimum ekipman:
+MAbs kullanılmış ticari DFA kitleri ile llinik örneklerden hazırlanan preparatların incelenmesi veya spesifik antiserumlar veya tip spesifik Mab'ların kullanıldığı ELISA kitleri ile klinik örneklerde antijen aranması—» pozitif bulgu—»Kesin tan
+
+Süre: Kullanılan teste/kite göre 20 dk.dan birkaç saate kadar değişir.
+
+Gerekli minimum ekipman:
+
+Hücre kültür laboratuvarı temel altyapısı, Floresan mikroskop
 
 Gerekli minimum biyogüvenlik düzeyi:
 
-Biyogüvenlik Düzeyi 2 (BSL-2) (P2) [NOT: Santrifüj işlemleri için kesinlikle kapak-kilit sistemli santrifüj kullanılmalı; santrifüj sonrasında tüplerin kapakları min 2-3 dk beklendikten sonra açılmalıdır! Asla ağızla pipetaj yapılmamalı, mekanik pipetleme aygıtları kullanılmalıdır! Tüm işlemler esnasında eldiven giyilmelidir!)
+Biyogüvenlik Düzeyi 2 (BSL-2) (P2)
+
+[NOT: Santrifüj işlemleri için kesinlikle kapak-kilit sistemli santrifüj kullanılmalı; santrifüj sonrasında tüplerin kapakları min 2-3 dk beklendikten sonra açılmalıdır! Asla ağızla pipetaj yapılmamalı, mekanik pipetleme aygıtları kullanılmalıdır! Tüm işlemler esnasında eldiven giyilmelidir!)
 
 Referans Laboratuvarı:
+
+Refik Saydam Hıfzıssıhha Merkezi Başkanlığı, Viroloji Laboratuvar Şefliği, DSÖ Ulusal İnfluenza Merkezi
+
+(Tel: 0 312 435-5680/1261; e-mail: rsvir@saglik.gov.tr)
 
 Ek için resmî kaynağa bakınız.

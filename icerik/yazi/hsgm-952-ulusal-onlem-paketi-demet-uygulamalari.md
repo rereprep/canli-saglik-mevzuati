@@ -11,19 +11,15 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-BAŞKANLIĞI
-
 T.C.
 
-SAĞLIK BAKANLIĞI 283276150
+SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-13588366-771-283276150 28.07.2025
 
-Konu : Ulusal Önlem Paketi (Demet)
-
-Uygulamaları
+Konu : Ulusal Önlem Paketi (Demet) Uygulamaları
 
 DAĞITIM YERLERİNE
 

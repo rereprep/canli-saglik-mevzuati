@@ -2,6 +2,8 @@
 id: "hsgm-941-gonullu-danismanlik-ve-test-merkezleri"
 baslik: "Gönüllü Danışmanlık ve Test Merkezleri"
 tur: "yazi"
+tarih: "2020-03-17"
+sayi: "13588366-135.99-E.291"
 birim: "Bulaşıcı Hastalıklar ve Erken Uyarı Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Ek_Gonullu_Danismanlik_Ustyazi.pdf"
@@ -17,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı :13588366-135.99
 
-Konu :Gönüllü Danışmanlık ve Test
-
-Merkezleri
+Konu :Gönüllü Danışmanlık ve Test Merkezleri
 
 …………………VALİLİĞİNE
 
@@ -35,25 +35,15 @@ Bu merkezlerin sayılarının artırılması temel stratejilerimiz arasında yer
 
 GDTM’lerin açılmasında ve işleyişinde, ilgili kamu kurumları, sivil toplum örgütleri ve belediyeler başta olmak üzere çok paydaşlı ve bütüncül bir yaklaşım esastır. Bu kapsamda GDTM’lerin işleyişi, Ek-2’de yer alan örnek protokoldeki asgari yükümlülükler çerçevesinde yürütülmekte olup personel ve fizik mekan kriteleri aşağıda tanımlanmaktadır:
 
-Bulaşıcı Hastalıklar Daire Başkanlığı
-
-Sağlık Mah. Adnan Saygun Cd., No:55, G Blok, Kat:1 06100, Çankaya/ANKARA
-
-Faks No: Fax: (0.312) 432 29 94 TABİP
-
 **GDTM Personel Kriterleri:**
 
-En az biri sağlık personeli olmak kaydı ile danışmanlık ve test hizmeti sunacak en az iki personel (Doktor, Ebe, Hemşire, Laboratuvar Teknisyeni, Psikolog, Sosyal Hizmet
-
-Uzmanı, PDR Uzmanı, vd.) bulunmalıdır.
+En az biri sağlık personeli olmak kaydı ile danışmanlık ve test hizmeti sunacak en az iki personel (Doktor, Ebe, Hemşire, Laboratuvar Teknisyeni, Psikolog, Sosyal Hizmet Uzmanı, PDR Uzmanı, vd.) bulunmalıdır.
 
 **GDTM Fiziksel Kriterleri:**
 
 Biri danışmanlık hizmetinin sunulması için 2 koltuk, bir masa ve kayıt işlemleri için bir bilgisayarın sığabileceği uygun genişlikte bir oda ve ayrıca kart test hizmetinin sunulması için bir el yıkama lavabosu ve kart testin uygulanabileceği bir masanın bulunduğu ikinci bir oda ile uygun bir bekleme alanından oluşmalıdır.
 
-Söz konusu merkezler, “Kamu Sağlık Tesisleri Ruhsatlandırma Yönetmeliğinde” belirtilen sağlık tesisi kapsamında sağlık hizmeti sunmamakta olup ilgili protokol hükümleri doğrultusunda, danışmanlık hizmeti özelliği ön planda olan ve danışmanlıkla birlikte hızlı kart testi hizmeti sunan birimler olarak değerlendirilmektedir. Bu kapsamda GDTM’lerin protokolde belirtilen kurallara uygun olarak hizmet sunumunun takibinin İl Sağlık
-
-Müdürlüğünce yapılması ve hizmetin devamlılığının desteklenmesi hususlarında;
+Söz konusu merkezler, “Kamu Sağlık Tesisleri Ruhsatlandırma Yönetmeliğinde” belirtilen sağlık tesisi kapsamında sağlık hizmeti sunmamakta olup ilgili protokol hükümleri doğrultusunda, danışmanlık hizmeti özelliği ön planda olan ve danışmanlıkla birlikte hızlı kart testi hizmeti sunan birimler olarak değerlendirilmektedir. Bu kapsamda GDTM’lerin protokolde belirtilen kurallara uygun olarak hizmet sunumunun takibinin İl Sağlık Müdürlüğünce yapılması ve hizmetin devamlılığının desteklenmesi hususlarında;
 
 Bilgilerinizi ve gereğini rica ederim.
 
@@ -72,12 +62,6 @@ EKLER:
 DAĞITIM
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
-
-Bulaşıcı Hastalıklar Daire Başkanlığı
-
-Sağlık Mah. Adnan Saygun Cd., No:55, G Blok, Kat:1 06100, Çankaya/ANKARA
-
-Faks No: Fax: (0.312) 432 29 94 TABİP
 
 **T.C. SAĞLIK BAKANLIĞI (HALK SAĞLIĞI GENEL MÜDÜRLÜĞÜ) İLE**
 
@@ -117,7 +101,19 @@ MADDE 2- Bu Protokolün konusu, Genel Müdürlük ile Belediye arasında HIV/AID
 
 1. Danışmanlık ve test merkezinin açılması,
 
-2. Danışmanlık ve test hizmeti verilecek merkezlerinin Genel Müdürlük ile birlikte tespit edilmesi, 3. Test hizmeti sonrasında pozitif tespit edilen hastaların belirlenen algoritma kapsamında yönlendirilmesi 4. Test yaptıran kişilerin bilgilerinin mahremiyet esasları çerçevesinde kayıt altına alınması, 5. Test yaptıran kişilerden alınan ad-soyad, T.C. kimlik numarası dışındaki standart bilgilerin belirlenen zamanlarda Genel Müdürlüğe ve ………….. İl Sağlık Müdürlüğüne gönderilmesi, 6. Merkezlerde görev alacak personelin test öncesi ve test sonrası danışmanlık eğitiminin sağlanması, 7. Hastalığın bulaşmasının önlenmesine yönelik koruyucu malzeme sağlanması durumunda, sağlanan koruyucu malzemenin dağıtılması, 8. Genel Müdürlük ile birlikte afiş, broşür gibi eğitim materyallerinin hazırlanması.
+2. Danışmanlık ve test hizmeti verilecek merkezlerinin Genel Müdürlük ile birlikte tespit edilmesi,
+
+3. Test hizmeti sonrasında pozitif tespit edilen hastaların belirlenen algoritma kapsamında yönlendirilmesi
+
+4. Test yaptıran kişilerin bilgilerinin mahremiyet esasları çerçevesinde kayıt altına alınması,
+
+5. Test yaptıran kişilerden alınan ad-soyad, T.C. kimlik numarası dışındaki standart bilgilerin belirlenen zamanlarda Genel Müdürlüğe ve ………….. İl Sağlık Müdürlüğüne gönderilmesi,
+
+6. Merkezlerde görev alacak personelin test öncesi ve test sonrası danışmanlık eğitiminin sağlanması,
+
+7. Hastalığın bulaşmasının önlenmesine yönelik koruyucu malzeme sağlanması durumunda, sağlanan koruyucu malzemenin dağıtılması,
+
+8. Genel Müdürlük ile birlikte afiş, broşür gibi eğitim materyallerinin hazırlanması.
 
 **Protokolün süresi**
 
@@ -128,6 +124,12 @@ MADDE 5- İşbu Protokol 31/12/2020 tarihine kadar geçerli olup, taraflarca sü
 MADDE 6- Altı maddeden ibaret işbu Protokol, tarafların karşılıklı olarak imzasını müteakip yürürlüğe girer.
 
 Sağlık Bakanlığı …………….. Belediye Başkanlığı
+
+**T.C. SAĞLIK BAKANLIĞI HALK SAĞLIĞI GENEL MÜDÜRLÜĞÜ**
+
+**Gönüllü Danışmanlık ve Test Merkezleri Bilgilendirme Kılavuzu**
+
+Aralık 2019
 
 **İÇİNDEKİLER**
 
@@ -149,11 +151,9 @@ GDTM PERSONELİNİN ÖZELLİKLERİ ...................... 17
 
 Danışmanın Nitelikleri, Görev ve Sorumlulukları ........ 17
 
-Danışmanlığın İşlevleri ................................................. 18 1
+Danışmanlığın İşlevleri ................................................. 18
 
-**GÖNÜLLÜ DANIŞMANLIK VE TEST**
-
-**MERKEZLERİ (GDTM) REHBERİ**
+**GÖNÜLLÜ DANIŞMANLIK VE TEST MERKEZLERİ (GDTM) REHBERİ**
 
 **GEREKÇE**
 
@@ -161,9 +161,7 @@ HIV enfeksiyonu, ilk defa ortaya çıktığı 1980’li yıllardan bu yana, tüm
 
 Virüsün güncel ilişkilerle bulaşmadığının, yalnızca belirli gruplara özgü olmadığının ve basit önlemlere uyulması halinde bulaşmasının engellenebildiğinin anlaşılmış olmasına rağmen, halen süregelen yanlış inanışlar ve bilgi eksikliği yüzünden hastalıkla savaşımda ciddi engellerle karşılaşılmaktadır.
 
-HIV/AIDS enfeksiyonu açısından hassas ve önemli gruplara; HIV/AIDS’ten korunma ve bulaşma yolları hakkında bilgi verilmesi, ücretsiz ve gizlilik esasları içerisinde HIV test hizmetinin sunulması, test öncesi ve sonrasında danışmanlık hizmetinin sunulması, tedavi için tedavi merkezlerine yönlendirme yapılabilmesi amacıyla Gönüllü Danışmanlık ve Test Merkezleri (GDTM)
-
-oluşturulmaktadır.
+HIV/AIDS enfeksiyonu açısından hassas ve önemli gruplara; HIV/AIDS’ten korunma ve bulaşma yolları hakkında bilgi verilmesi, ücretsiz ve gizlilik esasları içerisinde HIV test hizmetinin sunulması, test öncesi ve sonrasında danışmanlık hizmetinin sunulması, tedavi için tedavi merkezlerine yönlendirme yapılabilmesi amacıyla Gönüllü Danışmanlık ve Test Merkezleri (GDTM) oluşturulmaktadır.
 
 Bu merkezler, HIV enfeksiyonunun konuşulabilir bir hastalık olduğunu ve aynı zamanda kişinin HIV enfeksiyonu ile ilgili riskli davranışlarının da konuşulabilir olduğunu anlatmalıdır.
 
@@ -181,71 +179,37 @@ GDTM’lerin işleyiş ve kapsamında, ilgili kamu kurumları, sivil toplum örg
 
 **Halk Sağlığı Genel Müdürlüğünün Yükümlülükleri**
 
-1. Protokol kapsamındaki işlerin koordinasyonunun
+1. Protokol kapsamındaki işlerin koordinasyonunun sağlanması,
 
-sağlanması,
+2. Riskli davranışta bulunan kişilere uygulanacak testlerin temin edilmesi,
 
-2. Riskli davranışta bulunan kişilere uygulanacak
+3. Anonim test sonucu pozitif tespit edilen kişilerin yönlendirileceği merkezlerin ve hekimlerin belirlenmesi,
 
-testlerin temin edilmesi,
+4. Testlerin yapılması ve pozitif saptanan kişilerin nasıl yönlendirileceğine ait algoritmaların hazırlanması,
 
-3. Anonim test sonucu pozitif tespit edilen kişilerin
+5. Merkeze başvuran kişilere ait anonim bilgilerin toplanması için veri tabanı hazırlanması,
 
-yönlendirileceği merkezlerin ve hekimlerin belirlenmesi,
+6. Danışmanlık ve Test Merkezinde çalışan personelin eğitimine destek verilmesi,
 
-4. Testlerin yapılması ve pozitif saptanan kişilerin nasıl
-
-yönlendirileceğine ait algoritmaların hazırlanması,
-
-5. Merkeze başvuran kişilere ait anonim bilgilerin
-
-toplanması için veri tabanı hazırlanması,
-
-6. Danışmanlık ve Test Merkezinde çalışan personelin
-
-eğitimine destek verilmesi,
-
-7. Hastalık etkeninin bulaşmasının önlenmesine yönelik
-
-koruyucu malzeme sağlanması hususunda girişimlerde bulunulması.
+7. Hastalık etkeninin bulaşmasının önlenmesine yönelik koruyucu malzeme sağlanması hususunda girişimlerde bulunulması.
 
 **Paydaş Kurumun Yükümlülükleri**
 
 1. Danışmanlık ve test merkezinin açılması,
 
-2. Danışmanlık ve test hizmeti verilecek merkezlerinin
+2. Danışmanlık ve test hizmeti verilecek merkezlerinin Genel Müdürlük ile birlikte tespit edilmesi,
 
-Genel Müdürlük ile birlikte tespit edilmesi,
+3. Test hizmeti sonrasında pozitif tespit edilen hastaların belirlenen algoritma kapsamında yönlendirilmesi,
 
-3. Test hizmeti sonrasında pozitif tespit edilen
+4. Test yaptıran kişilerin bilgilerinin mahremiyet esasları çerçevesinde kayıt altına alınması,
 
-hastaların belirlenen algoritma kapsamında yönlendirilmesi,
+5. Test yaptıran kişilerden alınan ad-soyad, T.C. kimlik numarası dışındaki standart bilgilerin belirlenen zamanlarda bulunduğu ilin ‘‘İl Sağlık Müdürlüğü /Halk Sağlığı Genel Müdürlüğü’ne’’ gönderilmesi,
 
-4. Test yaptıran kişilerin bilgilerinin mahremiyet
+6. Merkezlerde görev alacak personelin test öncesi ve test sonrası danışmanlık eğitiminin sağlanması,
 
-esasları çerçevesinde kayıt altına alınması,
+7. Hastalığın bulaşmasının önlenmesine yönelik koruyucu malzeme sağlanması ve sağlanan koruyucu malzemenin dağıtılması,
 
-5. Test yaptıran kişilerden alınan ad-soyad, T.C. kimlik
-
-numarası dışındaki standart bilgilerin belirlenen
-
-zamanlarda bulunduğu ilin ‘‘İl Sağlık Müdürlüğü
-
-/Halk Sağlığı Genel Müdürlüğü’ne’’ gönderilmesi,
-
-6. Merkezlerde görev alacak personelin test öncesi ve
-
-test sonrası danışmanlık eğitiminin sağlanması,
-
-7. Hastalığın bulaşmasının önlenmesine yönelik
-
-koruyucu malzeme sağlanması ve sağlanan koruyucu
-
-malzemenin dağıtılması,
-
-8. Genel Müdürlük ile birlikte afiş, broşür gibi eğitim
-
-materyallerinin hazırlanması.
+8. Genel Müdürlük ile birlikte afiş, broşür gibi eğitim materyallerinin hazırlanması.
 
 **GENEL ÖZELLİKLERİ**
 
@@ -265,37 +229,25 @@ Gönüllü danışmanlık ve test (GDT), iki etkinliğin, tek bir etkinlik olara
 
 GDT hizmetleri iyi uygulandığı zaman, HIV/AIDS’in de diğer enfeksiyon hastalıkları gibi konuşulabilir bir hastalık olduğu toplumda daha iyi anlaşılacaktır. Toplumun farkındalığının artması bu hizmetlerden faydalanma imkanını arttıracak, böylece hastalığın yayılımının azalmasına katkı sağlayacaktır.
 
-GDT uygulamaları, ayrıca “virüsün anneden çocuğa bulaşmasının engellenmesi programları”nın temel bileşenidir. Eğer kadınlar HIV ile ilgili kendi durumlarını
-
-bilmiyorlarsa, bu tür programların uygulanması mümkün
-
-değildir. Bu programlar sadece anneden çocuğa bulaşmayı
-
-değil aynı zamanda risk azaltma ve sonucu negatif olan
-
-kadınların sağlıklarını korumalarına yardım etmeye de
-
-odaklanmalıdır.
+GDT uygulamaları, ayrıca “virüsün anneden çocuğa bulaşmasının engellenmesi programları”nın temel bileşenidir. Eğer kadınlar HIV ile ilgili kendi durumlarını bilmiyorlarsa, bu tür programların uygulanması mümkün değildir. Bu programlar sadece anneden çocuğa bulaşmayı değil aynı zamanda risk azaltma ve sonucu negatif olan kadınların sağlıklarını korumalarına yardım etmeye de odaklanmalıdır.
 
 **GDTM’LERİN İŞLEYİŞİ**
 
-Danışmanlık boyutu hem test öncesi hem de test sonrasını
-
-kapsamaktadır.
+Danışmanlık boyutu hem test öncesi hem de test sonrasını kapsamaktadır.
 
 **Test Öncesi Danışmanlık Hizmeti**
 
- HIV testinin önemi
+- HIV testinin önemi
 
- HIV testinin yöntemi
+- HIV testinin yöntemi
 
- Ne zaman yapılabileceği
+- Ne zaman yapılabileceği
 
- Sonuçların anlamları
+- Sonuçların anlamları
 
- Riskli davranışlar
+- Riskli davranışlar
 
- Sonuçların nasıl öğrenileceği konularını kapsar.
+- Sonuçların nasıl öğrenileceği konularını kapsar.
 
 Test öncesi danışmanlık, danışmanlara ve hizmet alıcılara, HIV testi yöntemini, olumlu ve olumsuz test sonuçlarının anlamlarını, hizmet alıcıların muhtemel risklerini, riski azaltmanın yollarını ve kişilerin test sonuçlarını öğrenmeleri ve olası davranış şekilleri üzerinde konuşmaları için olanak sağlamaktadır.
 
@@ -303,9 +255,7 @@ HIV danışmanlığının anahtar noktaları, başvuran merkezli ve yargılamaya
 
 Test öncesi danışmanlığı ve eğitimi, hem sağlık hizmeti sunucusunun hem de hizmet alıcısının HIV/AIDS’in anlaşılması, test edilmesi, bulaşma ve önleme yolları konularında değerlendirme yapabilmelerini sağlamakta ve sonuçlarla başa çıkabilme yetilerini geliştirmektedir.
 
-Buna ek olarak, danışmanlar, kişisel HIV riski azaltma planlarına ve değişime yönelik gerçekçi ve kademeli aşamalara odaklanarak hizmet alıcılarla çalışma girişiminde bulunmalıdırlar. HIV testi yapılmadan önce, hizmet alıcının farkında olması gereken unsur; eğer sonuç pozitif ise, sosyal bir damgalama taşıyacak bir hastalığa sahip olacağıdır. Bazı ortamlarda, HIV taşıyan kişiler evlerinden atılmakta, işlerinden kovulmakta, toplumda kurban olarak ilan edilmekte ve fiziksel olarak saldırıya uğramaktadırlar.
-
-Hizmet alıcıların test yaptırmaya karar vermeden önce bütün bu olası problemleri hesaba katması, hazırlanması ve bilgilendirilmesi gerekmektedir.
+Buna ek olarak, danışmanlar, kişisel HIV riski azaltma planlarına ve değişime yönelik gerçekçi ve kademeli aşamalara odaklanarak hizmet alıcılarla çalışma girişiminde bulunmalıdırlar. HIV testi yapılmadan önce, hizmet alıcının farkında olması gereken unsur; eğer sonuç pozitif ise, sosyal bir damgalama taşıyacak bir hastalığa sahip olacağıdır. Bazı ortamlarda, HIV taşıyan kişiler evlerinden atılmakta, işlerinden kovulmakta, toplumda kurban olarak ilan edilmekte ve fiziksel olarak saldırıya uğramaktadırlar. Hizmet alıcıların test yaptırmaya karar vermeden önce bütün bu olası problemleri hesaba katması, hazırlanması ve bilgilendirilmesi gerekmektedir.
 
 **Test Sonrası Danışmanlık Hizmeti**
 
@@ -313,55 +263,21 @@ HIV antikoru test edilen bütün bireyler, kendilerine test sonuçlarının veri
 
 Test sonrası danışmanlık hizmeti sırasında:
 
- Bulaşma yolları tekrar anlatılır.
+- Bulaşma yolları tekrar anlatılır.
 
- Riskli davranışların azaltılmasına yönelik
+- Riskli davranışların azaltılmasına yönelik bilgilendirme yapılır.
 
-bilgilendirme yapılır.
-
- Test sonucu negatif ise, test sonuçlarının ne anlama
-
-geldiği, hizmet alıcının duygusal tepkisini ve
-
-sorularına uygun cevaplar ve HIV negatif olarak
-
-kalmanın stratejileri belirtilir. Gerekli görülürse
-
-kontrol randevusu verilir, gerekli görülmez ise de
-
-dilediği zaman yeniden başvurabileceği hatırlatılır.
+- Test sonucu negatif ise, test sonuçlarının ne anlama geldiği, hizmet alıcının duygusal tepkisini ve sorularına uygun cevaplar ve HIV negatif olarak kalmanın stratejileri belirtilir. Gerekli görülürse kontrol randevusu verilir, gerekli görülmez ise de dilediği zaman yeniden başvurabileceği hatırlatılır.
 
 Test sonuçları negatifse, hizmet alıcı, test yapılmadan üç ay önce ya da son üç ay içinde kendisini riske atacak davranışlarda bulunmuşsa sonuçların doğru olmayabileceği konusunda uyarılmalıdır. Hizmet alıcıya ileri bir tarihte kendisi için uygun bir zamanda yeniden test yapılmalıdır.
 
 Negatif test sonucunu açıklarken, danışman test sonuçlarının ne anlama geldiğini, her türlü soruyu, hizmet alıcının duygusal tepkisini ve HIV negatif olarak kalmanın stratejilerini belirtmek durumundadır.
 
- Test sonucu pozitif ise, testin bir ön tarama olduğu
+- Test sonucu pozitif ise, testin bir ön tarama olduğu hatırlatılır. Doğrulama, tanı ve tedavi için tercihen daha önceden irtibatta olunan, GDTM ve işleyişleri hakkında bilgisi olan bir enfeksiyon hastalıkları uzmanına sevk edilir.
 
-hatırlatılır. Doğrulama, tanı ve tedavi için tercihen
+Eğer test sonucu HIV pozitif çıkmış ise, danışman hizmet alıcının karşılaşacağı birçok güç durumdan açık, dürüst ve hizmet alıcının anlayabileceği bir dilde bahsederek, moralini sağlam tutmasını sağlamalıdır.
 
-daha önceden irtibatta olunan, GDTM ve işleyişleri
-
-hakkında bilgisi olan bir enfeksiyon hastalıkları
-
-uzmanına sevk edilir.
-
-Eğer test sonucu HIV pozitif çıkmış ise, danışman
-
-hizmet alıcının karşılaşacağı birçok güç durumdan
-
-açık, dürüst ve hizmet alıcının anlayabileceği bir
-
-dilde bahsederek, moralini sağlam tutmasını
-
-sağlamalıdır.
-
-Danışman pozitif sonucun anlamını açıklamalı,
-
-hizmet alıcının duygusal tepkilerini gidermeli,
-
-sorulan her türlü soruyu cevaplamalı, tedavi
-
-seçeneklerini görüşmeli (eğer varsa) ve hizmet alıcının virüsü başkalarına bulaştırmaması için ne yapması gerektiğini anlatmalıdır.
+Danışman pozitif sonucun anlamını açıklamalı, hizmet alıcının duygusal tepkilerini gidermeli, sorulan her türlü soruyu cevaplamalı, tedavi seçeneklerini görüşmeli (eğer varsa) ve hizmet alıcının virüsü başkalarına bulaştırmaması için ne yapması gerektiğini anlatmalıdır.
 
 HIV pozitif olan hizmet alıcılarının, sağlık hizmetlerine sevki karşılıklı rıza çerçevesinde sağlanmalıdır.
 
@@ -375,73 +291,41 @@ Test sonuçları pozitif olan kadınlara virüsün anneden çocuğa bulaşmasın
 
 **GDTM PERSONELİNİN ÖZELLİKLERİ**
 
-GDTM’lerde çalışacak personelin seçimi, işleyişi, hizmetin özellikleri göz önüne alındığında büyük önem taşımaktadır.
-
-Bu merkezlerde çalışacak personel sayı ve nitelik açısından farklılık gösterebilir ancak ilgili personelden birisi sağlık çalışanı olmak üzere her biri danışmanlık donanımına sahip en az iki kişiden oluşmalıdır.
+GDTM’lerde çalışacak personelin seçimi, işleyişi, hizmetin özellikleri göz önüne alındığında büyük önem taşımaktadır. Bu merkezlerde çalışacak personel sayı ve nitelik açısından farklılık gösterebilir ancak ilgili personelden birisi sağlık çalışanı olmak üzere her biri danışmanlık donanımına sahip en az iki kişiden oluşmalıdır.
 
 **Danışmanın Nitelikleri, Görev ve Sorumlulukları**
 
 İyi bir danışmanın nitelikleri:
 
- Empati kurabilen
+- Empati kurabilen
 
- Saygılı
+- Saygılı
 
- Sıcakkanlı
+- Sıcakkanlı
 
- Ketum/sır tutabilen
+- Ketum/sır tutabilen
 
- Dürüst
+- Dürüst
 
- Dikkatli/dinlemeyi bilen
+- Dikkatli/dinlemeyi bilen
 
- Önyargısız
+- Önyargısız
 
- Anlaşılır/açık
+- Anlaşılır/açık
 
- Aceleci davranmayan
+- Aceleci davranmayan
 
 **Danışmanlığın İşlevleri**
 
-Danışmanlık hizmetinin amacı, HIV enfeksiyonundan
-
-korunmak ve enfeksiyonun bulaşmasını önlemeyle ilgilidir.
-
-Danışman ve danışan arasında empati ve güven ortamı
-
-oluşturulduğunda, koruyucu davranışların önleyici
-
-mesajları daha başarılı olmaktadır. Enfeksiyona mahal
-
-verecek riskli davranışlara eğilimde; arkadaş ortamı, mali
-
-sıkıntılar-beklentiler, kişinin kültürel inancı ve bilgi
-
-eksikliği etkili olmaktadır. Ayrıca HIV pozitif kişiler ve
-
-onların yakınlarına yönelik olarak, yoğun problemlerle karşı
-
-karşıya kalanlara psikososyal destek sağlanması yoluyla
-
-uzman desteğini almaları için yönlendirme sağlanmalıdır.
+Danışmanlık hizmetinin amacı, HIV enfeksiyonundan korunmak ve enfeksiyonun bulaşmasını önlemeyle ilgilidir. Danışman ve danışan arasında empati ve güven ortamı oluşturulduğunda, koruyucu davranışların önleyici mesajları daha başarılı olmaktadır. Enfeksiyona mahal verecek riskli davranışlara eğilimde; arkadaş ortamı, mali sıkıntılar-beklentiler, kişinin kültürel inancı ve bilgi eksikliği etkili olmaktadır. Ayrıca HIV pozitif kişiler ve onların yakınlarına yönelik olarak, yoğun problemlerle karşı karşıya kalanlara psikososyal destek sağlanması yoluyla uzman desteğini almaları için yönlendirme sağlanmalıdır.
 
 Yüksek riskli bireylere veya gruplara;
 
- Risk taşıyan davranışlarını anlamaları ve
+- Risk taşıyan davranışlarını anlamaları ve tanımalarına yardımcı olmak,
 
-tanımalarına yardımcı olmak,
+- Yaşam biçimi ve benlik imajının davranışlarıyla bağlantısını betimlemek,
 
- Yaşam biçimi ve benlik imajının
-
-davranışlarıyla bağlantısını betimlemek,
-
- Riskli davranışlar yerine farklı alışkanlıkları
-
-edinmesini teşvik etmek ve yeni
-
-alışkanlıklarının sürdürülmesi için yardımcı
-
-olmak hedeflenmelidir.
+- Riskli davranışlar yerine farklı alışkanlıkları edinmesini teşvik etmek ve yeni alışkanlıklarının sürdürülmesi için yardımcı olmak hedeflenmelidir.
 
 Danışmanlığın koruyuculuk işlevi:
 
@@ -451,62 +335,22 @@ Birincil Korunma: HIV riski altında ancak pozitifliği bilinmeyenlere yönelik 
 
 HIV’in getirdiklerinin, başkasına bulaşmasının nasıl önlenebileceğinin, HIV pozitif kişilerin sorumlulukları kapsamı üzerinde durulur.
 
-**Bu niteliklere sahip bir danışmanın özellikleri aşağıda**
+**Bu niteliklere sahip bir danışmanın özellikleri aşağıda belirtilmiştir:**
 
-**belirtilmiştir:**
-
-Etkili Soru Sorma: Başvuranın sağlığı ile ilgili gerçekleri ve fikirleri ortaya çıkartmak amacıyla sorular sorulmalıdır.
-
-Hızlı bir biçimde gerçek ve duygusal olmayan bilgileri bir araya getirmek için kapalı uçlu sorular (evet/hayır)
-
-kullanılmalıdır.
+Etkili Soru Sorma: Başvuranın sağlığı ile ilgili gerçekleri ve fikirleri ortaya çıkartmak amacıyla sorular sorulmalıdır. Hızlı bir biçimde gerçek ve duygusal olmayan bilgileri bir araya getirmek için kapalı uçlu sorular (evet/hayır) kullanılmalıdır.
 
 “HIV enfeksiyonu hakkında neler biliyorsunuz?’’ veya “ Bu enfeksiyonun nasıl bulaşabileceğini düşünüyorsunuz?” gibi açık uçlu sorular fikirleri ve detaylı bilgileri ortaya çıkarmak açısından önemlidir.
 
-Daha derinlemesine ve detaylı bilgiler almak için
+Daha derinlemesine ve detaylı bilgiler almak için (...hakkında bana daha fazla şey söyleyebilir misiniz?) şeklinde sebep keşfedici sorular sorulabilir.
 
-(...hakkında bana daha fazla şey söyleyebilir misiniz?)
-
-şeklinde sebep keşfedici sorular sorulabilir.
-
-Aktif Dinleme: Başvurana yardımda gerekli olan bilgilere ulaşabilmek amacıyla aktif bir şekilde dinleme gerekmektedir. Bu teknik, sözcükler kullanılmadan hastanızın ihtiyacıyla ilgilenmenizle bağlantılıdır.
-
-Sessizliğe başvurarak iletişim başlatabilirsiniz.
+Aktif Dinleme: Başvurana yardımda gerekli olan bilgilere ulaşabilmek amacıyla aktif bir şekilde dinleme gerekmektedir. Bu teknik, sözcükler kullanılmadan hastanızın ihtiyacıyla ilgilenmenizle bağlantılıdır. Sessizliğe başvurarak iletişim başlatabilirsiniz.
 
 Hastanızla göz teması kurarak, öne doğru eğilerek, ara sıra ‘‘evet”, “hım”, “lütfen devam edin” gibi sözcükler kullanarak onu dinlediğinizi belli edebilirsiniz. Bunlar hem saygı işaretleri olup hem de ilgi gösterildiğini fark eden kişinin kendisini iyi hissetmesini ve konuşmayı sürdürmesini sağlar.
 
-Başka Şekilde İfade Etme, Özetleme ve Açıklama: Bu teknik, başvuranın size söylediklerini tekrar etmenizi, sentezlemenizi veya başka deyişle özetlemenizi sağlar.
+Başka Şekilde İfade Etme, Özetleme ve Açıklama: Bu teknik, başvuranın size söylediklerini tekrar etmenizi, sentezlemenizi veya başka deyişle özetlemenizi sağlar. Başvuranın söylediklerine açıklık getirmenize yardımcı olur ve kendisinin dinlendiğini hissetmesi konusunda destekler.
 
-Başvuranın söylediklerine açıklık getirmenize yardımcı olur ve kendisinin dinlendiğini hissetmesi konusunda destekler.
+Duyguları Yansıtma: Başvuranın kendi duygularını anlamasına yardımcı olan, söylediği şeyleri açıklığa kavuşturmaya yarayan sözcüklerdir. “Bana öyle geliyor ki; kocanın başka kadınlarla ilişkisi olduğundan şüpheleniyor ve bu nedenle HIV virüsü kapmaktan korkuyorsun” gibi cümleler, başvuranların benzeri durumlara gösterdikleri tepkilerin normal olduğuna ve birçok kimsenin benzeri durumlara benzeri tepkiler gösterdiklerine inanmalarını sağlar.
 
-Duyguları Yansıtma: Başvuranın kendi duygularını anlamasına yardımcı olan, söylediği şeyleri açıklığa kavuşturmaya yarayan sözcüklerdir. “Bana öyle geliyor ki;
+Açık ve Anlaşılır Bilgiler Verme: Herhangi bir bilgi vermeden önce, başvuranın ne kadar bilgiye sahip olduğunu anlamanız açısından bazı sorular sormanız gereklidir. Başvuranın anlayabileceği kelimeler kullanarak bilgi veriniz ve anladığını doğrulamak için bilgileri tekrarlamasını isteyiniz.
 
-kocanın başka kadınlarla ilişkisi olduğundan şüpheleniyor
-
-ve bu nedenle HIV virüsü kapmaktan korkuyorsun” gibi
-
-cümleler, başvuranların benzeri durumlara gösterdikleri
-
-tepkilerin normal olduğuna ve birçok kimsenin benzeri
-
-durumlara benzeri tepkiler gösterdiklerine inanmalarını
-
-sağlar.
-
-Açık ve Anlaşılır Bilgiler Verme: Herhangi bir bilgi
-
-vermeden önce, başvuranın ne kadar bilgiye sahip olduğunu
-
-anlamanız açısından bazı sorular sormanız gereklidir.
-
-Başvuranın anlayabileceği kelimeler kullanarak bilgi
-
-veriniz ve anladığını doğrulamak için bilgileri
-
-tekrarlamasını isteyiniz.
-
-Uzlaşmaya varma: Görüşme süresince verilen kararların
-
-açıklığa kavuşturulması ve özetlenmesi için görüşmenin
-
-sonunda bir uzlaşmaya varılmalıdır.
+Uzlaşmaya varma: Görüşme süresince verilen kararların açıklığa kavuşturulması ve özetlenmesi için görüşmenin sonunda bir uzlaşmaya varılmalıdır.

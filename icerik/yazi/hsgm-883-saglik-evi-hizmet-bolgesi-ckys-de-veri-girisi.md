@@ -2,6 +2,8 @@
 id: "hsgm-883-saglik-evi-hizmet-bolgesi-ckys-de-veri-girisi"
 baslik: "Sağlık Evi Hizmet Bölgesi ÇKYS'de Veri Girişi"
 tur: "yazi"
+tarih: "2015-08-14"
+sayi: "58271140/605.01/1100"
 birim: "Birinci Basamak Sağlık Kuruluşları Planlama ve Organizasyon Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Saglik_Evi_Hizmet_Bolgesi_CKYS_Veri_Girisi.pdf"
@@ -18,8 +20,8 @@ T.C.
 Sayı : 58271140/605.01
 Konu : Sağlık Evi Hizmet Bölgesi ÇKYS’de Veri Girişi
 
-VALİLİĞİNE
-(Halk Sağlığı Müdürlüğü)
+………………… VALİLİĞİNE
+(Halk Sağlık Müdürlüğü)
 
 Bakanlığımız ve bağlı kuruluşlarınca halen aktif olarak kullanılmakta olan Çekirdek Kaynak Yönetim Sisteminde (ÇKYS) Kurumumuzca birinci basamak sağlık kuruluşlarının tanımlanması yapılmaktadır.
 
@@ -51,15 +53,15 @@ Birim Bilgileri Değişikliği ekranını açmak için iki kere tıklayınız.
 
 Form/ekran görüntüsü: Birim Bilgileri ekranında sorgu, kurum ve faaliyet alanları gösterilmiştir; yönergeler okla ilgili alanları işaret etmektedir.
 
-Bir butonuna bir kere tıklayınız. Bir kere yeterlidir. Bir kere […] sonra.
+Bu buton sorgu ba[…] butonudur Bir kere […] yeterlidir Bir kere […] sonra
 
-İl karşısındaki bu oka basın […] seçin. Daha sonra ilçeyi seç[…]. Daha sonra Kurum Türü bölümünden ise “Sağlık Evi”ni bulup seçin. Kurum tipi de sağlık evi seçilmiş olmalıdır.
+İl karşısındaki bu oka basın […] seçin. Daha sonra ilçeyi seç[…]. Daha sonra Kurum Türü bölümünden ise “Sağlık Ev[…] bulup seçin. Kurum tipi de sağlık evi seç[…] olmalıdır.
 
-Faaliyet Durumu bölümünde “FAAL” seçiniz ve klavyeniz üzerinde bulunan “F” […] basarak sorguyu çalıştırın. Ekranınıza ilinizde faal olan sağlık evinin ilk kaydı gelecektir […].
+Faaliyet Durumu bölümünde “FAAL” seçiniz ve klavyeniz üzerinde bulunan “F[…] basarak sorguyu çalıştırın. Ekranınıza ilinizde faal olan sağlık evinin ilk kaydı ge[…]
 
 Form/ekran görüntüsü: Uşak Merkez Toplum Sağlığı Merkezi Susuzören Sağlık Evi kaydı. Faaliyet Durumu: 0 FAAL; Açılış Trh./No.: 23/07/2009 9073. Bağlı olduğu birim: Sicil bakımından 732682 Uşak Halk Sağlığı Müdürlüğü; Döner Sermaye Saymanlığı 14500 Uşak Sağlık Kurumları Döner Sermaye […].
 
-Ekrana ilimizdeki faal olan ilk sağlık evi geldiğinde hizmet verdiği nüfusun […] karşısındaki **KÖYLER butonuna** […].
+Ekrana ilimizdeki faal olan ilk s[…] geldiğinde Hizmet verdiği Nüfu[…] karşısındaki **KÖYLER butonuna** […].
 
 Form/ekran görüntüsü: Sağlık Evi Köy Bilgileri formu; sütunlar Köy Kod, Köy Adı, Köy Nüfus, Baş Tar, Bit Tar ve Nüfus Toplamı.
 
@@ -105,10 +107,10 @@ Bul: 32%
 | 32837 | DEMİRÖREN | 44 |
 | 32838 | DERBENT | 892 |
 
-Sağlık hizmet bölgesindeki tüm […] işaretlendikten sonra çarpı (X) […] kapatınız.
+Sağlık hizmet bölgesindeki tü[…] işaretlendikten sonra çarpı (X[…] kapatınız.
 
-**Her bir sağlık evi hizmet verdiği […]**
-**F10 veya kayıt ikonuna basarak […]**
+**Her bir sağlık evi hizmet verd[…]**
+**F10 veya kayıt ikonuna basara[…]**
 
 Faaliyet Durumu: 0 — FAAL
 Açılış Trh./No.: 23/07/2009 — 9073

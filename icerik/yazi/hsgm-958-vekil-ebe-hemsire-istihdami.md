@@ -2,6 +2,7 @@
 id: "hsgm-958-vekil-ebe-hemsire-istihdami"
 baslik: "Vekil Ebe/Hemşire İstihdamı"
 tur: "yazi"
+tarih: "2016-05-20"
 birim: "Hukuk ve Mevzuat Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Vekil_Ebe_Hemsire_Istihdami_1.pdf"
@@ -16,17 +17,17 @@ T.C.
 
 Türkiye Halk Sağlığı Kurumu
 
-Sayı : 47907256.06  
+Sayı : 47907256.06
 Konu : Vekil Ebe/Hemşire İstihdamı
 
-.................... VALİLİĞİNE  
+.................... VALİLİĞİNE
 (Halk Sağlığı Müdürlüğü)
 
 Sağlık hizmetlerinin önem ve önceliği dikkate alınarak, hizmet sunumunda aksamaya yol açılmaması ve hizmetin devamlılığının sağlanabilmesini teminen 657 sayılı Devlet Memurları Kanunun 86 ncı maddesi hükümleri uyarınca köy ve beldelerdeki sağlık birimlerine açıktan istihdam edilen vekil ebe/hemşire personelin açıktan atamaları, nakilleri, izinleri ve bu personele uygulanacak cezalar hakkında uygulama birliğinin sağlanması maksadıyla aşağıdaki hususlara riayet edilecektir.
 
 ### A-İlk Defa Hizmete Alınmaları:
 
-657 sayılı Devlet Memurları Kanunu’nun 86 ncı maddesinde “Ancak, .... köy ve beldelerdeki ebelik ve hemşirelik, ... ait boş kadrolara Maliye Bakanlığının izni (mahalli idarelerde izin şartı aranmaksızın) ile, açıktan vekil atanabilir.” hükmü ile 6360 sayılı Kanunun 3 üncü maddesinin 11 inci fıkrasında yer verilen, “Bu Kanun ile tüzel kişiliği kaldırılan belde ve köylerde 14/7/1965 tarihli ve 657 sayılı Kanunun 86 ncı maddesinin üçüncü fıkrasına istinaden istihdam edilen ebe ve hemşireler, halen görev yaptıkları yerlerde görev yapmaya ve mevzuatta kendileri için öngörülen haklardan aynı şekilde yararlanmaya devam ederler. Bu yerler için ihtiyaç olması halinde aynı usulle vekil ebe ve hemşire istihdam edilebilir.” hükmü uyarınca ihtiyaç halinde köy ve beldelerdeki sağlık birimlerinde vekil ebe/hemşire istihdamı yapılmaktadır.
+657 sayılı Devlet Memurları Kanunu’nun 86 ncı maddesinde “Ancak, ..., köy ve beldelerdeki ebelik ve hemşirelik, ... ait boş kadrolara Maliye Bakanlığının izni (mahalli idarelerde izin şartı aranmaz) ile, açıktan vekil atanabilir.” hükmü ile 6360 sayılı Kanunun 3 üncü maddesinin 11 inci fıkrasında yer verilen, “Bu Kanun ile tüzel kişiliği kaldırılan belde ve köylerde 14/7/1965 tarihli ve 657 sayılı Kanunun 86 ncı maddesinin üçüncü fıkrasına istinaden istihdam edilen ebe ve hemşireler, halen görev yaptıkları yerlerde görev yapmaya ve mevzuatta kendileri için öngörülen haklardan aynı şekilde yararlanmaya devam ederler. Bu yerler için ihtiyaç olması halinde aynı usulle vekil ebe ve hemşire istihdam edilebilir.” hükmü uyarınca ihtiyaç halinde köy ve beldelerdeki sağlık birimlerinde vekil ebe/hemşire istihdamı yapılmaktadır.
 
 Ancak; Kurum tarafından izin verilmeyen illerde vekil ebe/hemşire alımı yapılmayacaktır.
 
@@ -126,13 +127,13 @@ Vekil ebe/hemşire istihdamındaki iş ve işlemlerin yukarıda belirtilen şeki
 
 Bilgilerinizi ve gereğini rica ederim.
 
-Prof. Dr. İrfan ŞENCAN  
-Bakan a.  
+Prof. Dr. İrfan ŞENCAN
+Bakan a.
 **Kurum** Başkanı
 
 **Ek:** Vekil Ebe/Hemşire Personele Uygulanacak Ceza Puanı Cetveli
 
-**Dağıtım:**  
+**Dağıtım:**
 81 İl Valiliğine (Halk Sağlığı Müdürlüğü)
 
 ## EK 1
@@ -160,29 +161,26 @@ Bakan a.
 | 17 | Kasıtlı olarak; verilen emir ve görevleri tam ve zamanında yapmamak, görev mahallinde kurumlarca belirlenen usul ve esasları yerine getirmemek, görevle ilgili resmi belge, araç ve gereçleri korumamak, bakımını yapmamak, hor kullanmak, | 40 |
 | 18 | Devlete ait resmi belge, araç, gereç ve benzerlerini özel menfaat sağlamak için kullanmak, | 40 |
 | 19 | Görevle ilgili konularda yükümlü olduğu kişilere yalan ve yanlış beyanda bulunmak, | 40 |
-| 20 | Görev sırasında amire sözle saygısızlık etmek | 40 |
+| 20 | Görev sırasında amirine sözle saygısızlık etmek | 40 |
 | 21 | Görev yeri sınırları içerisinde herhangi bir yerin toplantı, tören ve benzeri amaçlarla izinsiz olarak kullanılmasına yardımcı olmak, | 40 |
-
-| No. | Fiil | Puan |
-|---:|---|---:|
 | 22 | Hizmet içinde Devlet memurluğunun itibar ve güven duygusunu sarsacak nitelikte davranışlarda bulunmak. | 40 |
-| 23 | Göreve sarhoş gelmek, görev yerinde alkollü içki içmek | 50 |
-| 24 | Görevi ile ilgili olarak her ne şekilde olursa olsun çıkar sağlamak, | 50 |
-| 25 | Amirine karşı küçük düşürücü veya aşağılayıcı fiil ve hareketler yapmak, | 50 |
-| 26 | Görev yeri sınırları içinde herhangi bir yeri toplantı, tören ve benzeri amaçlarla izinsiz kullanmak veya kullandırmak, | 50 |
-| 27 | Gerçeğe aykırı rapor ve belge düzenlemek, | 50 |
-| 28 | Ticaret yapmak veya Devlet memurlarına yasaklanan diğer kazanç getirici faaliyetlerde bulunmak, | 50 |
-| 29 | Görevin yerine getirilmesinde dil, ırk, cinsiyet, siyasi düşünce, felsefi inanç, din ve mezhep ayrımı yapmak, kişilerin zararını hedef tutan davranışlarda bulunmak, | 50 |
-| 30 | Belirlenen durum ve sürelerde mal bildiriminde bulunmamak, | 50 |
-| 31 | Açıklanması yasaklanan bilgileri açıklamak, | 50 |
-| 32 | Verilen görev ve emirleri kasten yapmamak, | 50 |
-| 33 | Herhangi bir siyasi parti yararına veya zararına fiilen faaliyette bulunmak, | 50 |
+| 23 | Göreve sarhoş gelmek, görev yerinde alkollü içki içmek | 60 |
+| 24 | Görevi ile ilgili olarak her ne şekilde olursa olsun çıkar sağlamak, | 60 |
+| 25 | Amirine karşı küçük düşürücü veya aşağılayıcı fiil ve hareketler yapmak, | 60 |
+| 26 | Görev yeri sınırları içinde herhangi bir yeri toplantı, tören ve benzeri amaçlarla izinsiz kullanmak veya kullandırmak, | 60 |
+| 27 | Gerçeğe aykırı rapor ve belge düzenlemek, | 60 |
+| 28 | Ticaret yapmak veya Devlet memurlarına yasaklanan diğer kazanç getirici faaliyetlerde bulunmak, | 60 |
+| 29 | Görevin yerine getirilmesinde dil, ırk, cinsiyet, siyasi düşünce, felsefi inanç, din ve mezhep ayrımı yapmak, kişilerin yarar veya zararını hedef tutan davranışlarda bulunmak, | 60 |
+| 30 | Belirlenen durum ve sürelerde mal bildiriminde bulunmamak, | 60 |
+| 31 | Açıklanması yasaklanan bilgileri açıklamak, | 60 |
+| 32 | Verilen görev ve emirleri kasten yapmamak, | 60 |
+| 33 | Herhangi bir siyasi parti yararına veya zararına fiilen faaliyette bulunmak, | 60 |
 | 34 | İdeolojik veya siyasi amaçlarla kurumların huzur, sükun ve çalışma düzenini bozmak, boykot, işgal, kamu hizmetlerinin yürütülmesini engelleme, işi yavaşlatma ve grev gibi eylemlere katılmak veya bu amaçlarla toplu olarak göreve gelmemek, bunları tahrik ve teşvik etmek veya yardımda bulunmak, | 100 |
 | 35 | Yasaklanmış her türlü yayın veya siyasi veya ideolojik amaçlı bildiri, afiş, pankart, bant ve benzerlerini basmak, çoğaltmak, dağıtmak veya bunları kurumların herhangi bir yerine asmak veya teşhir etmek, | 100 |
 | 36 | Siyasi partiye girmek, | 100 |
 | 37 | Savaş, olağanüstü hal veya genel afetlere ilişkin konularda amirlerin verdiği görev veya emirleri yapmamak, | 100 |
 | 38 | Amirlerine fiili tecavüzde bulunmak, | 100 |
-| 39 | Devlet Memurluğu sıfatı ile bağdaşmayacak nitel ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunmak, | 100 |
+| 39 | Devlet Memurluğu sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunmak, | 100 |
 | 40 | Yetki almadan gizli bilgileri açıklamak, | 100 |
 | 41 | Siyasi ve ideolojik eylemlerden arananları görev mahallinde gizlemek, | 100 |
 | 42 | 5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanuna aykırı fiilleri işlemek. | 100 |

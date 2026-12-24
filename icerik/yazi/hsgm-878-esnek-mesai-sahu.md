@@ -19,7 +19,9 @@ T.C.
 
 **Sayı :** 67350377/770
 
-**Konu :** Esnek Mesai ………………………….VALİLİĞİNE
+**Konu :** Esnek Mesai
+
+………………………….VALİLİĞİNE
 
 (Halk Sağlığı Müdürlüğü)
 

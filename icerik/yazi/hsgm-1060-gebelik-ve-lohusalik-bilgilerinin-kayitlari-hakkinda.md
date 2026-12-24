@@ -18,9 +18,7 @@ DAĞITIM YERLERİNE
 
 Aile Hekimliği uygulaması kapsamında aile hekimlerine kayıtlı gebelerin kamu ve özel tüm sağlık kuruluşlarında gerçekleşen doğum bilgilerinin bilişim sistemleri (HBYS, MBYS, vb.) üzerinden e-Nabız sistemine iletilmemesi ya da geç iletilmesi, bu kişilerin kayıtlı oldukları aile hekimleri tarafından halen gebelik durumları devam ediyormuş şeklinde görülmesi sonucunu doğurmakta olup, aile hekimliği kapsamında yapılması gereken lohusa izlemlerinin aksamasına neden olmaktadır. Doğum bilgisi aile hekimi tarafından öğrenildiğinde ise, lohusa izlem bilgisinin aile hekimliği bilgi sistemleri aracılığıyla e-Nabız’a gönderilmesini ve lohusa izlem takvimlerini etkilemektedir.
 
-E-Nabız'daki kişisel sağlık bilgilerinin ve aile hekimliği sorumluluğunda olan sağlık kayıtlarının doğruluğu ve düzenli bir şekilde aile hekimliği hizmetlerinin sürdürülebilmesi adına gebelik sonucu (doğum)
-
-bilgilerinin E-Nabıza zamanında gönderilmesinin sağlanması ve bu amaçla ilinizdeki tüm sağlık kuruluşlarının gerekli önlemleri alması konusunda bilgilendirilmesi hususunda;
+E-Nabız'daki kişisel sağlık bilgilerinin ve aile hekimliği sorumluluğunda olan sağlık kayıtlarının doğruluğu ve düzenli bir şekilde aile hekimliği hizmetlerinin sürdürülebilmesi adına gebelik sonucu (doğum) bilgilerinin E-Nabıza zamanında gönderilmesinin sağlanması ve bu amaçla ilinizdeki tüm sağlık kuruluşlarının gerekli önlemleri alması konusunda bilgilendirilmesi hususunda;
 
 Bilgilerini ve gereğini rica ederim.
 

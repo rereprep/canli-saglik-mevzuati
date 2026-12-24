@@ -23,9 +23,7 @@ T.C.
 
 DAĞITIM YERLERİNE
 
-Anne sağlığını iyileştirmek ve anne ölüm oranını azaltmak amacıyla Bakanlığımızca birçok program yürütülmektedir. Bu programlar kapsamında illerimizdeki eğitimciler tarafından; üreme sağlığı/cinsel sağlık, gebeliği önleyici yöntem, acil obstetrik bakım, evlilik öncesi danışmanlık, gebe sınıfı eğitimleri ve halk eğitimleri yapılmaktadır. Hizmet içi eğitimler ile sağlık personeline güncel, bilimsel ve teknolojik gelişmeler ışığında bilgi-beceri kazandırılarak standart ve nitelikli hizmet sunumu sağlanmaktadır. Halk eğitimleri ile de toplumu oluşturan kişilerin üreme sağlığı konusunda bilgi ve becerileri geliştirilerek;
-
-sağlıklarını koruyabilir ve sağlık sorunlarını çözebilir hâle getirilmeleri hedeflenmektedir.
+Anne sağlığını iyileştirmek ve anne ölüm oranını azaltmak amacıyla Bakanlığımızca birçok program yürütülmektedir. Bu programlar kapsamında illerimizdeki eğitimciler tarafından; üreme sağlığı/cinsel sağlık, gebeliği önleyici yöntem, acil obstetrik bakım, evlilik öncesi danışmanlık, gebe sınıfı eğitimleri ve halk eğitimleri yapılmaktadır. Hizmet içi eğitimler ile sağlık personeline güncel, bilimsel ve teknolojik gelişmeler ışığında bilgi-beceri kazandırılarak standart ve nitelikli hizmet sunumu sağlanmaktadır. Halk eğitimleri ile de toplumu oluşturan kişilerin üreme sağlığı konusunda bilgi ve becerileri geliştirilerek; sağlıklarını koruyabilir ve sağlık sorunlarını çözebilir hâle getirilmeleri hedeflenmektedir.
 
 Ülke olarak anne ve bebek ölümlerinin engellenmesinde yakalamış olduğumuz başarının daha da iyiye gitmesi ve hizmet kalitesinin artırılması üreme sağlığı hizmetlerinin yürütülmesi ile mümkün olacaktır.
 
@@ -42,11 +40,3 @@ EK: Resmi Yazı (2 sayfa)
 DAĞITIM:
 
 81 İl Valiliği (Halk Sağlığı Müdürlüğü)
-
-________________________________________________________________________________________
-
-B.ÖKSÜZ Tel: (312) 565 60 47 Faks:(312) 565 60 55
-
-Evrakın elektronik imzalı suretine http://e-belge.saglik.gov.tr adresinden 3c0802c2-f53d-4328-8a6b-cd65edafbf97 kodu ile erişebilirsiniz.
-
-Bu belge 5070 sayılı elektronik imza kanuna göre güvenli elektronik imza ile imzalanmıstır.

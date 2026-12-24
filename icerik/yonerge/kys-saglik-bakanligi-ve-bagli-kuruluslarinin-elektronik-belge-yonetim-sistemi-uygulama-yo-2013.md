@@ -24,12 +24,16 @@ Konu : Elektronik Belge Yönetim Sistemi Yönergesi
 
 Bakanlığımız ve bağlı kuruluşlarında bürokratik işlemlerin azaltılmasıyla zaman, yer, iş gücü ve kırtasiye giderlerinde tasarruf sağlanması amacıyla, iş ve işlemlerde kağıt ortamın kaldırılarak evrak ve bağlantılı belgelerin elektronik olarak işlenmesinin usul ve esaslarını belirlemek amacıyla hazırlanan ve ekte sunulan “Sağlık Bakanlığı Elektronik Belge Yönetim Sistemi Yönergesi”nin yürürlüğe konulması hususunu emir ve tensiplerinize arz ederim.
 
-Hakkı ÖZTÜRK
+Dr. Hakkı ÖZTÜRK
 Genel Müdür V.
 
+Uygun görüşle arz ederim.
+…/…/2013
 Prof. Dr. Nihat TOSUN
 Müsteşar
 
+OLUR
+…/…/2013
 Dr. Mehmet MÜEZZİNOĞLU
 Bakan
 
@@ -66,7 +70,7 @@ e) İmza sahibi: Elektronik imza oluşturmak amacıyla bir imza oluşturma arac�
 
 f) Zaman damgası: Bir elektronik verinin, üretildiği, değiştirildiği, gönderildiği, alındığı ve/veya kaydedildiği zamanın tespit edilmesi amacıyla, elektronik sertifika hizmet sağlayıcısı tarafından elektronik imzayla doğrulanan kaydı,
 
-g) Birim evrak: Başında imza yetkisine sahip bir birim amirinin bulunduğu her bir hizmet birimine ait evrak birimini,
+g) Birim evrak: Başında imza yetkisine sahip bir birim amirinin bulunduğu her bir hizmet birimine ait iç evrak birimini,
 
 ğ) Kurum evrak: Bakanlığın veya bağlı kuruluşların diğer bakanlık veya kurumlarla evrak akışını sağlayan evrak birimini,
 
@@ -115,11 +119,9 @@ h) EBYS kullanıcılarının görev yeri değişiklikleri, vakit geçirilmeden b
 EBYS Üzerinden Belge Akışı
 
 #### Merkez teşkilatlarda belge işleyişi
-**MADDE 6 –** (1) Bakanlık ve bağlı kuruluşların merkez teşkilatında EBYS üzerinde hazırlanan taslaklar:
+**MADDE 6 –** (1) Bakanlık ve bağlı kuruluşların merkez teşkilatında EBYS üzerinde hazırlanacak taslaklar:
 
-a) Paraf safhalarından sonra görevli ve yetkili merci tarafından elektronik imza ile imzalanarak belge vasfını kazandıktan sonra hazırlayan kişi tarafından birim evraka gönderilir. Bakanlık ve bağlı kuruluşlarda çalışan personel, kendi kurumu içerisindeki diğer birimlere birim bayrakları aracılığı ile evrak havale edecektir. Bakanlık ve bağlı kuruluşlardaki birimlerde çalışan personel kendi kurumu dışındaki birimlere, birim ve kurum evrakı aracılığıyla
-
-ile evrak havale edecektir. Hiyerarşiye göre üst personel, ast personele evrak havale edebilecektir. Birim evraklar kendi birimi içerisindeki personele evrak havale edebilecektir.
+a) Paraf safhalarından sonra görevli ve yetkili merci tarafından elektronik imza ile imzalanarak belge vasfını kazandıktan sonra hazırlayan kişi tarafından birim evraka gönderilir. Bakanlık ve bağlı kuruluşlarda çalışan personel, kendi kurumu içerisindeki diğer birimlere birim evrakları aracılığı ile evrak havale edecektir. Bakanlık ve bağlı kuruluşlardaki birimlerde çalışan personel kendi kurumu dışındaki birimlere, birim ve kurum evrakı aracılığı ile evrak havale edecektir. Hiyerarşiye göre üst personel, ast personele evrak havale edebilecektir. Birim evraklar kendi birimi içerisindeki personele evrak havale edebilecektir.
 
 b) Belgenin fiziksel eki varsa, belgeyi hazırlayan kişi tarafından ek üzerine belgeye ait tarih ve sayı bilgisi yazılarak birim evraka ulaştırılacak; burada belgenin barkodu fiziksel ek üzerine yapıştırılacaktır.
 
@@ -132,7 +134,7 @@ c) Eğer ek, kurum içi bir birime gidecekse birim evrak tarafından muhatap bir
 #### Kapsam dışı kurum ve kuruluşlardan gelen belge işleyişi
 **MADDE 7 –** (1) Bakanlık merkez teşkilatı ile bağlı kuruluşlar merkez teşkilatlarına dış kurumdan fiziksel olarak gelen belgeler:
 
-a) Kurum evrak birimince usulüne uygun olarak teslim alındıktan sonra tarayıcı vasıtasıyla elektronik ortama aktarılıp tarih ve sayı verilecektir. (Gazete, dergi, kitap, broşür vb. yayınlar ile taranmasına engel bulunan evraklar taranmayacaktır.)
+a) Kurum evrak birimince usulüne uygun olarak teslim alındıktan sonra tarayıcı vasıtasıyla elektronik ortama aktarılıp tarih ve sayı verilecektir. (Gazete, dergi, kitap, broşür vb. yayınlar ile taranmasına engel bulunan ekler taranmayacaktır.)
 
 b) Kapalı zarf ile gelen gizli evrakların yalnızca zarfları taranacaktır.
 

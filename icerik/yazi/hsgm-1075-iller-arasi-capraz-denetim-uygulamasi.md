@@ -26,9 +26,7 @@ DAĞITIM YERLERİNE
 
 b) 05.12.2019 tarihli ve E-86696344-010.07.01-E965 sayılı yazımız.
 
-4207 sayılı Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun kapsamında 19
-
-Temmuz 2009 tarihinden itibaren, ikamete mahsus konutlar (evler) hariç tüm kapalı alanlarda tütün ürünü kullanımı yasaklanmış olup mezkûr Kanun hükümlerine uyumu sağlamak amacıyla, mahalli mülki amir tarafından kamu personelinin yer aldığı denetim ekipleri oluşturulmuş ve 7 gün 24 saat esasına göre denetim faaliyetleri yürütülmeye başlanmıştır.
+4207 sayılı Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun kapsamında 19 Temmuz 2009 tarihinden itibaren, ikamete mahsus konutlar (evler) hariç tüm kapalı alanlarda tütün ürünü kullanımı yasaklanmış olup mezkûr Kanun hükümlerine uyumu sağlamak amacıyla, mahalli mülki amir tarafından kamu personelinin yer aldığı denetim ekipleri oluşturulmuş ve 7 gün 24 saat esasına göre denetim faaliyetleri yürütülmeye başlanmıştır.
 
 İlerleyen süreçte, ekiplerde yer alan kişilerin bilinirliğini en aza indirgemek, denetim personelinin daha az baskıya maruz kalarak etkili denetim yapmalarını sağlamak amacıyla iller arasında çapraz denetim uygulamasına geçilmesi, denetim personeli havuzunun diğer kamu kurum kuruluşlarından da destek alacak şekilde genişletilmesi, ilgi (a) ve ilgi (b) yazı çerçevesinde talimatlandırılmıştır.
 

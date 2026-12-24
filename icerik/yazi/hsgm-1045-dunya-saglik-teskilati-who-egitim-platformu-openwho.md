@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-13588366-771-251590690 19.08.2024
 
-Konu : Dünya Sağlık Teşkilatı (WHO) Eğitim
-
-Platformu (OpenWHO)
+Konu : Dünya Sağlık Teşkilatı (WHO) Eğitim Platformu (OpenWHO)
 
 DAĞITIM YERLERİNE
 

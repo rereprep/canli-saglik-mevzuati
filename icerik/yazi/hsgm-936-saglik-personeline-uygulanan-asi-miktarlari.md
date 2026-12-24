@@ -2,6 +2,8 @@
 id: "hsgm-936-saglik-personeline-uygulanan-asi-miktarlari"
 baslik: "Sağlık Personeline Uygulanan Aşı Miktarları"
 tur: "yazi"
+tarih: "2016-02-12"
+sayi: "21001706-131.99-E.250"
 birim: "Aşı ile Önlenebilir Hastalıklar ve Bağışıklama Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Saglik_Personeline_Uygulanan_Asi_Miktari.pdf"
@@ -38,10 +40,6 @@ EK:1 form (1 sayfa)
 
 DAĞITIM:
 81 İl Valiliğine (İl Halk Sağlığı Müdürlüğü)
-
-Aşı ile Önlenebilir Hastalıklar Daire Başkanlığı
-Refik Saydam Yerleşkesi, Sağlık Mahallesi Adnan Saygun 2 Cad. No:55/G 06100-Sıhhiye - Çankaya / ANKARA
-Telefon: (0312) 565 54 13 Faks: (0312) 565 56 94 www.turkiyehalksagligi.gov.tr
 
 SAĞLIK PERSONELİNE UYGULANAN AŞI DOZU DAĞILIMI
 

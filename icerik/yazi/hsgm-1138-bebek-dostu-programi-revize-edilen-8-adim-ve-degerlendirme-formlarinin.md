@@ -78,18 +78,6 @@ Gereği:
 Bilgi:
 Halk Sağlığı Genel Müdürlüğü (Aile Hekimliği Eğitim ve İzleme Daire Başkanlığına)
 Halk Sağlığı Genel Müdürlüğüne (Aile Hekimliği Uygulama ve Geliştirme Daire Başkanlığı)
-Halk Sağlığı Genel Müdürlüğü
-
-(Birinci Basamak Sağlık Kuruluşları Planlama ve
-
-Organizasyon Daire Başkanlığı)
-
-Halk Sağlığı Genel Müdürlüğü
-
-(Göç Sağlığı Daire Başkanlığına)
-
-Halk Sağlığı Genel Müdürlüğü
-
-(Toplum Sağlığı Hizmetleri ve Eğitim Daire
-
-Başkanlığına)
+Halk Sağlığı Genel Müdürlüğü (Birinci Basamak Sağlık Kuruluşları Planlama ve Organizasyon Daire Başkanlığı)
+Halk Sağlığı Genel Müdürlüğü (Göç Sağlığı Daire Başkanlığına)
+Halk Sağlığı Genel Müdürlüğü (Toplum Sağlığı Hizmetleri ve Eğitim Daire Başkanlığına)

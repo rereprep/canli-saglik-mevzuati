@@ -42,7 +42,9 @@ a) Bakan: Sağlık Bakanını,
 
 b) Bakanlık: Sağlık Bakanlığını,
 
-c) Sözleşmeli personel: Ekli (1) sayılı cetvelde belirtilen pozisyon unvanlarından birinde görev yapan personeli, d) Sözleşmeli personel pozisyonu: Ekli (1) sayılı cetvelde unvanlar itibarıyla belirtilen ve ancak bir personelin istihdamına imkân veren görev pozisyonunu,
+c) Sözleşmeli personel: Ekli (1) sayılı cetvelde belirtilen pozisyon unvanlarından birinde görev yapan personeli,
+
+d) Sözleşmeli personel pozisyonu: Ekli (1) sayılı cetvelde unvanlar itibarıyla belirtilen ve ancak bir personelin istihdamına imkân veren görev pozisyonunu,
 
 İfade eder.
 
@@ -62,9 +64,7 @@ Maliye Bakanlığı tarafından birimler itibarıyla vize edilmiş pozisyonlarda
 
 Sözleşmeli personel olarak; uzman tabip, tabip, diş tabibi ve eczacı pozisyonlarına her türlü atamalar kura ile, diğer sözleşmeli personel pozisyonlarına ise merkezi sınavla yapılır. Daha önce Devlet memurluğu hizmeti bulunanlar, halen Devlet memuru olarak çalışanlar, diğer personel kanunlarına tabi olanlar ile bu Kanuna tabi olarak istihdam edilip de hizmet sözleşmesini feshedenler veya sözleşmesi feshedilenler de sınavla atanması öngörülen pozisyonlara ancak merkezi sınavla atanabilirler. **(Değişik son cümle: 28/3/2007-5614/8 md.)** Bir sözleşmeli personel pozisyon unvanından sınavla atanması öngörülen diğer bir pozisyon unvanına nakiller merkezî sınav puanına göre yapılır. Sözleşmeli personelin aynı pozisyon unvanı ile bu Kanunun 1 inci maddesi gereğince hazırlanan Bakanlar Kurulu kararında gösterilen hizmet birimleri arasındaki aynı unvanlı sınavla atanması öngörülen boş diğer pozisyonlara nakillerinde hizmet puanı esas alınır.
 
-Sözleşmeli personel pozisyonlarına atanacakların seçimi maksadıyla yapılacak sınavlar, sınava tabi tutulmaksızın yapılabilecek atamalara ilişkin kuralar, bir sözleşmeli personel pozisyon unvanından diğer bir pozisyon unvanına nakiller ile sözleşmeli personelin aynı pozisyon unvanıyla bu Kanunun 1 inci maddesi gereğince hazırlanan Bakanlar Kurulu kararında gösterilen hizmet birimleri arasındaki aynı unvanlı boş diğer pozisyonlara nakilleri ve hizmet puanı ile ilgili usul ve esaslar Devlet Personel Başkanlığının görüşü üzerine Bakanlık tarafından hazırlanarak yürürlüğe konulacak yönetmelikle belirlenir.
-
-(1)
+Sözleşmeli personel pozisyonlarına atanacakların seçimi maksadıyla yapılacak sınavlar, sınava tabi tutulmaksızın yapılabilecek atamalara ilişkin kuralar, bir sözleşmeli personel pozisyon unvanından diğer bir pozisyon unvanına nakiller ile sözleşmeli personelin aynı pozisyon unvanıyla bu Kanunun 1 inci maddesi gereğince hazırlanan Bakanlar Kurulu kararında gösterilen hizmet birimleri arasındaki aynı unvanlı boş diğer pozisyonlara nakilleri ve hizmet puanı ile ilgili usul ve esaslar Devlet Personel Başkanlığının görüşü üzerine Bakanlık tarafından hazırlanarak yürürlüğe konulacak yönetmelikle belirlenir. (1)
 
 <i>____________________________</i>
 
@@ -144,9 +144,7 @@ Sözleşmeli personelin çalışma usul ve esasları ile bu Kanunun uygulanması
 
 **Madde 12 - (14.7.1965 tarihli ve 657 sayılı Devlet Memurları Kanunu ile ilgili olup yerine işlenmiştir.)**
 
-**Madde 13 - (13.12.1983 tarihli ve 181 sayılı Sağlık Bakanlığının Teşkilât ve Görevleri Hakkında Kanun**
-
-**Hükmünde Kararname ile ilgili olup yerine işlenmiştir.)**
+**Madde 13 - (13.12.1983 tarihli ve 181 sayılı Sağlık Bakanlığının Teşkilât ve Görevleri Hakkında Kanun Hükmünde Kararname ile ilgili olup yerine işlenmiştir.)**
 
 <i>Yürürlükten kaldırılan hükümler</i>
 
@@ -186,9 +184,15 @@ Psikolog 4 yıllık fakültelerin psikoloji bölümü mezunu
 
 Sosyal Çalışmacı Fakülte veya 4 yıllık yüksek okulların sosyal hizmetler bölümü mezunu
 
-Diyetisyen Fakülte veya 4 yıllık yüksek okulların diyetisyenlik bölümü mezunu Fizyoterapist Fakülte veya 4 yıllık yüksek okulların fizyoterapist bölümü mezunu Çocuk Gelişimcisi Fakülte veya 4 yıllık yüksek okulların çocuk gelişimi bölümü mezunu
+Diyetisyen Fakülte veya 4 yıllık yüksek okulların diyetisyenlik bölümü mezunu
 
-Odyolog Fakülte veya 4 yıllık yüksek okulların odyoloji bölümü mezunu Tıbbi Teknolog Sağlık eğitim enstitüsü mezunu
+Fizyoterapist Fakülte veya 4 yıllık yüksek okulların fizyoterapist bölümü mezunu
+
+Çocuk Gelişimcisi Fakülte veya 4 yıllık yüksek okulların çocuk gelişimi bölümü mezunu
+
+Odyolog Fakülte veya 4 yıllık yüksek okulların odyoloji bölümü mezunu
+
+Tıbbi Teknolog Sağlık eğitim enstitüsü mezunu
 
 Sağlık Teknikeri Sağlık hizmetleri meslek yüksek okulu mezunu olup sağlık teknikeri olarak mezun olanlar
 
@@ -236,29 +240,13 @@ Lise ve dengi okul mezunu 0,7 1,5
 
 **GÖSTERİR LİSTE**
 
-**Değiştiren**
-
-**Kanunun/ İptal 4924 sayılı Kanunun değişen veya iptal edilen maddeleri Yürürlüğe Giriş Tarihi**
-
-**Eden Anayasa**
-
-**Mahkemesinin**
-
-**Kararının**
-
-**Numarası**
+**Değiştiren Kanunun/ İptal Eden Anayasa Mahkemesinin Kararının Numarası 4924 sayılı Kanunun değişen veya iptal edilen maddeleri Yürürlüğe Giriş Tarihi**
 
 5413 4, 5, 7, 9 1/11/2005
 
 5416 3, 4 4/4/2007
 
-Anayasa
-
-Mah.’nin E.:
-
-2005/145, K.: 5 inci maddenin son fıkrasının birinci cümlesi 31/3/2010 tarihinden başlayarak 2009/112 sayılı bir yıl sonra
-
-Kararı
+Anayasa Mah.’nin E.: 2005/145, K.: 2009/112 sayılı Kararı 5 inci maddenin son fıkrasının birinci cümlesi 31/3/2010 tarihinden başlayarak bir yıl sonra
 
 6225 5 inci maddenin son fıkrası 26/4/2011
 

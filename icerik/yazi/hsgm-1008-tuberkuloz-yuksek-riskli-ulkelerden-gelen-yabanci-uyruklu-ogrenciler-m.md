@@ -13,13 +13,7 @@ kontrol_edildi: true
 
 Sayı : E-60949272-134.99-281758579 11.07.2025
 
-Konu : Tüberküloz Yüksek Riskli Ülkelerden
-
-Gelen Yabancı Uyruklu
-
-Öğrenciler/Misafir Askeri Personelde
-
-Tüberküloz Taraması
+Konu : Tüberküloz Yüksek Riskli Ülkelerden Gelen Yabancı Uyruklu Öğrenciler/Misafir Askeri Personelde Tüberküloz Taraması
 
 DAĞITIM YERLERİNE
 
@@ -39,9 +33,11 @@ Halk Sağlığı Genel Müdürü
 
 Ek:
 
-1 - MEB-Tüberküloz Yüksek Riskli Ülkelerden Gelen Yabancı Uyruklu Öğrencilerde Tüberküloz Taraması 2 - MEB-Yabancı Uyruklu Öğrenci TB Tarama Formu 3 - MSB-Tüberküloz Yüksek Riskli Ülkelerden Gelen Yabancı Uyruklu Personel_Öğrencilerde Tüberküloz
+1 - MEB-Tüberküloz Yüksek Riskli Ülkelerden Gelen Yabancı Uyruklu Öğrencilerde Tüberküloz Taraması
 
-Taraması
+2 - MEB-Yabancı Uyruklu Öğrenci TB Tarama Formu
+
+3 - MSB-Tüberküloz Yüksek Riskli Ülkelerden Gelen Yabancı Uyruklu Personel_Öğrencilerde Tüberküloz Taraması
 
 4 - MSB-Yabancı Uyruklu Personel-Öğrenci TB Tarama Formu
 

@@ -11,8 +11,6 @@ kontrol_edildi: true
 sayi: "19831278-903.05.99"
 ---
 
-.
-
 T.C.
 
 SAĞLIK BAKANLIĞI
@@ -48,7 +46,3 @@ Ek: İlgi Yazı Örneği (1 sayfa)
 Dağıtım:
 
 81 İl Valiliği (İl Sağlık Müdürlüğü)
-
-İzleme, Değerlendirme ve İstatistik Dairesi Başkanlığı
-
-Cad. No:55 Sıhhiye/ANKARA

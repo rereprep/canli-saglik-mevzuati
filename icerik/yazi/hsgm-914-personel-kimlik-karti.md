@@ -11,11 +11,9 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-HSGM AİLE HEKİMLİĞİ UYGULAMA VE GELİSTİRME DAİRE
+T.C.
 
-BAŞKANLIĞI
-
-SAĞLIK BAKANLIĞI 293221624
+SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
@@ -36,3 +34,7 @@ Doç. Dr. Muhammed Emin DEMİRKOL
 Bakan a.
 
 Halk Sağlığı Genel Müdürü
+
+Dağıtım:
+
+81 İl Valiliğine (İl Sağlık Müdürlüğü)

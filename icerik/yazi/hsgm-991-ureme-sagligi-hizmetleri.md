@@ -29,9 +29,7 @@ Anne sağlığını iyileştirmek ve anne ölüm oranını azaltmak amacıyla Ba
 
 Ülke olarak anne ve bebek ölümlerinin engellenmesinde yakalamış olduğumuz başarının daha da iyiye gitmesi ve hizmet kalitesinin artırılması, özellikle birinci gecikmeye bağlı anne ölümlerinin önlenmesi cinsel sağlık, istenmeyen gebeliklerin önlenmesi, gebe takibi ve lohusa takibini de içine alan üreme sağlığı hizmetlerinin yürütülmesi ile mümkün olacaktır.
 
-Hizmet içi eğitimlerin kurumsallaşması ve sürdürülebilirliğini sağlamak amacıyla 92
-
-Ana Çocuk Sağlığı ve Aile Planlaması Merkezi (AÇS/AP M) Üreme Sağlığı Eğitim Merkezi (ÜSEM), bunlardan 14 AÇS/AP Merkezi Üreme Sağlığı Bölgesel Eğitim Merkezi (ÜSBEM), 81 AÇS/AP Merkezi ise aile planlaması eğitim merkezi olarak hizmet vermektedir. Bu merkezlerden; ÜSEM’de biri doktor olmak üzere en az 3 üreme sağlığı eğitimcisi, ÜSBEM’de ikisi doktor olmak üzere en az 5 üreme sağlığı eğitimcisi, Aile Planlaması Uygulama Eğitim Merkezlerinde ise 2’si doktor olmak üzere en az 4 aile planlaması eğitimcisinin bulunması gerekmektedir.
+Hizmet içi eğitimlerin kurumsallaşması ve sürdürülebilirliğini sağlamak amacıyla 92 Ana Çocuk Sağlığı ve Aile Planlaması Merkezi (AÇS/AP M) Üreme Sağlığı Eğitim Merkezi (ÜSEM), bunlardan 14 AÇS/AP Merkezi Üreme Sağlığı Bölgesel Eğitim Merkezi (ÜSBEM) 81 AÇS/AP Merkezi ise aile planlaması eğitim merkezi olarak hizmet vermektedir. Bu merkezlerden; ÜSEM’de biri doktor olmak üzere en az 3 üreme sağlığı eğitimcisi, ÜSBEM’de ikisi doktor olmak üzere en az 5 üreme sağlığı eğitimcisi, Aile Planlaması Uygulama Eğitim Merkezlerinde ise 2 si doktor olmak üzere en az 4 aile planlaması eğitimcisinin bulunması gerekmektedir.
 
 Daire Başkanlığımızca yürütülmekte olan programlar kapsamında yürütülen hizmetiçi eğitimler ve halk eğitimleri dikkate alınarak bu kurumlarda olması gereken asgari eğitimci sayıları yukarıdaki şekilde belirlenmiştir.
 

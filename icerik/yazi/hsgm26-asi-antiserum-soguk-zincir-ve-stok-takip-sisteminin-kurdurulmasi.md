@@ -36,7 +36,7 @@ Kurumumuz tarafından Erbul-Ankaref-Udea iş ortaklığından tedarik edilen Aş
 
 Aşı Antiserum Soğuk Zincir ve Stok Takip Sistemi teknik şartnamesinin 10.11. maddesi "Yüklenici, T.C. Sağlık Bakanlığının herhangi bir kurumundan veya Bakanlık tarafından ruhsatlandırılmış sağlık kurum ve kuruluşlarından talep gelmesi durumunda aynı hizmeti iş bu şartnamede tanımlanan çerçevede ve ihalede teklif ettiği fiyattan sağlamak zorundadır." şeklinde olup özel sağlık kuruluşlarının Halk Sağlığı Müdürlüğünden aşı ve antiserumları almaya devam edebilmesi için aşı dolaplarına 08502000881 nolu çağrı merkezi üzerinden yüklenici firma ile bağlantıya geçerek Aşı Antiserum Soğuk Zincir ve Stok Takip Sistemi hizmet alım işi birim fiyatı üzerinden sıcaklık takip cihazını kurdurmaları hususunu;
 
-Bilgilerinize ve gereğini rica ederim.
+Bilgilerinize gereğini rica ederim.
 
 Prof. Dr. Eyüp GÜMÜŞ
 

@@ -48,13 +48,13 @@ d) Müdür: İl Sağlık Müdürünü,
 
 e) Müdürlük: İl Sağlık Müdürlüğünü,
 
-f) Öz Denetim: Sağlık kurum veya kuruluşunun mesul müdür veya müdür yardımcısı tarafından Bu Yönerge ekinde yer alan denetim formları kullanılarak kurum veya kuruluşun hizmetlerinin denetlenmesini, ifade eder.
+f) Öz Denetim: Sağlık kurum veya kuruluşunun mesul müdür veya müdür yardımcısı tarafından Bu Yönerge ekinde yer alan denetim formları kullanılarak kurum veya kuruluşun hizmetlerinin denetlenmesini,
+
+ifade eder.
 
 ### İKİNCİ BÖLÜM
 
-#### İl Denetim Biriminin Kurulması,
-
-Görevleri ve Yetki Devri
+İl Denetim Biriminin Kurulması, Görevleri ve Yetki Devri
 
 #### İl Denetim Biriminin Kurulması
 
@@ -90,11 +90,11 @@ e) Müdürlükçe verilen diğer görevleri yapmak.
 
 ### ÜÇÜNCÜ BÖLÜM
 
-Denetleyicilerin Belirlenmesi, Denetim Ekiplerinin Oluşturulması, Denetleyicilerin Görev, Yetki ve Sorumlulukları ile Sağlık Kurum ve Kuruluşlarının Yükümlülükleri Denetleyicilerin Belirlenmesi
+Denetleyicilerin Belirlenmesi, Denetim Ekiplerinin Oluşturulması, Denetleyicilerin Görev, Yetki ve Sorumlulukları ile Sağlık Kurum ve Kuruluşlarının Yükümlülükleri
 
-**MADDE 8 –** (1) Müdür, müdürlük personeli arasından denetleyicileri görevlendirir.
+#### Denetleyicilerin Belirlenmesi
 
-Gerek duyulması halinde Müdürün teklifi ve Valinin onayı ile il genelindeki kamu sağlık kurum ve kuruluşlarında görev yapan personel arasından yeteri kadar denetleyici görevlendirilebilir. Denetimlerde ihtiyaç duyulacak teknik personelin (mimar, mühendis vb.) Müdürlükte bulunmaması halinde diğer kamu kurum ve kuruluşlarından görevlendirme yapılır.
+**MADDE 8 –** (1) Müdür, müdürlük personeli arasından denetleyicileri görevlendirir. Gerek duyulması halinde Müdürün teklifi ve Valinin onayı ile il genelindeki kamu sağlık kurum ve kuruluşlarında görev yapan personel arasından yeteri kadar denetleyici görevlendirilebilir. Denetimlerde ihtiyaç duyulacak teknik personelin (mimar, mühendis vb.) Müdürlükte bulunmaması halinde diğer kamu kurum ve kuruluşlarından görevlendirme yapılır.
 
 (2) Gerek duyulması halinde Bakanlıkça, iller arasında çapraz denetim yapılabilir.
 
@@ -102,9 +102,7 @@ Gerek duyulması halinde Müdürün teklifi ve Valinin onayı ile il genelindeki
 
 **MADDE 9 –** (1) Belirlenen denetleyiciler arasından birisi hekim olmak üzere en az 2 kişiden oluşan yeteri kadar denetim ekibi kurulur ve bir kişi başkan olarak belirlenir. Ekip başkanı ekipten ve çalışmalardan birinci derecede sorumludur.
 
-#### Denetleyicilerin Görev,
-
-#### Yetki ve Sorumlulukları
+#### Denetleyicilerin Görev, Yetki ve Sorumlulukları
 
 **MADDE 10 –** (1) Denetleyicilerin görevleri şunlardır:
 
@@ -142,7 +140,9 @@ c) Görevlerinin ifası esnasında gerekli çalışma ortamının sağlanmasın�
 
 ### DÖRDÜNCÜ BÖLÜM
 
-#### Denetim Türleri, İşlerin Devri, Denetim Formları ve Tutanakların Düzenlenme Usulü ile Müeyyidelerin Uygulanma İşlemleri Denetim Türleri
+Denetim Türleri, İşlerin Devri, Denetim Formları ve Tutanakların Düzenlenme Usulü ile Müeyyidelerin Uygulanma İşlemleri
+
+#### Denetim Türleri
 
 **MADDE 12 –** (1) Denetimler amacına ve gerekçesine göre iki ana başlıkta sınıflandırılır.
 
@@ -194,9 +194,7 @@ c) Görevlerinin ifası esnasında gerekli çalışma ortamının sağlanmasın�
 
 (2) Denetim formlarının web ortamına aktarılması halinde formlar web ortamında düzenlenebilir.
 
-(3) Denetim formlarının web ortamında düzenlenmesi durumunda, eksiklik veya uygunsuzluk tespit edilmesi halinde, denetim formunun eksiklik tespit edilen bölümlerinin çıktısı iki nüsha alınmak suretiyle denetlenen kurumun mesul müdürüne imzalatılır.
-
-Tutanağın bir nüshası kurum/kuruluşta muhafaza edilmek üzere bırakılır. Diğer örneği ise Müdürlükte dosyalanır. Web ortamında düzenlenen denetim formları ile yapılan denetimlerde herhangi bir uygunsuzluk ile karşılaşılmaması durumunda EK-6 sayılı form düzenlenir.
+(3) Denetim formlarının web ortamında düzenlenmesi durumunda, eksiklik veya uygunsuzluk tespit edilmesi halinde, denetim formunun eksiklik tespit edilen bölümlerinin çıktısı iki nüsha alınmak suretiyle denetlenen kurumun mesul müdürüne imzalatılır. Tutanağın bir nüshası kurum/kuruluşta muhafaza edilmek üzere bırakılır. Diğer örneği ise Müdürlükte dosyalanır. Web ortamında düzenlenen denetim formları ile yapılan denetimlerde herhangi bir uygunsuzluk ile karşılaşılmaması durumunda EK-6 sayılı form düzenlenir.
 
 #### İdari Müeyyidelerin Uygulanma İşlemleri
 
@@ -216,7 +214,9 @@ Tutanağın bir nüshası kurum/kuruluşta muhafaza edilmek üzere bırakılır.
 
 ### BEŞİNCİ BÖLÜM
 
-#### Son Hükümler Yıllık Faaliyet Raporu
+Son Hükümler
+
+#### Yıllık Faaliyet Raporu
 
 **MADDE 21 –** (1) Birim tarafından, yıllık denetim planına göre gerçekleştirilen denetimler sonucunda, EK-7’de yer alan formata uygun olarak il denetim faaliyet raporu düzenlenir.
 

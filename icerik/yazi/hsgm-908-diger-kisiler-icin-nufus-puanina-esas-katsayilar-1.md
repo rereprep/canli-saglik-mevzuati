@@ -11,21 +11,21 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-BAŞKANLIĞI
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Halk Sağlığı Genel Müdürlüğü
 
 Sayı: E-99858683-045.01-266947377 29.01.2025
 
-Konu: Diğer Kişiler İçin Nüfus Puanına Esas
-
-Katsayılar
+Konu: Diğer Kişiler İçin Nüfus Puanına Esas Katsayılar
 
 DAĞITIM YERLERİNE
 
 Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği’nde değişiklik öngören Yönetmelik 30.10.2024 tarihli ve 32707 sayılı Resmi Gazete’de yayımlanarak 1/11/2024 tarihinde yürürlüğe girmiştir.
 
-Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği’nin 18 inci ve 21 inci maddelerinin ikinci fıkrasının (a)
-
-bendinin birinci alt bendinde diğer kişiler için nüfus puanına esas katsayıların, ilgili yaş gruplarının, sağlık kurumlarına yıllık başvuru sayısı, nüfus grubunun sağlık ihtiyaçları ile birim türüne göre her yılın ocak ayında Bakanlıkça belirleneceği düzenlenmiştir. 24/01/2025 tarihli ve E-99858683-020-266490412 sayılı Makam Onayı ile 2025 yılında uygulanmak üzere diğer kişiler için nüfus puanına esas katsayıların aile hekimleri ve aile sağlığı çalışanları için ekli tabloda yer alan şekilde belirlenmiş olup konuya ilişkin iş ve işlemlerin söz konusu düzenlemelere uygun şekilde yürütülmesi konusunda gerekli hassasiyetin gösterilmesi hususunda;
+Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği’nin 18 inci ve 21 inci maddelerinin ikinci fıkrasının (a) bendinin birinci alt bendinde diğer kişiler için nüfus puanına esas katsayıların, ilgili yaş gruplarının, sağlık kurumlarına yıllık başvuru sayısı, nüfus grubunun sağlık ihtiyaçları ile birim türüne göre her yılın ocak ayında Bakanlıkça belirleneceği düzenlenmiştir. 24/01/2025 tarihli ve E-99858683-020-266490412 sayılı Makam Onayı ile 2025 yılında uygulanmak üzere diğer kişiler için nüfus puanına esas katsayıların aile hekimleri ve aile sağlığı çalışanları için ekli tabloda yer alan şekilde belirlenmiş olup konuya ilişkin iş ve işlemlerin söz konusu düzenlemelere uygun şekilde yürütülmesi konusunda gerekli hassasiyetin gösterilmesi hususunda;
 
 Bilgilerini ve gereğini arz ve rica ederim.
 
@@ -41,9 +41,9 @@ Dağıtım:
 
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğüne)
+Sağlık Bilgi Sistemleri Genel Müdürlüğüne
+Strateji Geliştirme Başkanlığına
 
 Bilgi:
 Hukuk Hizmetleri Genel Müdürlüğüne
-Sağlık Bilgi Sistemleri Genel Müdürlüğüne
 Teftiş Kurulu Başkanlığına
-Strateji Geliştirme Başkanlığına

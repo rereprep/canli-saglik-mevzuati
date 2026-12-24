@@ -11,9 +11,17 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Halk Sağlığı Genel Müdürlüğü
+
 Sayı : E-13588366-135.99-297667054 11.12.2025
 
 Konu : Türkiye HIV/AIDS Kontrol Programı (2025-2030)
+
+DAĞITIM YERLERİNE
 
 Ülkemizde, 1985 yılındaki ilk vaka bildiriminden bu yana bildirimi zorunlu hastalıklar listesinde yer alan ve sürveyansı yürütülen HIV/AIDS enfeksiyonu ile ilgili olarak günümüzde koruma, önleme ve tedavi seçeneklerine yönelik yeni bilimsel yaklaşımlar ortaya çıkmaktadır.
 
@@ -65,9 +73,7 @@ Türk Kızılayı Genel Müdürlüğüne
 
 (Ataç-1 Sokak No:32 Yenişehir/Ankara)
 
-Türk Eczacıları Birliği Başkanlığına (Mustafa Kemal
-
-Mahallesi, 2147. Sokak, No: 3 Çankaya)
+Türk Eczacıları Birliği Başkanlığına (Mustafa Kemal Mahallesi, 2147. Sokak, No: 3 Çankaya)
 
 Tıpta Uzmanlık Kuruluna
 

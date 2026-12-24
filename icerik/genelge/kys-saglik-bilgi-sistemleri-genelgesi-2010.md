@@ -69,9 +69,7 @@ Sağlık Hizmeti veren tüm kurum ve kuruluşlar sağlık bilgi sistemleri ile i
 
 7.1. Kişisel sağlık verilerinin gizlilik, bütünlük, güvenlik, erişilebilirlik ve mahremiyetini sağlamak her kurum/kuruluş ve çalışanların sorumluluğunda olup Anayasa, Yasalar ve diğer alt mevzuat ile Bakanlığımızca yayımlanan Bilgi Güvenliği Politika Belgelerine aykırı davranılamaz.
 
-7.2. Sağlık tesislerinde hizmet alımı yoluyla çalıştırılan ve bilgi sistemindeki kişisel verilere herhangi bir surette ulaşma ihtimali bulunan hizmet alımı kapsamındaki tüm personel ile Yüklenici arasında süresiz bir gizlilik sözleşmesi imzalanacaktır. Bu sözleşme ilgili personelin özlük dosyasında yer alacak, sözleşmede, çalışan personelin işinin gereği olarak hastalar, kurum personeli ve kuruma ait özel niteliği olan verileri yasal gereklilikler haricinde hiçbir surette (yazılı, sözlü, elektronik ortam dahil) hiç kimseyle
-
-paylaşmayacağına, aksi davrandığının tespit edilmesi halinde iş akdinin feshedilerek hakkında yasal işlem başlatılacağına, doğacak zararın kendisi tarafından tazmin edileceğine dair hükümlere yer verilecektir. Kurum sağlık personelinin sır saklama yükümlülüğü, ilgili mevzuatında bulunmaktadır.
+7.2. Sağlık tesislerinde hizmet alımı yoluyla çalıştırılan ve bilgi sistemindeki kişisel verilere herhangi bir surette ulaşma ihtimali bulunan hizmet alımı kapsamındaki tüm personel ile Yüklenici arasında süresiz bir gizlilik sözleşmesi imzalanacaktır. Bu sözleşme ilgili personelin özlük dosyasında yer alacak, sözleşmede, çalışan personelin işinin gereği olarak hastalar, kurum personeli ve kuruma ait özel niteliği olan verileri yasal gereklilikler haricinde hiçbir surette (yazılı, sözlü, elektronik ortam dahil) hiç kimseyle paylaşmayacağına, aksi davrandığının tespit edilmesi halinde iş akdinin feshedilerek hakkında yasal işlem başlatılacağına, doğacak zararın kendisi tarafından tazmin edileceğine dair hükümlere yer verilecektir. Kurum sağlık personelinin sır saklama yükümlülüğü, ilgili mevzuatında bulunmaktadır.
 
 7.3. Tedarik yöntemine bakılmaksızın bundan böyle Sağlık Bilgi Sistemi Alıcısı ile Bilgi Sistemi Tedarikçileri arasında ayrıca Gizlilik Sözleşmeleri düzenlenecektir. Hastane Bilgi Yönetim Sistemleri Alımı Çerçeve İlkeleri Dokümanı Ekinde bir Gizlilik Sözleşmesi Taslağı yer almaktadır. İdareler kendi gizlilik sözleşme metinlerini kendileri de oluşturabilirler.
 
@@ -97,9 +95,7 @@ b. Yazılım entegrasyonu ve veri gönderme sürecinde karşılaşılan teknik p
 
 9. DONANIM
 
-9.1. Donanım kiralamada, her ihale döneminde yeniden, yeni ve hiç kullanılmamış olarak ürün istenmesi yüksek maliyetlere oluşturmaktadır. Maliyeti düşürmek amacıyla ihtiyaca
-
-uygun asgari teknik özelliklerin ön planda tutulduğu cihazlar istenecek, ancak bu cihazlar sözleşme süresi bitiminde, (fatura tarihi itibariyle) 4 yıldan daha eski hale gelmiş veya garanti dışı cihazlar olmayacaktır.
+9.1. Donanım kiralamada, her ihale döneminde yeniden, yeni ve hiç kullanılmamış olarak ürün istenmesi yüksek maliyetlere oluşturmaktadır. Maliyeti düşürmek amacıyla ihtiyaca uygun asgari teknik özelliklerin ön planda tutulduğu cihazlar istenecek, ancak bu cihazlar sözleşme süresi bitiminde, (fatura tarihi itibariyle) 4 yıldan daha eski hale gelmiş veya garanti dışı cihazlar olmayacaktır.
 
 9.2. Mevcut olan donanım ve yerel ağ (network) cihazlarının da 7/24 esasına göre kesintisiz çalıştırılabilmesi için gerekli bakım, onarım ve teknik destek hizmetlerinin tedarikçi tarafından sağlanması şarttır. Donanım kiralamada rekabeti engelleyici (kurumda halen kiralık olarak kullanılmakta olan ürünler, belli bir ürün ya da belli bir marka tarifi gibi) koşullara yer verilemez.
 
@@ -129,9 +125,7 @@ Bu Genelge hükümleri yayım tarihi itibariyle yürürlüğe girer. İdarelerce
 
 12. YÜRÜRLÜKTEN KALDIRILAN MEVZUAT
 
-Başkanlığımızca bugüne dek yayımlanmış olan Genelgelerden bazılarının uygulanabilirliğinin kalmaması sebebiyle yürürlükten kaldırılması, bazılarının ise birleştirilmesi ve/veya güncellenmesi gereği doğmuştur. Bu itibarla daha önce yayımlanmış
-
-aşağıda yer alan Genelgeler, bu Genelgenin yayımı tarihi itibariyle yürürlükten kaldırılmış olacaktır. Aşağıda 10 ve 11. sırada yer alan Genelgeler, Strateji Geliştirme Başkanlığının 12 Mayıs 2009 tarih ve 2009/32 Sayılı “Hizmet alımlarında çalıştırılacak işçi sayısının tespiti ve öngörülecek ücretler” konulu Genelgesi ile daha önce yürürlükten kaldırılmıştır. Yürürlükten kaldırılan tüm Genelgeler şunlardır:
+Başkanlığımızca bugüne dek yayımlanmış olan Genelgelerden bazılarının uygulanabilirliğinin kalmaması sebebiyle yürürlükten kaldırılması, bazılarının ise birleştirilmesi ve/veya güncellenmesi gereği doğmuştur. Bu itibarla daha önce yayımlanmış aşağıda yer alan Genelgeler, bu Genelgenin yayımı tarihi itibariyle yürürlükten kaldırılmış olacaktır. Aşağıda 10 ve 11. sırada yer alan Genelgeler, Strateji Geliştirme Başkanlığının 12 Mayıs 2009 tarih ve 2009/32 Sayılı “Hizmet alımlarında çalıştırılacak işçi sayısının tespiti ve öngörülecek ücretler” konulu Genelgesi ile daha önce yürürlükten kaldırılmıştır. Yürürlükten kaldırılan tüm Genelgeler şunlardır:
 
 1. Sağlık-NET Entegrasyonu ve Veri Gönderimi İle İlgili Genelge 2009/62
 2. Ulusal Sağlık Bilgi Sistemi/Sağlık-NET Entegrasyonu İle İlgili Genelge 2008/56

@@ -13,9 +13,7 @@ kontrol_edildi: true
 
 Sayı : E-23859870-279-303480271 03.02.2026
 
-Konu : Davranışsal Bağımlılıkla Mücadele
-
-Eğitimi (USES)
+Konu : Davranışsal Bağımlılıkla Mücadele Eğitimi (USES)
 
 DAĞITIM YERLERİNE
 

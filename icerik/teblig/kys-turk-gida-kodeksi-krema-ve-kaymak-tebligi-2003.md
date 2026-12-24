@@ -53,7 +53,7 @@ f) İşlem görmüş kremalar; henüz krema halinde olmayan ancak, aşağıda be
 
 - Köpüren krema; donma sıcaklığının üzerindeki sıcaklıkta sıvı halde olan krema, rekonstitüe krema ve/veya rekombine kremanın itici gaz ile basınç altında kaplara doldurulmasıyla elde edilen ve kaptan çıktıkları anda köpük halini alan kremayı,
 
-- Köpük krema; yağsız süt veya süt yağı emülsiyonu bozulmadan, içerisine hava veya inert gaz hapsedilmiş donma sıcaklığının üzerindeki sıcaklıkta sıvı halde olan krema, rekonstitüe krema ve rekombine kremayı,
+- Köpük krema; yağsız sütteki süt yağı emülsiyonu bozulmadan, içerisine hava veya inert gaz hapsedilmiş donma sıcaklığının üzerindeki sıcaklıkta sıvı halde olan krema, rekonstitüe krema ve rekombine kremayı,
 
 - Fermente krema; krema, rekonstitüe krema ve/veya rekombine kremanın uygun mikroorganizmalarla fermentasyonu sonucu pH değeri düşürülmüş, koagüle olan veya olmayan kremayı,
 
@@ -63,7 +63,7 @@ g) Krema tozu; kremadan suyun kısmen veya tamamen uzaklaştırılması ile elde
 
 h) Kaymak; ağırlıkça en az % 60 oranında süt yağı içeren kremayı,
 
-i) Afyon Kaymağı; manda sütünün tekniğine uygun kaymaklarak 92 °C’de en az 2 dakika tutulması ve tekniğine uygun soğutulması ile elde edilen ürünü,
+ı) Afyon Kaymağı; manda sütünün tekniğine uygun kaynatılarak 92 °C’de en az 2 dakika tutulması ve tekniğine uygun soğutulması ile elde edilen ürünü,
 
 ifade eder.
 
@@ -91,9 +91,9 @@ g) Kremalara ağırlıkça en fazla % 0,1 oranında yenilebilir kazeinat ilave e
 
 h) Çırpma ve köpük kremalarda, süt yağı ağırlıkça en az % 28 olmalıdır.
 
-i) Tam yağlı çırpma ve köpük kremalarda, süt yağı ağırlıkça en az % 35 olmalıdır.
+ı) Tam yağlı çırpma ve köpük kremalarda, süt yağı ağırlıkça en az % 35 olmalıdır.
 
-j) Çırpma ve köpük kremaların üretiminde 21/10/1999 tarih ve 23853 sayılı Resmî Gazete’de yayımlanan 1999/10 No’lu “Türk Gıda Kodeksi-Şeker Tebliği”nde belirtilen şartlara uygun şeker kullanılabilir.
+i) Çırpma ve köpük kremaların üretiminde 21/10/1999 tarih ve 23853 sayılı Resmî Gazete’de yayımlanan 1999/10 No’lu “Türk Gıda Kodeksi-Şeker Tebliği”nde belirtilen şartlara uygun şeker kullanılabilir.
 
 j) Köpük krema ve köpüren kremaların üretiminde sadece karbondioksit, nitrojen ve azotdioksit gazı kullanılabilir.
 
@@ -149,7 +149,7 @@ Veteriner ilaçları tolerans düzeyleri
 
 a) Ürünlerin içerdiği tuz ve şeker oranları etiket üzerinde, içindekiler bölümünde “%...” olarak belirtilmelidir.
 
-b) Kremalar 5 inci maddenin “d”, “h” ve “i” bentlerinde belirtilen süt yağı oranlarına göre isimlendirilecektir ve etikette içerdikleri süt yağı ticari ismin hemen yanında “%...” olarak belirtilmelidir.
+b) Kremalar 5 inci maddenin “d”, “h” ve “ı” bentlerinde belirtilen süt yağı oranlarına göre isimlendirilecektir ve etikette içerdikleri süt yağı ticari ismin hemen yanında “%...” olarak belirtilmelidir.
 
 c) Fermente kremaların ve ekşitilmiş kremaların bu özellikleri etikette belirtilmelidir.
 
@@ -163,7 +163,7 @@ c) Fermente kremaların ve ekşitilmiş kremaların bu özellikleri etikette bel
 
 #### Tescil ve denetim
 
-**Madde 16 –** Bu Tebliğ kapsamında yer alan ürünleri üreten, depo eden, ambalajlayan ve satan işyerleri; tescil ve izin, ithalat, kontrol ve denetim sırasında bu Tebliğ hükümlerine uymak zorundadır. Bu hükümlere uymayan işyerleri hakkında 24/6/1995 tarih ve 560 sayılı “Gıdaların Üretimi, Tüketimi ve Denetlenmesine Dair Kanun Hükmünde Kararname” hükümlerine göre yasal işlem yapılır.
+**Madde 16 –** Bu Tebliğ kapsamında yer alan ürünleri üreten, depo eden, ambalajlayan ve satan işyerleri; tescil ve izin, ithalat, kontrol ve denetim sırasında bu Tebliğ hükümlerine uymak zorundadır. Bu hükümlere uymayan işyerleri hakkında 24/6/1995 tarihli ve 560 sayılı “Gıdaların Üretimi, Tüketimi ve Denetlenmesine Dair Kanun Hükmünde Kararname” hükümlerine göre yasal işlem yapılır.
 
 #### Denetim
 
@@ -186,9 +186,9 @@ Krema Tozunun Bileşimi
 | ÖZELLİKLER | Ağırlıkça % |
 |---|---|
 | Süt yağı (m/m) | En az 42 |
-| Süt yağsız kuru madde protein (m/m) | En az 34 |
+| Süt yağsız kuru maddede protein (m/m) | En az 34 |
 | Su* (m/m) | En fazla 5 |
 
-*Süt içeriğinde, laktozun kristal suyu içeriği dahil olmayıp, yağsız kuru madde içeriğinde değerlendirilir.
+*Su içeriğine, laktozun kristal suyu içeriği dahil olmayıp, yağsız kuru madde içeriğinde değerlendirilir.
 
 EK-2 Mülga 06/02/2009 R.G. 27133

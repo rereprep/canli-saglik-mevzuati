@@ -9,79 +9,93 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Türkiye Halk Sağlığı Kurumu
+
 Sayı : 62665021
 
-Konu : Halk Sağlığı Laboratuvarlarının klinik dışı numune analiz etkileri
+Konu : Halk Sağlığı Laboratuvarlarının klinik dışı numune analiz yetkileri
 
-VALILIĞINE
+VALİLİĞİNE
 
 (Halk Sağlığı Müdürlüğü)
 
-ligi: 08476'2015 Tarihli ve 62665021 -23248055 602.04.02.26257 sayılı yazımız.
+İlgi: 08/06/2015 tarihli ve 62665021/23248055/602.04.02/26257 sayılı yazımız.
 
-Bilindiği üzere. L I se L2 tipi Halk Sağlığı Laboratuvarlarının klinik dışı numunelere yönelik analiz ;etkileri belirlenerek ilgi yazı ile 8111 Valiliğine gönderilmişti. Ihtiyaçlar doğrultusunda laboratusarlarm klinik dışı numune.lere yönelik analiz yetkileri rev ize edilmiş olup yazı ekinde günderilmekıedir. 1.1 1.2 tipi Halk Sağlığı Laboratuvarlarının göre\ tannuları içinde yer alan analizleri yapmaları hususunda;
+Bilindiği üzere, L1 ve L2 tipi Halk Sağlığı Laboratuvarlarının klinik dışı numunelere yönelik analiz yetkileri belirlenerek ilgi yazı ile 81 İl Valiliğine gönderilmişti.
 
-Bilgilerini ‘e gereğini rica ederim.
+İhtiyaçlar doğrultusunda laboratuvarların klinik dışı numunelere yönelik analiz yetkileri revize edilmiş olup yazı ekinde gönderilmektedir. L1 ve L2 tipi Halk Sağlığı Laboratuvarlarının görev tanımları içinde yer alan analizleri yapmaları hususunda;
 
-Prof. Dr, Irfan ŞENCAN
+Bilgilerini ve gereğini rica ederim.
+
+Prof. Dr. İrfan ŞENCAN
 
 Bakan a.
 
 Kurum Başkanı
 
-EK: LI ve 1.2 tipi I laik Sağlığı Laboratuvarları analiz yetkileri (1 sayfa)
+EK: L1 ve L2 tipi Halk Sağlığı Laboratuvarları analiz yetkileri (1 sayfa)
 
-HALK SAĞLIĞI LABORATUVARLARININ KLINIK DIŞI NUNIUNI: ANALIZ VETKİLERİ
+DAĞITIM:
 
-**LI TİPİ HALK** SAĞ **LIĞI LABORATUVARLARI:**
+81 İl Valiliğine
 
-- içme-kullanma suyu. içme suyu. Kaynak suyu ve Doğal mineralli suların **ilgili** ıne%zuatı kapsamında ruhsat. denetim izleme, kontrol izleme ve piyasa gözetimi-denetimine (PGD) esas analizleri.
+(Halk Sağlığı Müdürlüğü)
 
--Kaplıca suyu. İtt% UZ suyu. Yüzme suyu. Talasaoterapi amaçlı deniz suyu. Kıta içi sular. Hemodiy allı çözeltilerinin dilüsyonunda kullanılan sular. Içme suyu -amaçlı ham sular ve benzeri suların ilgili me%zuatı kapsamındaki analizleri.
+HALK SAĞLIĞI LABORATUVARLARININ KLİNİK DIŞI NUMUNE ANALİZ YETKİLERİ
 
--Atıksular ilgili Bakanlıkları yetki alan laboratuvarlarftizel istek)
+**L1 TİPİ HALK SAĞLIĞI LABORATUVARLARI:**
 
--Gıda. eşya-les azim ve temizlik maddelerine yönelik analizler <ilgili Bakanlıktan yetki alan laboratu% anar Özel istek ı
+- İçme-kullanma suyu, İçme suyu, Kaynak suyu ve Doğal mineralli suların ilgili mevzuatı kapsamında ruhsat, denetim izleme, kontrol izleme ve piyasa gözetimi-denetimine (PGD) esas analizleri.
+
+-Kaplıca suyu, Havuz suyu, Yüzme suyu, Talassoterapi amaçlı deniz suyu, Kıta içi sular, Hemodiyaliz çözeltilerinin dilüsyonunda kullanılan sular, İçme suyu -amaçlı ham sular ve benzeri suların ilgili mevzuatı kapsamındaki analizleri.
+
+-Atıksular (İlgili Bakanlıktan yetki alan laboratuvarlar/özel istek)
+
+-Gıda, eşya-levazım ve temizlik maddelerine yönelik analizler (İlgili Bakanlıktan yetki alan laboratuvarlar/özel istek)
 
 -Toksikolojik araştırmalara yönelik analizler.
 
--Havuz suyu kim? asalları analizleri.
+-Havuz suyu kimyasalları analizleri.
 
--Çevre ve yüzeysel mikrobiyolojik analizleri (iç mekanlar. malzeme. ekipman vb.)
+-Çevre ve yüzeysel mikrobiyolojik analizleri (iç mekanlar, malzeme, ekipman vb.)
 
--Peloid analizleri (Kurum tarafından yetkilendirilmiş laboratuvarlan.
+-Peloid analizleri (Kurum tarafından yetkilendirilmiş laboratuvarlar).
 
--Kimyasal tehditler kapsamında yapılan analizler (CBRN) ti<ltrilıll tarafından yetkilendirilmiş laboraıuvarlar).
+-Kimyasal tehditler kapsamında yapılan analizler (KBRN) (Kurum tarafından yetkilendirilmiş laboratuvarlar).
 
--13iyosidal ürün analizleri t,Kurum tarafından yetkilendirilmiş laborattıx artar).
-
--Sularda leüittnella analizleri (Kurum tarafından yetkilendiriltniş laboratuvarlar)
-
--Çalışan saglıgı s e Lıüvenligine yönelik analizler.
-
--Çalışma konularına yönelik yerel ve bölgesel ihtiyaçlar doğrultusunda tespit edilen analizler.
-
--Araştırma ‘e. eeliştirmeye yönelik ditr analiAer.
-
--Çalışma konularına yönelik Kurumun planlaması N e izni dahilinde diğer analizler.
-
-**L2 TİP' HALK SAĞLİĞİ LABORATUVARLARI:**
-
--içme-kullanma suyu. Içme suyu ve Kaynak sularının ilgili mevzuat' kapsamında kontrol izlemesi analizleri.
-
--Kaynak suy e içme sularının piyasa aözetimi denetimine (P(iDı esas mikrobiyokıjik analizleri.
-
--İçnie-kullanma sularının denetim izlemesi mikrobiyolojik analizleri (Kurum tarafından yetkilendirilmiş laboratuvarlar)
-
--Doğal mineralli suların piyasa gözelimi denetimine (PGD) esas miktobiyolojik analizleri (Kurum tarafından y elkilendirilmiş laboratuvarlar)
-
--Kaplıca suyu. !kurt suyu. Yüzme suyu, Kıta içi sular. Hemodiyaliz çöieltilerinin dilüsyonunda kullanılan sular. Içme stly• ıl amaçlı ham sular ve benzeri suların ilgili mevzuat kapsamındaki analizleri.
-
-i1 (eri (Kurum hıralindan yelkilendınimis laboratuy artar). -
-
--Çe% re ve yüzeysel mikrobiyolojik analizler (iç mekanlar. malzeme, ekipman vb.)
+-Biyosidal ürün analizleri (Kurum tarafından yetkilendirilmiş laboratuvarlar).
 
 -Sularda Legionella analizleri (Kurum tarafından yetkilendirilmiş laboratuvarlar)
 
--Çalışma konularına yönelik Kurumun planlaması 'e izni dahilinde diger analizler (Kısmi analiz yetkileri vb.)
+-Çalışan sağlığı ve güvenliğine yönelik analizler.
+
+-Çalışma konularına yönelik yerel ve bölgesel ihtiyaçlar doğrultusunda tespit edilen analizler.
+
+-Araştırma ve geliştirmeye yönelik diğer analizler.
+
+-Çalışma konularına yönelik Kurumun planlaması ve izni dahilinde diğer analizler.
+
+**L2 TİPİ HALK SAĞLIĞI LABORATUVARLARI:**
+
+-İçme-kullanma suyu, İçme suyu ve Kaynak sularının ilgili mevzuatı kapsamında kontrol izlemesi analizleri.
+
+-Kaynak suyu ve içme sularının piyasa gözetimi denetimine (PGD) esas mikrobiyolojik analizleri.
+
+-İçme-kullanma sularının denetim izlemesi mikrobiyolojik analizleri (Kurum tarafından yetkilendirilmiş laboratuvarlar)
+
+-Doğal mineralli suların piyasa gözetimi denetimine (PGD) esas mikrobiyolojik analizleri (Kurum tarafından yetkilendirilmiş laboratuvarlar)
+
+-Kaplıca suyu, Havuz suyu, Yüzme suyu, Kıta içi sular, Hemodiyaliz çözeltilerinin dilüsyonunda kullanılan sular, İçme suyu amaçlı ham sular ve benzeri suların ilgili mevzuat kapsamındaki analizleri.
+
+-Peloid analizleri (Kurum tarafından yetkilendirilmiş laboratuvarlar).
+
+-Çevre ve yüzeysel mikrobiyolojik analizler (iç mekanlar, malzeme, ekipman vb.)
+
+-Sularda Legionella analizleri (Kurum tarafından yetkilendirilmiş laboratuvarlar)
+
+-Çalışma konularına yönelik Kurumun planlaması ve izni dahilinde diğer analizler (Kısmi analiz yetkileri vb.)
 

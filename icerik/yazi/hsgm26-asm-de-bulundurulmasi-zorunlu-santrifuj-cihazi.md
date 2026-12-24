@@ -24,7 +24,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-32305452-045.01-286873150 01.09.2025
 
-Konu : ASM'de Bulundurulması Zorunlu Santrifüj Cihazı
+Konu : ASM'de Bulundurulması Zorunlu Santrifüj Cihazı 1267
 
 ### DAĞITIM YERLERİNE
 
@@ -42,6 +42,14 @@ Genel Müdür V.
 
 Dağıtım:
 
-Gereği: Ankara Valiliğine (İl Sağlık Müdürlüğü)
+Gereği:
 
-Bilgi: Uzm. Dr. Hamit Harun BAĞCI (Genel Müdür Yardımcısı); Aile Hekimliği Uygulama ve Geliştirme Daire Başkanlığı; Aile Hekimliği Eğitim ve İzleme Daire Başkanlığı
+Ankara Valiliğine (İl Sağlık Müdürlüğü)
+
+Bilgi:
+
+Uzm. Dr. Hamit Harun BAĞCI (Genel Müdür Yardımcısı)
+
+Aile Hekimliği Uygulama ve Geliştirme Daire Başkanlığı
+
+Aile Hekimliği Eğitim ve İzleme Daire Başkanlığı

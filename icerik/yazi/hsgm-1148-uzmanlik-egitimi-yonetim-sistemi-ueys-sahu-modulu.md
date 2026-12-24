@@ -27,9 +27,7 @@ DAĞITIM YERLERİNE
 
 Sağlık Hizmetleri Genel Müdürlüğü (SHGM) koordinasyonuyla Sağlık Bilgi Sistemleri Genel Müdürlüğü tarafından geliştirilen Uzmanlık Eğitimi Yönetim Sistemi (UEYS) 2023 yılından itibaren kullanılmaya başlanmış olup, bu sistem Tıp ve Diş Hekimliği Fakültesi mezunu ve uzmanlık eğitimini kazanmış asistan hekimlerin uzmanlık eğitimi başlangıcında süreç dâhilindeki izinleri, rotasyonları, yetkinlikleri, tez süreçleri, başarılı-başarısız süreçleri, uzmanlık eğitimi bitirme sınavıyla birlikte mezuniyetine kadar olan süreci, eğiticileri ve programları bütününde yönetimini kapsayan bir sistemdir.
 
-Sözleşmeli Aile Hekimlerine verilen Aile Hekimliği Uzmanlık Eğitimi (SAHU) asistanlarının uzmanlık eğitimi süreçlerinin izleneceği SAHU modülünün geliştirilmesi Sağlık Bilgi Sistemleri Genel Müdürlüğü tarafından tamamlanarak kullanıcı ekranlarının oluşturulduğu ve saha kullanıcıları tarafından veri girişi yapılabilir durumda olduğu bilgisi SHGM’nin ilgide kayıtlı yazısı ile Genel Müdürlüğümüze iletilmiştir.
-
-Uzmanlık Eğitimi Yönetim Sisteminin SAHU asistanları için de kullanılabilir olduğunun eğitim kurumlarına bildiriminin yapılması hususunda;
+Sözleşmeli Aile Hekimlerine verilen Aile Hekimliği Uzmanlık Eğitimi (SAHU) asistanlarının uzmanlık eğitimi süreçlerinin izleneceği SAHU modülünün geliştirilmesi Sağlık Bilgi Sistemleri Genel Müdürlüğü tarafından tamamlanarak kullanıcı ekranlarının oluşturulduğu ve saha kullanıcıları tarafından veri girişi yapılabilir durumda olduğu bilgisi SHGM’nin ilgide kayıtlı yazısı ile Genel Müdürlüğümüze iletilmiştir. Uzmanlık Eğitimi Yönetim Sisteminin SAHU asistanları için de kullanılabilir olduğunun eğitim kurumlarına bildiriminin yapılması hususunda;
 
 Bilgilerini ve gereğini rica ederim.
 
@@ -43,7 +41,7 @@ Dağıtım:
 
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
+Yükseköğretim Kurulu Başkanlığına
 
 Bilgi:
 Sağlık Hizmetleri Genel Müdürlüğüne
-Yükseköğretim Kurulu Başkanlığına

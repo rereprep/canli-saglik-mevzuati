@@ -39,6 +39,6 @@ Ek: Kışa Hazırlık Bilgi Notu
 
 Dağıtım:
 
-81 İl VALİLİĞİNE
+81İL VALİLİĞİNE
 
 (İl Sağlık Müdürlüğü)

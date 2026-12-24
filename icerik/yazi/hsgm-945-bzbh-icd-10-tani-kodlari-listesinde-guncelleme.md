@@ -11,23 +11,15 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-HSGM GENEL MÜDÜR YARDIMCILIĞI 3
-
-HSGM BULAŞICI HASTALIKLAR VE ERKEN UYARI DAİRE
-
-BAŞKANLIĞI
-
 T.C.
 
-SAĞLIK BAKANLIĞI 281539985
+SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-13588366-149-281539985 09.07.2025
 
-Konu : BZBH ICD-10 Tanı Kodları Listesinde
-
-Güncelleme
+Konu : BZBH ICD-10 Tanı Kodları Listesinde Güncelleme
 
 DAĞITIM YERLERİNE
 
@@ -58,17 +50,7 @@ Gereği:
 
 Bilgi:
 Halk Sağlığı Genel Müdürlüğüne
-Aşı İle Önlenebilir Hastalıklar ve Bağışıklama Daire Başkanlığı
-Mikrobiyoloji Referans Laboratuvarı Ve Biyolojik Ürünler Daire Başkanlığı
-
+-Aşı İle Önlenebilir Hastalıklar ve Bağışıklama Daire Başkanlığı
+-Mikrobiyoloji Referans Laboratuvarı Ve Biyolojik Ürünler Daire Başkanlığı
 -Tüberküloz Daire Başkanlığı
-
 -Zoonotik Ve Vektörel Hastalıklar Daire Başkanlığı
-
-Çankaya/Ankara 06800 Hemşire
-
-1/2
-
-Çankaya/Ankara 06800 Hemşire
-
-2/2

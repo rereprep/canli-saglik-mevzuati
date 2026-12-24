@@ -13,15 +13,11 @@ kontrol_edildi: true
 
 Sayı : E-21001706-131.10.01-303223515 30.01.2026
 
-Konu : AFP Numunelerinin Uygun Koşullarda
-
-Gönderilmesi
+Konu : AFP Numunelerinin Uygun Koşullarda Gönderilmesi
 
 DAĞITIM YERLERİNE
 
-Poliomiyelite neden olan polio virüsünün tamamen ortadan kaldırılmasını hedefleyen Küresel Polio Eradikasyon Programı, 1989 yılından beri yürütülmektedir. Programın temel bileşenlerinden biri olan Akut Flask Paralizi (AFP) Sürveyansı ülkemizde etkin şekilde uygulanmaktadır. AFP sürveyansında vaka ve temaslılardan alınan gaita numunelerinin analizi, poliomiyelit tanısının dışlanması için altın standarttır. Analiz sonuçlarının güvenilirliği için numunelerin soğuk zincir koşullarında korunarak uygun şekilde alınması, saklanması, paketlenmesi ve alındıktan sonraki 72 saat içinde ilgili laboratuvara ulaştırılması kritik öneme sahiptir.
-
-Numunelerin alınması, saklanması ve nakli sürecindeki gecikmeler ile numunelerin uygunsuz paketlenmesi veya soğuk zincirin bozulması, sürveyansın etkinliğini olumsuz etkileyebilmektedir.
+Poliomiyelite neden olan polio virüsünün tamamen ortadan kaldırılmasını hedefleyen Küresel Polio Eradikasyon Programı, 1989 yılından beri yürütülmektedir. Programın temel bileşenlerinden biri olan Akut Flask Paralizi (AFP) Sürveyansı ülkemizde etkin şekilde uygulanmaktadır. AFP sürveyansında vaka ve temaslılardan alınan gaita numunelerinin analizi, poliomiyelit tanısının dışlanması için altın standarttır. Analiz sonuçlarının güvenilirliği için numunelerin soğuk zincir koşullarında korunarak uygun şekilde alınması, saklanması, paketlenmesi ve alındıktan sonraki 72 saat içinde ilgili laboratuvara ulaştırılması kritik öneme sahiptir. Numunelerin alınması, saklanması ve nakli sürecindeki gecikmeler ile numunelerin uygunsuz paketlenmesi veya soğuk zincirin bozulması, sürveyansın etkinliğini olumsuz etkileyebilmektedir.
 
 Bu kapsamda;
 

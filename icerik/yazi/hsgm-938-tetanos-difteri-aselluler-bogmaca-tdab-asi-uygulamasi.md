@@ -57,41 +57,39 @@ Halk Sağlığı Genel Müdürlüğü
 
 (Tüm Daire Başkanlıkları)
 
-Çankaya/Ankara 06800 Hemşire
-
 Ek 1:
 
 Gebelik Dönemi Tetanos-Difteri Aşılama Şeması
 
 Aşılanma kaydı
 
-Yok Var
+• Yok → 1.doz Tdab 18-24 haftalar arasında, 2.doz Td 28-32 haftalar arasında → Rapel doz Td, 2. dozdan 6 ay sonra
 
-1.doz Tdab 18-24 haftalar arasında Hayır * Primer aşılama şeması tamamlanmış 2.doz Td 28-32 haftalar arasında mı?
+• Var → * Primer aşılama şeması tamamlanmış mı?
 
-Evet
+\* Primer aşılama şeması tamamlanmış mı?
 
-Rapel doz Td, 2. dozdan 6 ay sonra En son tetanos içeren aşı dozu son 5 yıl içinde mi?
+• Hayır → 1.doz Tdab 18-24 haftalar arasında, 2.doz Td 28-32 haftalar arasında → Rapel doz Td, 2. dozdan 6 ay sonra
 
-Evet Hayır
+• Evet → En son tetanos içeren aşı dozu son 5 yıl içinde mi?
 
-En son tetanos içeren aşı dozu
+En son tetanos içeren aşı dozu son 5 yıl içinde mi?
 
-Tek doz Tdab son 10 yıl içinde mi?
+• Evet → Tek doz Tdab
 
-Evet Hayır
+• Hayır → En son tetanos içeren aşı dozu son 10 yıl içinde mi?
 
-Toplam doz sayısı 1.doz Tdab 18-24 haftalar arasında
+En son tetanos içeren aşı dozu son 10 yıl içinde mi?
 
-≤5 mı? 2.doz Td 28-32 haftalar arasında
+• Evet → Toplam doz sayısı ≤5 mı?
 
-Evet
+• Hayır → 1.doz Tdab 18-24 haftalar arasında, 2.doz Td 28-32 haftalar arasında
 
-Hayır
+Toplam doz sayısı ≤5 mı?
 
-1.doz Tdab 18-24 haftalar arasında Tek doz Tdab
+• Evet → 1.doz Tdab 18-24 haftalar arasında, 2.doz Td 28-32 haftalar arasında
 
-2.doz Td 28-32 haftalar arasında
+• Hayır → Tek doz Tdab
 
 **Gebelik Dönemi Td ve Tdab Uygulaması:**
 
@@ -109,17 +107,13 @@ Yeni uygulamaya geçiş sürecinde 18-24 hafta aralığından sonra Tdab aşıs�
 
 **1. Tdab aşısı nedir?**
 
-Tdab aşısı, Difteri, Tetanos ve Boğmaca hastalıklarına karşı koruma sağlayan bir karma aşıdır.
-
-Yetişkinlerin bu üç hastalığa karşı bağışıklık kazanmasını sağlar. Gebelik döneminde bu aşının yapılması ise anne adayını bu hastalıklara karşı korurken aynı zamanda doğacak bebeğinin de korunmasını sağlayacaktır.
+Tdab aşısı, Difteri, Tetanos ve Boğmaca hastalıklarına karşı koruma sağlayan bir karma aşıdır. Yetişkinlerin bu üç hastalığa karşı bağışıklık kazanmasını sağlar. Gebelik döneminde bu aşının yapılması ise anne adayını bu hastalıklara karşı korurken aynı zamanda doğacak bebeğinin de korunmasını sağlayacaktır.
 
 **2. Gebelikte yapılan Tdab aşısının koruduğu hastalıklar ile ilgili genel bilgiler nelerdir?**
 
 **Tetanos**
 
-Tetanos, toprakta ve çevrede çok yaygın olarak bulunan <i>Clostridium tetani</i> bakterisinin, küçük kesi, kıymık batması gibi yaralanma sonrasında insan vücuduna girişi ile sinir sistemini etkileyen toksin salgısı nedeniyle meydana gelir. Tetanos, ağrılı kas kasılmaları ve solunum problemlerine yol açarak ölümlere neden olabilmektedir. Gebelikte yapılan tetanos aşısı, hem anne hem de yenidoğan bebek için güvenli bir bağışıklık sağlar. Doğum sırasında ya da sonrasında bebek, tetanos etkenine maruz kalabilir.
-
-Annenin aşılanması yoluyla oluşan antikorların bebeğe geçmesi yoluyla bebek yenidoğan tetanosuna karşı korunmuş olur. Dolayısıyla anneye aşı takvimine uygun olarak yapılan tetanos aşısı hem annenin hem de doğacak bebeğin tetanosa karşı korunmasını sağlar.
+Tetanos, toprakta ve çevrede çok yaygın olarak bulunan <i>Clostridium tetani</i> bakterisinin, küçük kesi, kıymık batması gibi yaralanma sonrasında insan vücuduna girişi ile sinir sistemini etkileyen toksin salgısı nedeniyle meydana gelir. Tetanos, ağrılı kas kasılmaları ve solunum problemlerine yol açarak ölümlere neden olabilmektedir. Gebelikte yapılan tetanos aşısı, hem anne hem de yenidoğan bebek için güvenli bir bağışıklık sağlar. Doğum sırasında ya da sonrasında bebek, tetanos etkenine maruz kalabilir. Annenin aşılanması yoluyla oluşan antikorların bebeğe geçmesi yoluyla bebek yenidoğan tetanosuna karşı korunmuş olur. Dolayısıyla anneye aşı takvimine uygun olarak yapılan tetanos aşısı hem annenin hem de doğacak bebeğin tetanosa karşı korunmasını sağlar.
 
 **Difteri**
 
@@ -135,9 +129,7 @@ Boğmaca, öksürük nöbetleri ve solunum sıkıntısı ile kendini gösteren c
 
 • **Bebekler için yüksek risk:** Boğmaca bileşeni içeren karma aşıların ilk dozu 2.ayda uygulanmaya başlandığından ve aşı ile bebekler ancak 2. doz aşı uygulandıktan (4 aylıkken) sonra ve yaklaşık 5 aylık olduklarında koruması başladığından 4-5 aydan küçük bebekler, boğmaca enfeksiyonuna karşı yüksek risk altındadır. Bu yaş grubunda boğmaca, hastaneye yatış ve hatta ölümle sonuçlanabilecek ciddi komplikasyonlara yol açabilir. Her ne kadar anneden geçen antikorların bu dönemde bebekleri koruması beklense de, son yıllarda dünyada ve ülkemizde yenidoğan dönemi boğmaca vakalarında önemli bir artış gözlenmektedir. Bu da anneden bebeğe yeterince koruyucu antikor geçmediğinin ve annelere gebelik döneminde yapılacak boğmaca aşısı hatırlatma dozu ile oluşacak yüksek antikor cevabının bebeğe plasenta yoluyla yeterli düzeyde antikor geçmesinin sağlanması gereğini göstermektedir. Dolayısıyla gebelik döneminde annelerde boğmaca aşısı uygulaması; aşının önemini göstermektedir.
 
-• **Bulaşıcılık:** Boğmaca çok kolay bulaşır. Bilinen en bulaşıcı hastalıklardan birisidir.
-
-Hem yaygın aşı uygulaması, hem de yetişkinlerin bir kısmı boğmacayı semptomsuz olarak geçirdiğinden çevrede boğmaca bulaştırabilecek bakteriye sahip olan kişinin anlaşılması her zaman mümkün değildir. Aşılanmamış kişiler hastalığı bebeğe taşıyabilir. Boğmacaya karşı bağışıklık genellikle zamanla azalır, bu nedenle birçok yetişkin boğmaca taşıyıcısı olabilir ve farkında olmadan hastalığı bulaştırabilir.
+• **Bulaşıcılık:** Boğmaca çok kolay bulaşır. Bilinen en bulaşıcı hastalıklardan birisidir. Hem yaygın aşı uygulaması, hem de yetişkinlerin bir kısmı boğmacayı semptomsuz olarak geçirdiğinden çevrede boğmaca bulaştırabilecek bakteriye sahip olan kişinin anlaşılması her zaman mümkün değildir. Aşılanmamış kişiler hastalığı bebeğe taşıyabilir. Boğmacaya karşı bağışıklık genellikle zamanla azalır, bu nedenle birçok yetişkin boğmaca taşıyıcısı olabilir ve farkında olmadan hastalığı bulaştırabilir.
 
 • **Diğer komplikasyonlar:** Bebeklerde boğmaca; zatürre, havale geçirme, apne ve nadiren de olsa beyin hasarına yol açabilir. Yetişkinlerde ise genellikle uzun süreli öksürük ile kendini gösterir. Boğmacaya bağlı bu öksürük, şiddetli ve haftalarca süren öksürük nöbetleri ile karakterizedir ve öksürük nöbetleri uyku düzenini bozar, günlük aktiviteleri zorlaştırır ve yaşam kalitesini düşürebilir. Şiddetli öksürük kaburga kırıklarına, karın bölgesinde artan basınca bağlı karın fıtığına ve aşırı yorgunluğuna neden olabilir. Tüm bunların yanısıra diğer enfeksiyonlarda olduğu gibi zatürre ve orta kulak iltihabı gibi ikincil enfeksiyonların riskini artırabilir.
 
@@ -197,12 +189,12 @@ Sağlık profesyoneli tarafından; Td (Tetanos, Difteri) aşısı ile aynı uygu
 
 **Kaynaklar:**
 
-1. Centers for Disease Control and Prevention (CDC). (2023). Tetanus and Pregnancy: What You
+1. Centers for Disease Control and Prevention (CDC). (2023). Tetanus and Pregnancy: What You Need to Know. CDC Tetanos ve Gebelik Bilgi Formu
 
-Need to Know. CDC Tetanos ve Gebelik Bilgi Formu
+2. World Health Organization (WHO). (2023). Diphtheria Fact Sheet. WHO Difteri Bilgi Formu
 
-2. World Health Organization (WHO). (2023). Diphtheria Fact Sheet. WHO Difteri Bilgi Formu 3. Centers for Disease Control and Prevention (CDC). (2023). Pertussis (Whooping Cough)
+3. Centers for Disease Control and Prevention (CDC). (2023). Pertussis (Whooping Cough) Vaccination During Pregnancy. CDC Gebelikte Boğmaca Aşısı Bilgi Formu
 
-Vaccination During Pregnancy. CDC Gebelikte Boğmaca Aşısı Bilgi Formu 4. Centers for Disease Control and Prevention (CDC). Possible Side Effects from Vaccines 5. WHO, Vaccination before and during pregnancy: What you need to know erişim linki:
+4. Centers for Disease Control and Prevention (CDC). Possible Side Effects from Vaccines
 
-factsheet_pregnancy (1).pdf (17.01.2025)
+5. WHO, Vaccination before and during pregnancy: What you need to know erişim linki: factsheet_pregnancy (1).pdf (17.01.2025)

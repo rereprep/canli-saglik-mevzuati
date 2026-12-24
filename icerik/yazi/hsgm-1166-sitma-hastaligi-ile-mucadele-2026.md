@@ -16,6 +16,8 @@ SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
+GÜNLÜDÜR
+
 Sayı : E-10712557-136.99-307078249 04.03.2026
 
 Konu : Sıtma Hastalığı ile Mücadele
@@ -28,17 +30,11 @@ Bununla birlikte; vektör varlığı, iklimsel değişiklikler ve artan seyahat 
 
 Bu kapsamda;
 
- İlinizde yürütülen sıtma çalışmaları kapsamında; 2016/2 sayılı Sıtma Hastalığı ile Mücadele Hizmetlerinin Yürütülmesi Genelgesi (https://hsgm.saglik.gov.tr/depo/birimler/zoonotik-ve-vektorel-hastaliklar-db/Dokumanlar/Formlar/2016_2_sitma_genelgesi.pdf) eklerinde yer alan tüm formların, yazı ekinde yer alan standart formatlarda (Ek 1–Ek 6), vaka olsun veya olmasın, her ay eksiksiz doldurularak iletilmesi;
-
-vaka tespit edilmesi halinde, vaka görülen her ay için “Sıtma Vaka Takip Formu”nun (Ek 7) ayrıca doldurularak aylık çalışmalarla birlikte resmi yazı ile gönderilmesi,
+ İlinizde yürütülen sıtma çalışmaları kapsamında; 2016/2 sayılı Sıtma Hastalığı ile Mücadele Hizmetlerinin Yürütülmesi Genelgesi (https://hsgm.saglik.gov.tr/depo/birimler/zoonotik-ve-vektorel-hastaliklar-db/Dokumanlar/Formlar/2016_2_sitma_genelgesi.pdf) eklerinde yer alan tüm formların, yazı ekinde yer alan standart formatlarda (Ek 1–Ek 6), vaka olsun veya olmasın, her ay eksiksiz doldurularak iletilmesi; vaka tespit edilmesi halinde, vaka görülen her ay için “Sıtma Vaka Takip Formu”nun (Ek 7) ayrıca doldurularak aylık çalışmalarla birlikte resmi yazı ile gönderilmesi,
 
  2016/2 sayılı Genelgenin “Sürveyans ve Önleme Çalışmaları” başlığı doğrultusunda, il düzeyinde belirlenen risk gruplarında aylık aktif sürveyans çalışmalarının yürütülmesi ve bu çalışmalara ilişkin formların eksiksiz şekilde doldurularak gönderilmesi,
 
- Sıtma tanısında altın standart yöntem halen mikroskobik inceleme olup, vaka doğrulaması kalın damla ve ince yayma sonuçlarına göre yapılmaktadır. Bu kapsamda, il ve hastane laboratuvarlarında incelenen kan yaymalarına yönelik çapraz kontrol amacıyla pozitif yaymaların tamamının, negatif yaymaların ise %20’sinin laboratuvar hiyerarşisine uygun olarak sırasıyla L2, L1 ve Ulusal Sıtma Referans
-
-Laboratuvarına (Mikrobiyoloji Referans Laboratuvarları ve Biyolojik Ürünler Daire Başkanlığı Ulusal
-
-Parazitoloji Referans Laboratuvarı) gönderilmesi,
+ Sıtma tanısında altın standart yöntem halen mikroskobik inceleme olup, vaka doğrulaması kalın damla ve ince yayma sonuçlarına göre yapılmaktadır. Bu kapsamda, il ve hastane laboratuvarlarında incelenen kan yaymalarına yönelik çapraz kontrol amacıyla pozitif yaymaların tamamının, negatif yaymaların ise %20’sinin laboratuvar hiyerarşisine uygun olarak sırasıyla L2, L1 ve Ulusal Sıtma Referans Laboratuvarına (Mikrobiyoloji Referans Laboratuvarları ve Biyolojik Ürünler Daire Başkanlığı Ulusal Parazitoloji Referans Laboratuvarı) gönderilmesi,
 
  Negatif yayma sayısının beşin altında olması durumunda, ay içerisinde incelenen en az bir negatif yaymanın çapraz kontrol amacıyla üst basamak laboratuvara iletilmesi,
 
@@ -46,17 +42,15 @@ Parazitoloji Referans Laboratuvarı) gönderilmesi,
 
  İl Halk Sağlığı Laboratuvarları ve hastane laboratuvarlarında sıtma tanı kapasitesinin sürdürülebilirliğinin sağlanması amacıyla; personel değişikliği, deneyim kaybı veya teknik ihtiyaç oluşması halinde hizmet içi eğitim planlaması yapılarak Genel Müdürlüğümüz ilgili Daire Başkanlıkları ile koordineli şekilde eğitimler düzenlenmesi,
 
- 2016/2 sayılı Genelgenin “Tedavi ve Vaka Yönetimi” başlığı doğrultusunda; ilinizde tespit edilen sıtma vakalarının değerlendirilmesi, sınıflandırılması, tedavi planlaması, ilaç uygulaması ve izlem süreçlerinin Sıtma Vaka Yönetim Rehberi (https://hsgm.saglik.gov.tr/depo/birimler/zoonotik-ve-vektorel-hastaliklar-db/Dokumanlar/Rehberler/Sıtma_Vaka_Yönetim_Rehberi_2019.pdf) esas alınarak yürütülmesi; her vaka için epidemiyolojik inceleme ve temaslı takibinin eksiksiz yapılması, gerekli durumlarda saha araştırmasının gerçekleştirilmesi ve vaka yönetimi süreçlerinin mevzuata uygun şekilde kayıt altına alınması,
+ 2016/2 sayılı Genelgenin “Tedavi ve Vaka Yönetimi” başlığı doğrultusunda; ilinizde tespit edilen sıtma vakalarının değerlendirilmesi, sınıflandırılması, tedavi planlaması, ilaç uygulaması ve izlem süreçlerinin Sıtma Vaka Yönetim Rehberi (https://hsgm.saglik.gov.tr/depo/birimler/zoonotik-ve-vektorel-hastaliklar-db/Dokumanlar/Rehberler/Stma_Vaka_Ynetim_Rehberi_2019.pdf) esas alınarak yürütülmesi; her vaka için epidemiyolojik inceleme ve temaslı takibinin eksiksiz yapılması, gerekli durumlarda saha araştırmasının gerçekleştirilmesi ve vaka yönetimi süreçlerinin mevzuata uygun şekilde kayıt altına alınması,
 
  Klinik başvurularda, özellikle sıtmanın endemik olduğu ülke ve bölgelere seyahat öyküsü bulunan ateşli hastaların sıtma açısından değerlendirilerek tedavilerinin Sıtma Vaka Yönetim Rehberi doğrultusunda planlanması hususunda klinisyenlerin bilgilendirilmesi,
 
  Hastanelerde görev yapan sürveyans sorumluları, başta enfeksiyon hastalıkları uzmanları olmak üzere klinisyenler ve ilgili sağlık personeline yönelik; sürveyans, tanı algoritmaları, tedavi ve vaka yönetimi, ilaç uygulama esasları, yan etki izlemi, bildirim süreçleri ve temaslı takibini kapsayan eğitimler düzenlenmesi ve gerçekleştirilen eğitimlerin yıllık olarak raporlanması,
 
- Sıtma ve leishmaniasis programları kapsamında kullanılan tedavi ilaçlarının stratejik stok niteliğinde olması nedeniyle; il düzeyinde fiili, asgari, azami ve kritik stok seviyelerinin düzenli izlenmesi, kritik eşiklere yaklaşılması halinde Zoonotik ve Vektörel Hastalıklar Daire Başkanlığına gecikmeksizin talep oluşturulması; kritik değişiklik veya acil ihtiyaç bulunmaması halinde ayda bir kez kurumsal e-posta adresine bildirim yapılması yeterli olup stok takibi ve talep süreçlerinin 2016/2 sayılı Genelge ve ilgili Yönerge (https://dosyamerkez.saglik.gov.tr/Eklenti/52255/0/saglik-bakanligi-ihtiyac-tespit-planlama-ve-stok-yonetimi-yonergesi pdf.pdf) hükümlerine uygun şekilde yürütülmesi,
+ Sıtma ve leishmaniasis programları kapsamında kullanılan tedavi ilaçlarının stratejik stok niteliğinde olması nedeniyle; il düzeyinde fiili, asgari, azami ve kritik stok seviyelerinin düzenli izlenmesi, kritik eşiklere yaklaşılması halinde Zoonotik ve Vektörel Hastalıklar Daire Başkanlığına gecikmeksizin talep oluşturulması; kritik değişiklik veya acil ihtiyaç bulunmaması halinde ayda bir kez kurumsal e-posta adresine bildirim yapılması yeterli olup stok takibi ve talep süreçlerinin 2016/2 sayılı Genelge ve ilgili Yönerge (https://dosyamerkez.saglik.gov.tr/Eklenti/52255/0/saglik-bakanligi-ihtiyac-tespit-planlama-ve-stok-yonetimi-yonergesipdf.pdf) hükümlerine uygun şekilde yürütülmesi,
 
- İlaç stoklarının izlenmesi amacıyla “Sıtma Tedavi İlacı Stok Durumu” (Ek 5) formunun aylık çalışmalarla birlikte resmi yazı ile gönderilmesi; buna ek olarak, etkin stok takibi amacıyla oluşturulan “Stok Takip Formu”nun (Ek 8) formatı değiştirilmeden her ayın ilk haftası Zoonotik ve Vektörel Hastalıklar Daire
-
-Başkanlığı kurumsal e-posta adresine (hsgm.zoonotik@saglik.gov.tr) iletilmesi,
+ İlaç stoklarının izlenmesi amacıyla “Sıtma Tedavi İlacı Stok Durumu” (Ek 5) formunun aylık çalışmalarla birlikte resmi yazı ile gönderilmesi; buna ek olarak, etkin stok takibi amacıyla oluşturulan “Stok Takip Formu”nun (Ek 8) formatı değiştirilmeden her ayın ilk haftası Zoonotik ve Vektörel Hastalıklar Daire Başkanlığı kurumsal e-posta adresine (hsgm.zoonotik@saglik.gov.tr) iletilmesi,
 
  Bakanlığımız tarafından hazırlanan dokümanlar (https://hsgm.saglik.gov.tr/tr/dokumanlar-zoonotik.html) kullanılarak bilgilendirme ve farkındalık çalışmalarının yürütülmesi,
 
@@ -68,7 +62,7 @@ Başkanlığı kurumsal e-posta adresine (hsgm.zoonotik@saglik.gov.tr) iletilmes
 
  İl düzeyinde aktif sürveyans çalışmaları yürütülecek risk gruplarının belirlenmesi; bu gruplara yönelik faaliyet planının hazırlanması ve uygulamaya konması, uygulama takvimi ve planın 13 Mart 2026 mesai bitimine kadar kurumsal e-posta adresine (hsgm.zoonotik@saglik.gov.tr) gönderilmesi,
 
- 25 Nisan Dünya Sıtma Günü kapsamında il düzeyinde gerçekleştirilecek saha ve farkındalık faaliyetlerinin planlanması; uygulama takvimi ve programın 13 Mart 2026 mesai bitimine kadar kurumsal
+ 25 Nisan Dünya Sıtma Günü kapsamında il düzeyinde gerçekleştirilecek saha ve farkındalık faaliyetlerinin planlanması; uygulama takvimi ve programın 13 Mart 2026 mesai bitimine kadar kurumsal e-posta adresine (hsgm.zoonotik@saglik.gov.tr) gönderilmesi,
 
  Bu doğrultuda planlanacak eğitimler, aktif sürveyans çalışmaları ve 25 Nisan Dünya Sıtma Günü faaliyetlerinin, yazı ekinde yer alan “Faaliyet Planlama ve İzleme Formu”na (Ek-9) işlenerek 13 Mart 2026 mesai bitimine kadar resmi yazıyla ve kurumsal e-posta adresine (hsgm.zoonotik@saglik.gov.tr) gönderilmesi gerekmektedir.
 

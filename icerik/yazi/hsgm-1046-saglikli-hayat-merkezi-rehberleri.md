@@ -33,7 +33,7 @@ Bu bağlamda daha önce illere; ilgi (a) sayılı yazımız ile SHM'de bulunmas�
 
 Mevcut fiziki alt yapı, planlanan hedefler, sağlığa erişim, nüfus, sağlık programlarına uygun olarak hizmetlerin yaygınlaştırılması ve daha etkin olarak yürütülmesi dikkate alınarak “SHM Mahal Alanları ve Malzeme İhtiyaç Listesi Rehberi” ve “Sağlıklı Hayat Merkezi Rehberi” yeniden güncellenmiştir. Bu Rehber ile birlikte SHM’ler tiplere ayrılmıştır.
 
-Bahsi geçen rehberde belirlenen hizmet ve mahaller dikkate alınarak SHM’lerin açılması, tesisin yetersiz kalması durumunda rehberde belirlenen tiplere göre zorunlu alanlara yer verilmesi sağlanmalıdır.
+Bahsi geçen Rehberde belirlenen hizmet ve mahaller dikkate alınarak SHM’lerin açılması, tesisin yetersiz kalması durumunda rehberde belirlenen tiplere göre zorunlu alanlara yer verilmesi sağlanmalıdır.
 
 Yeni açılacak SHM’lerin “Kamu Sağlık Tesisleri Ruhsatlandırma Yönetmeliğine” de uygun şekilde planlaması, personel görevlendirilmesi, malzeme ve tefrişatın temini ile aktif hizmet verilir hale getirilmesi sağlanmalıdır. Mevcut SHM’lerdeki personel ve malzemenin korunması sağlanarak Genel Müdürlüğün izni olmadan değişiklik (bina, malzeme, birim taşıma vb.) yapılmamalıdır.
 

@@ -28,13 +28,11 @@ BAKANLIK MAKAMINA
 
 Ülkemizde 6/2/2023 tarihinde meydana gelen ve çok sayıda ilimizi etkileyen büyük depremler, halk sağlığını tehdit eden durumlara karşı hazırlıklı olmanın ve hızlı müdahale kapasitesine sahip olmanın hayati önemini bir kez daha ortaya koymuştur. Bu afetin ardından, özellikle bulaşıcı hastalıkların yayılmasının önlenmesi, güvenli içme suyu temini, çevresel sağlık koşullarının izlenmesi, barınma alanlarında hijyenin sağlanması ve ruh sağlığı hizmetlerinin sunulması gibi halk sağlığına yönelik kritik müdahalelerin koordineli ve etkin bir şekilde yürütülmesi gerekliliği doğmuştur.
 
-Bu kapsamda ani gelişen halk sağlığı tehditlerine karşı ülke genelinde hızlı, organize ve etkili bir müdahale mekanizmasının oluşturulması amacıyla tüm illerde halk sağlığı müdahale ekiplerinin kurulması gündeme gelmiştir. Ancak bu ekiplerin görev, yetki ve sorumluluklarını tanımlayan, çalışma usul ve esaslarını belirleyen mevcut bir düzenlemenin bulunmaması, uygulamada çeşitli belirsizliklere ve koordinasyon eksikliklerine yol açabilmektedir.
-
-Bu nedenle, ani gelişen halk sağlığı tehditlerine yönelik müdahalelerin daha sistematik ve mevzuata dayalı bir çerçevede yürütülebilmesi amacıyla 14/3/2019 tarihli ve 44773052-010.04-106 sayılı Bakan Oluru ile yürürlüğe konulan Ani Gelişen Halk Sağlığı Tehditlerine Yönelik Erken Uyarı Cevap Sistemi Uygulama Yönergesinde değişiklik yapılması zarureti hâsıl olmuştur.
+Bu kapsamda ani gelişen halk sağlığı tehditlerine karşı ülke genelinde hızlı, organize ve etkili bir müdahale mekanizmasının oluşturulması amacıyla tüm illerde halk sağlığı müdahale ekiplerinin kurulması gündeme gelmiştir. Ancak bu ekiplerin görev, yetki ve sorumluluklarını tanımlayan, çalışma usul ve esaslarını belirleyen mevcut bir düzenlemenin bulunmaması, uygulamada çeşitli belirsizliklere ve koordinasyon eksikliklerine yol açabilmektedir. Bu nedenle, ani gelişen halk sağlığı tehditlerine yönelik müdahalelerin daha sistematik ve mevzuata dayalı bir çerçevede yürütülebilmesi amacıyla 14/3/2019 tarihli ve 44773052-010.04-106 sayılı Bakan Oluru ile yürürlüğe konulan Ani Gelişen Halk Sağlığı Tehditlerine Yönelik Erken Uyarı Cevap Sistemi Uygulama Yönergesinde değişiklik yapılması zarureti hâsıl olmuştur.
 
 Bu kapsamda ilişikte sunulan Ani Gelişen Halk Sağlığı Tehditlerine Yönelik Erken Uyarı Cevap Sistemi Uygulama Yönergesinde Değişiklik Yapılmasına Dair Yönerge taslağı ve ekinin yürürlüğe konulmasını tensiplerinize arz ederim.
 
-Av. Ülker KÜÇÜK
+Av. Ülker KUĞU
 Hukuk Hizmetleri Genel Müdürü
 
 Uygun görüşle arz ederim.

@@ -2,6 +2,7 @@
 id: "hsgm-967-icme-kullanma-sularinda-denetim-izleme-mikrobiyolojik-analiz-yetkisi"
 baslik: "İçme-Kullanma Sularında Denetim İzleme Mikrobiyolojik Analiz Yetkisi"
 tur: "yazi"
+tarih: "2013"
 birim: "Halk Sağlığı Referans Laboratuvarları Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Icme-Kullanma_Sularinda_Denetim_Izleme_Mikrobiyolojik_Analiz_Yetkisi.pdf"
@@ -11,51 +12,37 @@ kontrol_edildi: true
 
 T.C.
 
-SAG'LIK BAKANLIGI
+SAĞLIK BAKANLIĞI
 
 Türkiye Halk Sağlığı Kurumu Başkanlığı
-
-VALILIĞINE
-
-(Halk Sağlığı Müdürlüğü)
-
-Ilgi: 26422013 tarihli %e 626650211117/23415 sayılı yazırnız.
-
-Bilindiği üzere Halk Sağlığı Laboratuvarlarının etkin ve verimli bir şekilde faaliyetlerini sürdarebilmesi için klinik dışı numunelerde analiz yetkileri yeniden belirlenerek ilgi yazı ile 81 11 Valiliğine gönderilmişti. Ilgi yazıda, insani tüketim amaçlı sular ile diğer stdann ilgili yönetmelikler kapsamında ruhsat, denetim izlemesi ve kontrol izlemesine yönelik analizlerinin L1 tipi Halk Sağlığı Laboratuvarlarında. kontrol izlemesi analizlerinin ise L2 tipi Halk Sağlığı Laboratuvarlarında yapılacağı husustı
-
-Ancak. illerimizin coğrafik büyüklüğü ve topografik şartları nedeniyle numune alma noktasına olan uzaklık. ulaşım süresi ve numunenin ulaştinlmasındaki güçlnklerden dolayı denetim izleınesine yönelik mikrobiyolojik su numunelerinin Ll tipi Halk Sağlığı Laboratuvarrna zamanında gönderilınesinde sıkıntılar yaşandığı hususu Kurumumuza sıkça iletilmektedir.
-
-flu kapsamda: Insani Tüketim Amaçlı Sular Hakkında Yönetmeliğin parametreler ve sınır değerlerinin yer aldığı EK-1 (a) içme-kullanma sularında denetim izlemesi mikrobiy olojik su nunnmelerinde Escherichia coli. Koliform bakteri ve Enterokok parameıreleri, EK-2 kontrol izlemesinde ise Escherichia coli. Koliform bakteri ve (lostridium perfringens (gerekli durumlarda) parametreleri yönünden analizlerinin yapılması gerektiği, ayrıca alınan numunelerin Kurumumuzun 2013 yılı fiyat tarifeleri ve analiz bilgileri kitarujığında da belirtildiği üzere soğuk zincirde ve en kısa ,:ürede ten geç 34 saatlik süre içerisinde) laboratuvara ulaştırılması gerektiği hususlar] bilinmektedir.
-
-ı
-
-T.C.
-
-SAĞLIK BAKANLIGI
-
-Türkiye Halk Sağlığı Kurumu Başkanlığı
-
-**liaffiSat SSYS**
-
-**kfıatbıl**
 
 Sayı : 62665021
 
-Konu : Içme-kullanma sularında
+Konu : İçme-kullanma sularında denetim izleme mikrobiyolojik analiz yetkisi
 
-denetim izleme mikrobiyolojik
+VALİLİĞİNE
 
-dnaliz yetkisi
+(Halk Sağlığı Müdürlüğü)
 
-Nurnunelerin LI tipi Halk Sağlığı Laboratuvanna zamanında ulaştınlmasında yukarıda bahsedilen güçlükler ve laboratuvarlann iş yükü de göz önünde bulundurtılarak yapılan değerlendirmede;
+İlgi: 26/02/2013 tarihli ve 62665021/117/23415 sayılı yazımız.
 
-L2 tipi Halk Sağlığı Laboratuvarlannda çalışan personelin Kurumumuzda veya bağlı bulunduğu 11 tipi Halk Sağlığı Laboratuvannda su mikrobiyolojisi konusunda düzenlenen uygulamalı laboratuvar eğitimi almalan,
+Bilindiği üzere Halk Sağlığı Laboratuvarlarının etkin ve verimli bir şekilde faaliyetlerini sürdürebilmesi için klinik dışı numunelerde analiz yetkileri yeniden belirlenerek ilgi yazı ile 81 İl Valiliğine gönderilmişti. İlgi yazıda, insani tüketim amaçlı sular ile diğer suların ilgili yönetmelikler kapsamında ruhsat, denetim izlemesi ve kontrol izlemesine yönelik analizlerinin L1 tipi Halk Sağlığı Laboratuvarlarında, kontrol izlemesi analizlerinin ise L2 tipi Halk Sağlığı Laboratuvarlarında yapılacağı hususu belirtilmişti.
 
-Söz konusu analizler için gerekli olan cihaz, ekipman, sarf malzemeleri e analiz inetodlannın temin edilmesi.
+Ancak, illerimizin coğrafik büyüklüğü ve topografik şartları nedeniyle numune alma noktasına olan uzaklık, ulaşım süresi ve numunenin ulaştırılmasındaki güçlüklerden dolayı denetim izlemesine yönelik mikrobiyolojik su numunelerinin L1 tipi Halk Sağlığı Laboratuvarına zamanında gönderilmesinde sıkıntılar yaşandığı hususu Kurumumuza sıkça iletilmektedir.
 
-Analiz metodlannın 'uygulanabilirliğinin, ilişkili olunan LI tipi Halk Sağlığı Laboratm anam iluili uzman personelince yerinde yapılacak inceleme ve değerlendirme sonucunda düzenlenecek uygunluk raporunun Başkanlığımıza gonderilmest durumunda L2 tipi Halk Sağlığı Laborattıvarlanna da içme-kullanma sularında denetim izlemesine esas mikrobiyolojik analiz yapma yetkisi verilebileceği hususunda:
+Bu kapsamda; İnsani Tüketim Amaçlı Sular Hakkında Yönetmeliğin parametreler ve sınır değerlerinin yer aldığı EK-1 (a) içme-kullanma sularında denetim izlemesi mikrobiyolojik su numunelerinde Escherichia coli, Koliform bakteri ve Enterokok parametreleri, EK-2 kontrol izlemesinde ise Escherichia coli, Koliform bakteri ve Clostridium perfringens (gerekli durumlarda) parametreleri yönünden analizlerinin yapılması gerektiği, ayrıca alınan numunelerin Kurumumuzun 2013 yılı fiyat tarifeleri ve analiz bilgileri kitapçığında da belirtildiği üzere soğuk zincirde ve en kısa sürede (en geç 24 saatlik süre içerisinde) laboratuvara ulaştırılması gerektiği hususları bilinmektedir.
+
+Numunelerin L1 tipi Halk Sağlığı Laboratuvarına zamanında ulaştırılmasında yukarıda bahsedilen güçlükler ve laboratuvarların iş yükü de göz önünde bulundurularak yapılan değerlendirmede;
+
+L2 tipi Halk Sağlığı Laboratuvarlarında çalışan personelin Kurumumuzda veya bağlı bulunduğu L1 tipi Halk Sağlığı Laboratuvarında su mikrobiyolojisi konusunda düzenlenen uygulamalı laboratuvar eğitimi almaları,
+
+Söz konusu analizler için gerekli olan cihaz, ekipman, sarf malzemeleri ve analiz metodlarının temin edilmesi,
+
+Analiz metodlarının uygulanabilirliğinin, ilişkili olunan L1 tipi Halk Sağlığı Laboratuvarının ilgili uzman personelince yerinde yapılacak inceleme ve değerlendirme sonucunda düzenlenecek uygunluk raporunun Başkanlığımıza gönderilmesi durumunda L2 tipi Halk Sağlığı Laboratuvarlarına da içme-kullanma sularında denetim izlemesine esas mikrobiyolojik analiz yapma yetkisi verilebileceği hususunda;
 
 Bilgilerini ve gereğini rica ederim.
+
+Doç. Dr. Turan BUZGAN
 
 Bakan a.
 
@@ -63,6 +50,6 @@ Kurum Başkanı
 
 DAĞITIM:
 
-81 Il Valiliğine
+81 İl Valiliğine
 
 (Halk Sağlığı Müdürlüğü)

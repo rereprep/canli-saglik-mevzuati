@@ -37,8 +37,8 @@ Halk Sağlığı Genel Müdür Yardımcısı
 
 Dağıtım:
 
-Gereği: Adana Valiliğine (İl Sağlık Müdürlüğü)
-Bilgi: Diyanet İşleri Başkanlığına
+Gereği:
+Adana Valiliğine (İl Sağlık Müdürlüğü)
 Adıyaman Valiliğine (İl Sağlık Müdürlüğü)
 Afyonkarahisar Valiliğine (İl Sağlık Müdürlüğü)
 Ağrı Valiliğine (İl Sağlık Müdürlüğü)
@@ -119,3 +119,6 @@ Van Valiliğine (İl Sağlık Müdürlüğü)
 Yalova Valiliğine (İl Sağlık Müdürlüğü)
 Yozgat Valiliğine (İl Sağlık Müdürlüğü)
 Zonguldak Valiliğine (İl Sağlık Müdürlüğü)
+
+Bilgi:
+Diyanet İşleri Başkanlığına

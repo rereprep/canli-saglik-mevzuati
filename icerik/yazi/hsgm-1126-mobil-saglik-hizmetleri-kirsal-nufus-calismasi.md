@@ -11,17 +11,23 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Halk Sağlığı Genel Müdürlüğü
+
 Sayı : E-49654233-449-297234300 12.12.2025
 
 Konu : Mobil Sağlık Hizmetleri Kırsal Nüfus Çalışması
+
+DAĞITIM YERLERİNE
 
 Mobil sağlık hizmetleri, 12 Haziran 2017 tarihi itibariyle ülke genelinde sunulmaya başlanmıştır. 19 Ekim 2018 tarihinde 2018/24 sayılı “Mobil Sağlık Hizmetleri Genelgesi” yayımlanarak sahaya sunulmuştur.
 
 Mobil sağlık hizmetleri, toplumu ve çevresini bir bütün olarak değerlendirmek suretiyle sunulan; bulaşıcı ve kronik hastalıklarla ilgili genel takip (filyasyon, tansiyon ölçümü, şeker takibi vb.) hizmetleri, sağlık taramalarının desteklenmesi (kanser taramaları için yönlendirmelerin yapılması ve önleyici uygulamaların gerçekleştirilmesi vb.), sağlık eğitimlerinin yapılması, çevre sağlığı hizmetlerinin sunulmasını içeren; birinci basamak sağlık hizmetlerine dair bilgilendirme ve erken tespit rolü üstlenmesi (gebe tespiti, göç ile gelen nüfusun erken tespiti vb.) yerleşkede bireye sunulan sağlık hizmetlerinin izlenmesi, değerlendirilmesi ve geri bildirimlerde bulunulması suretiyle aile hekimliği hizmetlerinin desteklenmesini ve güçlendirilmesini de amaçlayan; düzenli ve sürekli bir şekilde sunulan sağlık hizmetleridir.
 
-Mobil sağlık hizmetlerinin amacı; sağlık hizmetine ulaşımın zor olduğu belde, köy, mezra, uzak mahalleler ve benzeri yerleşim yerlerine koruyucu sağlık hizmetlerinin ulaşılabilirliğini, sürdürülebilirliğini ve etkinliğini sağlamaktır.
-
-2022 yılından itibaren İl Sağlık Müdürlüğü ve birimleri kurum hizmet hedef kılavuzunda bulunan taban ve teşvik performans kriterleri içinde yer almaktadır.
+Mobil sağlık hizmetlerinin amacı; sağlık hizmetine ulaşımın zor olduğu belde, köy, mezra, uzak mahalleler ve benzeri yerleşim yerlerine koruyucu sağlık hizmetlerinin ulaşılabilirliğini, sürdürülebilirliğini ve etkinliğini sağlamaktır. 2022 yılından itibaren İl Sağlık Müdürlüğü ve birimleri kurum hizmet hedef kılavuzunda bulunan taban ve teşvik performans kriterleri içinde yer almaktadır.
 
 Teşvik kriteri aşağıdaki gibi hesaplanmaktadır: Mobil sağlık hizmetlerinin etkin sunumu;
 

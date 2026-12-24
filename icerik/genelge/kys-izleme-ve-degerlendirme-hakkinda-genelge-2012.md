@@ -42,7 +42,7 @@ Bilgilerinizi ve gereği için ilgililere emirlerinizi rica ederim.
 Prof. Dr. Nihat TOSUN
 Müsteşar
 
-Ek:
+EKLER:
 1- Öğrenim Rehberleri (17 Sayfa)
 2- Değerlendirme Rehberleri (11 Sayfa)
 3- İzleme Değerlendirme Rapor Formatı Kurum (1 Sayfa)

@@ -44,7 +44,9 @@ a) Birlik: Kamu Hastaneleri Birliğini,
 
 b) Kurum: Türkiye Kamu Hastaneleri Kurumunu,
 
-c) Kurum Başkanı: Türkiye Kamu Hastaneleri Kurumu Başkanını, ifade eder.
+c) Kurum Başkanı: Türkiye Kamu Hastaneleri Kurumu Başkanını,
+
+ifade eder.
 
 #### Kurum teşkilatı
 
@@ -64,7 +66,9 @@ c) İzleme, Ölçme ve Değerlendirme Kurum Başkan Yardımcılığı,
 
 ç) İnsan Kaynakları Kurum Başkan Yardımcılığı,
 
-d) Destek ve İdari Hizmetler Kurum Başkan Yardımcılığı, şeklinde hizmet birimleri olarak teşkilatlandırılmıştır.
+d) Destek ve İdari Hizmetler Kurum Başkan Yardımcılığı,
+
+şeklinde hizmet birimleri olarak teşkilatlandırılmıştır.
 
 (3) Başkan yardımcılıkları ve diğer hizmet birimleri 7/3/2012 tarihli ve 28226 sayılı Resmi Gazete’de yayımlanan Sağlık Bakanlığı Bağlı Kuruluşları Hizmet Birimlerinin Görevleri İle Çalışma Usul ve Esasları Hakkında Yönetmelikte belirtilen görevleri ifa eder.
 
@@ -106,7 +110,7 @@ a) Sağlık Tesisleri Daire Başkanlığı (13/05/2015 tarihli ve 7656 sayılı 
 
 11) Merkezi Hastane Randevu Sistemi (MHRS) ile ilgili iş ve işlemleri yürütmek.
 
-12)Özellikli planlama gerektiren hizmet birimleri dışındaki diğer birimleri kurmak, tescil iş ve işlemlerini yürütmek.
+12) Özellikli planlama gerektiren hizmet birimleri dışındaki diğer birimleri kurmak, tescil iş ve işlemlerini yürütmek.
 
 13) Kurum başkan yardımcısı tarafından verilen benzeri görevleri yapmak.
 
@@ -166,17 +170,17 @@ d) Sağlık Bakım ve Hasta Hizmetleri Daire Başkanlığı:
 
 3) Hizmet alımı yöntemi ile temin edilen sağlık otelciliği hizmetlerinin hizmet alımı öncesinde ve hizmet sırasındaki uygulama ve denetim esaslarını belirlemek.
 
-4)Sağlık kuruluşlarında sağlık otelciliği hizmetlerinde görev yapan personelin oryantasyon ve hizmet içi eğitimi ile ilgili işlemleri yürütmek.
+4) Sağlık kuruluşlarında sağlık otelciliği hizmetlerinde görev yapan personelin oryantasyon ve hizmet içi eğitimi ile ilgili işlemleri yürütmek.
 
 5) Kurum başkan yardımcısı tarafından verilen benzeri görevleri yapmak.
 
 e) Tıbbî Cihaz ve Yatırım Planlama Daire Başkanlığı:
 
-1)Sağlık yatırımlarının ihtiyaç programlarının hazırlanmasını ve açılışa kadar olan sürecini izlemek, değerlendirmek, noksanlıkları ilgili birimlere raporlamak.
+1) Sağlık yatırımlarının ihtiyaç programlarının hazırlanmasını ve açılışa kadar olan sürecini izlemek, değerlendirmek, noksanlıkları ilgili birimlere raporlamak.
 
-2)Yatırımların takibi, tıbbi cihaz, donanım, ödenek ve tedarik planlamasını yapmak ve sonuçlandırılması sürecini izlemek.
+2) Yatırımların takibi, tıbbi cihaz, donanım, ödenek ve tedarik planlamasını yapmak ve sonuçlandırılması sürecini izlemek.
 
-3)Yatırımların hizmete açılış aşamasında gerekli organizasyon ve koordinasyonu sağlamak.
+3) Yatırımların hizmete açılış aşamasında gerekli organizasyon ve koordinasyonu sağlamak.
 
 4) Kuruma tahsisli ve halen kullanımdaki arsa ve binaların envanterini tutmak.
 
@@ -210,7 +214,7 @@ g) Sağlık Tesisleri Acil Sağlık Hizmetleri Daire Başkanlığı:
 
 **MADDE 9 –** (1) (13/03/2014 tarihli ve 52264 sayılı Bakan Onayı ile değişik) Mali Hizmetler Kurum Başkan Yardımcılığının daire başkanlıkları ve görevleri şunlardır.
 
-а) Finansal Analiz Daire Başkanlığı:
+a) Finansal Analiz Daire Başkanlığı:
 
 1) Sağlık kuruluşlarının mali durumlarını incelemek ve analiz etmek.
 
@@ -222,7 +226,7 @@ g) Sağlık Tesisleri Acil Sağlık Hizmetleri Daire Başkanlığı:
 
 5) Sağlık kuruluşlarında verilen hizmetlerin fiyatlandırılmasma ilişkin görüş oluşturmak üzere komisyonlar kurmak ve ilgili birimlere öneride bulunmak.
 
-б) Teşhis ve tedavi yöntemlerinin maliyet etkililik ve maliyet yararlılık yönünden değerlendirmek ve bu alanda çalışmalar yapmak.
+6) Teşhis ve tedavi yöntemlerinin maliyet etkililik ve maliyet yararlılık yönünden değerlendirmek ve bu alanda çalışmalar yapmak.
 
 7) Maliyet analizine yönelik yöntem belirlemek.
 
@@ -286,9 +290,7 @@ d) Stok Takip ve Analiz Daire Başkanlığı:
 
 4) Kurum başkan yardımcısı tarafından verilen benzeri görevleri yapmak.
 
-#### İzleme,
-
-#### Ölçme ve Değerlendirme Kurum Başkan Yardımcılığı daire başkanlıkları
+#### İzleme, Ölçme ve Değerlendirme Kurum Başkan Yardımcılığı daire başkanlıkları
 
 **MADDE 10 –** (1) (13/03/2014 tarihli ve 52264 sayılı Bakan Onayı ile değişik) İzleme, Ölçme ve Değerlendirme Kurum Başkan Yardımcılığının daire başkanlıkları ve ırevleri şunlardır.
 
@@ -520,7 +522,9 @@ c) Eğitim, Araştırma ve Geliştirme Daire Başkanlığı:
 
 ### ÜÇÜNCÜ BÖLÜM
 
-#### Çeşitli ve Son Hükümler İmza yetkisi
+Çeşitli ve Son Hükümler
+
+#### İmza yetkisi
 
 **MADDE 13 –** (1) Kurum merkez teşkilatında imzaya yetkili makamlar şunlardır.
 
@@ -562,7 +566,9 @@ d) Kurum merkez teşkilatı birimlerince bakanlık ve bağlı kuruluşlar dış�
 
 e) İlgili başkan yardımcısı tarafından yetki verilmesi halinde, aynı başkan yardımcılığına bağlı daire başkanlıkları arasında yapılacak yazışmalar EK-7 sayılı forma; diğer başkan yardımcılıkları ile hizmet birimlerine hitaben daire başkanları tarafından imzalanan yazılar EK-8 sayılı forma,
 
-f) I. Hukuk Müşaviri tarafından yetki verilmesi halinde, başkan yardımcılıkları ve diğer hizmet birimleri ile Kurum taşra teşkilatı ve bakanlık merkez teşkilatı birimlerine hitaben yazılan ve hukuk müşaviri tarafından imzalanan yazılar EK-9 sayılı forma, uygun olarak yazılır.
+f) I. Hukuk Müşaviri tarafından yetki verilmesi halinde, başkan yardımcılıkları ve diğer hizmet birimleri ile Kurum taşra teşkilatı ve bakanlık merkez teşkilatı birimlerine hitaben yazılan ve hukuk müşaviri tarafından imzalanan yazılar EK-9 sayılı forma,
+
+uygun olarak yazılır.
 
 (3) Yazışmalar 2/12/2004 tarihli ve 25658 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren Resmî Yazışmalarda Uygulanacak Esas ve Usûller Hakkında Yönetmelik hükümlerine uygun olarak yapılır.
 

@@ -74,7 +74,7 @@ Sağlık personeli ve sürücü olmak üzere üç (3) kişiden oluşur. Sürüc�
 
 #### 4.6. Sürücüler
 
-Sağlık dışı personel ise ilkyardım eğitimi almış kişilerden seçilir. Bu personelin Ambulans Sürüş Teknikleri Eğitimi (ASTE) almaları planlanır ve bu plan dâhilinde eğitimleri gerçekleştirilir.
+Sağlık dışı personel ise ilkyardım eğitimi almış kişilerden seçilir, bu personelin Ambulans Sürüş Teknikleri Eğitimi (ASTE) almaları planlanır ve bu plan dâhilinde eğitimleri gerçekleştirilir.
 
 #### 4.7. Tüm Personel
 
@@ -114,7 +114,7 @@ Sağlık dışı personel ise ilkyardım eğitimi almış kişilerden seçilir. 
 
 5.4. İstasyon personelinin kullanımına uygun, ofis hizmetlerinin verilebileceği müstakil bir alan (en az 20 metrekare), ayrıca ekibin bir arada yakın çalışmasına, birlikte hızlı bir şekilde ambulansla çıkış yapabilmelerine uygun kadın ve erkek ayrı ayrı olarak dinlenme ve soyunma odaları olmak üzere ofis dahil toplam 3 ayrı kullanım alanı YÖNETİM tarafından temin edilir. Ofis dışındaki yerler hastanede bu amaçla diğer personelin kullanımı için planlanmış odalar var ise ekibin birbirinden uzak kalmaması dikkate alınarak istasyon personeli tarafından da bu alanlar kullanılabilir. Bu alan ambulans çıkışına yakın ve lavabo imkânlarına sahip olacaktır.
 
-5.5. Telsiz için alt yapı MÜDÜRLÜK tarafından sağlanacak. YÖNETİM uygun yerde yapılacak alt yapı çalışmalarına müsaade edecek, direkt hatlı sabit telefon ve internet bağlantısı YÖNETİM tarafından sağlanacaktır. İletişim alt yapısının açık ve çalışır halde tutulmasından ve arızaların zamanında KKM'ne bildirilmesinden YÖNETİM sorumludur. YÖNETİM İstasyona tahsis edilen bölümler için kira, aidat, elektrik, su ve doğalgaz ve benzeri bir bedel talep etmeyecektir.
+5.5. Telsiz için alt yapı MÜDÜRLÜK tarafından sağlanacak, YÖNETİM uygun yerde yapılacak alt yapı çalışmalarına müsaade edecek, direkt hatlı sabit telefon ve internet bağlantısı YÖNETİM tarafından sağlanacaktır. İletişim alt yapısının açık ve çalışır halde tutulmasından ve arızaların zamanında KKM'ne bildirilmesinden YÖNETİM sorumludur. YÖNETİM İstasyona tahsis edilen bölümler için kira, aidat, elektrik, su ve doğalgaz ve benzeri bir bedel talep etmeyecektir.
 
 5.6. İstasyon ekibinin görevlendirilmesi telsiz veya telefon ile MERKEZ tarafından yapılacaktır. Başka hiçbir şahıs veya kurum ambulansa görev emri vermeyecek, çalışmasına müdahale etmeyecektir. Acil ve olağan dışı durumlarda MERKEZ tarafından il içinde veya il dışında görevlendirilebileceklerdir. Entegre sağlık tesisi içerisinde acil müdahale gerektiren durumlarda, ekip MERKEZ'e bilgi vererek derhal müdahale edebilecek ve gerektiğinde çıkış yapabilecektir.
 
@@ -130,9 +130,7 @@ Sağlık dışı personel ise ilkyardım eğitimi almış kişilerden seçilir. 
 
 5.12. Hastaneler arası tetkik ve konsültasyon amaçlı nakiller ile tıbbi endikasyonlu eve nakillerde öncelikli olarak İSTASYON dışındaki ve hastane bünyesindeki hasta nakil araçları ya da hasta nakil ambulansları tarafından gerçekleştirilecektir. Yönetim bu hizmetler için hasta nakil ambulansı ya da hasta nakil aracı hizmet alımı yapabilecektir. İSTASYON sadece acil vakalar ve yoğun bakım gerektiren hastaların nakli için kullanılacaktır.
 
-5.13. Hastanede ihtiyaç duyulan acil durum gerektiren vakalar ile kritik ve yoğun bakım hastalarının nakilleri ve il dışına yapılacak nakiller, öncelikli olarak İSTASYON tarafından yapılacaktır. MERKEZ gerekirse İSTASYON'un görevde olmasından kaynaklanan eksikliği
-
-gidermek için A. Tipi istasyon görevlendirecektir. Merkezin yapmış olduğu A Tipi istasyon görevlendirmesinde, nakledilecek hastanın özelliğine ve ihtiyaç durumuna uygun olarak A Tipi İstasyon ambulansında özellikli ekip ve donanım bulundurulması YÖNETİMİN yetki ve sorumluluğundadır.
+5.13. Hastanede ihtiyaç duyulan acil durum gerektiren vakalar ile kritik ve yoğun bakım hastalarının nakilleri ve il dışına yapılacak nakiller, öncelikli olarak İSTASYON tarafından yapılacaktır. MERKEZ gerekirse İSTASYON'un görevde olmasından kaynaklanan eksikliği gidermek için A. Tipi istasyon görevlendirecektir. Merkezin yapmış olduğu A Tipi istasyon görevlendirmesinde, nakledilecek hastanın özelliğine ve ihtiyaç durumuna uygun olarak A Tipi İstasyon ambulansında özellikli ekip ve donanım bulundurulması YÖNETİMİN yetki ve sorumluluğundadır.
 
 5.14. Nakil talep edilen ve nakledilen hasta, nakledildiği sağlık kurumuna teslim edilene kadar nakil talep eden sağlık kurumu yönetiminin sorumluluğunda olacaktır.
 
@@ -157,6 +155,8 @@ gidermek için A. Tipi istasyon görevlendirecektir. Merkezin yapmış olduğu A
 6.8. Kamu Hastaneleri Birliği Genel Sekreterliği, istasyon ve personeli ile ilgili taleplerini doğrudan İl Sağlık Müdürlüğüne bildirecektir.
 
 7. İş bu protokol altı (7) maddeden ibaret olup, TKHK ve ASHGM tarafından imzalanmasını müteakip yürürlüğe girecek ve uyuşmazlıklar onay makamlarınca görevlendirilecek yetkililerce çözümlenecektir. Söz konusu protokolün feshi durumunda en geç 4 (dört) ay öncesinden ilgili tarafların bilgilendirilmesi gerekmektedir.
+
+…/…/2014
 
 Acil Sağlık Hizmetleri Genel Müdürlüğü
 Doç. Dr. Osman Arıkan NACAR

@@ -35,13 +35,9 @@ Bu kapsamda;
 
 • Ek-1’de örneği gönderilen, UTS Tüberküloz Raporlar bölümünde "TUTSA Raporu" başlığı altında yer alan TUTSA-2024 formunun Ek-2’deki bilgi notu dikkate alınarak hazırlanması; 01.01.2024-31.12.2024 tarih aralığı seçilerek, excel dosyası formatında kayıt edilmesi,
 
-• Kayıt edilen formda yer alan bilgilerin, Tüberküloz Hasta Defteri (VSD-10) ve hasta dosyalarından kontrol edilerek yanlış veya eksik bilgi varsa UTS’deki hasta kaydı üzerinde düzeltme yapılması ve
+• Kayıt edilen formda yer alan bilgilerin, Tüberküloz Hasta Defteri (VSD-10) ve hasta dosyalarından kontrol edilerek yanlış veya eksik bilgi varsa UTS’deki hasta kaydı üzerinde düzeltme yapılması ve TUTSA formuna hatasız yansımasının sağlanması,
 
-TUTSA formuna hatasız yansımasının sağlanması,
-
-• 2024 yılına ait TUTSA formları öncelikle hsgm.tbepi@saglik.gov.tr e-posta adresine; sonrasında resmi yazı ekinde kapalı zarf içinde ve “Hizmete Özel” kaşesi basılarak en geç 07.02.2025 tarihine kadar Genel
-
-Müdürlüğümüze gönderilmesi hususunda;
+• 2024 yılına ait TUTSA formları öncelikle hsgm.tbepi@saglik.gov.tr e-posta adresine; sonrasında resmi yazı ekinde kapalı zarf içinde ve “Hizmete Özel” kaşesi basılarak en geç 07.02.2025 tarihine kadar Genel Müdürlüğümüze gönderilmesi hususunda;
 
 Bilgilerini ve gereğini rica ederim.
 

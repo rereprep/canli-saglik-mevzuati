@@ -19,11 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-68289900-951.01.04-268257817 14.02.2025
 
-Konu : İnsan Ticaretiyle Mücadele ve
-
-Mağdurların Korunmasına Yönelik
-
-Tedbirler
+Konu : İnsan Ticaretiyle Mücadele ve Mağdurların Korunmasına Yönelik Tedbirler
 
 DAĞITIM YERLERİNE
 

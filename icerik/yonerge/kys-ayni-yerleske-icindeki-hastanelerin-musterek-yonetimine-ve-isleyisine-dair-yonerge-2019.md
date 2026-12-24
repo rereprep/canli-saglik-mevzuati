@@ -29,6 +29,16 @@ Ekli Yönergenin onaylanarak yürürlüğe konulması hususunu tensiplerinize ar
 Prof. Dr. Rahmi KILIÇ
 Genel Müdür
 
+Uygun Görüşle Arz Ederim
+…./…./2019
+Prof. Dr. Muhammet GÜVEN
+Bakan Yardımcısı
+
+OLUR
+…./…./2019
+Dr. Fahrettin KOCA
+Bakan
+
 #### AYNI YERLEŞKE İÇİNDEKİ HASTANELERİN MÜŞTEREK YÖNETİMİNE VE İŞLEYİŞİNE DAİR YÖNERGE
 
 ### BİRİNCİ BÖLÜM
@@ -88,7 +98,7 @@ f) Hastaneler ile ilgili diğer görevleri yürütmek.
 
 (2) Hastane başhekimleri, hastanenin tıbbî hizmetleri ile eğitim ve araştırma faaliyetlerini yürütür. Ayrıca, hastanede idarî ve malî hizmetler müdürlüğü haricinde kurulan müdürlüklerin yürüttüğü görevlerin de yürütülmesini sağlar. Hastanenin yönetimi ile ilgili olarak koordinatör başhekimin verdiği diğer görevleri de yerine getirir.
 
-(3) Müşterek kullanılan hizmet alanlarında münhasıran bir hastane tarafından yürütülen hizmetlerin yönetimi koordinatör başhekime, ilgili hastane başhekimliğine devredilebilir.
+(3) Müşterek kullanılan hizmet alanlarında münhasıran bir hastane tarafından yürütülen hizmetlerin yönetimi koordinatör başhekimce, ilgili hastane başhekimliğine devredilebilir.
 
 (4) Hastanelerin bünyesinde kurulan müdürlüklerce yürütülen hizmetler hariç, koordinatör başhekime bağlı oluşturulan müdürlüklerce yürütülen hizmetler ilgili hastane başhekimliği ile işbirliği içerisinde yürütülür. Bu müdürler hastaneler bünyesindeki görevlerini yardımcıları aracılığı ile yerine getirir. Müdür yardımcıları görevlerinin etkili ve verimli yürütülmesinden, bağlı bulunduğu müdürlerle birlikte, hastane başhekimlerine karşı da sorumludur.
 
@@ -101,7 +111,7 @@ a) Sağlık bakım hizmetleri müdürü; sağlık tesisine başvuran hastaların
 
 2) Hasta bakım hizmetlerinde çalışan personelin görev yerlerini koordinatör başhekimin onayını alarak planlamak.
 
-3) Sağlık bakım hizmetlerinin aksamadan sürdürülebilmesi için hizmet alanlarında her türlü ilaç, tıbbî sarf, malzeme ve cihazların yeterli miktarda ve ihtiyaç duyulduğunda kullanılmaya hazır olarak bulundurulmasını sağlamak.
+3) Sağlık bakım hizmetlerinin aksamadan sürdürülebilmesi için hizmet alanlarında her türlü ilaç, tıbbî sarf, malzeme ve cihazların yeterli miktarda ve ihtiyaç duyulduğunda kullanıma hazır olarak bulundurulmasını sağlamak.
 
 4) Sağlık hizmet sunumu alanlarında ilaç ve malzemelerin güvenli şekilde kullanımını, takibini, saklanmasını, korunmasını ve kayıtlarının düzenli bir şekilde tutulmasını sağlamak.
 
@@ -135,7 +145,7 @@ b) İdarî ve malî hizmetler müdürü; tedarik, satın alma, bütçe ve muhase
 
 8) Gelir ve gider gerçekleşme iş ve işlemlerini yürütmek.
 
-9) Sağlık tesisinin tüketimine yönelik ihtiyaçlarının hizmet birim maliyetlerinin, klinik tabanlı fayda maliyet analizinin, hizmet üretim ve genel işletme giderlerine ilişkin sabit ve değişken maliyetlerin hesaplanmasına yönelik gerekli çalışmaları yapmak.
+9) Sağlık tesisinin tüketime yönelik ihtiyaçlarının hizmet birim maliyetlerinin, klinik tabanlı fayda maliyet analizinin, hizmet üretim ve genel işletme giderlerine ilişkin sabit ve değişken maliyetlerin hesaplanmasına yönelik gerekli çalışmaları yapmak.
 
 10) Satın almalarda hizmet birim maliyetlerinin, verilen sağlık hizmetini aksatmayacak şekilde sabit ve değişken giderlerin düşürülmesi için gerekli çalışmaları yapmak.
 
@@ -195,7 +205,7 @@ c) Destek hizmetleri müdürü; sağlık tesislerinde sağlık hizmeti sunan per
 **MADDE 11 –** (1) Koordinatör başhekim kamu özel işbirliği modeliyle kurulan ve işletilen hastanelerde hastane başhekimleri ve müdürler ile birlikte sözleşme yönetimini etkili bir şekilde yürütür.
 
 #### Mali hususlar
-**MADDE 12 –** (1) İdarî ve malî hizmetler müdürlüğü koordinatör başhekimlik bünyesinde oluşturulur. Ayrıca hastanelerde bu müdürlük oluşturulmaz. Hastanelerin idarî ve malî iş ve işlemleri koordinatör başhekimlik bünyesindeki idarî ve malî hizmetler müdürü ve yardımcıları tarafından yürütülür.
+**MADDE 12 –** (1) İdarî ve malî hizmetler müdürlüğü koordinatör başhekimlik bünyesinde oluşturulur. Ayrıca hastanelerde bu müdürlük oluşturulmaz. Hastanelerin idarî ve malî iş ve işlemleri de koordinatör başhekimlik bünyesindeki idarî ve malî hizmetler müdürü ve yardımcıları tarafından yürütülür.
 
 (2) Bütçe, satın alma, ihale, faturalandırma ve taşınır iş ve işlemleri koordinatör başhekimlikçe ilgili mevzuatı çerçevesinde gerçekleştirilir.
 

@@ -19,11 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-13588366-771-290456777 06.10.2025
 
-Konu : Türkiye Sağlık Hizmeti ile İlişkili
-
-Enfeksiyonlar (SHİE) Önleme ve Kontrol
-
-Programı 2025-2029
+Konu : Türkiye Sağlık Hizmeti ile İlişkili Enfeksiyonlar (SHİE) Önleme ve Kontrol Programı 2025-2029
 
 DAĞITIM YERLERİNE
 
@@ -50,7 +46,5 @@ Sağlık Hizmetleri Genel Müdürlüğüne
 Kamu Hastaneleri Genel Müdürlüğüne
 Sağlık Bilgi Sistemleri Genel Müdürlüğüne
 Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanlığına
-
 Tıpta Uzmanlık Kurulu
-
 Yükseköğretim Kurulu Başkanlığına

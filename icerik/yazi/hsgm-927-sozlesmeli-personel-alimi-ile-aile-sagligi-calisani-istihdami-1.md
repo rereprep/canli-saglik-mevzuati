@@ -11,13 +11,13 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-HSGM GENEL MÜDÜR YARDIMCILIĞI 4
-
-BAŞKANLIĞI
-
 T.C.
 
+SAĞLIK BAKANLIĞI
+
 Halk Sağlığı Genel Müdürlüğü
+
+Sayı : E-99858683-010.99-277824917 13.06.2025
 
 Konu : Sözleşmeli Personel Alımı İle Aile Sağlığı
 

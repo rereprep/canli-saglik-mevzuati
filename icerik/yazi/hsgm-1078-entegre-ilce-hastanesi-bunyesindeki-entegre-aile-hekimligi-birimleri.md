@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-99858683-045.01-268208136 12.02.2025
 
-Konu : Entegre İlçe Hastanesi Bünyesindeki
-
-Entegre Aile Hekimliği Birimleri
+Konu : Entegre İlçe Hastanesi Bünyesindeki Entegre Aile Hekimliği Birimleri
 
 DAĞITIM YERLERİNE
 

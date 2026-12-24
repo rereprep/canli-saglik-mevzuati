@@ -34,7 +34,7 @@ Mezkûr Kanunun “sağlık gözetimi” başlıklı 15 inci maddesinin gereği 
 
 1) İş sağlığı hizmetleri kapsamında sağlık gözetimi amaçlı tıbbi tetkikler ve röntgen hizmetleri il sağlık müdürlüğünce izin verilen gezici İSG araçları kullanılarak yapılabilir. Gezici İSG hizmetleri; mezkûr Kanun kapsamında İSG hizmeti vermeye yetkili işyeri sağlık ve güvenlik birimi (İSGB) ile ortak sağlık ve güvenlik birimi (OSGB) tarafından sunulur. İSGB ve OSGB’ler bu hizmeti Sağlık Bakanlığınca ruhsatlandırılmış sağlık kurum ve kuruluşlarından hizmet alımı yöntemiyle de sunabilirler. Gezici İSG araçları başka kişi ve kurum/kuruluşlar tarafından kullanılamaz.
 
-2) Gezici İSG aracı, yukarıda belirtilen yetkilendirilmiş kurum ve kuruluşlar bünyesinde iş sağlığı hizmetlerinde tetkik ve numune taşıma amaçlı kullanılır. Gezici İSG araçları ile alınan numunelerin analizleri 09/10/2013 tarihli ve 28790 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Tıbbi Laboratuvar Yönetmeliği hükümleri uyarınca Sağlık Bakanlığınca ruhsatlandırılmış tıbbi laboratuvarlarda yapılabilir. İSGB ve OSGB’lerde mezkûr Yönetmelik ekinde yer alan ek-9’da belirtilen tetkikler Yönetmelikte belirtilen basit hizmet laboratuvarı şartlarının karşılanması kaydıyla yapılabilir. Bu laboratuvarlarda gezici İSG araçları ile alınan numunelerin analizleri yapılabilir.
+2) Gezici İSG aracı, yukarıda belirtilen yetkilendirilmiş kurum ve kuruluşlar bünyesinde iş sağlığı hizmetlerinde tetkik ve numune taşıma amaçlı kullanılır. Gezici İSG araçları ile alınan numunelerin analizleri 09/10/2013 tarihli ve 28790 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Tıbbi Laboratuvar Yönetmeliği hükümleri uyarınca Sağlık Bakanlığınca ruhsatlandırılmış tıbbi laboratuvarlarda yapılabilir. İSGB ve OSGB’lerde mezkur Yönetmelik ekinde yer alan ek-9’da belirtilen tetkikler Yönetmelikte belirtilen basit hizmet laboratuvarı şartlarının karşılanması kaydıyla yapılabilir. Bu laboratuvarlarda gezici İSG araçları ile alınan numunelerin analizleri yapılabilir.
 
 3) Çalışanların sağlık gözetimine esas olan tetkiklerin iş yeri ortamında, gezici İSG aracı ile yapılabilmesi için bu Genelgede belirlenen kurallara uygun olarak halk sağlığı müdürlüğünün görüşü alınarak, il sağlık müdürlüklerince gezici İSG araçlarına kullanım amacı belirtilmek suretiyle Ek-1 de yer alan izin belgesi düzenlenerek faaliyetine izin verilecektir. Gezici İSG araçları, izin belgesinde belirtilen kullanım amacı dışında kullanılamaz. İl sağlık müdürlüklerince izin belgesi düzenlenmeyen araçlar sağlık gözetimi amaçlı tıbbi tetkik ve röntgen hizmeti sunamaz.
 
@@ -48,7 +48,7 @@ Mezkûr Kanunun “sağlık gözetimi” başlıklı 15 inci maddesinin gereği 
 
 8) Bu Genelge kapsamında, basit laboratuvar tetkikleri ile direkt röntgen grafisi, endüstriyel tarama işitme testleri, solunum fonksiyon testleri ve biyolojik numune (kan, idrar, gaita, burun ve boğaz sürüntüsü ve benzeri) alma işlemleri işyeri hekimlerinin sorumluluğunda ilgili sağlık meslek mensubu tarafından yapılır ve işyeri hekimi tarafından değerlendirilebilir. İşyeri hekimi tarafından işe giriş ve periyodik muayene formuna değerlendirme sonucu yazılır ancak raporlama yapılamaz.
 
-9) Bu Genelgede yer almayan tetkiklerin yapıldığının tespiti halinde 992 sayılı Seriri Taharriyat ve Tahlilat Yapılan ve Masli Teamüller Aranılan Umuma Mahsus Bakteriyoloji ve Kimya Laboratuvarları Kanunu ile 3153 sayılı Radyoloji, Radyom ve Elektrikle Tedavi ve Diğer Fizyoterapi Müesseseleri Hakkında Kanun hükümleri kapsamında işlem yapılması gerekmektedir. İSGB’lerde yerleşik şekilde röntgen hizmetlerinin verilmesi istendiğinde, röntgen cihazlarının kurulması ve kullanılması için TAEK ve Sağlık Bakanlığından 19/4/1937 tarih ve 3153 sayılı Radyoloji, Radyom ve Elektrikle Tedavi ve Diğer Fizyoterapi Müesseseleri Hakkında Kanun kapsamında izin alınması gerekmektedir.
+9) Bu Genelgede yer almayan tetkiklerin yapıldığının tespiti halinde 992 sayılı Seriri Taharriyat ve Tahlilat Yapılan ve Masli Teamüller Aranılan Umuma Mahsus Bakteriyoloji ve Kimya Laboratuvarları Kanunu ile 3153 sayılı Radyoloji, Radiyom ve Elektrikle Tedavi ve Diğer Fizyoterapi Müesseseleri Hakkında Kanun hükümleri kapsamında işlem yapılması gerekmektedir. İSGB’lerde yerleşik şekilde röntgen hizmetlerinin verilmesi istendiğinde, röntgen cihazlarının kurulması ve kullanılması için TAEK ve Sağlık Bakanlığından 19/4/1937 tarih ve 3153 sayılı Radiyoloji, Radiyom ve Elektrikle Tedavi ve Diğer Fizyoterapi Müesseseleri Hakkında Kanun kapsamında izin alınması gerekmektedir.
 
 10) Bu Genelge ile yetkilendirilmiş kurum ve kuruluşlarda bu Genelgede yer almayan ve yetki aşımı niteliğindeki laboratuvar ve radyolojik tetkiklerin yapılıp yapılmadığının il sağlık müdürlükleri ve halk sağlığı müdürlüğü tarafından koordineli olarak en az yılda bir denetlenmesi, mevzuata aykırı işlemlerin tespiti halinde bu işlemlerin durdurulması ve ilgili Kanun hükümleri kapsamında işlem yapılması gerekmektedir.
 
@@ -140,10 +140,6 @@ b) Donanım standartları ve teknik özellikleri: Endüstriyel tarama işitme te
 
 Sessiz kabin ve odyometrelerin kalibrasyonu, cihazın yetkili servisleri tarafından yapılıp raporlanmalıdır. Kalibrasyon işlemi uluslararası standartlar ile belirlenen kriterlere ve üretici tarafından belirlenen kriterlere göre yapılmalıdır. Odyometrelerin altı ayda bir, sessiz kabinlerin ise yılda bir defa kalibrasyonu yapılmalıdır. Ekipmana, kullanım sıklığına göre günlük veya haftalık olarak teknik ve hijyenik bakım yapılmalıdır.
 
-T.C.
-**SAĞLIK BAKANLIĞI**
-Sağlık Hizmetleri Genel Müdürlüğü
-
 c) İşitme tarama testinin yapılacağı odanın standartları:
 1. İşitme koruma amacıyla yapılan hava yolu tarama İşitme testinin yapılacağı Araç kabini veya oda; tarama testini yapacak olan sağlık personelinin bulunacağı alanı, tarama testi yapılacak olan çalışanın bulanacağı sessiz kabin alanı veya testin uygulandığı çalışanın bulunduğu alan ve gerekli ekipmana ayrılmış olan toplam alanı ifade eder ve en az 4.0 metrekare olmalıdır.
 2. İşitme tarama testinin yapılacağı oda veya sessiz kabin alanındaki ortam gürültüsü 30 dB. den düşük olmalıdır.
@@ -161,6 +157,20 @@ b) Donanım standartları ve teknik özellikleri: Spirometre cihazı uluslararas
 • Zaman : > 15 sn (3)
 c) Gerekli personel ve niteliği: Solunum fonksiyon testleri sağlık meslek mensupları tarafından yapılır.
 ç) Sonuçların değerlendirilmesi: Test sonuçları göğüs hastalıkları uzmanı, iş ve meslek hastalıkları uzmanı ya da spirometri eğitimini tamamlamış işyeri hekimi tarafından değerlendirilebilir.
+
+4) Numune alma ve laboratuvar tetkikleri
+a) Kapsamı: Gezici İSG araçlarında 09/10/2013 tarihli ve 28790 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Tıbbi Laboratuvarlar Yönetmeliği hükümlerine uygunluğunu sağlamak kaydı ile temel/basit laboratuvar tetkikleri için numune alımı ile işyerinde Tıbbi Laboratuvarlar Yönetmeliğinde muayenehanede yapılabileceği belirtilen tetkikler yapılabilir. Çalışanların sağlık gözetimi kapsamında yapılması gereken biyokimya, hematoloji, mikrobiyoloji ve toksikolojik testleri esnasında gerekli olan numunelerin alınmasını kapsar. Toksikoloji testleri için alınan numunelerin tetkikleri Bakanlıkça ruhsatlandırılmış tıbbi laboratuvarlarda yapılabilir.
+b) Donanım standartları ve teknik özellikleri: 09/10/2013 tarih ve 28790 sayılı Resmi Gazete'de yayımlanan Tıbbi Laboratuvarlar Yönetmeliği hükümlerine uygunluğunu sağlamak kaydı ile numuneler transfer edilir. Numunelerden santrifüj edilmesi gerekenlerin santrifüj işlemi taşınma öncesinde tamamlanmış olmalıdır. Uygun koşullarda ve uygun ısıda taşınması sağlanacak gerekli donanım sağlanacak şekilde soğuk zincirin sağlanması için numune taşıma kapları ve buzdolabı bulunmalı ve numunelerin taşınma esnasında zarar görmesini engelleyecek uygun taşıma kapları bulundurulmalıdır. Taşıma esnasındaki ısı takip edilerek kayıt altına alınır. Tüm bu işlemler işyeri hekimi sorumluluğunda yapılır.
+c) Gerekli personel ve niteliği: Laboratuvar teknisyeni/teknikeri, ebe, hemşire, sağlık memuru unvanlı sağlık mensuplarından biri bulundurulur.
+ç) Sonuçların değerlendirilmesi: Laboratuvar teknisyeni/teknikeri tarafından çalışılan test sonuçları işyeri hekimi tarafından değerlendirilir. Tıbbi Laboratuvarlar Yönetmeliğine göre uzman/uzman hekim tarafından raporlanması gereken testlerin sonuçları Bakanlıkça ruhsatlandırılmış tıbbi laboratuvarda görev yapan ilgili uzman/uzman hekim tarafından onaylanarak işyeri hekimine verilir.
+1593 sayılı Kanun kapsamındaki muayeneye esas laboratuvar tetkiklerinin yapılması amacıyla numunelerin Bakanlığımızca izin verilen gezici İSG araçları ile kamu kurum ve kuruluşlarına bağlı sağlık tesisleri ve Bakanlığımızca ruhsatlandırılmış özel sağlık kuruluşları bünyesinde bulunan 992 sayılı Seriri Taharriyat ve Tahlilat Yapılan ve Masli Teamüller Aranılan Umuma Mahsus Bakteriyoloji ve Kimya Laboratuvarları Kanunu kapsamında ruhsatlandırılmış tıbbi laboratuvarlara Tıbbi Laboratuvarlar Yönetmeliği hükümlerine uygun olarak transferi sağlanır. Sonuçlar bu kurallara göre tetkikin çalışıldığı laboratuvar sorumlu hekimince onaylanarak teslim edilir.
+d) Kayıt işlemleri: Numuneler etiketlenmiş ve numunelerin kimliklendirilmesi için gerekli bilgiler (numunenin kime ait olduğu, kim tarafından alındığı, numune alınma, laboratuvar teslim ve işlem saat ve tarih bilgileri, numune türü vb.) kayıt altına alınmış olmalıdır.
+
+Bilgilerini ve 6331 sayılı Kanun kapsamında işyeri hekimleri tarafından verilecek sağlık gözetimi kapsamında yapılması gereken tıbbi tetkik hizmetlerinin gezici İSG araçları ile verilmesine yönelik iş ve işlemlerin bu Genelge kapsamında yürütülmesi hususunda gereğini rica ederim.
+
+Prof. Dr. Eyüp GÜMÜŞ
+Bakan a.
+Müsteşar
 
 Ekler:
 1) Gezici İSG Aracı İzin Belgesi
@@ -238,17 +248,3 @@ Adresi:
 Yukarıda adı ve soyadı belirtilen sağlık meslek mensubunun gezici İSG aracında çalışması uygun görülmüştür.
 
 İl Sağlık Müdürü
-
-4) Numune alma ve laboratuvar tetkikleri
-a) Kapsamı: Gezici İSG araçlarında 09/10/2013 tarihli ve 28790 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Tıbbi Laboratuvarlar Yönetmeliği hükümlerine uygunluğunu sağlamak kaydı ile temel/basit laboratuvar tetkikleri için numune alımı ile işyerinde Tıbbi Laboratuvarlar Yönetmeliğinde muayenehanede yapılabileceği belirtilen tetkikler yapılabilir. Çalışanların sağlık gözetimi kapsamında yapılması gereken biyokimya, hematoloji, mikrobiyoloji ve toksikolojik testleri esnasında gerekli olan numunelerin alınmasını kapsar. Toksikoloji testleri için alınan numunelerin tetkikleri Bakanlıkça ruhsatlandırılmış tıbbi laboratuvarlarda yapılabilir.
-b) Donanım standartları ve teknik özellikleri: 09/10/2013 tarih ve 28790 sayılı Resmi Gazete'de yayımlanan Tıbbi Laboratuvarlar Yönetmeliği hükümlerine uygunluğunu sağlamak kaydı ile numuneler transfer edilir. Numunelerden santrifüj edilmesi gerekenlerin santrifüj işlemi taşıma öncesinde tamamlanmış olmalıdır. Uygun koşullarda ve uygun ısıda taşınması sağlanacak gerekli donanım sağlanacak şekilde soğuk zincirin sağlanması için numune taşıma kapları ve buzdolabı bulunmalı ve numunelerin taşıma esnasında zarar görmesini engelleyecek uygun taşıma kapları bulundurulmalıdır. Taşıma esnasındaki ısı takip edilerek kayıt altına alınır. Tüm bu işlemler işyeri hekimi sorumluluğunda yapılır.
-c) Gerekli personel ve niteliği: Laboratuvar teknisyeni/teknikeri, ebe, hemşire, sağlık memuru unvanlı sağlık mensuplarından biri bulundurulur.
-ç) Sonuçların değerlendirilmesi: Laboratuvar teknisyeni/teknikeri tarafından çalışılan test sonuçları işyeri hekimi tarafından değerlendirilir. Tıbbi Laboratuvarlar Yönetmeliğine göre uzman/uzman hekim tarafından raporlanması gereken testlerin sonuçları Bakanlıkça ruhsatlandırılmış tıbbi laboratuvarda görev yapan ilgili uzman/uzman hekim tarafından onaylanarak işyeri hekimine verilir.
-1593 sayılı Kanun kapsamındaki muayeneye esas laboratuvar tetkiklerinin yapılması amacıyla numunelerin Bakanlığımızca izin verilen gezici İSG araçları ile kamu kurum ve kuruluşlarına bağlı sağlık tesisleri ve Bakanlığımızca ruhsatlandırılmış özel sağlık kuruluşları bünyesinde bulunan 992 sayılı Seriri Taharriyat ve Tahlilat Yapılan ve Masli Teamüller Aranılan Umuma Mahsus Bakteriyoloji ve Kimya Laboratuvarları Kanunu kapsamında ruhsatlandırılmış tıbbi laboratuvarlara Tıbbi Laboratuvarlar Yönetmeliği hükümlerine uygun olarak transferi sağlanır. Sonuçlar bu kurallara göre tetkikin çalışıldığı laboratuvar sorumlu hekimince onaylanarak teslim edilir.
-d) Kayıt işlemleri: Numuneler etiketlenmiş ve numunelerin kimliklendirilmesi için gerekli bilgiler (numunenin kime ait olduğu, kim tarafından alındığı, numune alınma, laboratuvar teslim ve işlem saat ve tarih bilgileri, numune türü vb.) kayıt altına alınmış olmalıdır.
-
-Bilgilerini ve 6331 sayılı Kanun kapsamında işyeri hekimleri tarafından verilecek sağlık gözetimi kapsamında yapılması gereken tıbbi tetkik hizmetlerinin gezici İSG araçları ile verilmesine yönelik iş ve işlemlerin bu Genelge kapsamında yürütülmesi hususunda gereğini rica ederim.
-
-Prof. Dr. Eyüp GÜMÜŞ
-Bakan a.
-Müsteşar

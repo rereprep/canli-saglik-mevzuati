@@ -19,15 +19,13 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-96867468-152.02-286127111 27.08.2025
 
-Konu : Türkiye Kronik Hava Yolu Hastalıkları
-
-Önleme ve Kontrol Programı 2025-2030
+Konu : Türkiye Kronik Hava Yolu Hastalıkları Önleme ve Kontrol Programı 2025-2030
 
 DAĞITIM YERLERİNE
 
 Kronik hava yolu hastalıklarının önlenmesi, erken tanısı ve tedavisine ilişkin standart yaklaşımların geliştirilmesi amacıyla hazırlanan Türkiye Hava Yolu Hastalıkları Önleme ve Kontrol Programı uygulamaya koyulmuş ve paydaşlarımızla koordineli olarak çalışmalara devam edilmektedir. Bu kapsamda 2018-2023 yıllarını kapsayan kontrol programı güncellenmiş olup hazırlanan kontrol programı (2025-2030) ekte gönderilmektedir.
 
-Söz konusu Kontrol Programı ayrıca Genel Müdürlüğümüz web sitesi https://hsgm.saglik.gov.tr/depo/birimler/kronik-hastaliklar-ve-yasli-sagligi- db/Dokumanlar/Kitaplar/Turkiye_KHYH_KontrolProgrami.pdf adresinde de yer almaktadır.
+Söz konusu Kontrol Programı ayrıca Genel Müdürlüğümüz web sitesi https://hsgm.saglik.gov.tr/depo/birimler/kronik-hastaliklar-ve-yasli-sagligi-db/Dokumanlar/Kitaplar/Turkiye_KHYH_KontrolProgrami.pdf adresinde de yer almaktadır.
 
 Bilgilerini ve gereğini rica ederim.
 

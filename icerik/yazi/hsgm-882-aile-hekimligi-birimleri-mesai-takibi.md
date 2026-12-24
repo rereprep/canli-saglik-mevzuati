@@ -2,6 +2,8 @@
 id: "hsgm-882-aile-hekimligi-birimleri-mesai-takibi"
 baslik: "Aile Hekimliği Birimleri Mesai Takibi"
 tur: "yazi"
+tarih: "2015-01-09"
+sayi: "2015.5734.14"
 birim: "Aile Hekimliği Eğitim ve İzleme Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/mesai_takibi.pdf"
@@ -9,9 +11,7 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-HALK SAĞLIĞI GENEL MÜDÜRLÜĞÜ
-
-HSGM AİLE HEKİMLİĞİ EĞİTİM VE İZLEME DAİRESİ BAŞKANLIĞI T.C.
+T.C.
 
 SAĞLIK BAKANLIĞI
 
@@ -42,5 +42,3 @@ Kurum Başkanı
 EK: 1 adet form
 
 DAĞITIM: 81 İl Valiliği
-
-Aile Hekimliği İzleme ve Değerlendirme Daire Başkanlığı Ayrıntılı bilgi için: S. DALDAL

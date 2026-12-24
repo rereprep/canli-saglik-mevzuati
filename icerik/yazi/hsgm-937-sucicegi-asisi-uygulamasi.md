@@ -1,7 +1,9 @@
 ---
 id: "hsgm-937-sucicegi-asisi-uygulamasi"
-baslik: "Suçiceği Aşısı Uygulaması"
+baslik: "Suçiçeği Aşısı Uygulaması"
 tur: "yazi"
+tarih: "2013-01-29"
+sayi: "21001706/131.02/9133"
 birim: "Aşı ile Önlenebilir Hastalıklar ve Bağışıklama Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Sucicegi_Asisi_Uygulamasi.pdf"
@@ -119,15 +121,7 @@ Konu: Suçiçeği Aşısı
 - Orta derecede ya da ciddi akut hastalık,
 - Yakın zamanda kan ve kan ürünü almış olma
 
-T.C.
-SAĞLIK BAKANLIĞI
-Türkiye Halk Sağlığı Kurumu
-
-Sayı : B.10.1.HSK.0.13.00.00
-Konu: Suçiçeği Aşısı
-      Uygulaması
-
-Aşı uygulamasından sonra 6 hafta süresince salisilat kullanımından kaçınılmalıdır.
+Aşı uygulanmasından sonra 6 hafta süresince salisilat kullanımından kaçınılmalıdır.
 
 **Çocukluk Dönemi Aşılama Takvimi**
 
@@ -139,21 +133,21 @@ A) **Okul Öncesi Aşılamalar:**
 - 4. Ayın bitiminde — DaBT-İPA-Hib-2, KPA-2
 - 6. Ayın bitiminde — DaBT-İPA-Hib-3, OPA, Hep B-3, KPA-3
 - 12. Ayın bitiminde — KKK, KPA-R, Suçiçeği
-- 18. Ayın bitiminde — DaBT-İPA-Hib-R, OPA, Hep A-1
+- 18. Ayın bitiminde — DaBT-İPA-Hib-R, OPA, Hep A-1 (DaBT-İPA-Hib-3’den 1 yıl sonra)
 - 24. Ayın bitiminde — Hep A-2 (Hep A-1’den en az 6 ay sonra)
 
 B) **Okul Aşılamaları:**
 
-- İlköğretim 1. sınıfa — KKK-R, DaBT-İPA-R
-- İlköğretim 8. sınıfa — Td
+- İlköğretim 1. sınıfta — KKK-R, DaBT-İPA-R
+- İlköğretim 8. sınıfta — Td
 
 **Çocukluk** Dönemi Aşılama Takvimi
 
 | Aşı | Doğumda | 1.ayın sonu | 2.ayın sonu | 4.ayın sonu | 6.ayın sonu | 12. ayın sonu | 18. ayın sonu | 24. ayın sonu | İlköğretim 1.sınıf | İlköğretim 8. sınıf |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Hep-B | I | II |  |  | III |  |  |  |  |  |
-| DaBT-İPA-Hib |  |  | I | II | III |  | R |  |  |  |
 | BCG |  |  | I |  |  |  |  |  |  |  |
+| DaBT-İPA-Hib |  |  | I | II | III |  | R |  |  |  |
 | KPA |  |  | I | II | III | R |  |  |  |  |
 | KKK |  |  |  |  |  | I |  |  | R |  |
 | DaBT-İPA |  |  |  |  |  |  |  |  | R |  |
@@ -166,15 +160,6 @@ Hep-B: Hepatit B Aşısı
 BCG: Bacille Calmette-Guerin Aşısı
 DaBT-İPA-Hib: Difteri, aselüler Boğmaca, Tetanoz, İnaktif Polio, Hemofilus influenza tip b Aşısı <i>(Beşli</i> Karma Aşı)
 KKK: Kızamık, Kızamıkçık, Kabakulak Aşısı
-
-T.C.
-SAĞLIK BAKANLIĞI
-Türkiye Halk Sağlığı Kurumu
-
-Sayı : B.10.1.HSK.0.13.00.00
-Konu: Suçiçeği Aşısı
-      Uygulaması
-
 DaBT-İPA: Difteri, aselüler Boğmaca, Tetanoz, İnaktif Polio Aşısı (Dörtlü Karma Aşı)
 OPA: Oral Polio Aşısı
 Td: Erişkin Tipi Difteri-Tetanoz Aşısı

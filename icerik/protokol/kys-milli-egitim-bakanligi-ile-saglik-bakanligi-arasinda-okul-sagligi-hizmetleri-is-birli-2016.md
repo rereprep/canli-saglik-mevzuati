@@ -18,7 +18,9 @@ Mayıs - 2016
 
 #### Taraflar
 
-**Madde 1-** Bu Protokolün tarafları Millî Eğitim Bakanlığı ile Sağlık Bakanlığı’dır. Tarafların her türlü tebligat ve haberleşme adresleri aşağıdaki gibidir.
+**Madde 1-** Bu Protokolün tarafları Millî Eğitim Bakanlığı ile Sağlık Bakanlığı’dır.
+
+Tarafların her türlü tebligat ve haberleşme adresleri aşağıdaki gibidir.
 
 a) Millî Eğitim Bakanlığı Meslekî ve Teknik Eğitim Genel Müdürlüğü
 Adres: Atatürk Bulvarı No: 98 Bakanlıklar/ANKARA
@@ -158,7 +160,9 @@ ifade eder.
 
 7-2.9. Okul sağlığı çalışmalarının yürütülmesi ile ilgili gerekli mevzuatı SB ile istişare ederek hazırlamak,
 
-7-2.10. Ailelerin okul sağlığı çalışmalarına aktif katılımını ve bilgilendirilmelerini sağlamak, okulların yerel yönetimler, sivil toplum kuruluşları, üniversiteler vb. kurumlar ile iletişim içinde çalışmalarını sağlamak,
+7-2.10. Ailelerin okul sağlığı çalışmalarına aktif katılımını ve bilgilendirilmelerini sağlamak,
+
+Okulların, yerel yönetimler, sivil toplum kuruluşları, üniversiteler vb. kurumlar ile iletişim içinde çalışmalarını sağlamak,
 
 7-2.11. Öğretmen ve tüm okul çalışanlarının sağlığın korunması, teşviki ve geliştirilmesi ile ilişkili düzenli hizmet içi eğitimleri almalarını sağlamak, bu hususta SB’nin görüş ve desteğini almak,
 

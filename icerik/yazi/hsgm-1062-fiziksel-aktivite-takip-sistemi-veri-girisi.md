@@ -19,9 +19,7 @@ DAĞITIM YERLERİNE
 
 İlgi : 03.07.2020 tarihli ve 323 sayılı yazı.
 
-Bakanlığımızca uygulanmakta olan ''Obezite İle Mücadele ve Fiziksel Aktivite Eylem Planı'' kapsamında, fiziksel aktivite ile ilgili düzenlemelerin takibi için Halk Sağlığı Yönetim Sistemi üzerinde oluşturulan “Fiziksel Aktivite Takip Sistemi Modülü”ne ilinize ait verilerin işlenmesi gerekmektedir.
-
-İlgi yazıda belirtildiği gibi aralık ve haziran aylarında olmak üzere yılda iki kez güncellenmesi hususunda;
+Bakanlığımızca uygulanmakta olan ''Obezite İle Mücadele ve Fiziksel Aktivite Eylem Planı'' kapsamında, fiziksel aktivite ile ilgili düzenlemelerin takibi için Halk Sağlığı Yönetim Sistemi üzerinde oluşturulan “Fiziksel Aktivite Takip Sistemi Modülü”ne ilinize ait verilerin işlenmesi gerekmektedir. İlgi yazıda belirtildiği gibi aralık ve haziran aylarında olmak üzere yılda iki kez güncellenmesi hususunda;
 
 Bilgilerinizi ve gereğini rica ederim.
 

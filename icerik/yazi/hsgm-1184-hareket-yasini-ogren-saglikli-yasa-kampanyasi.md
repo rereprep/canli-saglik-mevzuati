@@ -15,9 +15,11 @@ T.C.
 
 SAĞLIK BAKANLIĞI
 
-Sayı : E-82792155-323-316500235 05.06.2026 Konu : “Hareket Yaşını Öğren, Sağlıklı Yaşa”
+Halk Sağlığı Genel Müdürlüğü
 
-Kampanyası
+Sayı : E-82792155-323-316500235 05.06.2026
+
+Konu : “Hareket Yaşını Öğren, Sağlıklı Yaşa” Kampanyası
 
 DAĞITIM YERLERİNE
 
@@ -29,7 +31,11 @@ Farkındalığa ek olarak Sağlıklı Hayat Merkezleri ve sunulan hizmetlerin bi
 
 2) Kampanya dahilinde; 10 Haziran-10 Temmuz 2026 tarihleri arasında, haftanın tüm günlerinde, sahada görünür ve etkin şekilde; özellikle millet bahçeleri, büyük parklar, kent meydanları, alışveriş merkezleri, pazar yerleri, kamu ve özel kurum ve kuruluşları, üniversite kampüsleri gibi vatandaşların yoğun olduğu alanlarda stantlar kurulup farkındalığın artırılması hedeflenerek uygulama yapılması,
 
-3) Kurulacak stantlarda https://transfer.saglik.gov.tr/index.php/s/WsEnZSLnPtZAzqD bağlantısında yer alan afiş ve pankartın kullanılması ve Kampanyaya ilişkin tüm detayları içeren ve Ek-2’de yer alan Uygulama Kılavuzunda belirtilen araç-gereç ve sarf malzemelerinin bulundurulması, 4) https://transfer.saglik.gov.tr/index.php/s/WsEnZSLnPtZAzqD bağlantısında yer alan “Ölçüm Bilgi Kartı”nın çıktısı alınarak kullanılması, ölçümü yapılan kişilerin ölçüm verileri “Ölçüm Bilgi Kartı”na yazılarak vatandaşlara verilmesi, hizmet alınabilecek yerlerin adreslerinin kart üzerindeki Karekod’da bulunduğu bilgisinin sözel olarak iletilmesi ve kişilerin fiziksel aktivite hizmeti alabileceği Sağlıklı Hayat Merkezlerine yönlendirilmeleri, 5) Vatandaşların yönlendirildiği merkezlerde karşılanması ve gerekli hizmetin sağlanması için hazırlıkların yapılması,
+3) Kurulacak stantlarda https://transfer.saglik.gov.tr/index.php/s/WsEnZSLnPtZAzqD bağlantısında yer alan afiş ve pankartın kullanılması ve Kampanyaya ilişkin tüm detayları içeren ve Ek-2’de yer alan Uygulama Kılavuzunda belirtilen araç-gereç ve sarf malzemelerinin bulundurulması,
+
+4) https://transfer.saglik.gov.tr/index.php/s/WsEnZSLnPtZAzqD bağlantısında yer alan “Ölçüm Bilgi Kartı”nın çıktısı alınarak kullanılması, ölçümü yapılan kişilerin ölçüm verileri “Ölçüm Bilgi Kartı”na yazılarak vatandaşlara verilmesi, hizmet alınabilecek yerlerin adreslerinin kart üzerindeki Karekod’da bulunduğu bilgisinin sözel olarak iletilmesi ve kişilerin fiziksel aktivite hizmeti alabileceği Sağlıklı Hayat Merkezlerine yönlendirilmeleri,
+
+5) Vatandaşların yönlendirildiği merkezlerde karşılanması ve gerekli hizmetin sağlanması için hazırlıkların yapılması,
 
 6) Ölçüm bilgilerinin ekipler tarafından “Veri Toplama Formu”na (Ek-3) kaydedilmesi; her hafta pazartesi günü 16.00’ya kadar, bir önceki gün akşamına kadar toplanan tüm ile ait birleştirilmiş haftalık ölçüm verilerinin, aynı form kullanılarak, beslenme@saglik.gov.tr e-posta adresine iletilmesi hususunda;
 

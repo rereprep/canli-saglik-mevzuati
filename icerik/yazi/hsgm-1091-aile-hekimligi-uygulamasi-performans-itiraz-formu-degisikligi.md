@@ -3,6 +3,7 @@ id: "hsgm-1091-aile-hekimligi-uygulamasi-performans-itiraz-formu-degisikligi"
 baslik: "Aile Hekimliği Uygulaması Performans İtiraz Formu Değişikliği"
 tur: "yazi"
 tarih: "2025-05-14"
+sayi: "E-19831278-045.03-276103470"
 birim: "Aile Hekimliği Eğitim ve İzleme Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Aile_Hekimligi_Uygulamasi_Performans_Itiraz_Formu_Degisikligi.pdf"
@@ -10,13 +11,15 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
 **SAĞLIK BAKANLIĞI**
 
 **Halk Sağlığı Genel Müdürlüğü**
 
-Sayı : 19831278/045.03
+Sayı : 19831278/045.03 14.05.2025
 
-Konu : Aile Hekimliği Uygulaması Performans İtiraz Formu Değişikliği 14.05.2025
+Konu : Aile Hekimliği Uygulaması Performans İtiraz Formu Değişikliği
 
 **…………….VALİLİĞİNE**
 

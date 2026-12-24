@@ -14,9 +14,6 @@ ayri: true
 
 ### TÜRKİYE HALK SAĞLIĞI KURUMU İLE ACİL SAĞLIK HİZMETLERİ GENEL MÜDÜRLÜĞÜ ARASINDA ORTAK İŞBİRLİĞİ PROTOKOLÜ
 
-### BİRİNCİ BÖLÜM
-Genel Hükümler
-
 #### 1. Taraflar
 
 1.1. Acil Sağlık Hizmetleri Genel Müdürlüğü
@@ -53,8 +50,7 @@ Bu protokol kapsamında:
 
 şeklinde ifade edilecektir.
 
-### İKİNCİ BÖLÜM
-B2 Tipi Acil Yardım İstasyonları İle İlgili Usul Ve Esaslar
+#### 4. B2 Tipi Acil Yardım İstasyonları İle İlgili Usul Ve Esaslar
 
 #### 4.1. Tanım
 
@@ -106,9 +102,6 @@ Sağlık personeli ve sürücü olmak üzere üç (3) kişiden oluşur. Sürüc�
 
 4.7.9. Yemek: Halk Sağlığı Müdürlüğü tarafından karşılanacaktır.
 
-### ÜÇÜNCÜ BÖLÜM
-Sorumluluklar
-
 #### 5. Sorumluluklar
 
 5.1. Bu protokolün yürütülmesinden ASHGM adına İl Sağlık Müdürlükleri, THSK adına Halk Sağlığı Müdürlükleri sorumlu olacaktır.
@@ -141,9 +134,6 @@ Sorumluluklar
 
 5.15. İstasyonlarda görevlendirilen personelin eğitim ve denetimleri Acil Sağlık Hizmetleri Şube Müdürlüğü ve İl Ambulans Servisi Başhekimliği tarafından yapılacaktır.
 
-### DÖRDÜNCÜ BÖLÜM
-A Tipi İstasyonların Konuşlanması
-
 #### 6. Halk Sağlığı Müdürlüğüne Ait Hizmet Binaları İçerisinde Bulunan A Tipi İstasyonların Konuşlanması İle İlgili Usul Ve Esaslar
 
 6.1. Ambulansların sevk ve idaresi, İl Sağlık Müdürlüğü adına Sağlık Komuta Merkezi tarafından yapılacaktır. Görev tanımı dışında kullandırılmayacaktır.
@@ -162,9 +152,7 @@ A Tipi İstasyonların Konuşlanması
 
 6.8. Halk Sağlığı Müdürlüğü, istasyon ve personeli ile ilgili taleplerini doğrudan İl Sağlık Müdürlüğüne bildirecektir.
 
-#### 7. Yürürlük ve Uyuşmazlıkların Çözümü
-
-İş bu protokol yedi (7) maddeden ibaret olup, ASHGM ve THSK tarafından imzalanmasına müteakip yürürlüğe girecek ve uyuşmazlıklar onay makamlarınca görevlendirilecek yetkililerce çözümlenecektir. Söz konusu protokolün feshi durumunda en geç 4 (dört) ay öncesinden ilgili tarafların bilgilendirilmesi gerekmektedir.
+7. İş bu protokol yedi (7) maddeden ibaret olup, ASHGM ve THSK tarafından imzalanmasına müteakip yürürlüğe girecek ve uyuşmazlıklar onay makamlarınca görevlendirilecek yetkililerce çözümlenecektir. Söz konusu protokolün feshi durumunda en geç 4 (dört) ay öncesinden ilgili tarafların bilgilendirilmesi gerekmektedir.
 
 Acil Sağlık Hizmetleri Genel Müdürlüğü
 Doç. Dr. Osman Arıkan NACAR

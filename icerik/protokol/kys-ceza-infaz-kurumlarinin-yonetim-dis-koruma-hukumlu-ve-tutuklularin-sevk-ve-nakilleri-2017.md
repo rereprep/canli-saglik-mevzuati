@@ -270,7 +270,7 @@ Hükümlü ve Tutukluların Muayene ve Tedavileri
 **MADDE 49 –** (1) Ceza infaz kurumları kampüslerinde, bu Protokolde yer almayan konular için, ortak olarak hazırlanan yönetim ve işletim planlarında bulunan hükümler uygulanır.
 
 #### Adliyelerde hükümlü ve tutuklular için özel bölüm yapılması
-**MADDE 50 –** (1) Duruşmalar için bekletilen hükümlü ve tutukluların korunmalarını sağlamak amacıyla ve bütçe imkânları da dikkate alınarak büyükşehirlerden başlamak üzere adliyelerde; kadın, erkek ve gerekiyorsa çocuk hükümlü ve tutuklular için ayrı ayrı tuvaletli/pencereli ve muhafazalı odalar inşa edilir.
+**MADDE 50 –** (1) Duruşmalar için bekletilen hükümlü ve tutukluların korunmalarını sağlamak amacıyla ve bütçe imkânları da dikkate alınarak büyükşehirlerden başlamak üzere adliyelerde; kadın, erkek ve gerekiyorsa çocuk hükümlü ve tutuklular için ayrı ayrı tuvaletli, pencereli ve muhafazalı odalar inşa edilir.
 
 #### Açık ceza infaz kurumlarında jandarmanın görevi
 **MADDE 51 –** (1) Jandarma, Cumhuriyet başsavcılıklarından talep gelmedikçe, açık ceza infaz kurumları ile çocuk eğitim evlerinde görev ifa etmez. Ancak yardım talep edilmesi durumunda verilen görevi yerine getirir.

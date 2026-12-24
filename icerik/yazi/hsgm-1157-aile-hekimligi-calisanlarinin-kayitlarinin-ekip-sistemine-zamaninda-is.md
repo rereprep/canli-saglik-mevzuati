@@ -11,13 +11,23 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-T.C. SAĞLIK BAKANLIĞI Halk Sağlığı Genel Müdürlüğü
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Halk Sağlığı Genel Müdürlüğü
 
 Sayı: E-99858683-010.07-304428737 10.02.2026
 
 Konu: Aile Hekimliği Çalışanlarının Kayıtlarının EKİP Sistemine Zamanında İşlenmesi
 
-DAĞITIM YERLERİNE Aile hekimliği çalışanlarının sözleşme, görevlendirme, vekaleten hizmet sunma işlemleri Müdürlüğünüzce EKİP üzerinden sözleşme ve görevlendirme ekranlarından ayrı ayrı yapılmakta olup, vekalet veren ve vekalet eden personelin işlemleri için de görevlendirme ekranında ek özellik eklenmiştir. SİNA, HYP, MBYS, MHRS, SB-AHBS, MELİS, vb Bakanlığımız sistemleri EKİP’te yer alan bu iki ekranı kaynak olarak görmekte olup, ekranlarda yer alan bilgileri anlık veya en geç günlük olarak güncellemektedir. Bu sayede sözleşmeli veya görevlendirmeli aile hekimliği çalışanları çalıştıkları günler için çalıştıkları aile hekimliği birimlerinin tüm yetkilerine sahip olmaktadır. Bu sayede aile hekimi ve aile sağlığı çalışanının birim ile bağı kurulmakta, birime kayıtlı kişilere hizmet sunulmakta ve e-Nabız’a veri gönderilebilmektedir. Bu konu çerçevesinde aile hekimliği çalışanlarından Bakanlığımıza görev yaptıkları aile hekimliği birimine ait bilgileri HYP, MHRS vb. sistemlerimiz üzerinden göremedikleri üzerine gelen talepler incelendiğinde; EKİP ekranlarına Müdürlükçe sözleşme bilgisinin zamanında işlenmediği, kısa süreli görevlendirme ve vekalet süreçlerinin ise hiç işlenmediği görülmüştür. Bahse konu bilgiler ödemeye veya hizmet puanına esas teşkil etmediği durumlarda personel hareketlerinin de işlenmesine imtina edildiği çıkarımına varıldığından tüm personel hareketlerinin ilgili ekranlara girilmesi gerekmektedir. Bu çerçevede EKİP’te yer alan ilgili ekrana ait kullanım kılavuzu EK’lerde yer almakta olup; aile hekimliği yerleştirme, personel sicil, aile hekimliği personelinin sözleşme, görevlendirme, vekalet süreçlerinde çalışan personele ve yöneticilere iletilmesi hususunda;
+DAĞITIM YERLERİNE
+
+Aile hekimliği çalışanlarının sözleşme, görevlendirme, vekaleten hizmet sunma işlemleri Müdürlüğünüzce EKİP üzerinden sözleşme ve görevlendirme ekranlarından ayrı ayrı yapılmakta olup, vekalet veren ve vekalet eden personelin işlemleri için de görevlendirme ekranında ek özellik eklenmiştir. SİNA, HYP, MBYS, MHRS, SB-AHBS, MELİS, vb Bakanlığımız sistemleri EKİP’te yer alan bu iki ekranı kaynak olarak görmekte olup, ekranlarda yer alan bilgileri anlık veya en geç günlük olarak güncellemektedir. Bu sayede sözleşmeli veya görevlendirmeli aile hekimliği çalışanları çalıştıkları günler için çalıştıkları aile hekimliği birimlerinin tüm yetkilerine sahip olmaktadır. Bu sayede aile hekimi ve aile sağlığı çalışanının birim ile bağı kurulmakta, birime kayıtlı kişilere hizmet sunulmakta ve e-Nabız’a veri gönderilebilmektedir.
+
+Bu konu çerçevesinde aile hekimliği çalışanlarından Bakanlığımıza görev yaptıkları aile hekimliği birimine ait bilgileri HYP, MHRS vb. sistemlerimiz üzerinden göremedikleri üzerine gelen talepler incelendiğinde; EKİP ekranlarına Müdürlükçe sözleşme bilgisinin zamanında işlenmediği, kısa süreli görevlendirme ve vekalet süreçlerinin ise hiç işlenmediği görülmüştür. Bahse konu bilgiler ödemeye veya hizmet puanına esas teşkil etmediği durumlarda personel hareketlerinin de işlenmesine imtina edildiği çıkarımına varıldığından tüm personel hareketlerinin ilgili ekranlara girilmesi gerekmektedir.
+
+Bu çerçevede EKİP’te yer alan ilgili ekrana ait kullanım kılavuzu EK’lerde yer almakta olup; aile hekimliği yerleştirme, personel sicil, aile hekimliği personelinin sözleşme, görevlendirme, vekalet süreçlerinde çalışan personele ve yöneticilere iletilmesi hususunda;
 
 Bilgilerini ve gereğini arz/rica ederim.
 

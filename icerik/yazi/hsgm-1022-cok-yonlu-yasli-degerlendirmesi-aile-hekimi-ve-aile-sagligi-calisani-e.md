@@ -31,9 +31,7 @@ Bilgilerinizi ve gereğini rica ederim.
 
 | Eğitimin Adı | Tarih ve Saati | Linki |
 |---|---|---|
-
 | Çok Yönlü Yaşlı Değerlendirmesi Aile Sağlığı Çalışanı Eğitimi | 31.07.2025 - 12.30 | https://www.youtube.com/live/dN-vDwAQWAU |
-
 | Çok Yönlü Yaşlı Değerlendirmesi Aile Hekimi Eğitimi | 01.08.2025 - 12.30 | https://www.youtube.com/live/meKoLjcfQeo |
 
 Uzm. Dr. Hamit Harun BAĞCI
@@ -56,9 +54,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Halk Sağlığı Genel Müdürlüğüne
 
-(Aile Hekimliği Uygulama ve Geliştirme Daire
-
-Başkanlığı)
+(Aile Hekimliği Uygulama ve Geliştirme Daire Başkanlığı)
 
 T.C.
 

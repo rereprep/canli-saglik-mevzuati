@@ -27,7 +27,7 @@ Talasemi laboratuvarlarının HSL bünyesine dahil edilmesiyle, ulusal kaynaklar
 
 HSL bünyesinde bulunan talasemi laboratuvar hizmetlerinin aynen devam etmesi, diğer hemoglobinopati tanı merkezleri içinde yer alan laboratuvar çalışmalarının biyokimya uzmanı olan illerimizde çalışan personel, cihaz ve ekipmanı ile birlikte halen yürütmekte oldukları iş ve işlemlerin HSL'ye devredilmesi ivedilikle gerekmektedir.
 
-Bu kapsamda; söz konusu yapılandırma işlemlerinin en geç 31.12.2014 tarihine kadar gerçekleştirilerek Başkanlığınıza bilgi verilmesi, THSK Merkez Teşkilatı ile yapılacak iletişimde, talasemi laboratuvar hizmetleri ve yapılandırma ile ilgili konularda Halk Sağlığı Laboratuvarları Daire Başkanlığı ile talasemi hizmetleri ile ilgili konularda Çocuk ve Ergen Sağlığı Daire Başkanlığı, ruhsatlandırma işlemleri ve mevzuat ile ilgili konularda ise Sağlık Hizmetleri Genel Müdürlüğü Özel Teşhis ve Tedavi Merkezleri Daire Başkanlığı ile koordinasyon sağlanması hususlarında;
+Bu kapsamda; söz konusu yapılandırma işlemlerinin en geç 31.12.2014 tarihine kadar gerçekleştirilerek Başkanlığımıza bilgi verilmesi, THSK Merkez Teşkilatı ile yapılacak iletişimde, talasemi laboratuvar hizmetleri ve yapılandırma ile ilgili konularda Halk Sağlığı Laboratuvarları Daire Başkanlığı ile talasemi hizmetleri ile ilgili konularda Çocuk ve Ergen Sağlığı Daire Başkanlığı, ruhsatlandırma işlemleri ve mevzuat ile ilgili konularda ise Sağlık Hizmetleri Genel Müdürlüğü Özel Teşhis ve Tedavi Merkezleri Daire Başkanlığı ile koordinasyon sağlanması hususlarında;
 
 Bilgilerini ve gereğini rica ederim.
 

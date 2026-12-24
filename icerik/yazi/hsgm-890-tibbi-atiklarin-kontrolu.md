@@ -19,7 +19,9 @@ Türkiye Halk Sağlığı Kurumu
 
 Sayı : 19831278
 
-Konu : Tıbbi Atıkların Kontrolü ………………..VALİLİĞİNE
+Konu : Tıbbi Atıkların Kontrolü
+
+………………..VALİLİĞİNE
 
 (Halk Sağlığı Müdürlüğü)
 
@@ -40,9 +42,3 @@ Bakan a.
 Kurum Başkan V.
 
 Dağıtım: 81 İl Halk Sağlığı Müdürlüğü
-
-Türkiye Halk Sağlığı Kurumu
-
-Aile Hekimliği İzleme ve Değerlendirme D.B.
-
-Ebe

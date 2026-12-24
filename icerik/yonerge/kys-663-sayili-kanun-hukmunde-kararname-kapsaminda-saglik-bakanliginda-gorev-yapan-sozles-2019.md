@@ -75,11 +75,15 @@ o) Tavan ek ödeme tutarı: Ek-1 sayılı tabloda yer alan tavan ek ödeme oranl
 
 p) TSİM: Temel Sağlık İstatistikleri Modülünü,
 
-r) Unvan katsayısı: Ek-2 sayılı tabloda yer alan katsayıyı, ifade eder.
+r) Unvan katsayısı: Ek-2 sayılı tabloda yer alan katsayıyı,
+
+ifade eder.
 
 ### İKİNCİ BÖLÜM
 
-#### Sözleşmeli Olarak Görev Yapan Personele Yapılacak Ek Ödemenin Tespitine İlişkin Usul ve Esaslar Temel esaslar
+Sözleşmeli Olarak Görev Yapan Personele Yapılacak Ek Ödemenin Tespitine İlişkin Usul ve Esaslar
+
+#### Temel esaslar
 
 **MADDE 4 –** (1) Sözleşmeli personelden İl Sağlık Müdürü, İlçe Sağlık Müdürü, Başkan, Başkan Yardımcısı, 112 İl Ambulans Servisi Başhekimi ve Uzman olarak istihdam edilen personele müdürlük döner sermaye bütçesinden, diğer sözleşmeli personele ise bağlı bulunduğu sağlık tesisinin döner sermaye bütçesinden ek ödeme yapılır.
 
@@ -103,23 +107,29 @@ r) Unvan katsayısı: Ek-2 sayılı tabloda yer alan katsayıyı, ifade eder.
 
 #### Müdürlük katsayısının hesaplanması
 
-**MADDE 5 –** (1) İl/ilçe grubu katsayısının %80’i ile il/ilçe bölge gelişmişlik katsayısının %20’sinin toplanması sureti ile müdürlük katsayısı tespit edilir. İl Sağlık Müdürlüğü katsayısı= (il grubu katsayısı X 0,80) + (il bölge gelişmişlik katsayısı
+**MADDE 5 –** (1) İl/ilçe grubu katsayısının %80’i ile il/ilçe bölge gelişmişlik katsayısının %20’sinin toplanması sureti ile müdürlük katsayısı tespit edilir.
 
-X 0,20)
+İl Sağlık Müdürlüğü katsayısı= (il grubu katsayısı X 0,80) + (il bölge gelişmişlik katsayısı X 0,20)
 
 İlçe Sağlık Müdürlüğü katsayısı= (ilçe grubu katsayısı X 0,80) + (ilçe bölge gelişmişlik katsayısı X 0,20)
 
 #### Sağlık tesisi katsayısının hesaplanması
 
-**MADDE 6 –** (1) Bakanlığa bağlı sağlık tesisleri için belirlenmiş olan hizmet sınıfı katsayısının % 40’ı, sağlık tesisi kalite katsayısının % 40’ı ile sağlık tesisi bölge gelişmişlik katsayısının %20’sinin toplanması sureti ile sağlık tesisi katsayısı tespit edilir. Sağlık Tesisi Katsayısı= (Hizmet sınıfı katsayısı X 0,40) + (Sağlık tesisi kalite katsayısı X 0,40) + (Sağlık tesisi bölge gelişmişlik katsayısı X 0,20)
+**MADDE 6 –** (1) Bakanlığa bağlı sağlık tesisleri için belirlenmiş olan hizmet sınıfı katsayısının % 40’ı, sağlık tesisi kalite katsayısının % 40’ı ile sağlık tesisi bölge gelişmişlik katsayısının %20’sinin toplanması sureti ile sağlık tesisi katsayısı tespit edilir.
 
-(2) Bakanlıkça oluşturulan elektronik sistemde puan bulunmadığı için sağlık tesisi kalite katsayısının belirlenemediği durumlarda sağlık tesisi katsayısı aşağıdaki şekilde hesaplanır. Sağlık Tesisi Katsayısı= (Hizmet sınıfı katsayısı X 0,80) + (Sağlık tesisi bölge gelişmişlik katsayısı X 0,20)
+Sağlık Tesisi Katsayısı= (Hizmet sınıfı katsayısı X 0,40) + (Sağlık tesisi kalite katsayısı X 0,40) + (Sağlık tesisi bölge gelişmişlik katsayısı X 0,20)
+
+(2) Bakanlıkça oluşturulan elektronik sistemde puan bulunmadığı için sağlık tesisi kalite katsayısının belirlenemediği durumlarda sağlık tesisi katsayısı aşağıdaki şekilde hesaplanır.
+
+Sağlık Tesisi Katsayısı= (Hizmet sınıfı katsayısı X 0,80) + (Sağlık tesisi bölge gelişmişlik katsayısı X 0,20)
 
 (3) İkinci ve üçüncü basamak sağlık tesislerinin hizmet sınıfı katsayısı aşağıdaki şekilde hesaplanır.
 
 a) Sağlık Tesisi Rol Katsayısı
 
-İlgili sağlık tesisinin, Bakanlık tarafından tescil edilen rol grubuna aşağıdaki tabloda karşılık gelen katsayı, o dönem için sağlık tesisi rol katsayısı olarak esas alınır. Rol Grupları Rol Katsayısı
+İlgili sağlık tesisinin, Bakanlık tarafından tescil edilen rol grubuna aşağıdaki tabloda karşılık gelen katsayı, o dönem için sağlık tesisi rol katsayısı olarak esas alınır.
+
+Rol Grupları Rol Katsayısı
 
 EI 0,85
 
@@ -137,7 +147,9 @@ b) Sağlık Tesisi Yatak Kapasite Kullanımı Katsayısı
 
 İlgili sağlık tesisinin, Bakanlık tarafından tescil edilen yatak sayısı ile TSİM’den alınan yatak doluluk oranı verisi kullanılarak yatak kapasite kullanımı verisi hesaplanır ve tabloda bu veriye karşılık gelen katsayı o dönem için sağlık tesisi yatak kapasite kullanımı katsayısı olarak esas alınır.
 
-Yatak Kapasite Kullanımı = Yatak Doluluk Oranı X Yatak Sayısı Yatak Kapasite Kullanımı* Yatak Kapasite Kullanımı Katsayısı
+Yatak Kapasite Kullanımı = Yatak Doluluk Oranı X Yatak Sayısı
+
+Yatak Kapasite Kullanımı* Yatak Kapasite Kullanımı Katsayısı
 
 0 – 10 0,85
 
@@ -149,9 +161,15 @@ Yatak Kapasite Kullanımı = Yatak Doluluk Oranı X Yatak Sayısı Yatak Kapasit
 
 151 – 300 0,97
 
-301 + 1,00 *Yatak Kapasite Kullanımının ondalık sayı olarak çıkması halinde matematiksel olarak en yakın tam sayıya yuvarlanır.
+301 + 1,00
 
-c) Sağlık Tesisi Tahakkuk Verisi Katsayısı Sağlık tesisinin ilgili dönem için TDMS’den alınan A2 Raporunda yer alan “ek ödemeye esas gelirler” tutarının, Tahakkuk Tutarı Aralığına karşılık gelen katsayısı o dönem için Sağlık Tesisi Tahakkuk Verisi Katsayısı olarak esas alınır. Tahakkuk Tutarı Aralığı* (TL) Sağlık Tesisi Tahakkuk Verisi Katsayısı
+*Yatak Kapasite Kullanımının ondalık sayı olarak çıkması halinde matematiksel olarak en yakın tam sayıya yuvarlanır.
+
+c) Sağlık Tesisi Tahakkuk Verisi Katsayısı
+
+Sağlık tesisinin ilgili dönem için TDMS’den alınan A2 Raporunda yer alan “ek ödemeye esas gelirler” tutarının, Tahakkuk Tutarı Aralığına karşılık gelen katsayısı o dönem için Sağlık Tesisi Tahakkuk Verisi Katsayısı olarak esas alınır.
+
+Tahakkuk Tutarı Aralığı* (TL) Sağlık Tesisi Tahakkuk Verisi Katsayısı
 
 0 – 250.000 0,85
 
@@ -163,7 +181,9 @@ c) Sağlık Tesisi Tahakkuk Verisi Katsayısı Sağlık tesisinin ilgili dönem 
 
 2.000.001 – 4.000.000 0,97
 
-4.000.001 + 1,00 *Tahakkuk tutarının kuruşlu olarak çıkması halinde matematiksel olarak en yakın tam sayıya yuvarlanır.
+4.000.001 + 1,00
+
+*Tahakkuk tutarının kuruşlu olarak çıkması halinde matematiksel olarak en yakın tam sayıya yuvarlanır.
 
 ç) İkinci ve üçüncü basamak sağlık tesislerinin hizmet sınıfı katsayısı aşağıdaki şekilde hesaplanır:
 
@@ -183,27 +203,45 @@ C 0,90
 
 B 0,95
 
-b) ADSM/Diş Hastanesi Tahakkuk Verisi Katsayısı ADSM/Diş Hastanesinin ilgili dönem için TDMS’den alınan A2 Raporunda yer alan “ek ödemeye esas gelirler” tutarının, Tahakkuk Tutarı Aralığına karşılık gelen katsayısı o dönem için ADSM/Diş Hastanesi Tahakkuk Verisi Katsayısı olarak esas alınır. Tahakkuk Tutarı Aralığı* (TL) ADSM/Diş Hastanesi Tahakkuk Verisi Katsayısı
+b) ADSM/Diş Hastanesi Tahakkuk Verisi Katsayısı
+
+ADSM/Diş Hastanesinin ilgili dönem için TDMS’den alınan A2 Raporunda yer alan “ek ödemeye esas gelirler” tutarının, Tahakkuk Tutarı Aralığına karşılık gelen katsayısı o dönem için ADSM/Diş Hastanesi Tahakkuk Verisi Katsayısı olarak esas alınır.
+
+Tahakkuk Tutarı Aralığı* (TL) ADSM/Diş Hastanesi Tahakkuk Verisi Katsayısı
 
 0 – 500.000 0,85
 
 500.001 – 1.500.000 0,90
 
-1.500.001 + 0,95 *Tahakkuk tutarının kuruşlu olarak çıkması halinde matematiksel olarak en yakın tam sayıya yuvarlanır.
+1.500.001 + 0,95
 
-c) ADSM/Diş Hastanesi Hizmet Sınıfı Katsayısı aşağıdaki şekilde hesaplanır: ADSM/Diş Hastanesi Hizmet Sınıfı Katsayısı = (Rol Katsayısı + Tahakkuk Verisi Katsayısı) /2
+*Tahakkuk tutarının kuruşlu olarak çıkması halinde matematiksel olarak en yakın tam sayıya yuvarlanır.
+
+c) ADSM/Diş Hastanesi Hizmet Sınıfı Katsayısı aşağıdaki şekilde hesaplanır:
+
+ADSM/Diş Hastanesi Hizmet Sınıfı Katsayısı = (Rol Katsayısı + Tahakkuk Verisi Katsayısı) /2
 
 (5) Doğal afet, savaş, salgın hastalık, seferberlik, yangın vb. olağanüstü hâllere hizmet sunumunu aksatacak düzeyde maruz kalan sağlık tesislerinde olağanüstü halin meydana geldiği tarihten itibaren İl Sağlık Müdürlüğünün kararıyla 6 (altı) ayı geçmemek üzere, hizmete yeni açılan sağlık tesislerinde ise sağlık tesisinin hizmete açıldığı tarihten itibaren 6 (altı) ayı geçmemek üzere ikinci ve üçüncü basamak sağlık tesisleri için hizmet sınıfı katsayısının 0,95’in altında hesaplandığı dönemler için söz konusu katsayı 0,95 olarak, ADSM/Diş Hastanesi Hizmet Sınıfı Katsayısının 0,90’in altında hesaplandığı dönemler için ise söz konusu katsayı 0,90 olarak esas alınır.
 
 #### Acil servis etkinlik katsayısının hesaplanması
 
-**MADDE 7 –** (1) (Değişik-Makam Onayı 26/09/2019-49022165-518) Acil Servis Etkinlik Katsayısı, Sözleşmeli Yönetici Performans Değerlendirme Yönergesi kapsamında acil servislerde etkin hizmet sunumunu sağlamak ve memnuniyet düzeyini artırmak amacı ile oluşturulan gösterge kartlarından alınan puanların, değerlendirilen kartların gösterge puanlarının toplamına oranı esas alınarak aşağıdaki tabloya göre hesaplanır. Toplam Gösterge Puanı Oranı (TGPO) Acil servis etkinlik katsayısı TGPO ≥ %80 1,05 %80 > TGPO ≥ %60 1 %60 > TGPO ≥ %40 0,95
+**MADDE 7 –** (1) (Değişik-Makam Onayı 26/09/2019-49022165-518) Acil Servis Etkinlik Katsayısı, Sözleşmeli Yönetici Performans Değerlendirme Yönergesi kapsamında acil servislerde etkin hizmet sunumunu sağlamak ve memnuniyet düzeyini artırmak amacı ile oluşturulan gösterge kartlarından alınan puanların, değerlendirilen kartların gösterge puanlarının toplamına oranı esas alınarak aşağıdaki tabloya göre hesaplanır.
+
+Toplam Gösterge Puanı Oranı (TGPO) Acil servis etkinlik katsayısı
+
+TGPO ≥ %80 1,05
+
+%80 > TGPO ≥ %60 1
+
+%60 > TGPO ≥ %40 0,95
 
 TGPO < %40 0,90
 
 #### Ek ödeme tutarının hesaplanması
 
-**MADDE 8 –** (1) Müdürlük ve ilçe sağlık müdürlüklerinde sözleşmeli olarak görev yapan (112 İl Ambulans Servisi Başhekimi dahil) personelin ek ödemesi aşağıdaki şekilde hesaplanır. Brüt Ek Ödeme Tutarı = Tavan ek ödeme tutarı X unvan katsayısı X müdürlük katsayısı X aktif çalışılan gün katsayısı
+**MADDE 8 –** (1) Müdürlük ve ilçe sağlık müdürlüklerinde sözleşmeli olarak görev yapan (112 İl Ambulans Servisi Başhekimi dahil) personelin ek ödemesi aşağıdaki şekilde hesaplanır.
+
+Brüt Ek Ödeme Tutarı = Tavan ek ödeme tutarı X unvan katsayısı X müdürlük katsayısı X aktif çalışılan gün katsayısı
 
 (2) Sağlık tesislerinde sözleşmeli olarak görev yapan başhekim dışındaki personelin ek ödemesi aşağıdaki şekilde hesaplanır.
 
@@ -211,11 +249,11 @@ Brüt Ek Ödeme Tutarı = Tavan ek ödeme tutarı X unvan katsayısı X sağlık
 
 (3) 112 İl Ambulans Servisi Başhekimi dışındaki başhekimlerin ek ödemesi aşağıdaki şekilde hesaplanır.
 
-Brüt Ek Ödeme Tutarı = Tavan ek ödeme tutarı X unvan katsayısı X sağlık tesisi katsayısı X acil servis etkinlik katsayısı X aktif çalışılan gün katsayısı Yürürlükten kaldırma
+Brüt Ek Ödeme Tutarı = Tavan ek ödeme tutarı X unvan katsayısı X sağlık tesisi katsayısı X acil servis etkinlik katsayısı X aktif çalışılan gün katsayısı
 
-**MADDE 9 –** (1) 01/12/2017 tarihli ve 567 sayılı Makam Onayı ile yürürlüğe giren 663
+#### Yürürlükten kaldırma
 
-Sayılı Kanun Hükmünde Kararname Kapsamında Sağlık Bakanlığında Görev Yapan Sözleşmeli Personele Ek Ödeme Yapılmasına Dair Yönerge yürürlükten kaldırılmıştır.
+**MADDE 9 –** (1) 01/12/2017 tarihli ve 567 sayılı Makam Onayı ile yürürlüğe giren 663 Sayılı Kanun Hükmünde Kararname Kapsamında Sağlık Bakanlığında Görev Yapan Sözleşmeli Personele Ek Ödeme Yapılmasına Dair Yönerge yürürlükten kaldırılmıştır.
 
 #### Yürürlük
 

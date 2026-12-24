@@ -16,8 +16,9 @@ kaldiran: "k-eczacilar-ve-eczaneler-hakkinda-yonetmelik"
 ### ECZANELER VE ECZANE HİZMETLERİ HAKKINDA YÖNETMELİK
 
 ### BİRİNCİ BÖLÜM
+Amaç, Kapsam ve Dayanak
 
-#### Amaç, Kapsam ve Dayanak Amaç
+#### Amaç
 
 **Madde 1 –** Bu Yönetmeliğin amacı; eczanelerin açılmasına dair usul ve esasları, eczanelerin açılacağı yerlerin özellikleri, eczanelerin kısımları, laboratuvarlarının vasıf ve şartları, eczanelerde bulunması gereken alet vesair malzemeler ve eczane hizmetleri ile ilgili hususları düzenlemektir.
 
@@ -30,8 +31,9 @@ kaldiran: "k-eczacilar-ve-eczaneler-hakkinda-yonetmelik"
 **Madde 3 –** Bu Yönetmelik, 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun’un 20’ nci maddesine ve 181 sayılı Sağlık Bakanlığı’ nın Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname’ nin 43 üncü maddesine dayanılarak hazırlanmıştır.
 
 ### İKİNCİ BÖLÜM
+Eczane Açmanın Usul ve Esasları
 
-#### Eczane Açmanın Usul ve Esasları Eczacılığın Tescili
+#### Eczacılığın Tescili
 
 **Madde 4 –** Türkiye Cumhuriyeti sınırları içersinde eczane, ecza deposu, ecza dolabı, galenik, tıbbi ve tedavi edici ilaç hammaddeleri ve hazır ilaç laboratuvarları veya fabrikaları gibi işletmeleri açacak Türk vatandaşı eczacıların, diplomalarını Sağlık Bakanlığı’ na tescil ettirmeleri şarttır.
 
@@ -70,10 +72,13 @@ h) **(Değişik:RG-23/6/2010-27620)** Eczanenin muvazaalı olup olmadığı husu
 **Madde 8 –** Serbest eczane bulunmayan yerlerde, 6197 sayılı Kanun’ un 14 üncü maddesinin (a) ve (b) bentlerinde belirtilen eczanelerin açılmasında da bu Yönetmelik hükümleri uygulanır. Kanun’da belirtilen kurumlar dışında hiçbir kurum eczane açamaz.
 
 ### ÜÇÜNCÜ BÖLÜM
+Eczane Yerleri ve Bölümleri
 
-#### Eczane Yerleri ve Bölümleri Eczane Olarak Kullanılacak Yerin Özellikleri
+#### Eczane Olarak Kullanılacak Yerin Özellikleri
 
-**Madde 9 –** **(Değişik birinci fıkra:RG-25/11/1999-23887)** “Eczane olacak yerlerin, bodrum ve asma katları hariç olmak üzere, asgari 35 metrekare olması; 6197 sayılı Kanun’un 14 üncü maddesinin (A) ve (B) bentlerine göre açılacak eczanelerin depo hariç asgari 20 metrekare olması şarttır. Eczanelerin laboratuvar kısımları, müşteriler veya hastalarla irtibatı olmayacak şekilde ayrılmış olması gerekir. Ayrıca, serin yerde muhafaza edilecek ilaçların konulması için buzdolabı bulundurulur. Deprem, sel ve yangın gibi tabiî afetlerden evvel ruhsatlandırılmış eczanesi bulunan ve fakat bu âfetler sebebiyle eczane olarak kullandığı işyerinin önemli ölçüde hasar görüp kullanılamaz duruma geldiğini belgeleyen eczacılara; iki yılı geçmemek üzere, işyerini tamir ettirinceye veya yeni bir işyeri edininceye kadar, asgarî 20 metrekare olan yerlerde veya prefabrike yapılar gibi geçici yapılarda da eczane faaliyeti için ruhsat verilebilir. **(Değişik ikinci fıkra:RG-2/11/2007-26688)** Eczaneler aydınlık, rutubetsiz ve havadar olacak; zeminleri ise karo, mermer veya benzeri malzemeyle döşenecektir. Müşterilerin bekleme yerleri ile banko ve çalışma masası eczanenin giriş katında bulunacaktır.
+**Madde 9 –** **(Değişik birinci fıkra:RG-25/11/1999-23887)** “Eczane olacak yerlerin, bodrum ve asma katları hariç olmak üzere, asgari 35 metrekare olması; 6197 sayılı Kanun’un 14 üncü maddesinin (A) ve (B) bentlerine göre açılacak eczanelerin depo hariç asgari 20 metrekare olması şarttır. Eczanelerin laboratuvar kısımları, müşteriler veya hastalarla irtibatı olmayacak şekilde ayrılmış olması gerekir. Ayrıca, serin yerde muhafaza edilecek ilaçların konulması için buzdolabı bulundurulur. Deprem, sel ve yangın gibi tabiî afetlerden evvel ruhsatlandırılmış eczanesi bulunan ve fakat bu âfetler sebebiyle eczane olarak kullandığı işyerinin önemli ölçüde hasar görüp kullanılamaz duruma geldiğini belgeleyen eczacılara; iki yılı geçmemek üzere, işyerini tamir ettirinceye veya yeni bir işyeri edininceye kadar, asgarî 20 metrekare olan yerlerde veya prefabrike yapılar gibi geçici yapılarda da eczane faaliyeti için ruhsat verilebilir.
+
+**(Değişik ikinci fıkra:RG-2/11/2007-26688)** Eczaneler aydınlık, rutubetsiz ve havadar olacak; zeminleri ise karo, mermer veya benzeri malzemeyle döşenecektir. Müşterilerin bekleme yerleri ile banko ve çalışma masası eczanenin giriş katında bulunacaktır.
 
 **(Değişik ücüncü fıkra:RG-2/11/2007-26688)** Sağlık kurumları bünyesinde açılacak eczaneler, yalnızca yatarak tedavi gören hastalara ilaç verebileceklerinden, herhangi bir katta açılmaları mümkündür.
 
@@ -99,7 +104,9 @@ Laboratuvarlarda akar su bulunması şarttır.
 
 #### Tadilat ve inceleme
 
-**Madde 13 –** Eczanede önemli tadilat yapılması istenildiğinde, ilgili il Sağlık Müdürü veya görevlendireceği eczacılık şubesi yetkilisi tarafından eczanede gerekli inceleme yapılır. Rapor düzenlendikten ve eczanenin ruhsatnamesi sahip ve mes’ul müdürüne verildikten sonra, Bölge Eczacı Odası ve Mahallin en büyük Sağlık Amirliğince uygun görülmedikçe, eczane krokisi ile bölümleri üzerinde tadilat yapılamaz Teknik imkanlar
+**Madde 13 –** Eczanede önemli tadilat yapılması istenildiğinde, ilgili il Sağlık Müdürü veya görevlendireceği eczacılık şubesi yetkilisi tarafından eczanede gerekli inceleme yapılır. Rapor düzenlendikten ve eczanenin ruhsatnamesi sahip ve mes’ul müdürüne verildikten sonra, Bölge Eczacı Odası ve Mahallin en büyük Sağlık Amirliğince uygun görülmedikçe, eczane krokisi ile bölümleri üzerinde tadilat yapılamaz
+
+#### Teknik imkanlar
 
 **Madde 14 –** Eczaneler, bulundukları yerdeki aydınlatma, su, telefon gibi teknolojik imkanlardan faydalanmak zorundadırlar.
 
@@ -128,8 +135,9 @@ Brom, iyot, asit, alkalen gibi etiketleri bozan malzemeler bulunan şişeler eti
 **Madde 19 –** Bir eczanenin başka bir eczacıya devri işlemleri, il Sağlık Müdürlüğünce görevlendirilen bir yetkili ile Bölge Eczacı Odası yetkilisi huzurunda yapılır. Durum, bir tutanakla tespit edilir.
 
 ### DÖRDÜNCÜ BÖLÜM
+Eczane Hizmetleri
 
-#### Eczane Hizmetleri Ecza Maddelerinin Özellikleri ve Sorumluluk
+#### Ecza Maddelerinin Özellikleri ve Sorumluluk
 
 **Madde 20 –** Eczanelerde bulunan bütün eczanın Türk Kodeksindeki özelliklerde olması şarttır. Bu hususlardan eczanenin sahip ve mes’ul müdürü sorumludur.
 
@@ -175,7 +183,9 @@ Eczanelerde hazırlanacak ilaçlar, hiç kullanılmamış, yeni ve uygun ambalaj
 
 #### Nöbetçi Eczanelerin Çalışma Düzeni
 
-**Madde 29 –** Eczanelerin bulundukları yerlerin özellikleri de göz önüne alınarak, nöbet tutulacak günler ve çalışma saatleri ile kaç adet eczanenin nöbetçi kalacağı, Bölge Eczacı Odası veya temsilcisi tarafından belirlenir ve bir nöbet listesi hazırlanır. Bu listeler, il Sağlık Müdürlüğü veya görevli yetkililerin kabul ve onayı ile uygulamaya konulur. Nöbetçi eczanelerin halk tarafından kolayca bilinmesi için, hazırlanan nöbet listeleri, eczacı odası yetkililerince polis merkezlerine, garnizon komutanlıklarına, PTT danışma servisine, yataklı tedavi kurumlarına, mahalli gazetelere ve ilgili olabilecek diğer kurumlara verilir.
+**Madde 29 –** Eczanelerin bulundukları yerlerin özellikleri de göz önüne alınarak, nöbet tutulacak günler ve çalışma saatleri ile kaç adet eczanenin nöbetçi kalacağı, Bölge Eczacı Odası veya temsilcisi tarafından belirlenir ve bir nöbet listesi hazırlanır. Bu listeler, il Sağlık Müdürlüğü veya görevli yetkililerin kabul ve onayı ile uygulamaya konulur.
+
+Nöbetçi eczanelerin halk tarafından kolayca bilinmesi için, hazırlanan nöbet listeleri, eczacı odası yetkililerince polis merkezlerine, garnizon komutanlıklarına, PTT danışma servisine, yataklı tedavi kurumlarına, mahalli gazetelere ve ilgili olabilecek diğer kurumlara verilir.
 
 Gece nöbet tutacak eczanelerin gece boyunca mutlaka kapılarının açık olması zorunlu değildir. Ancak, eczane sahip ve mes’ul müdürünün başvuru halinde gereken hizmeti yerine getirmesi şarttır.
 
@@ -188,8 +198,9 @@ Gece nöbet tutacak eczanelerin gece boyunca mutlaka kapılarının açık olmas
 **Madde 31 –** Eczacılık Fakülteleri öğrencilerinden eczanelere staj görmek üzere kabul edilenlerin giriş ve çıkışları, özel bir deftere kaydedilecektir. Staj sonunda, çalıştıkları süreyi ve yaptıkları çalışmaları belirleyen belge, öğrencinin fakültesine gönderilecektir.
 
 ### BEŞİNCİ BÖLÜM
+Eczanelerin Teftişi
 
-#### Eczanelerin Teftişi Teftişe Yetkili Olanlar
+#### Teftişe Yetkili Olanlar
 
 **Madde 32 –** Eczaneler, senede en az iki defa teftiş edilirler. Teftiş, Sağlık Bakanlığı müfettişleri veya bulunamadığı yerlerde Sağlık Müdürlüğü veya Sağlık Müdürlüğü tarafından görevlendirilecek Sağlık Müdürlüğünde görevli eczacı ve hekim tarafından yapılır. Sağlık Müdürlüğünce görevli eczacı yoksa, görev verilecek bir hekim ile Bölge Eczacı Odası yetkilisi veya temsilcisi tarafından teftiş yapılır.
 
@@ -200,8 +211,9 @@ Gece nöbet tutacak eczanelerin gece boyunca mutlaka kapılarının açık olmas
 Gereken önerileri, eczanelerde bulundurulması zorunlu olan teftiş defterinde belirterek altını imzalarlar.Teftiş raporları, müfettiş ile beraber eczacı tarafından imzalanır.
 
 ### ALTINCI BÖLÜM
+Çeşitli ve Son Hükümler
 
-#### Çeşitli ve Son Hükümler İlacın Kapsamı
+#### İlacın Kapsamı
 
 **Madde 34 –** Bu Yönetmelikte belirtilen ilaçlara, 6197 sayılı Kanun’ un 28 inci maddesinde yazılı beşeri ve veteriner ilaçlar, kimyevi maddeler ve zirai ilaçlar ile kozmetik ürünler yanında hastaların teşhis ve tedavisinde kullanılacak bütün sıhhi malzemeler, medikal aletler ve maddelerde dahildir.
 
@@ -223,7 +235,9 @@ Gereken önerileri, eczanelerde bulundurulması zorunlu olan teftiş defterinde 
 
 5. Personel defteri **(Ek: 5 )**,
 
-6. Stajyer defteri **(Ek: 6 )**, Eczacılar, defterleri bağlı oldukları Eczacı Odalarından alacaklardır. Defterlerin kullanılmadan önce Eczacı Odalarına tastik ettirilmeleri şarttır.
+6. Stajyer defteri **(Ek: 6 )**,
+
+Eczacılar, defterleri bağlı oldukları Eczacı Odalarından alacaklardır. Defterlerin kullanılmadan önce Eczacı Odalarına tastik ettirilmeleri şarttır.
 
 **(Ek üçüncü fıkra:RG-25/11/1999-23887)** **(Değişik:RG-23/7/2009-27297)** Normal Reçete ile Verilmesi Gereken İzlemeye Tabi İlaçların elden yapılan satışlarında, eczanede mevcut reçete kayıt defterine kayıtlarının yapılması ve reçetelerin eczanede saklanması zorunludur. Sosyal güvenlik provizyon sistemlerinden onay alarak karşılanan bu reçetelerin reçete kayıt defterine ayrıca kayıt edilmesi zorunlu olmayıp Bakanlık ve/veya İl Sağlık Müdürlükleri tarafından talep edildiği takdirde sunulması amacıyla sosyal güvenlik provizyon sistemlerinden alınan dökümlerin bilgisayar çıktısı veya dijital ortamda muhafaza edilmesi gerekmektedir.
 

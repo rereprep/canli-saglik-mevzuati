@@ -44,89 +44,52 @@ Gereği:
 
 Bilgi:
 Sağlık Bilgi Sistemleri Genel Müdürlüğüne (Telesağlık Ve Uygulama Geliştirme Daire Başkanlığı)
-**Web Uygulaması İl Yöneticisi Kayıt Elemanı Teknisyen Hekim Bilişim Temsilcisi Çekim Odası İstem**
 
-**İstem Kabul X X X X**
-
-**İptal Edilen İstemler X X X**
-
-**Çekim**
-
-**Çekim Kabul X X X**
-
-**İptal Edilen Çekimler X X X**
-
-**Çekim Yapılanlar X X X X**
-
-**Raporlama**
-
-**Raporlama**
-
-**Raporlama X X X**
-
-**Tüm Sonuçlar X X X X X**
-
-**PACS**
-
-**PACS**
-
-**PACS Görüntüleri X X X X**
-
-**Teleradyoloji Gönderimleri X X X X X**
-
-**İstatistikler**
-
-**İstatistikler**
-
-**Çekim Sayıları X X**
-
-**Log İzleme**
-
-**Log İzleme**
-
-**Web Servis Logları X**
-
-**Kullanıcı Logları X**
-
-**Doktor Okuma Logları X**
-
-**İstem Logları X**
-
-**Kilitlenen Çekimler X**
-
-**Yönetim**
-
-**Tanımlamalar**
-
-**Roller X X**
-
-**Kullanıcı Yönetimi X X**
-
-**Kurumlar X**
-
-**Çekim Yerleri X**
-
-**İptal Sebepleri X**
-
-**Duyuru Yönetimi**
-
-**Duyuru Yönetimi X**
-
-**Ayarlar**
-
-**Site Ayarları X**
-
-**İstisna Günlüğü X**
-
-**Site Tema Seçimi**
-
-**Azure X X X X X**
-
-**Cosmos X X X X X**
-
-**Glassy X X X X X**
-
-**Yerel PACS X X**
+| Web Uygulaması | İl Yöneticisi | Kayıt Elemanı | Teknisyen | Hekim | Bilişim Temsilcisi |
+|---|---|---|---|---|---|
+| **Çekim Odası** |  |  |  |  |  |
+| **İstem** |  |  |  |  |  |
+| **İstem Kabul** | X | X | X |  | X |
+| **İptal Edilen İstemler** |  | X | X |  | X |
+| **Çekim** |  |  |  |  |  |
+| **Çekim Kabul** |  | X | X |  | X |
+| **İptal Edilen Çekimler** |  | X | X |  | X |
+| **Çekim Yapılanlar** | X | X | X |  | X |
+| **Raporlama** |  |  |  |  |  |
+| **Raporlama** |  |  |  |  |  |
+| **Raporlama** | X |  |  | X | X |
+| **Tüm Sonuçlar** | X | X | X | X | X |
+| **PACS** |  |  |  |  |  |
+| **PACS** |  |  |  |  |  |
+| **PACS Görüntüleri** | X |  | X | X | X |
+| **Teleradyoloji Gönderimleri** | X | X | X | X | X |
+| **İstatistikler** |  |  |  |  |  |
+| **İstatistikler** |  |  |  |  |  |
+| **Çekim Sayıları** | X |  |  |  | X |
+| **Log İzleme** |  |  |  |  |  |
+| **Log İzleme** |  |  |  |  |  |
+| **Web Servis Logları** |  |  |  |  | X |
+| **Kullanıcı Logları** |  |  |  |  | X |
+| **Doktor Okuma Logları** |  |  |  |  | X |
+| **İstem Logları** |  |  |  |  | X |
+| **Kilitlenen Çekimler** |  |  |  |  | X |
+| **Yönetim** |  |  |  |  |  |
+| **Tanımlamalar** |  |  |  |  |  |
+| **Roller** | X |  |  |  | X |
+| **Kullanıcı Yönetimi** | X |  |  |  | X |
+| **Kurumlar** |  |  |  |  | X |
+| **Çekim Yerleri** |  |  |  |  | X |
+| **İptal Sebepleri** |  |  |  |  | X |
+| **Duyuru Yönetimi** |  |  |  |  |  |
+| **Duyuru Yönetimi** |  |  |  |  | X |
+| **Ayarlar** |  |  |  |  |  |
+| **Site Ayarları** |  |  |  |  | X |
+| **İstisna Günlüğü** |  |  |  |  | X |
+| **Site Tema Seçimi** |  |  |  |  |  |
+| **Azure** | X | X | X | X | X |
+| **Cosmos** | X | X | X | X | X |
+| **Glassy** | X | X | X | X | X |
+| **Yerel PACS** |  |  | X |  | X |
 
 AKCİĞER GÖRÜNTÜLEME SİSTEMİ UYGULAMASI
 
@@ -136,23 +99,95 @@ Sürüm 1.0
 
 Telesağlık ve Uygulama Geliştirme Dairesi Başkanlığı
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 İçindekiler
 
-1. HSYS ......................................................................................................................... 1 2. Giriş İşlemleri ............................................................................................................. 2 3. Ana Sayfa .................................................................................................................. 3 4. Çekim Odası .............................................................................................................. 4 4.1. İstem .................................................................................................................. 4 4.1.1. İstem Kabul ................................................................................................... 4 4.1.2. İptal Edilen İstemler ...................................................................................... 10 4.2. Çekim ............................................................................................................... 10 4.2.1. Çekim Kabul ................................................................................................ 10 4.2.2. İptal Edilen Çekimler ..................................................................................... 12 4.2.3. Çekimi Yapılanlar .......................................................................................... 13 5.Raporlama ............................................................................................................... 15 5.1. Raporlama ........................................................................................................ 15 5.1.1. Raporlama .................................................................................................. 15 5.1.2. Tüm Sonuçlar ............................................................................................... 20 6. PACS ....................................................................................................................... 23 6.1. PACS ................................................................................................................. 23 6.1.1. PACS Görüntüleri ............................................................................................. 23 6.1.2. Teleradyoloji Gönderimleri ................................................................................ 24 7. İSTATİSTİKLER ........................................................................................................... 25 7.1. İstatistikler ........................................................................................................ 25 7.1.1. Çekim Sayıları .............................................................................................. 25 8. Log İzleme ............................................................................................................... 26 8.1. Log İzleme ......................................................................................................... 26
+1. HSYS ......................................................................................................................... 1
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
+2. Giriş İşlemleri ............................................................................................................. 2
 
-**Kullanım Kılavuzu**
+3. Ana Sayfa .................................................................................................................. 3
 
-8.1.1. Web Servis Logları ........................................................................................ 26 8.1.2. Kullanıcı Logları ............................................................................................ 26 8.1.3. Doktor Okuma Logları ................................................................................... 27 8.1.4. İstem Logları ................................................................................................ 28 8.1.5. Kilitlenen Çekimler ....................................................................................... 28 9. Yönetim .................................................................................................................. 30 9.1. Tanımlamalar ..................................................................................................... 30 9.1.1. Roller ......................................................................................................... 30 9.1.2. Kullanıcı Yönetimi ......................................................................................... 34 9.1.3. Kurumlar ..................................................................................................... 37 9.1.4. Çekim Yerleri ............................................................................................... 39 9.1.5. İptal Sebepleri ............................................................................................. 41 9.2. Duyuru Yönetimi ................................................................................................ 43 9.2.1. Duyuru Yönetimi .......................................................................................... 43 9.3. Ayarlar .............................................................................................................. 44 9.3.1 Site Ayarları .................................................................................................. 44 9.3.2. İstisna Günlüğü ............................................................................................ 45 9.4. Site Tema Seçimi ................................................................................................ 46 10. Yerel PACS ............................................................................................................. 48 11. Çıkış İşlemleri ......................................................................................................... 49
+4. Çekim Odası .............................................................................................................. 4
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
+4.1. İstem .................................................................................................................. 4
 
-**Kullanım Kılavuzu**
+4.1.1. İstem Kabul ................................................................................................... 4
+
+4.1.2. İptal Edilen İstemler ...................................................................................... 10
+
+4.2. Çekim ............................................................................................................... 10
+
+4.2.1. Çekim Kabul ................................................................................................ 10
+
+4.2.2. İptal Edilen Çekimler ..................................................................................... 12
+
+4.2.3. Çekimi Yapılanlar .......................................................................................... 13
+
+5.Raporlama ............................................................................................................... 15
+
+5.1. Raporlama ........................................................................................................ 15
+
+5.1.1. Raporlama .................................................................................................. 15
+
+5.1.2. Tüm Sonuçlar ............................................................................................... 20
+
+6. PACS ....................................................................................................................... 23
+
+6.1. PACS ................................................................................................................. 23
+
+6.1.1. PACS Görüntüleri ............................................................................................. 23
+
+6.1.2. Teleradyoloji Gönderimleri ................................................................................ 24
+
+7. İSTATİSTİKLER ........................................................................................................... 25
+
+7.1. İstatistikler ........................................................................................................ 25
+
+7.1.1. Çekim Sayıları .............................................................................................. 25
+
+8. Log İzleme ............................................................................................................... 26
+
+8.1. Log İzleme ......................................................................................................... 26
+
+8.1.1. Web Servis Logları ........................................................................................ 26
+
+8.1.2. Kullanıcı Logları ............................................................................................ 26
+
+8.1.3. Doktor Okuma Logları ................................................................................... 27
+
+8.1.4. İstem Logları ................................................................................................ 28
+
+8.1.5. Kilitlenen Çekimler ....................................................................................... 28
+
+9. Yönetim .................................................................................................................. 30
+
+9.1. Tanımlamalar ..................................................................................................... 30
+
+9.1.1. Roller ......................................................................................................... 30
+
+9.1.2. Kullanıcı Yönetimi ......................................................................................... 34
+
+9.1.3. Kurumlar ..................................................................................................... 37
+
+9.1.4. Çekim Yerleri ............................................................................................... 39
+
+9.1.5. İptal Sebepleri ............................................................................................. 41
+
+9.2. Duyuru Yönetimi ................................................................................................ 43
+
+9.2.1. Duyuru Yönetimi .......................................................................................... 43
+
+9.3. Ayarlar .............................................................................................................. 44
+
+9.3.1 Site Ayarları .................................................................................................. 44
+
+9.3.2. İstisna Günlüğü ............................................................................................ 45
+
+9.4. Site Tema Seçimi ................................................................................................ 46
+
+10. Yerel PACS ............................................................................................................. 48
+
+11. Çıkış İşlemleri ......................................................................................................... 49
 
 1. HSYS
 
@@ -166,29 +201,17 @@ Telesağlık ve Uygulama Geliştirme Dairesi Başkanlığı
 
 <i>Şekil 2 HSYS Radyoloji İstem Penceresi</i>
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 2. Giriş İşlemleri
 
 Uygulamaya https://vsd.saglik.gov.tr adresi kullanılarak girilir. Giriş işlemi T.C. Sağlık Bakanlığı Ortak Giriş Noktası Sistemi (https://ogn.saglik.gov.tr) ile yapılır.
 
 <i>Şekil 3 Giriş Ekranı</i>
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 3. Ana Sayfa
 
 Kullanıcı giriş yaptıktan sonra ekranda kullanıcının yetkisi dahilinde erişebileceği kısayolları içeren ana sayfa görüntülenir. Ekranın alt kısmında duyurular ve yardım dokümanı görülür.
 
 <i>Şekil 4 Ana Sayfa</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 4. Çekim Odası
 
@@ -202,10 +225,6 @@ Kullanıcı giriş yaptıktan sonra ekranda kullanıcının yetkisi dahilinde er
 
 2 - İstem kabul butonuna tıklanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 6 İstem Kabul Butonuna Tıklama</i>
 
 3 - İstem Kabul Ekranında çekim kaydı oluştur butonuna tıklanır.
@@ -214,37 +233,17 @@ Kullanıcı giriş yaptıktan sonra ekranda kullanıcının yetkisi dahilinde er
 
 4 - Çekim yeri ve çekim cihazı seçilir ve çekim kaydı oluştur butonuna tıklanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 8 Çekim Yeri ve Cihazı Seçilip Çekim Kaydı Oluştur Butonuna Tıklama</i>
 
 Not: MWL sorgusu için cihaz ekran görüntüleri ayrıca eklenecektir.
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 4.1.1.1 MWL Sorgusu
 
 Cihazın ayarlar kısmından local pacs ve iş listesi konfigürasyonunu girmek için ilgili ekran açılır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 Store kısmına local pacs bilgileri girilir. IP adresi, AE ve port bilgileri girildikten sonra Ok veya Kaydet ile çıkılır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 Aynı işlemi İş listesini almak için Worklist veya StudyList ekranı açılarak Bakanlık bilgileri girilir ve cihaz kurulumu tamamlanır. Bu aşamalardan sonra cihaz HSYS’den kaydı yapılan hastayı otomatik olarak iş listesinde yayınlar ve çekimi yapılan hastayı local pacsa gönderir.
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 4.1.2. İptal Edilen İstemler
 
@@ -258,19 +257,11 @@ Bu ekranda daha önceden iptal edilmiş istemler görülür.
 
 1- Çekim kabul butonuna tıklanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 10 Çekim Kabul Butonuna Tıklama</i>
 
 2- Önceki adımda istem kabul ekranında çekim kaydı oluşturulan kayıt, yeni açılan Çekim Kabul Ekranında görülür.
 
 <i>Şekil 11 Çekim Kaydı Görüntüleme</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 3- Hastanın çekimi tamamlandıktan sonra yenile butonuna basılır ve hastanın listede olmadığı görülür.
 
@@ -280,10 +271,6 @@ Bu ekranda daha önceden iptal edilmiş istemler görülür.
 
 Bu ekranda daha önceden iptal edilmiş istemler görülür.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 13 İptal Edilen Çekimler Ekranı</i>
 
 4.2.3. Çekimi Yapılanlar
@@ -292,17 +279,9 @@ Bu ekranda daha önceden iptal edilmiş istemler görülür.
 
 <i>Şekil 14 Çekim Yapılanlar Butonuna Tıklama</i>
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 2- Çekim Yapılanlar Ekranında çekimi tamamlanan hasta görüntülenir.
 
 <i>Şekil 15 Çekim Yapılan Hastanın Görülmesi</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 5.Raporlama
 
@@ -316,10 +295,6 @@ Bu ekranda daha önceden iptal edilmiş istemler görülür.
 
 2- Açılan menüden raporlama butonuna tıklanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 17 Raporlama Butonuna Tıklama</i>
 
 3- Raporlama Ekranında tetkik sonucu girilecek hastanın olduğu kayıtta bulunan sonuç gir butonuna tıklanır.
@@ -330,10 +305,6 @@ Bu ekranda daha önceden iptal edilmiş istemler görülür.
 
 5- Sonuç metni yazılır. Yapılan tetkikler için sonuç metni girilmesi zorunlu değildir.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 6- Kaydet butonuna tıklanır.
 
 <i>Şekil 19 Sonuç Bilgilerini Girip Kaydetme</i>
@@ -341,10 +312,6 @@ Bu ekranda daha önceden iptal edilmiş istemler görülür.
 7- Doktor sonuç yazmak yerine çekimin iptalini isteyebilir. Bu durumda adım 3’teki sonuç açma işlemi uygulanır ve açılan raporlama penceresinde çekim iptali butonuna tıklanır.
 
 8- Açılan çekim iptal penceresinde iptal sebebi ve açıklama bilgileri girildikten sonra çekim iptal et butonuna tıklanır ve hastanın çekimi sonuç yazmadan iptal edilir.
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 <i>Şekil 20 Sonuç Yazmadan Çekim İptali</i>
 
@@ -354,10 +321,6 @@ Bu ekranda daha önceden iptal edilmiş istemler görülür.
 
 11- Onay penceresi açılır. Evet butonuna basılarak ek tetkik ekleme işlemi onaylanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 21 Ek Tetkik ekleme</i>
 
 12- Hastanın ek tetkik çekimi yapıldıktan sonra raporlama ekranından (adım 1-2-3) hastanın olduğu kaydın başındaki sonuç gir butonuna tıklanır.
@@ -366,23 +329,13 @@ Bu ekranda daha önceden iptal edilmiş istemler görülür.
 
 13- Açılan raporlama penceresinde hastanın çekilen tetkikleri görülür. Sonuç tipi ve sonuç yazısı girildikten sonra kaydet butonuna tıklanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 23 Ek Tetkik Sonuç Kaydı</i>
 
 5.1.2. Tüm Sonuçlar
 
-1- Hastanın sonucu kaydedildikten sonra otomatik olarak raporlama ekranına geri dönülür.
-
-Hastanın çekim raporuna bakmak için raporlama ekranının sol tarafındaki tüm sonuçlar butonuna tıklanır.
+1- Hastanın sonucu kaydedildikten sonra otomatik olarak raporlama ekranına geri dönülür. Hastanın çekim raporuna bakmak için raporlama ekranının sol tarafındaki tüm sonuçlar butonuna tıklanır.
 
 <i>Şekil 24 Tüm Sonuçlar Butonuna Tıklama</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 2- Tüm Sonuçlar Ekranında hastanın olduğu kaydın başındaki sonuç raporu butonuna tıklanır.
 
@@ -390,19 +343,11 @@ Hastanın çekim raporuna bakmak için raporlama ekranının sol tarafındaki t�
 
 3- Hastanın sonuç raporu açılır. Açılan sonuç raporunda hastanın kimlik bilgileri, erişim numarası ve raporlama ekranında girilen sonuç bilgileri görülür. Çekim sonucunu yazdırmak için sağ üstteki yazdır butonuna tıklanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 26 Sonuçlar Raporu Penceresi</i>
 
 4- Yazdırma ekranında çekim raporunun çıktı ön izlemesi görülür ve bu ekranda çekim sonucu yazdırılır.
 
 <i>Şekil 27 Rapor Yazdırma Ekranı</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 6. PACS
 
@@ -414,10 +359,6 @@ PACS Görüntüleri bu ekranda görülür. Ok ile işaretlenen buton ile görün
 
 <i>Şekil 28 PACS Görüntüleri Ekranı</i>
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 29 Açılan PACS Görüntüsü Penceresi</i>
 
 6.1.2. Teleradyoloji Gönderimleri
@@ -425,10 +366,6 @@ PACS Görüntüleri bu ekranda görülür. Ok ile işaretlenen buton ile görün
 Bu ekranda Teleradyoloji Gönderimleri görülür.
 
 <i>Şekil 30 Teleradyoloji Gönderimleri Ekranı</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 7. İSTATİSTİKLER
 
@@ -439,10 +376,6 @@ Bu ekranda Teleradyoloji Gönderimleri görülür.
 Uygulama içindeki tüm tetkiklerin sayılarına bu ekrandan ulaşılır.
 
 <i>Şekil 31 Çekim Sayıları Ekranı</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 8. Log İzleme
 
@@ -458,10 +391,6 @@ Web servis loglarına bu ekrandan ulaşılır.
 
 Kullanıcı loglarına bu ekrandan ulaşılır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 33 Kullanıcı Logları</i>
 
 8.1.3. Doktor Okuma Logları
@@ -469,10 +398,6 @@ Kullanıcı loglarına bu ekrandan ulaşılır.
 Doktor okuma loglarına bu ekrandan ulaşılır. Doktorların sonuç girmek için raporlama ekranında yaptıkları faaliyetlerden sonuç gir penceresini açtığı, kapattığı ve sonuç girdiği bilgiler okuma aktivite tipi kolonunda görülür.
 
 <i>Şekil 34 Doktor Okuma Logları Ekranı</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 8.1.4. İstem Logları
 
@@ -484,15 +409,7 @@ Doktor okuma loglarına bu ekrandan ulaşılır. Doktorların sonuç girmek içi
 
 Doktor rolüne sahip kullanıcılar raporlama ekranında hastaya sonuç girmek için sonuç gir butonuna tıkladığında diğer kullanıcıların aynı hastaya sonuç girmesini önlemek için ilk doktor sonuç girme penceresini kapatana kadar hasta kilitlenir. Bu sayede hastaya aynı anda birden fazla sonuç girilmesi önlenir. Bu ekranda da kilitlenen hasta çekimleri gösterilir.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 36 Kilitlenen Çekimler Ekranı</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 9. Yönetim
 
@@ -506,10 +423,6 @@ Doktor rolüne sahip kullanıcılar raporlama ekranında hastaya sonuç girmek i
 
 2 - Açılan menüden roller butonuna tıklanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 38 Roller Butonuna Tıklama</i>
 
 3 - Rol Ekranında yeni rol butonuna tıklanır.
@@ -518,15 +431,7 @@ Doktor rolüne sahip kullanıcılar raporlama ekranında hastaya sonuç girmek i
 
 4 - Yeni rol ekleme ekranına rol adı ve rol kodu girildikten sonra kaydet butonuna tıklanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 40 Yeni Rol Kaydetme</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 5 - Listeden kaydedilen role tıklanır.
 
@@ -535,10 +440,6 @@ Doktor rolüne sahip kullanıcılar raporlama ekranında hastaya sonuç girmek i
 6 - Rol düzenleme ekranında izinleri düzenle butonuna tıklanır.
 
 <i>Şekil 42 İzinleri Düzenleme Butonuna Tıklama</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 7 - Açılan rol izinlerini düzenleme penceresinde role sahip kullanıcıların sahip olacağı yetki adları için izin verilir.
 
@@ -550,10 +451,6 @@ Doktor rolüne sahip kullanıcılar raporlama ekranında hastaya sonuç girmek i
 
 1- Kullanıcı rol tanımlaması il yöneticisi tarafından yapılacaktır. Bu işlem için kullanıcı yönetimi butonuna tıklanır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 44 Kullanıcı Yönetimi Butonuna Tıklama</i>
 
 2- Yeni kullanıcı butonuna tıklanır.
@@ -564,19 +461,11 @@ Doktor rolüne sahip kullanıcılar raporlama ekranında hastaya sonuç girmek i
 
 4- Kaydet butonuna tıklanır ve kullanıcı kaydedilir.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 46 Kullanıcı Ekleme</i>
 
 5- Kayıt sonrası listeden kaydedilen kullanıcı seçilir. Kullanıcı düzenleme ekranında izinleri düzenle butonuna tıklanır.
 
 <i>Şekil 47 Kullanıcı Düzenleme</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 6- Açılan Kullanıcı İzinlerini Düzenle penceresinde kullanıcıya izin verilecek ya da yasaklanacak yetkiler seçilir.
 
@@ -588,19 +477,11 @@ Doktor rolüne sahip kullanıcılar raporlama ekranında hastaya sonuç girmek i
 
 Kurumlar ekranında “Akciğer Görüntüleme Sistemi Uygulaması” ile bağlantılı olan kurumlar görülür. Kayıtlı kuruma tıklanarak düzenleme yapılır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 49 Kurumlar Ekranı</i>
 
 Açılan kurum düzenleme ekranında seçili olan kuruma, sistemde kayıtlı olan çekim yerleri bağlanır. Birden fazla çekim yeri bağlanabilir.
 
 <i>Şekil 50 Kurum Düzenleme Ekranı</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 9.1.4. Çekim Yerleri
 
@@ -610,19 +491,11 @@ Akciğer Görüntüleme Sistemi Uygulaması için çekim yerleri bu ekranda gör
 
 Bu ekranda çekim yeri bilgileri düzenlenir. Ekranın alt tarafında cihazlar bölümü görülür. Bu bölümden çekim yerine yeni cihaz eklenebilir, cihaz silinebilir ya da kayıtlı cihaz düzenlemesi yapılabilir. İşaretli yere tıklanarak kayıtlı cihaz düzenleme penceresi açılır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 52 Çekim Yerleri Düzenleme Ekranı</i>
 
 Açılan pencerede cihaz bilgileri düzenlenir. İşlem bitince pencerenin sol üst kısmındaki kaydet butonuna tıklanır.
 
 <i>Şekil 53 Cihaz Düzenleme Ekranı</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 9.1.5. İptal Sebepleri
 
@@ -632,15 +505,7 @@ Servis, istem, çekim ve doktor çekim iptal sebepleri bu ekranda görülür. İ
 
 İptal sebebi düzenleme ekranında sebep adı ve sebep türü düzenlemesi yapılıp kaydet butonuna basılır.
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 55 İptal Sebebi Düzenleme Ekranı</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 9.2. Duyuru Yönetimi
 
@@ -650,13 +515,7 @@ Duyuru yönetimi ekranında ana sayfada kullanıcılara gösterilecek duyurular 
 
 <i>Şekil 56 Duyuru Yönetimi Ekranı</i>
 
-Duyuru düzenleme ekranında kayıtlı duyuru düzenlenir. Bu duyuruyu görmesi istenilen roller için duyuruya rol ataması yapılır. Duyuru içinde dosya olması isteniyorsa (.pdf, .mp4 uzantılı dosyalar)
-
-dosya yüklenir, formda gerekli diğer kısımlar düzenlenir ve kaydet butonuna basılır.
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
+Duyuru düzenleme ekranında kayıtlı duyuru düzenlenir. Bu duyuruyu görmesi istenilen roller için duyuruya rol ataması yapılır. Duyuru içinde dosya olması isteniyorsa (.pdf, .mp4 uzantılı dosyalar) dosya yüklenir, formda gerekli diğer kısımlar düzenlenir ve kaydet butonuna basılır.
 
 <i>Şekil 57 Duyuru Düzenleme Ekranı</i>
 
@@ -668,19 +527,11 @@ Yetkili kullanıcı tarafından yapılacak site ayarları bu ekranda görülür.
 
 <i>Şekil 58 Site Ayarları Ekranı</i>
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 9.3.2. İstisna Günlüğü
 
 Bu ekranda sistemdeki istisnaların kaydı görülür.
 
 <i>Şekil 59 İstisna Günlüğü Ekranı</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 9.4. Site Tema Seçimi
 
@@ -692,17 +543,9 @@ Bu ekranda sistemdeki istisnaların kaydı görülür.
 
 <i>Şekil 61 Tema 1</i>
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 <i>Şekil 62 Tema 2</i>
 
 <i>Şekil 63 Tema 3</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
 
 10. Yerel PACS
 
@@ -718,16 +561,8 @@ Bu ekranda sistemdeki istisnaların kaydı görülür.
 
 <i>Şekil 64 Yerel PACS Ekranı</i>
 
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**
-
 11. Çıkış İşlemleri
 
 Soldaki navigasyon menüsünde en alttaki çıkış butonuna basılır ve uygulamadan çıkış yapılır.
 
 <i>Şekil 65 Çıkış İşlemi</i>
-
-**Akciğer Görüntüleme Sistemi Yardım ve**
-
-**Kullanım Kılavuzu**

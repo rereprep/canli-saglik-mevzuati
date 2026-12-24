@@ -37,6 +37,10 @@ Prof. Dr. Eyüp GÜMÜŞ
 Bakan a.
 Müsteşar
 
+Ekler:
+1- Partograf Kullanma Kılavuzu (3 Sayfa)
+2- Partograf (1 Sayfa)
+
 Ek için resmî kaynağa bakınız.
 
 Dağıtım:

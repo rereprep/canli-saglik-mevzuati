@@ -28,9 +28,7 @@ Bu hükümler tütün bağımlılığı ile mücadelede ulusal stratejilere uygu
 
 Bu hükümlere istinaden sunulacak hizmetlerde aşağıda belirtilen hususlara göre işlem tesis edilecektir.
 
-1) Aile hekimliği birimlerinde kurulacak tütün bağımlılığı tedavi birimlerinde (sigara bırakma poliklinikleri); katılım belgesi olan aile hekimi mevcut poliklinik hizmeti sunduğu odada aile sağlığı çalışanı ile sigara bırakma polikliniği hizmeti verebilecektir. Söz konusu birimde karbon monoksit (CO) ölçüm cihazı bulundurma zorunluluğu aranmayacaktır.
-
-Aile hekimliği biriminde, poliklinik oda girişinde sigara bırakma polikliniği tabelası bulundurulacaktır.
+1) Aile hekimliği birimlerinde kurulacak tütün bağımlılığı tedavi birimlerinde (sigara bırakma poliklinikleri); katılım belgesi olan aile hekimi mevcut poliklinik hizmeti sunduğu odada aile sağlığı çalışanı ile sigara bırakma polikliniği hizmeti verebilecektir. Söz konusu birimde karbon monoksit (CO) ölçüm cihazı bulundurma zorunluluğu aranmayacaktır. Aile hekimliği biriminde, poliklinik oda girişinde sigara bırakma polikliniği tabelası bulundurulacaktır.
 
 2) Sağlık kuruluşu dışındaki kamu kurumlarında, mobil araçlarda ve halkın yoğun olarak bulunduğu meydanlar, parklar vb. halka açık alanlarda, yerinde hizmet birimleri aracılığıyla ihtiyaca göre il sağlık müdürlüklerince tütün bağımlılığı tedavi birimleri (sigara bırakma poliklinikleri) açılabilecektir. Katılım belgesi olan hekimlerin görev alacağı bu birimlerde, sağlık personeli ile karbon monoksit (CO) ölçüm cihazının bulundurulması zorunlu olmayıp hizmetin sunulması amacıyla imkanlar ölçüsünde poliklinik ortamı oluşturularak hizmet sunulacaktır.
 

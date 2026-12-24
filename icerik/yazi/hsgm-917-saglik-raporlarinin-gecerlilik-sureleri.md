@@ -11,11 +11,9 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-HSGM AİLE HEKİMLİĞİ UYGULAMA VE GELİSTİRME DAİRE
+T.C.
 
-BAŞKANLIĞI
-
-SAĞLIK BAKANLIĞI 301012465
+SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
@@ -27,9 +25,7 @@ DAĞITIM YERLERİNE
 
 COVID-19 salgını sürecinde ve sonrasında Bakanlığımızca alınan çeşitli tedbirler kapsamında, sağlık raporlarının geçerlilik süreleri idari kararlarla 30.06.2025 tarihine kadar uzatılmıştır. Ancak gelinen aşamada, yenilenmesi gereken rapor sayısının hâlen ciddi düzeyde olduğu görülmüştür. Bu kapsamda, rutin sağlık hizmeti talebinin etkin şekilde karşılanabilmesi amacıyla sağlık raporlarının bir kısmının geçerlilik sürelerinin uzatılmasına ilişkin aşağıdaki açıklamaların yapılmasına ihtiyaç duyulmuştur.
 
-2020 yılından itibaren geçerlilik süresi uzatılmış ve yenilenmesi gereken raporlar için; ilaç raporlarında dokuz aylık, engelli raporlarında ise on iki aylık rapor yenileme planı Bakanlığımızca oluşturulmuştur. Bu doğrultuda Merkezi Hekim Randevu Sistemi (MHRS) üzerinde “Rapor Yenileme” alanı aktif hale getirilmiştir.
-
-Aile hekimlerimizin, kendilerine kayıtlı nüfusun ilgili kapsamdaki raporlarını Aile Hekimliği Bilgi Sistemi (AHBS) üzerinden görüntüleyebilmelerine yönelik teknik düzenlemeler yapılmıştır. Bununla birlikte aile hekimlerince rapor yenileme kliniğine yapılan yönlendirmelerin "2. ve 3. basamak hastane başvuru oranı” hesaplamalarına dahil edilmemesi de sağlanmıştır.
+2020 yılından itibaren geçerlilik süresi uzatılmış ve yenilenmesi gereken raporlar için; ilaç raporlarında dokuz aylık, engelli raporlarında ise on iki aylık rapor yenileme planı Bakanlığımızca oluşturulmuştur. Bu doğrultuda Merkezi Hekim Randevu Sistemi (MHRS) üzerinde “Rapor Yenileme” alanı aktif hale getirilmiştir. Aile hekimlerimizin, kendilerine kayıtlı nüfusun ilgili kapsamdaki raporlarını Aile Hekimliği Bilgi Sistemi (AHBS) üzerinden görüntüleyebilmelerine yönelik teknik düzenlemeler yapılmıştır. Bununla birlikte aile hekimlerince rapor yenileme kliniğine yapılan yönlendirmelerin "2. ve 3. basamak hastane başvuru oranı” hesaplamalarına dahil edilmemesi de sağlanmıştır.
 
 Raporu yenilenmesi gereken vatandaş sayısının yüksek düzeyde olması ve ilaç raporlarının yenilenmesine ilişkin sürenin Mart 2026 tarihinde sona erecek olması hususları birlikte değerlendirildiğinde; vatandaş mağduriyetinin önlenmesi ve sağlık hizmet sunucularında rapor yenilemelerine bağlı yoğunluk oluşmasının engellenmesi amacıyla, aile hekimlerinin kendilerine kayıtlı nüfus için MHRS rapor yenileme kliniklerinden randevu oluşturmaları konusunda bilgilendirilmesi, konunun takip edilerek rapor yenileme ihtiyacının karşılanması için gerekli tedbirlerin alınması hususunda;
 
@@ -40,3 +36,11 @@ Doç. Dr. Muhammed Emin DEMİRKOL
 Bakan a.
 
 Halk Sağlığı Genel Müdürü
+
+Dağıtım:
+
+Gereği:
+81 İl Valiliğine (İl Sağlık Müdürlüğü)
+
+Bilgi:
+Kamu Hastaneleri Genel Müdürlüğüne

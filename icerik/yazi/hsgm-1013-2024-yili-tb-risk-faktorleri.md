@@ -25,13 +25,9 @@ Konu: 2024 Yılı TB Risk Faktörleri
 
 DAĞITIM YERLERİNE
 
-Ülkemizde tüberkülozla mücadele kapsamında Ulusal Tüberküloz Kontrol Programı (UTKP) yürütülmektedir.
+Ülkemizde tüberkülozla mücadele kapsamında Ulusal Tüberküloz Kontrol Programı (UTKP) yürütülmektedir. UTKP’nin amaçları; tüberküloz (TB) olgularını, ölümlerini ve bulaşını azaltmak; yeni hastaların ortaya çıkmasını, ölümleri ve ilaca direnç gelişimini önlemektir.
 
-UTKP’nin amaçları; tüberküloz (TB) olgularını, ölümlerini ve bulaşını azaltmak; yeni hastaların ortaya çıkmasını, ölümleri ve ilaca direnç gelişimini önlemektir.
-
-Tüberküloz hastaları, temaslıları ve koruma tedavisi başlanan kişilerle ilgili veriler Verem Savaşı Dispanseri Birimleri tarafından (VSD) Ulusal Tüberküloz Sistemi (UTS) aracılığıyla düzenli bir şekilde kayıt altına alınmaktadır.
-
-Toplanan veriler Daire Başkanlığımız tarafından kontrol ve analiz edilerek, değerlendirilmekte ve Türkiye’de Verem Savaşı Yıllık Raporu hazırlanmaktadır. Bu kapsamlı değerlendirme ile ülkemizde tüberküloz hastalığının mevcut durumu, tüberkülozla mücadele kapsamında yürütülmekte olan tanı, tedavi ve diğer faaliyetlerde kaydedilen ilerlemeler gözden geçirilmekte ve Bakanlığımızın tüberküloz kontrol hizmetleri ile ilgili politikalarına yön vermekte, stratejik kararlarımıza ve önümüzdeki yıllar için yapılacak planlamalara yol göstermektedir.
+Tüberküloz hastaları, temaslıları ve koruma tedavisi başlanan kişilerle ilgili veriler Verem Savaşı Dispanseri Birimleri tarafından (VSD) Ulusal Tüberküloz Sistemi (UTS) aracılığıyla düzenli bir şekilde kayıt altına alınmaktadır. Toplanan veriler Daire Başkanlığımız tarafından kontrol ve analiz edilerek, değerlendirilmekte ve Türkiye’de Verem Savaşı Yıllık Raporu hazırlanmaktadır. Bu kapsamlı değerlendirme ile ülkemizde tüberküloz hastalığının mevcut durumu, tüberkülozla mücadele kapsamında yürütülmekte olan tanı, tedavi ve diğer faaliyetlerde kaydedilen ilerlemeler gözden geçirilmekte ve Bakanlığımızın tüberküloz kontrol hizmetleri ile ilgili politikalarına yön vermekte, stratejik kararlarımıza ve önümüzdeki yıllar için yapılacak planlamalara yol göstermektedir.
 
 Düzenli bir şekilde kayıt altına alınan verilerden; 01 Ocak-31 Aralık 2024 tarihleri arasında UTS’ye kayıt edilmiş tüberküloz hastalarının risk faktörleri bilgisine ihtiyaç duyulmaktadır.
 

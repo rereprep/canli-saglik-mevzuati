@@ -15,9 +15,13 @@ T.C.
 
 SAĞLIK BAKANLIĞI
 
+Halk Sağlığı Genel Müdürlüğü
+
 ACELE
 
-Sayı : E-19020089-115.01.99-310755411 08.04.2026 Konu : Veri Paylaşımı
+Sayı : E-19020089-115.01.99-310755411 08.04.2026
+
+Konu : Veri Paylaşımı
 
 DAĞITIM YERLERİNE
 
@@ -27,7 +31,7 @@ Bilindiği üzere, Bakanlığımızca sulara ilişkin yürütülen tüm iş ve i
 
 Tarım ve Orman Bakanlığı ilgili mevzuatı gereğince ilinizde oluşturulan İl Su Kurulunda içme-kullanma suyuna yönelik politikalar geliştirilmesi açısından; içme-kullanma suyu izleme sonuçlarına göre izleme noktası sayısı, yıllık alınan numune sayısı ile sadece il-ilçe geneli kimyasal ve mikrobiyolojik uygunsuzluk yüzdesi (kırsal ve kentsel ayrımı yapılabilir) müdürlüğünüzce paylaşılabilecektir.
 
-Bu itibarla; yukarıda belirtilen hususlar dışında yerleşim yerlerine veya izleme noktalarına ilişkin içme- kullanma suyu ile ilgili detaylı analiz sonuçlarının Bakanlığımızdan Tarım ve Orman Bakanlığınca talep edilmesi gerekmektedir. Çalışmaların bu doğrultuda yürütülmesi hususunda;
+Bu itibarla; yukarıda belirtilen hususlar dışında yerleşim yerlerine veya izleme noktalarına ilişkin içme-kullanma suyu ile ilgili detaylı analiz sonuçlarının Bakanlığımızdan Tarım ve Orman Bakanlığınca talep edilmesi gerekmektedir. Çalışmaların bu doğrultuda yürütülmesi hususunda;
 
 Bilgilerinizi ve gereğini rica ederim.
 

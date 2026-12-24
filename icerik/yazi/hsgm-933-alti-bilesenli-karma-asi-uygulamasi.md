@@ -17,15 +17,19 @@ SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
+Sayı : E-21001706-131.02-271721134 19.03.2025
+
 Konu : Altı Bileşenli Karma Aşı Uygulaması
 
 DAĞITIM YERLERİNE
 
+Beş bileşenli karma aşı (DaBT-İPA-Hib) içeriğine, Hepatit-B aşısının eklenmesi ile geliştirilen altı bileşenli karma aşı (DaBT-İPA-Hib-Hep B), 28.11.2024 tarihli Bağışıklama Danışma Kurulu tavsiye kararı ve 18.12.2024 tarih ve E-21001706-131.02-262927041 sayılı Makam Onayı ile Genişletilmiş Bağışıklama Programı kapsamında Ulusal Çocukluk Dönemi Aşılama Takvimi’ne dahil edilmiştir. Altı bileşenli karma aşıya geçiş ile birlikte güncellenen Ulusal Çocukluk Dönemi Aşılama Takvimi Ek-1’de yer almaktadır.
+
 Bağışıklama Danışma Kurulu önerisi doğrultusunda, altı bileşenli karma aşı, beş bileşenli karma aşıda olduğu gibi 2. ayın sonunda, 4. ayın sonunda, 6. ayın sonunda ve 18. ayın sonunda olmak üzere 3+1 şemasıyla uygulanacaktır. Aşılamasına beş bileşenli karma aşı ile başlanan ve o tarihe kadar aşısı uygulanmış olan bebeklerin, geçiş tarihinden itibaren devam eden dozları kaldıkları yerden altı bileşenli karma aşı ile tamamlanacaktır.
 
-Beş bileşenli karma aşı uygulandığı dönemde Hepatit-B aşılaması doğumda, 1. ayda ve 6. ayda yapılmakta idi. Hepatit-B aşısının doğumdaki birinci doz uygulamasına aynı şekilde devam edilecektir. Altı bileşenli karma aşının içerisinde Hepatit-B aşısı olduğundan, Hepatit-B aşısının sonraki dozları altı bileşenli karma aşı içerisinde uygulanmış olacaktır. HBs Ag negatif olan gebelerin bebekleri için güncellenen takvim uygulaması geçerlidir.
+Beş bileşenli karma aşı uygulandığı dönemde Hepatit-B aşılaması doğumda, 1. ayda ve 6. ayda yapılmakta idi. Hepatit-B aşısının doğumdaki birinci doz uygulamasına aynı şekilde devam edilecektir. Altı bileşenli karma aşının içerisinde Hepatit-B aşısı olduğundan, Hepatit-B aşısının sonraki dozları altı bileşenli karma aşı içerisinde uygulanmış olacaktır. HBsAg negatif olan gebelerin bebekleri için güncellenen takvim uygulaması geçerlidir.
 
-HBs Ag pozitif olduğu tespit edilen gebelerin bebeklerine ise doğumda Hepatit-B Immunglobulinin yanı sıra yapılan birinci dozu takiben, ikinci Hepatit-B dozu 1. ayın sonunda uygulanacaktır. Hepatit-B aşısının sonraki dozları, altı bileşenli karma aşının içerisinde Hepatit-B aşısı olduğundan altı bileşenli karma aşı içerisinde uygulanmış olacaktır.
+HBsAg pozitif olduğu tespit edilen gebelerin bebeklerine ise doğumda Hepatit-B Immunglobulinin yanı sıra yapılan birinci dozu takiben, ikinci Hepatit-B dozu 1. ayın sonunda uygulanacaktır. Hepatit-B aşısının sonraki dozları, altı bileşenli karma aşının içerisinde Hepatit-B aşısı olduğundan altı bileşenli karma aşı içerisinde uygulanmış olacaktır.
 
 Ayrıca aşının değişim tarihi öncesinde, 1. ayda Hepatit-B aşısının ikinci dozunu almış olan bebeklere ayrı bir uygulama yapılmayacak olup aşılamaya kalındığı yerden güncellenen takvim çerçevesinde altı bileşenli karma aşı ile devam edilecektir.
 
@@ -53,13 +57,11 @@ A PLANI (Merkez Teşkilat ve Bağlı Kuruluşlar)
 
 81 İl Sağlık Müdürlüğü
 
-Halk Sağlığı Genel Müdürlüğü (Tüm Daire
-
-Başkanlıkları)
+Halk Sağlığı Genel Müdürlüğü (Tüm Daire Başkanlıkları)
 
 **Giriş:**
 
-14 Nisan 2025 tarihinden itibaren, ülkemizde çocukluk dönemi aşı takviminde kullanılan beş bileşenli karma aşı (**Da BT-İPA-Hib)** yerine altı bileşenli karma aşı (Da BT-İPA-Hib-Hep B) (Difteri, Tetanoz, asellüler Boğmaca, inaktif Polio, Hemofilus İnfluenza tip b ve Hepatit B aşısı) uygulanmaya başlanacaktır. Altı bileşenli karma aşı, beş bileşenli karma aşının sağladığı korumaya **ek olarak hepatit B’ye** karşı da koruma sağlamaktadır ve böylece tek bir aşılama ile toplam **<i>altı hastalığa karşı (</i>** Difteri, Tetanoz, Boğmaca, Çocuk felci, Hemofilus influenza tip b’nin neden olduğu invaziv hastalıklar, Hepatit B) korunma sağlanmaktadır.
+14 Nisan 2025 tarihinden itibaren, ülkemizde çocukluk dönemi aşı takviminde kullanılan beş bileşenli karma aşı (**DaBT-İPA-Hib**) yerine altı bileşenli karma aşı (**DaBT-İPA-Hib -HepB-**) (Difteri, Tetanoz, asellüler Boğmaca, inaktif Polio, Hemofilus İnfluenza tip b ve Hepatit B aşısı) uygulanmaya başlanacaktır. Altı bileşenli karma aşı, beş bileşenli karma aşının sağladığı korumaya **ek olarak hepatit B’ye** karşı da koruma sağlamaktadır ve böylece tek bir aşılama ile toplam **<i>altı hastalığa karşı (</i>** Difteri, Tetanoz, Boğmaca, Çocuk felci, Hemofilus influenza tip b’nin neden olduğu invaziv hastalıklar, Hepatit B) korunma sağlanmaktadır.
 
 Bu geçiş, bir yandan bebeklerin temel aşı takvimini **<i>daha sade</i>** hale getirirken diğer yandan kullanıma hazır enjektör formu ile **<i>uygulamada kolaylık</i>** sağlamaktadır. Daha önce 2 kez enjeksiyon yapılarak uygulanan aşılar şimdi tek enjeksiyon ile uygulanmaktadır.
 
@@ -87,9 +89,7 @@ Difteri, <i>Corynebacterium diphtheriae</i> bakterisinin toksin salgısı nedeni
 
 **Poliomyelit (Çocuk Felci):** Poliomyelit, poliovirus nedeniyle oluşan ve sinir sistemine saldırarak felce yol açabilen bulaşıcı bir viral hastalıktır. Çoğunlukla asemptomatik olsa da, vakaların küçük bir kısmında kaslarda zayıflık, solunum yetmezliği ve kalıcı felç ortaya çıkabilir. Çocukları etkileyen en ciddi enfeksiyonlardan biridir. Polio aşısı, bu hastalığın dünya çapında büyük ölçüde azalmasını sağlamıştır. Aşı sayesinde birçok ülke polioyu tamamen ortadan kaldırmıştır, ancak dünyada halen bazı bölgelerde hastalık görülmeye devam ettiğinden çocukların aşılanarak hastalıktan korunması önemlidir.
 
-**Hib (Hemophilus influenzae tip b):** <i>Haemophilus influenzae tip b</i> bakterisi ciddi enfeksiyonlara yol açabilir. En sık görülen komplikasyonları arasında menenjit (beyin zarının iltihabı), epiglotit (nefes borusu kapağının iltihabı), zatürre ve septisemi (kan enfeksiyonu)
-
-bulunur. Özellikle beş yaş altı çocuklarda ağır seyreder ve tedavi edilmediğinde ölümcül olabilir. Hib aşısı, menenjit ve diğer Hib kaynaklı enfeksiyonların önlenmesinde son derece etkilidir ve bebeklik döneminde uygulanarak bağışıklık sağlanır.
+**Hib (Hemophilus influenzae tip b):** <i>Haemophilus influenzae tip b</i> bakterisi ciddi enfeksiyonlara yol açabilir. En sık görülen komplikasyonları arasında menenjit (beyin zarının iltihabı), epiglotit (nefes borusu kapağının iltihabı), zatürre ve septisemi (kan enfeksiyonu) bulunur. Özellikle beş yaş altı çocuklarda ağır seyreder ve tedavi edilmediğinde ölümcül olabilir. Hib aşısı, menenjit ve diğer Hib kaynaklı enfeksiyonların önlenmesinde son derece etkilidir ve bebeklik döneminde uygulanarak bağışıklık sağlanır.
 
 **Hepatit B:** Hepatit B, <i>Hepatitis B</i> virüsünün neden olduğu, karaciğeri etkileyen bir enfeksiyondur. Akut (kısa süreli) ve kronik (uzun süreli) enfeksiyonlara yol açabilir. Kronik hepatit B enfeksiyonu siroz ve karaciğer kanserine neden olabilir. Kan yoluyla, vücut salgıları yoluyla veya doğum sırasında anneden bebeğe bulaşabilir. Özellikle bebeklerde ve çocuklarda, enfeksiyonun kronikleşme riski yüksektir. Hepatit B aşısı, enfeksiyonun önlenmesinde oldukça etkilidir ve yaşam boyu bağışıklık sağlar.
 
@@ -139,9 +139,7 @@ Uygulamaya 14 Nisan 2025’te başlanacak olup 1,2 veya 3 doz beş bileşenli ka
 
 Örneğin 2. Ayında aşılanacak bir çocuk için uygulama altı bileşenli karma aşı ile başlatılıp devam ettirilecek ve 6.aydaki hepatit B dozu ayrıca uygulanmayacaktır.
 
-4. ayda aşılanacak bir çocuk için daha önceden yapılan 2 doz (0, 1 aylar) Hepatit B aşısı ve 2.
-
-Aydaki 1 doz beşli karma aşısı sonrasında 4. Ayda altı bileşenli karma aşı ile uygulama devam ettirilecek ve 6. Aydaki Hepatit B dozu uygulanmayacaktır.
+4. ayda aşılanacak bir çocuk için daha önceden yapılan 2 doz (0, 1 aylar) Hepatit B aşısı ve 2. Aydaki 1 doz beşli karma aşısı sonrasında 4. Ayda altı bileşenli karma aşı ile uygulama devam ettirilecek ve 6. Aydaki Hepatit B dozu uygulanmayacaktır.
 
 6. ayda başvuran ve daha önce 2 doz beş bileşenli karma aşı ve 2 doz Hepatit B aşısı uygulanmış çocuğun aşılaması 6. Aydan itibaren altılı karma aşı ile devam edecek ve ilave Hepatit B aşısı uygulanmayacaktır.
 
@@ -165,68 +163,76 @@ Yeni uygulamaya sağlık sistemi ve ailelerin uyum sağlamasını kolaylaştırm
 
 **Kaynaklar:**
 
-1. Centers for Disease Control and Prevention. (2023). <i>Diphtheria Clinical Overview.</i>
+1. Centers for Disease Control and Prevention. (2023). <i>Diphtheria Clinical Overview.</i> CDC Difteri Bilgi Sayfası
 
-CDC Difteri Bilgi Sayfası
+2. World Health Organization. (2022). <i>Immunization Coverage Fact Sheet.</i> WHO Aşı Bilgi Formu
 
-2. World Health Organization. (2022). <i>Immunization Coverage Fact Sheet.</i> WHO Aşı
+3. Centers for Disease Control and Prevention (CDC). (2023). Tetanus Clinical Overview. CDC Tetanoz Bilgi Sayfası
 
-Bilgi Formu
+4. World Health Organization (WHO). (2023). Pertussis Fact Sheet. WHO Boğmaca Bilgi Formu
 
-3. Centers for Disease Control and Prevention (CDC). (2023). Tetanus Clinical Overview.
+5. CDC. Vaccine Information Statement. Your Child’s First Vaccines: What You Need to Know. https://www.immunize.org/vaccines/vis/multi-vaccine/#:~:text=On%20this%20page,through%206%20years%20of%20age. Son erişim tarihi: 01.11.2024.
 
-CDC Tetanoz Bilgi Sayfası
+6. Global Polio Eradication Initiative (GPEI). (2023). Polio Disease and Prevention. GPEI Polio Bilgi Sayfası
 
-4. World Health Organization (WHO). (2023). Pertussis Fact Sheet. WHO Boğmaca Bilgi
+7. Centers for Disease Control and Prevention (CDC). (2023). Hib Disease in Children. CDC Hib Bilgi Sayfası
 
-Formu
-
-5. CDC. Vaccine Information Statement. Your Child’s First Vaccines: What You Need to
-
-Know. https://www.immunize.org/vaccines/vis/multi-
-
-vaccine/#:~:text=On%20this%20page,through%206%20years%20of%20age. Son erişim tarihi: 01.11.2024.
-
-6. Global Polio Eradication Initiative (GPEI). (2023). Polio Disease and Prevention. GPEI
-
-Polio Bilgi Sayfası
-
-7. Centers for Disease Control and Prevention (CDC). (2023). Hib Disease in Children.
-
-CDC Hib Bilgi Sayfası
-
-8. World Health Organization (WHO). (2023). Hepatitis B Fact Sheet. WHO Hepatit B
-
-Bilgi Formu
+8. World Health Organization (WHO). (2023). Hepatitis B Fact Sheet. WHO Hepatit B Bilgi Formu
 
 9. GBP Daimi Genelgesi (13.03.2009/7941 tarih ve 2009/17 sayılı)
 
 **Ulusal Çocukluk Dönemi Aşılama Takvimi (2025)**
 
-2. 4. 6. 9. 12. 18. 24. 48. 13 **ERİŞKİN DÖNEMİ**
+| Aşı | DOĞUM | 2. AY SONU | 4. AY SONU | 6. AY SONU | 9. AY SONU | 12. AY SONU | 18. AY SONU | 24. AY SONU | 48. AY | 13 YAŞ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Hep-B | I |  |  |  |  |  |  |  |  |  |
+| BCG |  | I |  |  |  |  |  |  |  |  |
+| KPA |  | I | II |  |  | RAPEL |  |  |  |  |
+| DaBT-İPA-Hib-HepB |  | I | II | III |  |  | RAPEL |  |  |  |
+| OPA |  |  |  | I |  |  | II |  |  |  |
+| Suçiçeği |  |  |  |  |  | I |  |  |  |  |
+| KKK |  |  |  |  | EK DOZ | I |  |  | II |  |
+| Hep-A |  |  |  |  |  |  | I | II |  |  |
+| DaBT-İPA |  |  |  |  |  |  |  |  | RAPEL |  |
+| Td |  |  |  |  |  |  |  |  |  | RAPEL |
 
-**DOĞUM AY SONU AY SONU AY SONU AY SONU AY SONU AY SONU AY SONU** AY **YAŞ AŞI UYGULAMALARI**
+Aşı Detayları için QR Kodu Okutunuz
 
-Hep-B I
+- Hep-B: Hepatit B Aşısı
+- BCG: Verem Aşısı
+- KPA: Konjuge Pnömokok Aşısı
+- DaBT-İPA-Hib-HepB: Difteri, asellüler Boğmaca, Tetanos, inaktif Polio, Hemofilus influenza tip b, Hepatit B Aşısı
+- OPA: Oral Polio Aşısı
+- KKK: Kızamık, Kızamıkçık, Kabakulak Aşısı
+- Hep-A: Hepatit A Aşısı
+- Td: Erişkin Tetonos difteri Aşısı
+- Rapel: Pekiştirme Doz Aşısı
 
-**BCG** I
+**ERİŞKİN DÖNEMİ AŞI UYGULAMALARI**
 
-**KPA** I **II RAPEL Sağlıklı Erişkinlere Risk Grubunda Yer Alan**
+**Sağlıklı Erişkinlere Önerilen Aşılar**
 
-D Hi a b B - T H - e İP p A B - I **II III RAPEL Önerilen Aşılar Erişkinlere Önerilen Aşılar**
+- Td: Erişkin Tetanos difteri
 
-O S K u K P ç K A içeği I **EK DOZ I I** II II G  T E d B : E E L ri E ş R kin Tetanos difteri   H H e e p p a a t t i i t t B A
+**GEBELER**
 
-**Hep-A I II**  **Tdab: Erişkin Tetanos, difteri, asellüler boğmaca**  Pnömokok
+- Tdab: Erişkin Tetanos, difteri, asellüler boğmaca
+- Td: Erişkin Tetanos difteri
+- Grip
 
-**Da BT-İPA RAPEL**  **Td: Erişkin Tetanos difteri**  **Grip**
+**65 YAŞ ve ÜZERİ**
 
-Td **RAPEL**  Grip  **Meningokok**
+- Pnömokok
+- Grip
 
-**Aşı Detayları için 65 YAŞ ve ÜZERİ**  **Suçiçeği**
+**Risk Grubunda Yer Alan Erişkinlere Önerilen Aşılar**
 
- **Hep-B: Hepatit B Aşısı**  **OPA: Oral Polio Aşısı QR Kodu Okutunuz**  **Pnömokok**  **KKK: Kızamık, Kızamıkçık, Kabakulak**
+- Hepatit B
+- Hepatit A
+- Pnömokok
+- Grip
+- Meningokok
+- Suçiçeği
+- KKK: Kızamık, Kızamıkçık, Kabakulak
 
-  B KP C A G : : K V o e n r j e u m ge A P ş n ıs ö ı mokok Aşısı   K H K e K p : - K A ı : z H am ep ık a , t K it ı z A a A m ş ı ı k s ç ı ık, Kabakulak Aşısı  **Grip**
-
- **Da BT-İPA-Hib-Hep B: Difteri, asellüler Boğmaca, Tetanos,**  **Td: Erişkin Tetonos difteri Aşısı inaktif Polio, Hemofilus influenza tip b, Hepatit B Aşısı**  **Rapel: Pekiştirme Doz Aşısı**
+Bilgi için doktorunuza başvurunuz.

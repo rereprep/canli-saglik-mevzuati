@@ -11,19 +11,15 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-HSGM TOPLUM SAĞLIĞI HİZMETLERİ VE EĞİTİM DAİRE
+T.C.
 
-BAŞKANLIĞI
-
-SAĞLIK BAKANLIĞI 274801985
+SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-49654233-799-274801985 28.04.2025
 
-Konu : Sağlıklı Hayat Akademisi (SAHA) Sağlık
-
-Elçileri Akademi Eğitimleri
+Konu : Sağlıklı Hayat Akademisi (SAHA) Sağlık Elçileri Akademi Eğitimleri
 
 DAĞITIM YERLERİNE
 
@@ -40,3 +36,12 @@ Doç. Dr. Muhammed Emin DEMİRKOL
 Bakan a.
 
 Halk Sağlığı Genel Müdürü
+
+Dağıtım:
+
+Gereği:
+81 İl Valiliğine (İl Sağlık Müdürlüğü)
+
+Bilgi:
+Halk Sağlığı Genel Müdürlüğü Tüm Daire Başkanlıkları ve Koordinatörlükler
+Sağlığın Geliştirilmesi Genel Müdürlüğüne

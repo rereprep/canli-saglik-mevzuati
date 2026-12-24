@@ -2,6 +2,8 @@
 id: "hsgm-875-bina-kiralamalari"
 baslik: "Bina Kiralamaları"
 tur: "yazi"
+tarih: "2016-03-28"
+sayi: "58271140-756.02-E.539"
 birim: "Birinci Basamak Sağlık Kuruluşları Planlama ve Organizasyon Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Bina_Kiralamalari.pdf"

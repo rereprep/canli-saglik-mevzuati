@@ -180,7 +180,9 @@ Kurtarma yeleği kullandıktan sonra düz bir yüzeye yayılarak hazırlanan sol
 
 Temizlik işlemi bittikten sonra tekrar paketleme yapılır: Kurtarma yeleği sırt kısmı üste gelecek şekilde düz bir yüzeye yayılır. Göğüs kemerleri zikzak şekilde katlanır ve Velcro tutucularla tutturulur. Tokalar iç tarafa bakacak şekilde yeleği sarmaya göğüs kemerleri (hastanın sağ tarafı) tarafından başlanır.
 
-Boyun desteği ve alın/çene kemerleri yelekle beraber veya ayrı olarak sarılabilir. Bütün parçalar taşıma çantasına yerleştirilir.
+Boyun desteği ve alın/çene kemerleri yelekle beraber veya ayrı olarak sarılabilir.
+
+Bütün parçalar taşıma çantasına yerleştirilir.
 
 #### 4.13. Mekanik Ventilatörün Bakım ve Temizliği (Kan ve vücut sıvıları ile bulaş yoksa düşük düzey dezenfeksiyon yeterlidir.)
 
@@ -208,7 +210,9 @@ EKG elektrotları temizliğin ardından cihaza takılır ve müdahaleye hazır h
 
 Uygulama
 
-Her nöbet değişiminde öncelikle kontrol edilmelidir. Bladelerin ampullerinin sağlam olup olmadığına bakılır. Laringoskopun pili kontrol edilir, zayıflamış piller değiştirilir. Her kullanım sonrasında bleyt setinden ayrılarak akan suyun altından geçirilerek mekanik temizliği yapılır, yüksek düzey dezenfeksiyon yapan solüsyonda bekletilerek temizlenmeli, uygun şekilde durulanmalıdır. (Bu temizliği yapmak için yeterli zaman olmadığı durumlarda alet temizliğinde alkol bazlı hızlı yüzey dezenfektanı (sprey şekli) kullanılabilir.)
+Her nöbet değişiminde öncelikle kontrol edilmelidir. Bladelerin ampullerinin sağlam olup olmadığına bakılır. Laringoskopun pili kontrol edilir, zayıflamış piller değiştirilir.
+
+Her kullanım sonrasında bleyt setinden ayrılarak akan suyun altından geçirilerek mekanik temizliği yapılır, yüksek düzey dezenfeksiyon yapan solüsyonda bekletilerek temizlenmeli, uygun şekilde durulanmalıdır. (Bu temizliği yapmak için yeterli zaman olmadığı durumlarda alet temizliğinde alkol bazlı hızlı yüzey dezenfektanı (sprey şekli) kullanılabilir.)
 
 Kilitli poşet içerisinde çantasına yerleştirilerek işlem tamamlanır. (Temizlik işlemi sırasında özellikle ampullerin kıvrımlarına dikkat edilmelidir.)
 

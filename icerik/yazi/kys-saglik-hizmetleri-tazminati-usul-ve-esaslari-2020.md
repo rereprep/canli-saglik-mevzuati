@@ -32,7 +32,6 @@ Milli Savunma Bakanlığı, Genelkurmay Başkanlığı, Kuvvet Komutanlıkları,
 
 Bilgilerini ve gereğini arz ve rica ederim.
 
-e-imzalıdır.
 Prof. Dr. Hilmi ATASEVEN
 Bakan a.
 Genel Müdür

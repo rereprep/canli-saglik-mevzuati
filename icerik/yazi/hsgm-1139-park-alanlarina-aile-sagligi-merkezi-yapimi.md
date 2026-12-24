@@ -53,7 +53,9 @@ b) Müdürlüğünüzce ihtiyaç duyulan ve belediye ya da şahıs mülkiyeti bu
 
 7) Onaylanan avan projelere uygun il sağlık müdürlüğü tarafından uygulama projeleri hazırlanarak Bakanlıktan ayrıca onay alınmaksızın il sağlık müdürlüklerince onaylanarak yapım ihalesinin gerçekleştirilmesi,
 
-8) İl sağlık müdürlüklerince, yapım ihalesi gerçekleştirilen sağlık tesisleri için yer teslimi yapılarak inşa sürecinin başlatılması, gerekmektedir.
+8) İl sağlık müdürlüklerince, yapım ihalesi gerçekleştirilen sağlık tesisleri için yer teslimi yapılarak inşa sürecinin başlatılması,
+
+gerekmektedir.
 
 Bahse konu park alanlarına aile sağlığı merkezi yapılmak üzere yukarıda belirtilen maddeler çerçevesinde iş ve işlemlerin yürütülmesi hususunda;
 
@@ -71,7 +73,7 @@ Dağıtım:
 
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
+Sağlık Yatırımları Genel Müdürlüğüne
 
 Bilgi:
 Çevre, Şehircilik ve İklim Değişikliği Bakanlığına
-Sağlık Yatırımları Genel Müdürlüğüne

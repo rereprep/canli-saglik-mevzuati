@@ -2,6 +2,8 @@
 id: "hsgm-880-aile-sagligi-merkezi-kurumsal-kimlik-kilavuzu"
 baslik: "Aile Sağlığı Merkezi Kurumsal Kimlik Kılavuzu"
 tur: "yazi"
+tarih: "2025-06-30"
+sayi: "E-58271140-431.99-280529365"
 birim: "Birinci Basamak Sağlık Kuruluşları Planlama ve Organizasyon Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/ASM_Kurumsal_Kimlik_Kilavuzu.pdf"
@@ -10,15 +12,9 @@ ocr: true
 duzeltildi: true
 ---
 
-TÜRKİYE CUMHURİYETİ SAĞLIK BAKANLIĞI
-
 T.C.
 SAĞLIK BAKANLIĞI
 Halk Sağlığı Genel Müdürlüğü
-
-HSGM GENEL MÜDÜR YARDIMCILIĞI 4
-HSGM BİRİNCİ BASAMAK SAĞLIK KURULUŞLARI PLANLAMA VE
-ORGANİZASYON DAİRE BAŞKANLIĞI
 
 30.06.2025
 
@@ -28,7 +24,7 @@ Konu : Aile Sağlığı Merkezi
 
 DAĞITIM YERLERİNE
 
-Bilindiği üzere, aile sağlığı merkezlerinin (ASM) ve bu merkezlerde yer alan hizmet birimleri olan Aile Hekimliği Birimlerinin (AHB) planlanması, oluşturulması ile asgari fiziki şartları ve teknik donanımına ilişkin usul ve esaslar, 5258 sayılı “Aile Hekimliği Kanunu” ve bu Kanun’a dayanılarak yayınlanan “Aile Hekimliği Uygulama Yönetmeliği” ile belirlenmiştir.
+Bilindiği üzere, aile sağlığı merkezlerinin (ASM) ve bu merkezlerde yer alan hizmet birimleri olan Aile Hekimliği Birimlerinin (AHB) planlanması, oluşturulması ile asgari fiziki şartları ve teknik donanımına ilişkin usul ve esaslar, 5258 sayılı “Aile Hekimliği Kanunu” ve bu Kanun’a dayanılarak yayımlanan “Aile Hekimliği Uygulama Yönetmeliği” ile belirlenmiştir.
 
 Bu çerçevede, vatandaşlarımıza daha nitelikli, etkin ve çağdaş sağlık hizmeti sunulması, sağlık çalışanlarının uygun fiziksel koşullarda hizmet verebilmesi ve aile sağlığı merkezlerinin, Bakanlığımızı kurumsal düzeyde temsil edebilmesi amacıyla söz konusu merkezlere kurumsal bir kimlik kazandırılması hedeflenmiştir.
 
@@ -56,7 +52,3 @@ Gereği:
 
 Bilgi:
 B Planı (Merkez Teşkilat)
-
-Birinci Basamak Sağlık Kuruluşları Planlama ve Organizasyon Daire Başkanlığı
-
-Tel: 0 (312) 565 5480                        e-posta: hsgm.yatirim@saglik.gov.tr

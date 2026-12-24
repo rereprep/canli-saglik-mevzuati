@@ -11,6 +11,10 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
 Halk Sağlığı Genel Müdürlüğü
 
 Sayı: E-99858683-719-297734916 15.12.2025

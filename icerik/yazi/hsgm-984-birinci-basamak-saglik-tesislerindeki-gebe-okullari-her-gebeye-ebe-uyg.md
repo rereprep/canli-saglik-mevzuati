@@ -18,11 +18,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-57536863-231.01.12-264072072 31.12.2024
 
-Konu : Birinci Basamak Sağlık Tesislerindeki
-
-Gebe Okulları, Her Gebeye Ebe
-
-Uygulaması
+Konu : Birinci Basamak Sağlık Tesislerindeki Gebe Okulları, Her Gebeye Ebe Uygulaması
 
 DAĞITIM YERLERİNE
 
@@ -30,9 +26,7 @@ Bakanlığımızın temel hedeflerinden biri; gebelik dönemi ile doğum süreci
 
 Mezkur Yönetmeliğin 9. Maddesinin 5.fıkrasında; “Gebe okulları, gebeliğin ilk döneminden itibaren gebenin tıbbi durumunu göz önünde bulundurarak gebelik takibi ve gebenin doğum yapacağı sağlık kuruluşları konusunda gebe ve gebe yakınlarına bilgi verir ve kayıt tutar.” hükmü yer almaktadır. Bu hüküm kapsamında Müdürlüğünüzce ilinizde gebe okulu bulunmayan ilçelerde birinci basamak sağlık kuruluşlarında gebe okulu kurulması için gerekli çalışmalara başlanılması,
 
-Mezkur Yönetmeliğin 12. Maddesinin 1.Fıkrasında “Gebe okulunda görevli personelin ve gebelerin eğitiminde uygulanan kurallar şunlardır: a) Kurum tarafından gebe okulunda görevlendirilen tüm personelin ihtiyaç duyulan konularda hizmet içi eğitim faaliyetlerine katılması sağlanır” hükmü doğrultusunda Müdürlüğünüzce, Bakanlığımızın düzenlemiş olduğu “Doğuma Hazırlık Eğitici Eğitimi”ni tamamlamış sağlık eğitimcileriniz tarafından gebe okullarında görev yapan/yapacak olan personelinize Doğuma Hazırlık Eğitimlerinin düzenlenmesi, ayrıca ilinizde faaliyet gösteren/gösterecek olan gebe okullarında 13/12/2024 tarih ve 32751 sayılı "Gebe Okulları ile Doğuma Yönelik Hizmetlerin
-
-Usul ve Esasları Hakkında Yönetmelik" çerçevesinde iş ve işlemlerin tesis edilmesi,
+Mezkur Yönetmeliğin 12. Maddesinin 1.Fıkrasında “Gebe okulunda görevli personelin ve gebelerin eğitiminde uygulanan kurallar şunlardır: a) Kurum tarafından gebe okulunda görevlendirilen tüm personelin ihtiyaç duyulan konularda hizmet içi eğitim faaliyetlerine katılması sağlanır” hükmü doğrultusunda Müdürlüğünüzce, Bakanlığımızın düzenlemiş olduğu “Doğuma Hazırlık Eğitici Eğitimi”ni tamamlamış sağlık eğitimcileriniz tarafından gebe okullarında görev yapan/yapacak olan personelinize Doğuma Hazırlık Eğitimlerinin düzenlenmesi, ayrıca ilinizde faaliyet gösteren/gösterecek olan gebe okullarında 13/12/2024 tarih ve 32751 sayılı "Gebe Okulları ile Doğuma Yönelik Hizmetlerin Usul ve Esasları Hakkında Yönetmelik" çerçevesinde iş ve işlemlerin tesis edilmesi,
 
 Normal Doğum Eylem Planı’nda yer alan “Her Gebeye Ebe Uygulaması” kapsamında, son trimesterde olup aile hekimliği birimlerince Kamu Hastanelerinde bu iş için görevlendirilecek ebeye yönlendirilecek gebelerin koordinasyonun sağlanması amacıyla ilçelerdeki TSM/İlçe Sağlık Müdürlüklerinde gebe sayısı göz önüne alınarak yeterli sayıda koordinatör ebenin görevlendirilmesi çalışmalarına ivedi olarak başlanması
 
@@ -51,11 +45,5 @@ Gereği:
 
 Bilgi:
 Sağlığın Geliştirilmesi Genel Müdürlüğüne
-
-Çankaya/Ankara 06800 1/2 Kamu Hastaneleri Genel Müdürlüğüne
-
+Kamu Hastaneleri Genel Müdürlüğüne
 Sağlık Bilgi Sistemleri Genel Müdürlüğüne
-
-Çankaya/Ankara 06800
-
-2/2

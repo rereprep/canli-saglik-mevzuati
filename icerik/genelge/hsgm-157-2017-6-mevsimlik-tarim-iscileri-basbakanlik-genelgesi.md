@@ -3,6 +3,8 @@ id: "hsgm-157-2017-6-mevsimlik-tarim-iscileri-basbakanlik-genelgesi"
 baslik: "2017/6 Mevsimlik Tarım İşçileri Başbakanlık Genelgesi"
 tur: "genelge"
 sayi: "2017/6"
+rg_tarih: "2017-04-19"
+rg_sayi: "30043"
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/Genelgeler/2017-6_Mevsimlik_Tarim_Iscileri_Basbakanlik_Genelgesi.pdf"
@@ -33,7 +35,7 @@ Mevsimlik tarım işçisi olarak çalışmak amacıyla; bulundukları illerden b
 
 5. İl halk sağlığı müdürlüklerince mevsimlik tarım işçilerinin ve ailelerinin kanser taramaları ile bulaşıcı ve salgın hastalıklara karşı düzenli sağlık taramaları, aşılamaları, gebe, bebek ve çocukların izlemleri yaptırılacak; üreme ve kadın sağlığı hizmetleri, çevre sağlığı hizmetleri ve sağlık okuryazarlığı faaliyetleri, periyodik olarak yürütülecek, bu hizmetlerin ve hizmetlere erişimin kolaylaştırılması amacıyla mobil sağlık ekipleri oluşturulacaktır. Ayrıca, mevsimlik tarım işçiliğinin yoğun olduğu bölgelerde yeterli sayıda sağlık personelinin istihdamı sağlanacak ve hizmet ihtiyacına göre personelin çalışma saatleri düzenlenecektir.
 
-   Sağlık hizmeti sunulan mevsimlik tarım işçilerinin ve ailelerinin T.C. kimlik numaraları her hizmet sunumunda alınarak, kişi başında sunulan sağlık hizmetinin türü (teşhis, tanı, tedavi vb. kişisel veri içermeyecek şekilde), bu hizmetin verildiği sağlık birimi/yer bilgisi ile birlikte Mevsimlik Tarım İşçileri Bilgi Sistemi’ne (e-METİP) aktarılacaktır. Bu bilgilerin e-METİP’e sürekli ve eksiksiz şekilde aktarılması için teknik altyapının kurulması çalışmaları dahil gerekli her türlü düzenleme Sağlık Bakanlığı tarafından gecikmeksizin yapılacaktır.
+   Sağlık hizmeti sunulan mevsimlik tarım işçilerinin ve ailelerinin T.C. kimlik numaraları her hizmet sunumunda alınarak, kişi bazında sunulan sağlık hizmetinin türü (teşhis, tanı, tedavi vb. kişisel veri içermeyecek şekilde), bu hizmetin verildiği sağlık birimi/yer bilgisi ile birlikte Mevsimlik Tarım İşçileri Bilgi Sistemi’ne (e-METİP) aktarılacaktır. Bu bilgilerin e-METİP’e sürekli ve eksiksiz şekilde aktarılması için teknik altyapının kurulması çalışmaları dahil gerekli her türlü düzenleme Sağlık Bakanlığı tarafından gecikmeksizin yapılacaktır.
 
    Çalışma ve Sosyal Güvenlik Bakanlığı, e-METİP’e kayıtlı olan mevsimlik tarım işçisi ve ailelerin T.C. kimlik numaralarını Sağlık Bakanlığına bildirecektir.
 
@@ -47,7 +49,7 @@ Mevsimlik tarım işçisi olarak çalışmak amacıyla; bulundukları illerden b
 
 8. İl müftülüklerince mevsimlik tarım işçilerinin ve ailelerinin inanç ve ibadet ihtiyaçlarının karşılanması için gerekli tüm tedbirler alınacaktır.
 
-9. İçişleri Bakanlığı Emniyet Genel Müdürlüğü ve Jandarma Genel Komutanlığı tarafından işçilerin göç döneminde yolculuklarının güvenli ve sağlıklı bir şekilde yapılabilmesi maksadıyla; göç alan ve veren yerler arasında trafik denetimleri artırılacak, araç ve yol güvenliğinin gerektiği kontroller hassasiyetle ve sıklıkla yapılacak ve gerekli bütün tedbirler alınacaktır. Ayrıca, münhasıran mevsimlik tarım işçilerini taşıyan karayolu araçlarının 24.00-06.00 saatleri arasında şehirlerarası yolculuk yapmamaları sağlanacaktır.
+9. İçişleri Bakanlığı Emniyet Genel Müdürlüğü ve Jandarma Genel Komutanlığı tarafından işçilerin göç döneminde yolculuklarının güvenli ve sağlıklı bir şekilde yapılabilmesi maksadıyla; göç alan ve veren yerler arasında trafik denetimleri artırılacak, araç ve yol güvenliğinin gerektirdiği kontroller hassasiyetle ve sıklıkla yapılacak ve gerekli bütün tedbirler alınacaktır. Ayrıca, münhasıran mevsimlik tarım işçilerini taşıyan karayolu araçlarının 24.00-06.00 saatleri arasında şehirlerarası yolculuk yapmamaları sağlanacaktır.
 
 10. Kolluk kuvvetlerince mevsimlik tarım işçilerinin ve ailelerinin bilgileri alınacaktır. Bu bilgiler, e-METİP’e aktarılacaktır. Bu bilgilerin e-METİP’e sürekli ve eksiksiz şekilde aktarılması için teknik altyapının kurulması çalışmaları dahil gerekli her türlü düzenleme Emniyet Genel Müdürlüğü ve Jandarma Genel Komutanlığı tarafından gecikmeksizin yapılacaktır.
 
@@ -87,7 +89,7 @@ Mevsimlik tarım işçisi olarak çalışmak amacıyla; bulundukları illerden b
 
 28. Destek sağlanan projelerde mali desteğin uygun ve yerinde kullanımının denetimi için valilikçe, Kamu Gözetimi Muhasebe ve Denetim Standartları Kurumunca yetkilendirilmiş bağımsız denetçiler tarafından bağımsız dış denetim yaptırılacaktır.
 
-29. Destek talebinde bulunulan projeler, büro tarafından değerlendirilecektir. Destek verilecek projelerin faaliyetlerinin Eylem Planı faaliyetleriyle uyumlu olması şartı aranacak olun mevcut soruna çözüm sağlayabilme derecesine ilişkin taahhüdü, hedef kitlenin genişliği, maliyet unsuru, proje sahibi kurum/kuruluşun valilikçe yaptırılacak bağımsız dış denetimi kabulü ve proje için öngördüğü bütçe tutarı, destek verilmesinde ve destek miktarının belirlenmesinde öncelikle dikkate alınacaktır. Eylem Planı ile uyumsuz olan veya bağımsız dış denetimi kabul etmeyen kurum ve kuruluşlara maddi destek sağlanmayacaktır.
+29. Destek talebinde bulunulan projeler, büro tarafından değerlendirilecektir. Destek verilecek projelerin faaliyetlerinin Eylem Planı faaliyetleriyle uyumlu olması şartı aranacak olup mevcut soruna çözüm sağlayabilme derecesine ilişkin taahhüdü, hedef kitlenin genişliği, maliyet unsuru, proje sahibi kurum/kuruluşun valilikçe yaptırılacak bağımsız dış denetimi kabulü ve proje için öngördüğü bütçe tutarı, destek verilmesinde ve destek miktarının belirlenmesinde öncelikle dikkate alınacaktır. Eylem Planı ile uyumsuz olan veya bağımsız dış denetimi kabul etmeyen kurum ve kuruluşlara maddi destek sağlanmayacaktır.
 
 30. Değerlendirme sonucunda destek sağlanması vali tarafından onaylanan projelere ilişkin bilgiler, e-METİP’e derhal girilecektir.
 
@@ -109,5 +111,5 @@ Mevsimlik tarım işçisi vatandaşlarımızın ve ailelerinin yaşadıkları so
 
 Bilgilerinizi ve gereğini rica ederim.
 
-**Binali YILDIRIM**  
+**Binali YILDIRIM**
 Başbakan

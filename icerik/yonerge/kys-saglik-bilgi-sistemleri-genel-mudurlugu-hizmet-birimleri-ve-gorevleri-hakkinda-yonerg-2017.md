@@ -105,7 +105,7 @@ g) Sağlık Bilişim Ağı (SBA) Projesi’nin idari olarak tüm süreçlerinin 
 
 ğ) Bakanlık bilgisayar ve çevre birimleri temin süreçlerinde teknik destek vermek, bunların tamir ve bakım hizmetlerini sağlamak, arıza tespit sistemine bildirilen talepleri takip etmek,
 
-h) Bakanlık web sitesinin sürekliliğinin sağlanması ve yönetilmesi için gerekli altyapıyı hazırlamak, üst yönetim tarafından uygun görülen Bakanlığımıza bağlı web siteleri için standart arayüz tasarımları sunmak ve bu sitelerin yönetimi için gerekli altyapı desteğini vermek,
+h) Bakanlık web sitesinin sürekliliğinin sağlanması ve yönetilmesi için gerekli olan altyapıyı hazırlamak, üst yönetim tarafından uygun görülen Bakanlığımıza bağlı web siteleri için standart arayüz tasarımları sunmak ve bu sitelerin yönetimi için gerekli olan altyapı desteğini vermek,
 
 ı) Bakanlık tarafından yürütülen bilişim temelli tüm projelerde kullanılan ve kullanılacak olan kullanıcı hesaplarının sürekliliğini sağlamak.
 
@@ -125,9 +125,9 @@ d) Siber olay esnasında, müdahale aşamasında ve sonrasındaki süreçlerin y
 
 e) Siber olayların azaltılmasına yönelik faaliyetleri planlamak,
 
-f) Bakanlığa bağlı birimlerde ve taşra teşkilatında yapılacak siber güvenlik çalışmalarının proje planlarının hazırlanması, gerekli eğitimlerin organize edilmesi ve gerçekleştirilmesini sağlamak,
+f) Bakanlığa bağlı birimlerde ve taşra teşkilatında yapılacak olan siber güvenliğe yönelik çalışmaların proje planlarının hazırlanması, gerekli eğitimlerin organize edilmesi ve gerçekleştirilmesini sağlamak,
 
-g) Bakanlığın taşra birimlerinde siber güvenliğin sağlanmasına yönelik çalışmalarda danışmanlık hizmeti vermek,
+g) Bakanlığın taşra birimlerinde siber güvenliğin sağlanmasına yönelik olan çalışmalarda danışmanlık hizmeti vermek,
 
 ğ) Bakanlığın taşra birimlerinde güvenlik denetimlerini planlamak, yapmak/yaptırmak ve raporlamak,
 
@@ -135,7 +135,7 @@ h) İhlal bildirimlerinin çözümünü organize etmek,
 
 ı) Bakanlığımız veri merkezleri ve sağlık hizmeti sunumuna katılan kamu ve özel, gerçek ve tüzel kişiliği haiz tüm unsurların kullandığı, kişisel sağlık verisi işlenen sistemlerin idari, hukuki ve teknik güvenliğini sağlamak üzere güncel güvenlik teknolojilerini takip etmek,
 
-i) İnternet güvenliğini sağlamak, 5651 sayılı Kanun ve ilgili mevzuat gereğince internet trafiğini izlemek ve kaydını tutmak,
+i) İnternet güvenliğini sağlamak, “5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun” ve diğer ilgili mevzuat gereğince internet trafiğini izlemek ve kaydını tutmak,
 
 j) Güvenlik tehditlerini izlemek, saldırılara ve kaçaklara karşı tedbir alınmasını sağlamak,
 
@@ -153,7 +153,7 @@ o) Bilgi güvenliği yönetim sistemleri ile ilgili mevzuat geliştirme ve günc
 
 p) Bakanlığımız merkez ve taşra teşkilatında bilgi güvenliği politikalarını yaygınlaştırmak için gerekli çalışmaları yürütmek, sürdürülebilirliğini sağlamak, iyileştirmek, geliştirmek,
 
-r) Sunuculara erişim denetimi ve ağ güvenliğini sağlamak; Genel Müdürlük sorumluluğunda bulunan tüm sistemleri merkezi izleme programlarına ekleme, eklenmiş noktaların bilgilerini görüntüleme ve geriye dönük bilgileri analiz etme faaliyetlerini yürütmek.
+r) Sunuculara erişim denetimi ve ağ güvenliğini sağlamak; Genel Müdürlük sorumluluğunda bulunan tüm sistemlerin (sunucu, network, storage vb.) merkezi izleme programlarına ekleme, eklenmiş noktaların bilgilerini görüntüleme ve geriye dönük bilgileri analiz etme ile ilgili faaliyetleri yürütmek.
 
 #### İdari ve Mali İşler Dairesi Başkanlığı
 
@@ -191,7 +191,7 @@ j) Genel Müdürlüğün Taşınır Mal Yönetmeliği çerçevesindeki iş ve i�
 
 a) Yazılım geliştirme standartlarını belirlemek, geliştirmek ve güncellemek,
 
-b) Sağlık uygulamalarına erişimin artırılması amacıyla sağlık bilişim standartlarını geliştirmek, güncellemek ve yaygınlaştırmak için Ulusal Sağlık Veri Sözlüğü (USVS), Tek Düzen Muhasebe Sistemi (TDMS) Veri Sözlüğü ve Sağlık Kodlama Referans Sunucusu (SKRS)’nda tanımlanan ulusal ve uluslararası (LOINC, ICD-10, ICD-03, GMDN vb.) kodlama ve sınıflandırma sistemlerini geliştirmek ve güncellemek,
+b) Sağlık uygulamalarına erişimin artırılması amacıyla sağlık bilişim standartlarını geliştirmek, güncellemek ve yaygınlaştırmak için Ulusal Sağlık Veri Sözlüğü (USVS)’nü, Tek Düzen Muhasebe Sistemi (TDMS) Veri Sözlüğü ve Sağlık Kodlama Referans Sunucusu (SKRS)’nda tanımlanan ulusal ve uluslararası (LOINC, ICD-10, ICD-O3, GMDN vb.) kodlama ve sınıflandırma sistemlerini geliştirmek ve güncellemek,
 
 c) Mevcut yasal düzenlemeleri temel alarak sağlık alanında bilgi paylaşımı politikaları oluşturmak,
 
@@ -211,7 +211,7 @@ h) Sağlık bilişimi alanında standartların geliştirilmesi ve akreditasyon a
 
 ı) Görev tanımlarına giren konularda, uluslararası kuruluşlar, örgütler (DSÖ, OECD, EUROSTAT, HIMSS vb.) ve sektörler arası işbirliği çalışmalarını yürütmek,
 
-i) Sağlık bilişimi mevzuatı geliştirilmesine yönelik çalışmalar yapmak, sağlık bilişimi hukuku süreçlerini takip etmek, düzenleyici alt mevzuat geliştirmek ve yayımlanmasına hukuki destekte bulunmak; sağlık bilişimi hukuku ile ilgili ulusal ve uluslararası mevzuatı takip etmek ve mevcut durum raporları hazırlamak, literatür taraması yapmak, yenilik ve gelişmeleri takip ederek raporlamak ve ilgili paydaşlara duyurmak,
+i) Sağlık bilişimi mevzuatı geliştirilmesine yönelik çalışmalar yapmak, sağlık bilişimi hukuku süreçlerini takip etmek, düzenleyici alt mevzuat geliştirmek ve yayımlanmasına hukuki destekte bulunmak; sağlık bilişimi hukuku ile ilgili ulusal ve uluslararası mevzuatın takibini yapmak ve mevcut durum raporlarını hazırlamak, sağlık bilişimi hukuku konusunda literatür taraması yapmak, yenilik ve gelişmeleri takip ederek raporlamak ve ilgili paydaşlara duyurmak,
 
 j) Dijital hastane çalışmalarını koordine etmek,
 
@@ -229,9 +229,9 @@ n) Kurumu oluşturan bölüm ve ögeler arasında eşgüdüm, motivasyon, karar 
 
 a) Sağlık uygulamalarına ait projeler geliştirmek, gerekli yazılımları yapmak ve güncellemek, yazılımların kesintisiz olarak hizmete açık ve çalışır durumda olmasını sağlamak,
 
-b) Birimlerden gelen sağlık yazılım ihtiyaçlarını değerlendirerek gerçekleştirilmesi için planlama yapmak, projeler hazırlamak, hizmet satın alınması gereken durumlarda uygulama yazılımlarının dışarıdan temini için teknik şartname hazırlamak veya hazırlanmasına destek vermek,
+b) Birimlerden gelen sağlık yazılım ihtiyaçlarını değerlendirerek gerçekleştirilmesi için planlama yapmak, projeler hazırlamak, hizmet satın alınması gereken durumlarda uygulamalara ait yazılımların dışarıdan temini için teknik şartname hazırlamak, hazırlanmasına destek vermek,
 
-c) Gelişen teknolojileri takip etmek ve yeni teknolojiler aracılığı ile veri toplama süreçlerini organize etmek,
+c) Gelişen teknolojilerin takibini yapmak ve yeni teknolojiler aracılığı ile veri toplama süreçlerini organize etmek,
 
 ç) Büyük veri uygulamaları için gerekli altyapıyı kurmak ve geliştirmek,
 
@@ -239,27 +239,27 @@ d) Mobil sağlık ve giyilebilir teknolojiler alanında Ar-Ge faaliyetlerini yü
 
 e) Kişisel sağlık sistemleri altyapısını kurmak/kurdurtmak, işletmek, mobil uygulamalarını geliştirmek/geliştirtmek,
 
-f) Görüntüleme, patoloji, konsültasyon, EKG, biyokimya vb. alanlarda uzaktan sağlık hizmeti sunumu için Teletıp sistemlerini kurmak, geliştirmek, uygulamaların mevcut sistemlerle birlikte çalışabilirliğini organize etmek ve yaygınlaştırmak,
+f) Görüntüleme, patoloji, konsültasyon, EKG, biyokimya vb. alanlarda uzaktan sağlık hizmet sunumunun verilebilmesi amacıyla Teletıp sistemlerini kurmak, geliştirmek, uygulamaların mevcut sistemlerle birlikte çalışabilirliğini organize etmek ve yaygınlaştırmak,
 
-g) Bakanlık merkez birimleri ile bağlı kuruluşlarının ihtiyacı olan uygulama yazılımlarını geliştirmek veya dış kaynakla elde edilecek ürün ve hizmetlerin tedarik sürecinde teknik çalışmaları yürütmek,
+g) Bakanlık merkez birimleri ile bağlı kuruluşlarının ihtiyacı olan uygulama yazılımlarını geliştirmek veya bu birimlerin görevlerini yerine getirebilmesi için dış kaynak kullanarak elde edeceği ürün ve hizmetlerin tedarik sürecinde teknik çalışmaları yürütmek,
 
 ğ) Geliştirilen ve dışarıdan temin edilen yazılımların kullanıcı eğitimlerini vermek/verdirmek, eğitim materyalleri hazırlamak/hazırlatmak,
 
-h) Kişilere ait nüfus ve yerleşim yeri bilgilerine kamu sağlık teşkilatlarının (üniversite hastaneleri ve özel hastaneler hariç) güncel ve güvenli şekilde erişmelerine yönelik sistemleri geliştirmek,
+h) Kişilere ait nüfus ve yerleşim yeri bilgilerine kamu sağlık teşkilatlarının (üniversite hastaneleri ve özel hastaneler hariç) güncel ve güvenli bir şekilde erişmelerine yönelik sistemleri geliştirmek,
 
-ı) Bakanlık bünyesindeki Sağlık Bilgi Sistemleri Genel Müdürlüğü uygulamalarının yazılım testi standartlarını belirlemek, değişiklikleri sisteme yansıtmak, güncellemek, yeni taleplerle ilgili destek faaliyetlerini ve kullanıcı destek aşamalarını yürütmek,
+ı) Bakanlık bünyesindeki Sağlık Bilgi Sistemleri Genel Müdürlüğü uygulamalarının yazılım testi standartlarını belirlemek, değişiklikleri sisteme yansıtmak, güncellemek, yeni gelen taleplerle ilgili destek faaliyeti vermek, kullanıcı destek aşamaları ile ilgili faaliyetleri yürütmek,
 
 i) Sağlık Bakanlığının gelecek ihtiyaçları doğrultusunda, ülkedeki tüm paydaşların bir araya geleceği, kamu, özel ve üniversite işbirliğini geliştirerek ülke sağlık vizyonuna yön verecek projeleri hayata geçirmek,
 
 j) Hayata geçirilecek projeler için tüm ulusal ve uluslararası fon kaynaklarından yararlanılması yönünde çalışmalar yürütmek,
 
-k) Ulusal ölçekte kamu-üniversite-özel sektörler arasında entelektüel sermayeyi bir araya getirecek platform ve projeleri tasarlamak, iş birliği altyapıları oluşturmak, ayrıca uluslararası Ar-Ge programları (AB IPA, H2020, Dünya Bankası vb.) kapsamında işbirlikleri ve projeleri hayata geçirmek için gerekli faaliyetleri yürütmek,
+k) Ulusal ölçekte kamu-üniversite-özel sektörler arasında entelektüel sermayeyi bir araya getirecek platform ve projeleri tasarlamak, iş birliği altyapıları oluşturmak, ayrıca uluslararası Ar-Ge programları (AB IPA, H2020, Dünya Bankası vb.) kapsamında işbirlikleri ve projeleri hayata geçirmek amacıyla gerekli faaliyetleri yürütmek,
 
-l) Büyük sağlık verisinin tıbbi, idari ve mali süreçlerde kullanımı ile teşhis ve tedavi ve hizmet kalitesinin artırılmasına yönelik uygulamaların geliştirilmesi ve yenilikçi projelerin kavram kanıtı ve demolarının hayata geçirilmesinden sorumlu olarak hizmet vermek,
+l) Büyük sağlık verisinin tıbbi, idari ve mali süreçlerde kullanımı ile hem teşhis ve tedavi hem de hizmet kalitesinin maksimizasyonuna yönelik uygulamaların geliştirilmesi ve yenilikçi projelerin kavram kanıtı ve demolarının hayata geçirilmesinden sorumlu olarak hizmet vermek,
 
 m) Yapay zekâ uygulamalarının sağlık alanında geliştirilmesine yönelik özellikle akademik dünya ile güçlü iş birlikleri oluşturmak ve yapay zekâ konusunda ülkemizde öncü sağlık altyapılarının hayata geçirilmesine katkı sağlamak,
 
-n) Sağlıklı yaşam, kronik hastalıkların takibi, hasta merkezli uygulamalar ve sağlık okuryazarlığının genç kuşaklar arasında yükseltilmesine yönelik mobil uygulamalar, oyunlaştırma, sanallaştırma, üç boyutlu teşhis-tedavi araçlarının geliştirilmesi yönünde çalışmalar yürütmek,
+n) Sağlıklı yaşam, kronik hastalıkların takibi, hasta merkezli uygulamalar, sağlık okuryazarlığının genç kuşaklar arasında yükseltilmesine yönelik mobil uygulamalar, oyunlaştırma, sanallaştırma, üç boyutlu teşhis-tedavi araçlarının geliştirilmesi yönünde çalışmalar yürütmek,
 
 o) Uzaktan hasta takibi, kronik hastalıkların kontrollü izlemi, yaşlı hastaların takibi, sağlıklı yaşamı özendirici giyilebilir sağlık cihazlarının Ar-Ge süreçlerinin tasarımı ve takibi için çalışmalar yapmak,
 
@@ -277,9 +277,9 @@ s) Çevre sağlığına yönelik bilişim projeleri geliştirmek, bakım ve dest
 
 a) Halk Sağlığı Genel Müdürlüğünün faaliyetlerini yürütmek için ihtiyaç duyduğu bilişim sistemlerini yapmak, yaptırmak, koordine etmek,
 
-b) Halk Sağlığı Genel Müdürlüğünün ilgili dairelerinden gelen yazılım ihtiyaçlarının uygunluğunu değerlendirerek gerçekleştirilmesi için planlama yapmak ve hizmet satın alınması gereken durumlarda yazılımların dışarıdan temini için teknik şartname hazırlamak veya hazırlanmasına destek vermek,
+b) Halk Sağlığı Genel Müdürlüğünün ilgili dairelerinden gelen yazılım ihtiyaçlarının uygunluğunu değerlendirerek gerçekleştirilmesi için planlama yapmak ve hizmet satın alınması gereken durumlarda uygulamalara ait yazılımların dışarıdan temini için teknik şartname hazırlamak, hazırlanmasına destek vermek,
 
-c) Halk Sağlığı Genel Müdürlüğünün ihtiyacı olan yazılımları yapmak ve güncellemek, yazılımların kesintisiz olarak hizmete açık ve çalışır durumda olmasını sağlamak,
+c) Halk Sağlığı Genel Müdürlüğünün ihtiyacı olan gerekli yazılımları yapmak ve güncellemek, yazılımların kesintisiz olarak hizmete açık ve çalışır durumda olmasını sağlamak,
 
 ç) Birinci basamak sağlık hizmetlerinin yürütülmesi kapsamında ihtiyaç olan sistemleri kurmak, işletmek, geliştirmek, saha desteğini vermek ve sürekliliğini sağlamak,
 
@@ -309,7 +309,7 @@ a) Bakanlık üst yönetimi tarafından belirlenen amaç ve ilkelere uygun olara
 
 b) Varlık yönetimi bilişimi alanında gelişen teknolojileri takip etmek, projeler geliştirmek ve güncellemek, ulusal düzeyde yaygınlaştırılmasını sağlamak, paydaş kurumları koordine etmek ve kullanıcı eğitimlerini vermek,
 
-c) Bakanlık, bağlı ve ilgili kuruluşları ile taşra teşkilatında varlık yönetimi bilişim sistemleri alanında gerekli çalışmaları yürütmek, yazılım ihtiyaçlarının uygunluk değerlendirmelerini yapmak, yazılım gerçekleştirilmesi için planlama yapmak, hizmet satın alınması gereken durumlarda yazılımların dışarıdan temini için teknik şartname hazırlamak,
+c) Bakanlık, bağlı ve ilgili kuruluşları ile taşra teşkilatında varlık yönetimi bilişim sistemleri alanında gerekli çalışmaları yürütmek, yazılım ihtiyaçlarının uygunluk değerlendirmelerini yapmak, yazılım gerçekleştirilmesi için planlama yapmak, hizmet satın alınması gereken durumlarda uygulamalara ait yazılımların dışarıdan temini için teknik şartname hazırlamak,
 
 ç) Bakanlığın finans yönetimi alanındaki bilişim sistemlerini kurmak, güncellenmesi talep edilen yeni modüllerin yazılması aşamaları ile ilgili faaliyetleri yürütmek,
 
@@ -337,15 +337,15 @@ j) Bakanlık arazi, bina ve diğer sabit tesislerinin kaydını ve takibini yapa
 
 a) Sağlık politikaları oluşturmak ve karar alma süreçlerini kolaylaştırmak amacıyla karar destek sistemleri, veri ambarı, veri madenciliği çalışmaları yapmak,
 
-b) Veri ambarı ve veri madenciliği çalışmaları için gerekli bilişim altyapısını kurmak ve geliştirmek,
+b) Veri ambarı ve veri madenciliği çalışmaları için gerekli olan bilişim altyapısını kurmak ve geliştirmek,
 
-c) Genel Müdürlük bünyesinde gerçekleştirilen ve gerçekleştirilecek tüm raporlama ihtiyaçlarının yazılım döngüsü ve standartları içerisinde içerik, kullanıcı ihtiyaçları, hizmet ihtiyaçları süreçlerinin planlanması ve değerlendirilmesini yürütmek,
+c) Genel Müdürlük bünyesinde gerçekleştirilen ve gerçekleştirilecek olan tüm raporlama ihtiyaçlarının yazılım döngüsü ve standartları içerisinde içerik, kullanıcı ihtiyaçları, hizmet ihtiyaçları süreçlerinin planlanması ve değerlendirilmesini yürütmek,
 
-ç) Genel Müdürlük ve Bakanlığın diğer birimleri tarafından gerçekleştirilen ve gerçekleştirilecek bilişim projelerinin teknik ve altyapı kullanım süreçlerini izlemek ve analiz ederek ihtiyaç halinde iyileştirme çalışmalarını yürütmek,
+ç) Genel Müdürlük ve Bakanlığın diğer birimleri tarafından gerçekleştirilmiş ve gerçekleştirilecek olan tüm bilişim projelerinin teknik ve altyapı kullanım süreçlerini izlemek ve analiz ederek ihtiyaç halinde iyileştirme çalışmalarını (sürekli iyileştirme, düzeltici faaliyet, önleyici faaliyet) yürütmek,
 
-d) Tüm merkez ve taşra teşkilatlarının rapor ihtiyaçlarını koordine ederek ilgili birimlere iş delegasyonlarını yönlendirmek, yeni taleplerin yazılım döngüsü ve standardizasyonu içerisinde koordinasyonunu sağlamak,
+d) Tüm merkez ve taşra teşkilatlarının rapor ihtiyaçlarını koordine ederek ilgili birimlere iş delegasyonlarını yönlendirmek, yeni ortaya çıkan taleplerin yazılım döngüsü ve standardizasyonu içerisinde koordinasyonunu sağlamak,
 
-e) Bakanlığımız bilişim sistemlerinde toplanan verilerden alternatif görselleştirme araçları ile raporlar oluşturmak, kullanıcı geri bildirimlerine yönelik ek geliştirmeler ve/veya yeni rapor taleplerinin derlenmesini, analiz edilmesini ve hazırlanmasını sağlamak,
+e) Bakanlığımız bilişim sistemlerinde toplanan verilerden alternatif görselleştirme araçları ile raporlar oluşturmak, kullanıcıların geri bildirimlerine yönelik ek geliştirmeler ve/veya yeni rapor taleplerinin derlenmesini, analiz edilmesini ve hazırlanmasını sağlamak,
 
 f) Yönetici ve çalışanların iş ve hizmet süreçlerinde araştırmacıların bilimsel projelerinde ihtiyaç duydukları verilerin tutarlılık kontrolleri yapılmak suretiyle ilgililerine ulaştırılmasını sağlamak,
 
@@ -353,13 +353,13 @@ g) Ham verilerin istatistiksel modellemelerle işlenerek yorumlanması ve kullan
 
 ğ) Bakanlık merkezine veri göndermekten sorumlu sağlık hizmeti sunucularında oluşan gerçek verilerin Bakanlık merkezindeki verilerle tutarlılık kontrollerini yapmak ve gerektiğinde saha denetimlerini gerçekleştirmek,
 
-h) Vatandaşlardan gelen e-postaların ve Genel Müdürlük görev alanındaki Bilgi Edinme, SABİM, BİMER, CİMER kanalıyla ulaşan başvuruların çözüme kavuşturulmasını sağlamak,
+h) Vatandaşlardan gelen e-postaların, Genel Müdürlük görev alanındaki Bilgi Edinme, SABİM, BİMER, CİMER kanalıyla ulaşan başvuruların çözüme kavuşturulmasını sağlamak,
 
 ı) Bakanlık merkez ve taşra teşkilatlarından veya diğer kurum ve kuruluşlardan talep edilen operasyonel iş ve işlemleri (TBMM, adli merciler ve diğer kurumların resmî bilgi talepleri vb.) yürütmek,
 
-i) Bakanlık merkez ve taşra birimlerinin, bağlı kurumların ihtiyaçlarına yönelik topladıkları veriler üzerinde veri madenciliğini hayata geçirerek geleceğe yönelik tahmin yapabilen iş zekâsı sistemleri ve Mekânsal İş Zekâsı projesi ile entegre çalışmalar yürütmek,
+i) Bakanlık merkez ve taşra birimlerinin, bağlı kurumların ihtiyaçlarına yönelik toplamış oldukları veriler üzerinde veri madenciliğini hayata geçirerek geleceğe yönelik tahmin yapabilen iş zekâsı sistemleri ve Mekânsal İş Zekâsı projesi ile entegre çalışmalar yürütmek,
 
-j) Diğer kamu kurum ve kuruluşlarına ait uygulamalar ile Mekânsal İş Zekâsı projesi kapsamında entegrasyon ve ortak bilgi havuzu oluşturarak mekân tabanlı raporların geliştirilmesini sağlamak,
+j) Diğer kamu kurum ve kuruluşlara ait uygulamalar ile Mekânsal İş Zekâsı projesi kapsamında entegrasyon ve ortak bilgi havuzu oluşturarak mekân tabanlı raporların geliştirilmesini sağlamak,
 
 k) Diğer kamu kurum ve kuruluşlarına ait uygulamalar ile entegrasyon sağlayarak ortak veri havuzu oluşturmak ve uygulama üzerinde geliştirmeler sağlamak.
 
@@ -385,7 +385,7 @@ g) e-Nabız, ÇKYS, EBYS, MHRS, e-Posta, USS, Yazılım Destek, HSYS, Beyaz Kod 
 
 ğ) Gerektiğinde Bakanlık projeleri ile ilgili dış aramaları koordine etmek,
 
-h) 70 a bilişim altyapısını kurmak, işletmek,
+h) ESİM ile ilgili bilişim altyapısını kurmak, işletmek,
 
 ı) EBAM ile ilgili çağrı hizmetlerini yürütmek,
 

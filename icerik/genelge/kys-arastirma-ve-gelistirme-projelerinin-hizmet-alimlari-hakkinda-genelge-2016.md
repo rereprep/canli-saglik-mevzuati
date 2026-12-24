@@ -21,11 +21,11 @@ Sayı : 63772100/604.02/
 Konu : Araştırma ve Geliştirme Projelerinin Hizmet Alımları Hakkında Genelge
 
 GENELGE
-2016/01
+(2016/01)
 
 Bilindiği üzere 4734 Sayılı Kamu İhale Kanununun 3 üncü maddesinin (f) bendinde “Ulusal araştırma-geliştirme kurumlarının yürüttüğü ve desteklediği araştırma-geliştirme projeleri için gerekli olan mal ve hizmet alımları ile finansmanının tamamı Kanun kapsamındaki bir idare tarafından karşılanarak elde edilen sonuçların bu idare tarafından sadece kendi faaliyetlerinin yürütülmesinde faydalanıldığı haller hariç, her türlü araştırma ve geliştirme hizmeti alımları” nın ceza ve ihalelerden yasaklanma hükümleri hariç bu Kanuna tabi olmadığı belirtilmiş ve geçici 4 üncü maddesinin (c) bendinde de, “Bu Kanunun 3 üncü maddesinin (f) bendi gereğince yapılacak mal ve hizmet alımlarına ilişkin esas ve usuller, Kamu İhale Kurumunun uygun görüşü üzerine, ilgili kurumlar tarafından, ilgili kurum ve kuruluşların görüşleri alınmak suretiyle Kanunun yürürlüğe gireceği tarihe kadar hazırlanarak, Bakanlar Kurulu Kararı ile yürürlüğe konulur” hükmü öngörülmüş olup, bu çerçevede “Sağlık Bakanlığı Tarafından 4734 Sayılı Kamu İhale Kanununun 3 üncü Maddesinin (f) Bendi Kapsamında Yapılacak İhalelere İlişkin Esaslar” 31/07/2010 tarihli ve 27658 sayılı Resmi Gazete’de yayımlanarak yürürlüğe girmiştir.
 
-Mezkûr Esasların 4 üncü maddesinin 4 üncü fıkrası ile “Bu esaslara göre alım yapılmadan ve ihaleye çıkılmadan önce, elde edilen sonuçlardan hangi kurum ve kuruluşların faydalanacağı ve bu hizmetin kapsamı ile niteliğini içeren Bakanlık onayı alınması zorunludur” hükmü öngörüldüğünden, Bakanlık ve bağlı kuruluşlar, merkez ve taşra teşkilatı tarafından sunulacak araştırma ve geliştirme projelerinin hizmet alımları Bakanlık Sağlık Araştırmaları Genel Müdürlüğü tarafından (Bundan sonra Genel Müdürlük olarak anılacaktır) değerlendirilecektir.
+Mezkûr Esaslar’ın 4 üncü maddesinin 4 üncü fıkrası ile “Bu esaslara göre alım yapılmadan ve ihaleye çıkılmadan önce, elde edilen sonuçlardan hangi kurum ve kuruluşların faydalanacağı ve bu hizmetin kapsamı ile niteliğini içeren Bakanlık onayı alınması zorunludur” hükmü öngörüldüğünden, Bakanlık ve bağlı kuruluşlar, merkez ve taşra teşkilatı tarafından sunulacak araştırma ve geliştirme projelerinin hizmet alımları Bakanlık Sağlık Araştırmaları Genel Müdürlüğü tarafından (Bundan sonra Genel Müdürlük olarak anılacaktır) değerlendirilecektir.
 
 Bu kapsamda; projelerin hazırlanması, değerlendirilmesi ve Bakanlığa sunulmasında dikkat edilecek hususlar ile izlenecek yol ve projelerin takibi bakımından uygulama birliğini sağlamak üzere aşağıdaki açıklamaların yapılmasına ihtiyaç duyulmuştur. Bu çerçevede;
 
@@ -66,4 +66,4 @@ Ekler:
 6- Ek-VI: Proje Sonuç Raporu (2 sayfa)
 
 Dağıtım:
-A-... Planı
+A-[?] Planı

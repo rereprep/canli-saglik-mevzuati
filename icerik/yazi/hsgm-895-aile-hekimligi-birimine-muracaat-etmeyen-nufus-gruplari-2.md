@@ -19,19 +19,13 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-99858683-045.01-282671095 22.07.2025
 
-Konu : Aile Hekimliği Birimine Müracaat
-
-Etmeyen Nüfus Grupları
+Konu : Aile Hekimliği Birimine Müracaat Etmeyen Nüfus Grupları
 
 DAĞITIM YERLERİNE
 
-Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği’nin 18 inci ve 21 inci maddelerinin ikinci fıkrasının (a)
+Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği’nin 18 inci ve 21 inci maddelerinin ikinci fıkrasının (a) bendinin birinci alt bendinde “<i>Ancak son on iki ayda birime müracaat etmeyen nüfus grupları için belirtilen</i> <i>katsayının yarısı esas alınır. Bu süre, daha sık hizmet sunumu gereken sağlık programları kapsamındaki nüfus</i> <i>grupları için on iki aydan fazla olmamak üzere Bakanlıkça belirlenir.”</i> hükmü yer almaktadır.
 
-bendinin birinci alt bendinde “<i>Ancak son on iki ayda birime müracaat etmeyen nüfus grupları için belirtilen</i> <i>katsayının yarısı esas alınır. Bu süre, daha sık hizmet sunumu gereken sağlık programları kapsamındaki nüfus</i> <i>grupları için on iki aydan fazla olmamak üzere Bakanlıkça belirlenir.”</i> hükmü yer almaktadır.
-
-Bu kapsamda Bakanlık Makamının 21/07/2025 tarihli ve E-99858683-020-282666627 sayılı Onayı ile;
-
-Hastalık Yönetim Platformu Tarama ve Takip Kılavuzunda kişilere yönelik yılda bir defadan daha çok hizmet sunumu gerektiren sağlık hizmetleri için belirlenen hizmet sunum sıklık sürelerinin, birime başvurmayan nüfus gruplarının puan hesaplanmasına esas alınması uygun görülmüştür. Bu gruptaki kişilerin müracaat durumu için Kılavuzda belirlenen süreler, bunun dışındaki kişiler için ise son on iki ayda birime müracaat durumu dikkate alınacaktır.
+Bu kapsamda Bakanlık Makamının 21/07/2025 tarihli ve E-99858683-020-282666627 sayılı Onayı ile; Hastalık Yönetim Platformu Tarama ve Takip Kılavuzunda kişilere yönelik yılda bir defadan daha çok hizmet sunumu gerektiren sağlık hizmetleri için belirlenen hizmet sunum sıklık sürelerinin, birime başvurmayan nüfus gruplarının puan hesaplanmasına esas alınması uygun görülmüştür. Bu gruptaki kişilerin müracaat durumu için Kılavuzda belirlenen süreler, bunun dışındaki kişiler için ise son on iki ayda birime müracaat durumu dikkate alınacaktır.
 
 Mezkûr düzenlemelerin aile hekimliği çalışanlarına duyurulması ve konuya ilişkin iş ve işlemlerin söz konusu düzenlemelere uygun şekilde yürütülmesi konusunda gerekli hassasiyetin gösterilmesi hususunda;
 
@@ -47,9 +41,9 @@ Dağıtım:
 
 Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
+Sağlık Bilgi Sistemleri Genel Müdürlüğüne
+Strateji Geliştirme Başkanlığına
 
 Bilgi:
 Hukuk Hizmetleri Genel Müdürlüğüne
-Sağlık Bilgi Sistemleri Genel Müdürlüğüne
 Teftiş Kurulu Başkanlığına
-Strateji Geliştirme Başkanlığına

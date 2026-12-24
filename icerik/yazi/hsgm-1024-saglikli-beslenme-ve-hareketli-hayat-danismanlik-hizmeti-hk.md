@@ -27,9 +27,7 @@ DAĞITIM YERLERİNE
 
 Bu kapsamda; toplumdaki tüm bireylere sağlıklı beslenme ve fiziksel aktivite konularında eğitim verilmesi ve bireysel beslenme danışmanlığı hizmeti sunulması çalışmalarımız arasında önemli bir yer tutmaktadır. Söz konusu danışmanlık hizmetinin verildiği il ve ilçe sağlık müdürlükleri, toplum sağlığı merkezleri, sağlıklı hayat merkezleri (SHM) ve diğer birinci basamak sağlık kurumlarında ilgili birimlerin etkinliğinin artırılması için çalışmalar yürütülmektedir.
 
-Sürecin başlarında, dönemin ihtiyaçlarına istinaden ekte yer alan yazı 81 il sağlık müdürlüğüne iletilmiştir.
-
-Süreç içinde birinci basamak sağlık kurumlarındaki yapılanmada bazı değişiklikler olmuştur. Diyetisyen istihdamına SHM’ler yapılandırılmadan önce başlanmış olup süreç ilerledikçe SHM’ler yaygınlaştırılmış, birinci basamakta yürütülen beslenme danışmanlığı hizmetlerinde diyetisyenler aktif olarak rol almaya başlamış ve istihdam edilen diyetisyen sayısı da giderek artırılmıştır. Bununla birlikte Bakanlığımız tarafından kullanılan Halk Sağlığı Yönetim Sisteminde (HSYS) beslenme danışmanlığı hizmetlerine ilişkin veri girişini sağlamak üzere “Beslenme ve Fiziksel Aktivite Modülü” oluşturulmuştur.
+Sürecin başlarında, dönemin ihtiyaçlarına istinaden ekte yer alan yazı 81 il sağlık müdürlüğüne iletilmiştir. Süreç içinde birinci basamak sağlık kurumlarındaki yapılanmada bazı değişiklikler olmuştur. Diyetisyen istihdamına SHM’ler yapılandırılmadan önce başlanmış olup süreç ilerledikçe SHM’ler yaygınlaştırılmış, birinci basamakta yürütülen beslenme danışmanlığı hizmetlerinde diyetisyenler aktif olarak rol almaya başlamış ve istihdam edilen diyetisyen sayısı da giderek artırılmıştır. Bununla birlikte Bakanlığımız tarafından kullanılan Halk Sağlığı Yönetim Sisteminde (HSYS) beslenme danışmanlığı hizmetlerine ilişkin veri girişini sağlamak üzere “Beslenme ve Fiziksel Aktivite Modülü” oluşturulmuştur.
 
 Sahadan alınan geri bildirimler ve HSYS kayıtları değerlendirildiğinde, bireysel beslenme danışmanlığı hizmetinin verilmesine ve HSYS veri girişlerine ilişkin bazı hususların tekrar vurgulanması ihtiyacı doğmuştur.
 
@@ -45,12 +43,8 @@ Bakan a.
 
 Halk Sağlığı Genel Müdürü
 
-Çankaya/Ankara 06800 Birim Sorumlusu
-
 Ek: Resmi yazı 2013
 
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
-
-Çankaya/Ankara 06800 Birim Sorumlusu

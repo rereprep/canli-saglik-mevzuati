@@ -89,7 +89,7 @@ Taramaya giden MTE; il sağlık müdürlüğünce görevlendirilmiş en az bir �
 Tüberküloz Tanı ve Tedavi Rehberine göre; ceza infaz kurumlarında bulunanlar tüberküloz için risk grubunu oluşturur. Bu kurumlar yılda en az bir kez düzenli olarak (rutin tarama) taranmalıdır.
 
 Tüberküloz için risk grubu oluşturduğu düşünülen ancak yıllık tarama programına dahil edilmeyen diğer topluluklar ise tüberküloz hasta temaslıları, sağlık çalışanları, bağışıklığı baskılanan kişiler, yaşlıların toplu yaşadığı kurumlar, yatılı rehabilitasyon ve bakımevleri, evsizler ve göçmenlerdir. Mobil tarama ekipleri, toplu yaşam alanlarındaki yaşlıların bulunduğu yatılı kurumlar (bakımevleri, huzurevleri), diğer yatılı rehabilitasyon ve bakımevleri, tüberküloz temaslı taramaları, göçmenler vb. toplu yaşam alanlarında tüberküloz hastası tespit edilmesi durumunda diğer grupların taramalarını da yapabilir. Risk grupları Tüberküloz Tanı ve Tedavi Rehberine göre güncellenebilir.
-Tüberküloz hasta temaslıları ve evsizler verem savaşı dispanserince taranmaktadır. Ancak taranacak kişi sayısının yüksek olması durumunda; MTE’nin temaslı taramasına dâhil edilmesine, tarama yapılacak ilin verem savaşı dispanseri hekimi, il koordinatörü ve MTE’nin bağlı olduğu ilin tüberküloz koordinatörü birlikte karar verir.
+Tüberküloz hasta temaslıları ve evsizler verem savaşı dispanserince taranmaktadır. Ancak taranacak kişi sayısının yüksek olması durumunda; MTE’nin temaslı taramasına dâhil edilmesine, tarama yapılacak ilin verem savaş dispanseri hekimi, il koordinatörü ve MTE’nin bağlı olduğu ilin tüberküloz koordinatörü birlikte karar verir.
 Sağlık çalışanlarının taramaları kendi sağlık kuruluşlarınca yapılır. Bağışıklığı baskılanan risk gruplarındaki kişilerin taramaları hastanın takibini yapan hastanenin hekimi tarafından yapılır.
 
 **C- MTE faaliyetlerinde sorumluluklar:**
@@ -111,9 +111,7 @@ Yıllık tarama programı gereği her tüberküloz il koordinatörü ilindeki ri
 İlinde MTE bulunan tüberküloz il koordinatörleri; MTE faaliyetlerinin elektronik sisteme girilmesinden, ekip bilgilerinin güncellenmesinden ve değerlendirme yapıldıktan sonra şüpheli olarak tespit edilen kişilerin T.C. kimlik numaralarının elektronik sisteme girilmesinden esas olarak sorumludur.
 Programın yürütülmesinde esas sorumluluk MTE’lere ait olmakla birlikte; filmlerin, şüpheli hastaların değerlendirilmesi ve takibinden her ilin kendisi sorumludur. Bunun yanı sıra tüberkülozdan şüphe edilen kişinin ileri tanı, tetkik ve muayenelerinin yapılmasından ve konuyla ilgili iş ve işlemlerin yürütülmesinden her ilin kendisi sorumludur.
 Taranacak kurumun bulunduğu ilin koordinatörü veya MTE, tarama programı ile ilgili kuruma bilgi verir. MTE gelmeden önce taramaya gidilecek kurumdan taranacak kişi ve personel listesini talep eder. İşlemleri tarama listesi üzerinden yürütülür.
-MTE; çekimleri tamamlanan röntgen filmlerini ve taranan kişi listesini değerlendirmek üzere tarama yapılan ilin il koordinatörüne tutanak karşılığında teslim eder. MTE, tarama için gittiği ilden dönüş yaptıktan sonra “tarama verileri”ni 5 (beş) iş günü içinde elektronik sisteme girer. Tüberküloz
-
-Şüphelilerin T.C. kimlik numaralarının sisteme girişleri, MTE’nin tarama verilerini girdikten sonra mümkündür. Bu sebeple temaslı taramalarında taramayı takip eden azami 1 (bir) iş günü içinde tarama verileri girilir. Tarama verileri elektronik sisteme girilirken taramayı yapan MTE personelinin tamamı sisteme kayıt edilmelidir.
+MTE; çekimleri tamamlanan röntgen filmlerini ve taranan kişi listesini değerlendirmek üzere tarama yapılan ilin il koordinatörüne tutanak karşılığında teslim eder. MTE, tarama için gittiği ilden dönüş yaptıktan sonra “tarama verileri”ni 5 (beş) iş günü içinde elektronik sisteme girer. Tüberküloz şüphelilerin T.C. kimlik numaralarının sisteme girişleri, MTE’nin tarama verilerini girdikten sonra mümkündür. Bu sebeple temaslı taramalarında taramayı takip eden azami 1 (bir) iş günü içinde tarama verileri girilir. Tarama verileri elektronik sisteme girilirken taramayı yapan MTE personelinin tamamı sisteme kayıt edilmelidir.
 
 Röntgen filmlerini en az iki hekim ayrı ayrı değerlendirir. Hekimler röntgen filmlerini tüberküloz yönünden ve film üzerinden değerlendirir. Temaslı taraması ve rutin taramalarda şüpheli olarak tespit ettiği kişileri tüberküloz için kullanılan elektronik sisteme T.C. kimlik numaralarını kullanarak kayıt eder. Rutin taramada ise incelediği röntgen filminde tüberküloz dışı patoloji tespit ettiklerini de ayrıca T.C. Kimlik numarasıyla birlikte belirler. Tarama sonuçlarını; tüberküloz şüpheli kişileri ve tüberküloz dışı patoloji saptanan kişilerin listesini ve filmlerini, resmi yazı ve eposta ile il sağlık müdürlüğüne gönderir. MTE tarafından değerlendirilmek üzere teslim edilen röntgen filmleri, MTE tarafından tarama verileri sisteme girildikten sonra azami 5 (beş) iş günü içinde değerlendirilerek sonuç ve şüpheli kişiler elektronik sisteme girilir. Şüpheli kişilerin elektronik sisteme girişinden filmi değerlendiren hekimler ve TB il koordinatörü sorumludur.
 
@@ -129,7 +127,7 @@ Tarama yapılamayan Kurumun bulunduğu il sağlık müdürlüğü, bahse konu ku
 
 **D- Arşiv hizmetleri**
 
-Mobil tarama ekipleri, her bir tarama programı için ayrı bir dosya oluşturur. Her dosyanın sırt ve ön taraflarındaki etiketlerde ‘Taramının Yapıldığı Kurumun Adı’, ‘Taramının Gerçekleşme Tarihi’, sistem tarafından tarama programına verilen ‘Tarama No’ yazılır. Dosyanın oluşturulduğu tarama ile ilgili bütün dokümanlar (tutanaklar, listeler, görevlendirmeler vb.), çıktısı alınan sisteme kayıtlı tarama verisi ile taramada çekilen röntgen filmleri CD/DVD, Harici bellek, internet üzerinden PACS kurulumu vb.ne kayıt edilerek dosyaya konulmalıdır. Tarama programlarının dosyaları, arşiv mevzuatına uygun ortamlarda süresiz saklanır.
+Mobil tarama ekipleri, her bir tarama programı için ayrı bir dosya oluşturur. Her dosyanın sırt ve ön taraflarındaki etiketlerde ‘Taramanın Yapıldığı Kurumun Adı’, ‘Taramanın Gerçekleşme Tarihi’, sistem tarafından tarama programına verilen ‘Tarama No’ yazılır. Dosyanın oluşturulduğu tarama ile ilgili bütün dokümanlar (tutanaklar, listeler, görevlendirmeler vb.), çıktısı alınan sisteme kayıtlı tarama verisi ile taramada çekilen röntgen filmleri CD/DVD, Harici bellek, internet üzerinden PACS kurulumu vb.ne kayıt edilerek dosyaya konulmalıdır. Tarama programlarının dosyaları, arşiv mevzuatına uygun ortamlarda süresiz saklanır.
 
 MTE kendi oluşturacağı arşivde; taradığı kurumlarla ilgili çekilen filmleri, kullanılan detaylı listeleri, tutanakları, dokümanları ve diğer kayıtları süresiz saklar. Taramalarla direkt ilgili bilgi ve belgeler, hem kişisel bilgilerin korunması hem de yüksek güvenlik kaygıları göz önünde bulundurularak “gizli belge” niteliğine haiz olarak arşivlenir. MTE’si olan il sağlık müdürlüğü, bu kriterleri göz önüne alarak, MTE’ler için mevzuatına uygun arşiv oluşturur. Taranan kişilerin tarama yapılan kurumun çalışanı mı yoksa kurumda kalan kişiler mi olduğu listelerde belirtilir.
 
@@ -151,9 +149,9 @@ MTE’si olan iller, “Tarama Programı Listesi”ni hazırlar. Tarama Program�
 
 MTE’si olmayan iller; filmleri değerlendirir, Tarama Programı Listesinde şüpheli var-şüpheli yok veya filmler okunamadı şeklinde veri girer. “Filmler Okunamadı” seçeneği girilmişse; bununla ilgili gerekçeli açıklama yazılması ve doküman eklenmesi zorunludur. “Şüpheli” var ise filmleri değerlendiren hekim tarafından MTE’nin tarama verisini girdiği tarih itibari ile en geç 5 (beş) iş günü içinde ilgili “Tarama Programı Listesi”ne şüpheli kişiler eklenmelidir. Sisteme sadece “şüpheli” kişilerin T.C. Kimlik numaraları girilir. Taranan bütün kişilerin T.C. Kimlik numaraları girilmez. Ancak MTE, taramalarla ilgili veri girerken; “Tarama Veri Girişi” altında bulunan Dosya Yükle seçeneği kullanılarak, yapılan taramalara ilişkin “Taranan Kişi Listesi”ni PDF, Word veya Excel formatta elektronik sisteme yükler.
 
-Taramalarda çekilen röntgen filmleri değerlendirilip, şüpheli kişi sisteme tanıtıldıktan sonra şüpheli kişilerin listesi ve sonradan kesin tanı alan kişilerin listesi 24/3/2016 tarihli ve 6698 sayılı Kişisel Verilerin Korunması Kanunu ile ikincil düzenlemelere riayet edilerek resmi yazı ile MTE’nin bağlı olduğu il sağlık müdürlüğüne bildirilir. Şüpheli olarak eklenen kişilerin “tüberküloz durumu” TB var veya TB yok şeklinde işaretlenerek tarama sonuçlandırılır. Şüpheli kişi tanımlaması tamamen klinik bir tanımlama olup, şüpheli kişinin Mobil Tarama Modülüne girilmesi/tanımlanması, şüphelinin durum takibi ve sonuçlarının girilmesi işlemleri hekim tarafından yapılır.
+Taramalarda çekilen röntgen filmleri değerlendirilip, şüpheli kişi sisteme tanıtıldıktan sonra şüpheli kişilerin listesi ve sonradan kesin tanı alan kişilerin listesi 24/3/2016 tarihli ve 6698 sayılı Kişisel Verilerin Korunması Kanunu ile ikincil düzenlemelere riayet edilerek resmi yazı ile MTE’nin bağlı olduğu il sağlık müdürlüğüne bildirilir. Şüpheli olarak eklenen kişilerin “tüberküloz durumu” TB var veya TB yok şeklinde işaretlenerek tarama sonuçlandırılır. Şüpheli kişi tanımlaması tamamen klinik bir tanılama olup, şüpheli kişinin Mobil Tarama Modülüne girilmesi/tanımlanması, şüphelinin durum takibi ve sonuçlarının girilmesi işlemleri hekim tarafından yapılır.
 
-MTE’nin tüberküloz il koordinatörü, yapılan taramaların ekip sorumlusu tarafından mobil tarama modülüne zamanında ve eksiksiz girilip girilmediğini takip eder. Bu süre MTE’nin görevlendirme bitim tarihinden itibaren 5 (beş) iş günüdür. Tüberküloz şüphelisi kişi 24 saat içinde elektronik sisteme girilir.
+MTE’nin tüberküloz il koordinatörü; yapılan taramaların ekip sorumlusu tarafından mobil tarama modülüne zamanında ve eksiksiz girilip girilmediğini takip eder. Bu süre MTE’nin görevlendirme bitim tarihinden itibaren 5 (beş) iş günüdür. Tüberküloz şüphelisi kişi 24 saat içinde elektronik sisteme girilir.
 
 Yanlışlıkla girilen tarama programları, düzeltme talepleri gibi sistemle ilgili talepler yazılım destek sistemi üzerinden iletilir. Ekip sorumlularının sisteme tanımlanması veya sisteme kayıtlı ekip sorumlusunun değişimi resmi yazı ile Tüberküloz Dairesi Başkanlığından talep edilir.
 
@@ -167,7 +165,7 @@ Bu kapsamda; 2006/61 sayılı Genelge yürürlükten kaldırılmıştır. Mobil 
 
 Bilgilerini ve gereğini rica ederim.
 
-Prof. Dr. Kemal MEMİŞOĞLU  
+Prof. Dr. Kemal MEMİŞOĞLU
 **Bakan**
 
 Ek:
@@ -177,10 +175,10 @@ Ek:
 
 Dağıtım:
 
-Gereği:  
+Gereği:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
 
-Bilgi:  
+Bilgi:
 A PLANI (Bağlı ve İlgili Kuruluşlar Hariç)
 
 ## Ek-1
@@ -191,20 +189,20 @@ Kayseri Mobil Tarama Ekibinin aracında kullanılacak örnek bilgi ve görseller
 
 **Araç Yan Kasa**
 
-T.C.  
-SAĞLIK BAKANLIĞI  
+T.C.
+SAĞLIK BAKANLIĞI
 Halk Sağlığı Genel Müdürlüğü
 
-Kayseri İl Sağlık Müdürlüğü  
+Kayseri İl Sağlık Müdürlüğü
 Mobil Tarama Aracı
 
 **Araç Arka Kasa**
 
-T. C.  
-SAĞLIK BAKANLIĞI  
+T. C.
+SAĞLIK BAKANLIĞI
 Halk Sağlığı Genel Müdürlüğü
 
-Kayseri İl Sağlık Müdürlüğü  
+Kayseri İl Sağlık Müdürlüğü
 Mobil Tarama Aracı
 
 ## Ek-2
@@ -213,8 +211,8 @@ Mobil Tarama Aracı
 
 MTE, tüberküloz için kullanılan elektronik sistemden; Yıllık Tarama Programı, Mobil Tarama Ekibi Personel ve Ekipman Bilgileri, Tarama Sonuç Raporu, Tüberküloz Şüpheli ve Hasta Dağılım Formu, Taraması Yapılmayan Kurumların Listesi, TB Şüpheli Kişi Olarak Belirlenen Kişilerin Listesi ve Temaslı Taramaları Şüpheli ve Hasta Dağılım Raporu’nu iki dönem halinde raporlar. Bu kapsamda; 1. Dönem (1 Ocak-30 Haziran) çalışmalarını Temmuz ayının ilk haftasının son iş günü mesai bitimine kadar çıktı alarak imzalatır. 2. Dönem çalışmalarını (1 Temmuz-31 Aralık) Ocak ayının ilk haftasının son iş günü mesai bitimine kadar çıktı alarak imzalatır. Formların imzalı son hali taranarak İSM üzerinden DYS ile Tüberküloz Dairesi Başkanlığına gönderilir. Formlar MTE ve İSM tarafından arşivlenir.
 
-**YILLIK TARAMA PROGRAMI**  
-........................................ İl Sağlık Müdürlüğü Mobil Tarama Ekibi  
+**YILLIK TARAMA PROGRAMI**
+........................................ İl Sağlık Müdürlüğü Mobil Tarama Ekibi
 Çalışma Yılı: ........................
 
 | Sıra No | Taranması planlanan il | İlçe | Taranması Planlanan Kurum | * Kurum Tipi | Tahmini Toplam Hedef Kitle** | *** Şüpheli Tespiti Yapacak Kurum | Planlanan program tarihi |
@@ -246,7 +244,7 @@ MTE, tüberküloz için kullanılan elektronik sistemden; Yıllık Tarama Progra
 
 *** Şüpheli Tespiti Yapacak Kurum: Filmleri değerlendirecek kurum
 
-…/…/……　　　 …/…/……　　　 …/…/……  
+…/…/……　　　 …/…/……　　　 …/…/……
 İmza　　　　　　 İmza　　　　　　 İmza
 
 Tüberküloz İl Koordinatörü　　　 Halk Sağlığı Hizmetleri Başkan Yrd.　　　 Halk Sağlığı Hizmetleri Başkanı
@@ -298,15 +296,15 @@ Tüberküloz İl Koordinatörü　　　 Halk Sağlığı Hizmetleri Başkan Yrd
 ### SORUMLULUK ALANINDAKİ İLLER
 
 
-.../..../...... İmza — Tüberküloz İl Koordinatörü  
-.../..../...... İmza — Halk Sağlığı Hizmetleri Başkan Yrd.  
+.../..../...... İmza — Tüberküloz İl Koordinatörü
+.../..../...... İmza — Halk Sağlığı Hizmetleri Başkan Yrd.
 .../..../...... İmza — Halk Sağlığı Hizmetleri Başkanı
 
 ## TARAMA SONUÇ RAPORU
 
 ........................ İl Sağlık Müdürlüğü Mobil Tarama Ekibi  Dönem: ............  Yıl: ................
 
-| Sıra No | Tarama yapılan il | Tarama yapılan kurum | Kurum Tipi* | Tarama tarihi | **Tahmini Toplam hedef kitle | Taranan kişi sayısı E | K | Toplam | Bulunan TB şüpheli sayısı E | K | Toplam | Bulunan TB’li hasta sayısı** E | K | Toplam |
+| Sıra No | Tarama yapılan il | Tarama yapılan kurum | Kurum Tipi* | Tarama tarihi | **Tahmini Toplam hedef kitle | Taranan kişi sayısı E | K | Toplam | Bulunan TB şüpheli sayısı E | K | Toplam | Bulunan TB’li hasta sayısı*** E | K | Toplam |
 |---:|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | | | | | | | | | | | | | | |
 | 2 | | | | | | | | | | | | | | |
@@ -330,8 +328,8 @@ Tüberküloz İl Koordinatörü　　　 Halk Sağlığı Hizmetleri Başkan Yrd
 
 *** Tüberküloz tanısı alan hastaların listesi, üst yazı ile kuruma ilgili il sağlık müdürlüğüne ve yıl sonunda Bakanlığa liste halinde gönderilir.
 
-.../..../...... İmza — Tüberküloz İl Koordinatörü  
-.../..../...... İmza — Halk Sağlığı Hizmetleri Başkan Yrd.  
+.../..../...... İmza — Tüberküloz İl Koordinatörü
+.../..../...... İmza — Halk Sağlığı Hizmetleri Başkan Yrd.
 .../..../...... İmza — Halk Sağlığı Hizmetleri Başkanı
 
 ## TÜBERKÜLOZ ŞÜPHELİ VE HASTA DAĞILIM FORMU
@@ -390,14 +388,14 @@ Tüberküloz İl Koordinatörü　　　 Halk Sağlığı Hizmetleri Başkan Yrd
 | | | | | | TOPLAM | | | | | | | | | |
 | GENEL TOPLAM | | | | | | | | | | | | | | |
 
-* Ekip tarafından belirlenen ilde bulunan her bir ayrı kurum tipi için gerçekleştirilen tarama sayısını ifade eder. Örneğin; Mobil tarama ekibinin bölgesinde bulunan A,B,C ve D cezaevlerini mobil tarama ekibi yıllık tarama programı gereği dönem içinde bir kez taramış olsun. Program dışında ise indeks vaka bildirimesi nedeniyle ayrıca birkaç kez A cezaevine ve bir kez B cezaevine gidilmiş olsun. Sonuç olarak dönem boyunca toplam 6 kez cezaevlerine gidilmiş olmaktadır. Ancak bu durumda toplam tarama sayısı 6, taranan farklı kurum sayısı ise 4 olacaktır.
+* Ekip tarafından belirlenen ilde bulunan her bir ayrı kurum tipi için gerçekleştirilen tarama sayısını ifade eder. Örneğin; Mobil tarama ekibinin bölgesinde bulunan A,B,C ve D cezaevlerini mobil tarama ekibi yıllık tarama programı gereği dönem içinde bir kez taramış olsun. Program dışında ise indeks vaka bildirilmesi nedeniyle ayrıca birkaç kez A cezaevine ve bir kez B cezaevine gidilmiş olsun. Sonuç olarak dönem boyunca toplam 6 kez cezaevlerine gidilmiş olmaktadır. Ancak bu durumda toplam tarama sayısı 6, taranan farklı kurum sayısı ise 4 olacaktır.
 
 ** Yıllık Tarama Planında bildirilen ve taraması planlanan toplam kişi sayısını ifade eder.
 
-*** Cezaevi, Huzurevi, Çocuk Yuvası (Sevgi Evleri, çocukevi), Askeri Birlik, Sağlık Kurumu (Hastaneler, klinikler, rehabilitasyon merkezleri, engelsiz yaşam merkezleri, bakım merkezleri vb), Okul (Ortaöğretim, liseler, Kur’an kursları, meslek edindirme kursları vb), Yurtlar (YİBO, Yurtkur vb), Diğer (Kurumlar, fabrikalar, genelev, köy, otel, vb.) seçeneklerinden birisi yazılacaktır.
+*** Cezaevi, Huzurevi, Çocuk Yuvası (Sevgi Evleri, çocuk evi), Askeri Birlik, Sağlık Kurumu (Hastaneler, klinikler, rehabilitasyon merkezleri, engelsiz yaşam merkezleri, bakım merkezleri vb), Okul (Ortaöğretim, liseler, Kur’an kursları, meslek edindirme kursları vb), Yurtlar (YİBO, Yurtkur vb), Diğer (Kurumlar, fabrikalar, genelev, köy, otel, vb.) seçeneklerinden birisi yazılacaktır.
 
-.../..../...... İmza — Tüberküloz İl Koordinatörü  
-.../..../...... İmza — Halk Sağlığı Hizmetleri Başkan Yrd.  
+.../..../...... İmza — Tüberküloz İl Koordinatörü
+.../..../...... İmza — Halk Sağlığı Hizmetleri Başkan Yrd.
 .../..../...... İmza — Halk Sağlığı Hizmetleri Başkanı
 
 ## TEMASLI TARAMALARI ŞÜPHELİ VE HASTA DAĞILIM RAPORU
@@ -449,26 +447,26 @@ Tüberküloz İl Koordinatörü　　　 Halk Sağlığı Hizmetleri Başkan Yrd
 | | | 60 ve + Yaş | | | | | | | | | | | |
 | | | TOPLAM | | | | | | | | | | | | |
 | 8 | Diğer (Köy, Otel, Fabrika vb.) | 0-14 yaş | | | | | | | | | | | | |
-| | |  | 15-29 Yaş | | | | | | | | | | | | |
-| | |  | 30-44 Yaş | | | | | | | | | | | | |
-| | |  | 45-59 Yaş | | | | | | | | | | | | |
-| | |  | 60 ve + Yaş | | | | | | | | | | | | |
-| | |  | TOPLAM | | | | | | | | | | | | |
+| | | 15-29 Yaş | | | | | | | | | | | | |
+| | | 30-44 Yaş | | | | | | | | | | | | |
+| | | 45-59 Yaş | | | | | | | | | | | | |
+| | | 60 ve + Yaş | | | | | | | | | | | | |
+| | | TOPLAM | | | | | | | | | | | | |
 | GENEL TOPLAM | | | | | | | | | | | | | | |
 
-* Ekip tarafından belirlenen ilde bulunan her bir ayrı kurum tipi için gerçekleştirilen tarama sayısını ifade eder. Örneğin; Mobil tarama ekibinin bölgesinde bulunan A,B,C ve D cezaevlerini mobil tarama ekibi yıllık tarama programı gereği dönem içinde bir kez taramış olsun. Program dışında ise indeks vaka bildirimesi nedeniyle ayrıca birkaç kez A cezaevine ve bir kez B cezaevine gidilmiş olsun. Sonuç olarak dönem boyunca toplam 6 kez cezaevlerine gidilmiş olmaktadır. Ancak bu durumda toplam tarama sayısı 6, taranan farklı kurum sayısı ise 4 olacaktır.
+* Ekip tarafından belirlenen ilde bulunan her bir ayrı kurum tipi için gerçekleştirilen tarama sayısını ifade eder. Örneğin; Mobil tarama ekibinin bölgesinde bulunan A,B,C ve D cezaevlerini mobil tarama ekibi yıllık tarama programı gereği dönem içinde bir kez taramış olsun. Program dışında ise indeks vaka bildirilmesi nedeniyle ayrıca birkaç kez A cezaevine ve bir kez B cezaevine gidilmiş olsun. Sonuç olarak dönem boyunca toplam 6 kez cezaevlerine gidilmiş olmaktadır. Ancak bu durumda toplam tarama sayısı 6, taranan farklı kurum sayısı ise 4 olacaktır.
 
 ** Yıllık Tarama Planında bildirilen ve taraması planlanan toplam kişi sayısını ifade eder.
 
-.../..../...... İmza — Tüberküloz İl Koordinatörü  
-.../..../...... İmza — Bulaşıcı Hastalık Kontrol Programları Birim Sorumlusu  
+.../..../...... İmza — Tüberküloz İl Koordinatörü
+.../..../...... İmza — Bulaşıcı Hastalık Kontrol Programları Birim Sorumlusu
 .../..../...... İmza — Halk Sağlığı Müdürü
 
-## MOBİL TARAMA EKİBİ ............................ YILI .................... DÖNEM TARAMASI YAPILMAYAN KURUMLARIN LİSTESİ
+## .............................. MOBİL TARAMA EKİBİ ............................ YILI .................... DÖNEM TARAMASI YAPILMAYAN KURUMLARIN LİSTESİ
 
 Çalışma Dönemi: ............
 
-| Sıra No | Taranması planlanan il | İlçe | Taranması Planlanan Kurum | Kurum Tipi* | Tahmini Toplam Hedef Kitle** | Şüpheli Tespiti Yapacak Kurum*** | Planlanan Tarama Tarihi | Tarama Yapılamamasının Nedeni (Teknik, İdari veya Ekiple ilgili sebep/sebepler ayrıntılı olarak yazılacak. Belge ve dokümanlar eklenecek)**** |
+| Sıra No | Taranması planlanan il | İlçe | Taranması Planlanan Kurum | Kurum Tipi* | Tahmini Toplam Hedef Kitle** | Şüpheli Tespiti Yapacak Kurum*** | Planlanan Tarama Tarihi | Tarama Yapılmamasının Nedeni Teknik, İdari veya Ekiple ilgili sebep/sebepler ayrıntılı olarak yazılacak. (Belge ve dokümanlar eklenecek)**** |
 |---:|---|---|---|---|---|---|---|---|
 | 1 | | | | | | | | |
 | 2 | | | | | | | | |
@@ -495,16 +493,16 @@ Tüberküloz İl Koordinatörü　　　 Halk Sağlığı Hizmetleri Başkan Yrd
 
 ** Yıllık tarama programında yazan hedef kitle sayısı yazılacaktır.
 
-*** Tarama yapılamamasının sebebi teknik ise; cihazın/aracın bozuk olduğuna dair veya tamir edildiğine dair rapor eklenecek. İdari ise; Kişilerin sağlık durum raporları veya derecenin görevi engelleyen yazılı emiri ekte olacak. Ekiple ilgili veya diğer sıkıntılar ise; Mobil Ekip Sorumlusu ve TB İl Koordinatörünün birlikte imzalayacakları durumu açık bir şekilde ifade eden tutanak eke konulacaktır.
+*** Tarama yapılamamasının sebebi teknik ise; cihazın/aracın bozuk olduğuna dair veya tamir edildiğine dair rapor eke konulacak. İdari ise; Kişilerin sağlık durum raporları veya derecenin görevi engelleyen yazılı emiri ekte olacak. Ekiple ilgili veya diğer sıkıntılar ise; Mobil Ekip Sorumlusu ve TB İl Koordinatörünün birlikte imzalayacakları durumu açık bir şekilde ifade eden tutanak eke konulacaktır.
 
-.../..../...... İmza — Tüberküloz İl Koordinatörü  
-.../..../...... İmza — Halk Sağlığı Hizmetleri Başkan Yrd.  
+.../..../...... İmza — Tüberküloz İl Koordinatörü
+.../..../...... İmza — Halk Sağlığı Hizmetleri Başkan Yrd.
 .../..../...... İmza — Halk Sağlığı Hizmetleri Başkanı
 
-| İli Mobil Tarama Ekibi TB Şüpheli Olarak Belirlenen Kişilerin Listesi |
+| .............................. İli Mobil Tarama Ekibi TB Şüpheli Olarak Belirlenen Kişilerin Listesi |
 |---|
 
-| Sıra No | İl | İlçe | T.C. Kimlik No (Pasaport No vb.) | Doğum Tarihi (Yıl) | Adı | Soyadı | Kurum Adı | Kurum Tipi | Tarama No | Filmin değerlendirilen Kurum | TB Şüpheli tanısı aldığı tarih | Çalışma Dönemi: 1. Dönem: Ocak/Haziran 2. Dönem: Temmuz/Aralık | Hangi Testinin yapan VSD | Muayene Edecek Kurum | Muayene edildiği Tarih | Sonuç (Sonuçlanmadı/TB var/TB yok) | Sonuçlanmama Sebebi |
+| Sıra No | İl | İlçe | TC kimlik No (Pasaport No vb.) | Doğum Tarihi (Yıl) | Adı | Soyadı | Kurum Adı | Kurum Tipi | Tarama No | Filmini değerlendiren Kurum | TB Şüpheli tanısı aldığı tarih | Çalışma Dönemi 1. Dönem-Ocak/Haziran 2. Dönem: Temmuz/Aralık | Hasta Takibini Yapan VSD | Muayene Edecek Kurum | Muayene edildiği tarih | Sonuç (Sonuçlanmadı/TB var/TB Yok) | Sonuçlanmama Sebebi |
 |---:|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | | | | | | | | | | | | | | | | | |
 | 2 | | | | | | | | | | | | | | | | | |
@@ -543,8 +541,8 @@ Tüberküloz İl Koordinatörü　　　 Halk Sağlığı Hizmetleri Başkan Yrd
 
 ## TÜBERKÜLOZ MOBİL TARAMA EKİBİ «YILLIK TARAMA PROGRAMI» ve «MOBİL TARAMA FAALİYETLERİ» İŞ AKIŞI
 
-- MTE’nin TB İl koordinatörü Yıllık Tarama Programının Oluşturulması ↔ Sorumluluk Bölgesinde TB İl Koordinatörü → Risk Grupları Listesinin Güncellenmesi
-- Yıllık Tarama Programının Sisteme Kayıt Edilmesi (Ocak Ayının İkinci Haftasına kadar)
+- MTE’nin TB İl Koordinatörü Yıllık Tarama Programının Oluşturulması ↔ Sorumluluk Bölgesinde TB İl Koordinatörü → Risk Grupları Listesinin Güncellenmesi (Aralık Ayının Son Haftasına Kadar Bildirilecek)
+- Yıllık Tarama Programının Sisteme Kayıt Edilmesi (Ocak Ayının İkinci Haftasına Kadar)
 - MTE’nin İl Koordinatörü veya MTE Ekip Sorumlusu ↔ Sorumluluk Bölgesindeki TB İl Koordinatörü →
   - Tarama Listesinin Kesinleştirilmesi
   - Randevuların Alınması
@@ -553,10 +551,10 @@ Tüberküloz İl Koordinatörü　　　 Halk Sağlığı Hizmetleri Başkan Yrd
   - Yapılamadı → Tutanak →
     - **Tutanağın Sisteme Yüklenmesi**
     - MTE bağlı olduğu İl Sağlık Müdürlüğüne gönderir → Tarama yapılamayan kurumun İl Sağlık Müdürlüğüne resmi yazı → Tarama yapılamayan kurumun bulunduğu ilin sağlık müdürlüğü Valiliğe ve Kuruma Resmi Yazı
-  - **Tarama Yapıldı** → MTE Tarafından Tarama Verilerinin Sisteme girilmesi (5 İş Günü) → Elektronik Sistem deki tarama programına şüpheli kişi eklenebilmesi için MTE’nin Tarama Verilerini girmesi zorunluluktur
-    - Tarama ile ilgili film ve dokümanların Tarama Yapılan ilin TB İl Koordinatörüne teslimi → TB İl Koordinatörü Filmleri değerlendirerek hekimlere filmlerin teslim edilmesi
-    - Filmlerin Değerlendirilmesi (5 İş Günü) → Film değerlendirme süresi, MTE sisteme tarama verisini girdikten sonra başlar
+  - **Tarama Yapıldı** → MTE Tarafından Tarama Verilerinin Sisteme girilmesi (5 İş Günü) → Elektronik Sistemdeki tarama programına «Şüpheli Kişi» eklenebilmesi için MTE’nin Tarama Verileri’ni girmesi zorunluluktur
+    - Tarama ile ilgili film ve dokümanların Tarama Yapılan ilin TB İl Koordinatörüne teslimi → TB İl Koordinatörü Filmleri değerlendirecek hekimlere filmlerin teslim edilmesi
+    - Filmlerin Değerlendirilmesi (5 İş Günü) → Film değerlendirme süresi; MTE sisteme tarama verisini girdikten sonra başlar
     - Tarama Sonucu Sisteme Girilir → Tarama sonucu ve şüpheli kişilerin sisteme girişleri filmleri değerlendiren hekim tarafından yapılır. → Yıllık tarama programında değerlendirmeyi yapacak kurum olarak belirlenmiş VSD’nin hekimi sisteme giriş yapar.
       - Şüpheli Kişi Var → Şüpheli Kişilerin Sisteme Kayıt edilmesi → Kesin Tanı İşlemleri (90 Gün) → Tüberküloz Yok / Tüberküloz Var
       - Şüpheli Kişi Yok → Sisteme Şüpheli Yok girişi yapılır
-      - Şüpheli Kişi 90 gün sonunda kesin tanı alamazsa: Şüpheli kişinin kurumuna resmi yazı yazılır. Şüpheli kişi kesin tanı konulana kadar takip edilir.
+      - Şüpheli Kişi 90 gün sonunda kesin tanı almazsa: Şüpheli kişinin kurumuna resmi yazı yazılır. Şüpheli kişi kesin tanı alana kadar takip edilir.

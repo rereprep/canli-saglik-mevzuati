@@ -26,7 +26,7 @@ DAĞITIM YERLERİNE
 
 Tüberküloz (TB) hastalığı konusunda hasta ve hasta yakınlarını bilgilendirmek ve Türkiye’de tüberküloz kontrol faaliyetlerinin gelişimine katkı sağlamak amacıyla Başkanlığımızca güncellenen “Verem (Tüberküloz) Hastalarını Bilgilendirme Rehberi”nin DSÖ Türkiye Ülke Ofisi aracılığıyla Arapça, Farsça, Fransızca, İngilizce, Peştuca ve Rusça dillerinde çevirisi yaptırılmıştır.
 
-Söz konusu rehberler ve teknik şartname ekte gönderilmektedir. Ayrıca rehberlere Halk Sağlığı Genel Müdürlüğü, Tüberküloz Dairesi Başkanlığı internet sayfasındaki https://hsgm.saglik.gov.tr/tr/dokumanlar- tuberkuloz/rehberler.html adresinden de erişim sağlanabilmektedir.
+Söz konusu rehberler ve teknik şartname ekte gönderilmektedir. Ayrıca rehberlere Halk Sağlığı Genel Müdürlüğü, Tüberküloz Dairesi Başkanlığı internet sayfasındaki https://hsgm.saglik.gov.tr/tr/dokumanlar-tuberkuloz/rehberler.html adresinden de erişim sağlanabilmektedir.
 
 İl Sağlık Müdürlükleri tarafından yıllık tüberküloz hasta sayıları dikkate alınarak, hastalara anladığı dildeki çevirisi verilmek üzere rehber basımının sağlanması; basımı yapılan rehberlerin Verem Savaşı Dispanserlerine, TB Referans Hastanelerine ve talep edilmesi durumunda TB hastası takip eden diğer sağlık kuruluşlarına gönderilmesi hususunda;
 

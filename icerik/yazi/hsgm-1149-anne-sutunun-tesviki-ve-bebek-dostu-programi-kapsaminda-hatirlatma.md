@@ -3,7 +3,7 @@ id: "hsgm-1149-anne-sutunun-tesviki-ve-bebek-dostu-programi-kapsaminda-hatirlatm
 baslik: "Anne Sütünün Teşviki ve Bebek Dostu Programı Kapsamında Hatırlatma"
 tur: "yazi"
 tarih: "2026-01-18"
-sayi: "E-67414668-235.01.01-[TASLAK]E-67414668-235.01.01-301887269"
+sayi: "E-67414668-235.01.01-301887269"
 birim: "Kadın ve Üreme Sağlığı Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Anne_Sutunun_Tesviki_ve_Bebek_Dostu_Programi_Kapsaminda_Hatirlatma.pdf"
@@ -23,19 +23,23 @@ Program kapsamında; Anne Sütü Muadillerinin Pazarlanmasına İlişkin Uluslar
 
 Bu çerçevede özellikle;
 
- Anne sütü muadillerinin (formül mamalar dâhil) reklamı ve tanıtımı,
+- Anne sütü muadillerinin (formül mamalar dâhil) reklamı ve tanıtımı,
 
- Sağlık personeline yönelik örnek, hediye veya tanıtım materyali verilmesi,
+- Sağlık personeline yönelik örnek, hediye veya tanıtım materyali verilmesi,
 
- Sağlık kuruluşlarında veya dijital mecralarda firma tanıtımı yapılması, mevzuat kapsamında uygun bulunmamaktadır.
+- Sağlık kuruluşlarında veya dijital mecralarda firma tanıtımı yapılması,
+
+mevzuat kapsamında uygun bulunmamaktadır.
 
 Programın temel hedefleri doğrultusunda uygulamada birlik sağlanması ve sahada herhangi bir tereddüt oluşmaması amacıyla;
 
- Sağlık kuruluşlarında mama firmalarına ait ürün, materyal veya tanıtım unsurlarının bulundurulmaması ve dağıtılmaması,
+- Sağlık kuruluşlarında mama firmalarına ait ürün, materyal veya tanıtım unsurlarının bulundurulmaması ve dağıtılmaması,
 
- Eğitim, toplantı veya benzeri etkinlikler adı altında tanıtım faaliyetlerine izin verilmemesi,
+- Eğitim, toplantı veya benzeri etkinlikler adı altında tanıtım faaliyetlerine izin verilmemesi,
 
- Sağlık personelinin anne ve bebek beslenmesine ilişkin bilgilendirmelerde bilimsel ve Bakanlığımızca uygun görülen kaynakları esas alması, hususlarının iliniz genelindeki tüm sağlık kuruluşlarında titizlikle uygulanması gerekmektedir.
+- Sağlık personelinin anne ve bebek beslenmesine ilişkin bilgilendirmelerde bilimsel ve Bakanlığımızca uygun görülen kaynakları esas alması,
+
+hususlarının iliniz genelindeki tüm sağlık kuruluşlarında titizlikle uygulanması gerekmektedir.
 
 Bu kapsamda, ilinizdeki ilgili birimlerin bilgilendirilmesi ve mevzuat hükümleri doğrultusunda gerekli hassasiyetin gösterilmesi hususunda;
 

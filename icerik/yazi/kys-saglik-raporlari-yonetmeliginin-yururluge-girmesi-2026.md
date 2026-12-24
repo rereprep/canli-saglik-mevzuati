@@ -40,13 +40,7 @@ Bu kapsamda Yönetmelikle getirilen uygulamalar hakkında aşağıdaki hususlar�
 
 4b) Kurul başkanının zorunlu branşlardan bir hekim olması halinde aynı branştan başka bir hekimin bulunması zorunlu değildir.
 
-5a) Üç hekimli sağlık kurulu, ilgili daldan üç uzmanın katılımı ile aynı dalda üç uzman bulunmaması hâlinde ise ilgili dal uzmanı ile birlikte öncelikle bu uzmanlık dalına en yakın uzmanlık dalından olmak üzere,
-
-T.C. Sağlık Bakanlığı Üniversiteler Mahallesi Şehit Mehmet Bayraktar Caddesi No:
-
-3 Çankaya/ANKARA 06800 https://shgmsgudb.saglik.gov.tr/
-
-Sağlık Uzmanı başhekimin seçeceği diğer dallardan uzmanların katılımı ile üç uzman hekim ve kurul başkanından oluşturulacaktır.
+5a) Üç hekimli sağlık kurulu, ilgili daldan üç uzmanın katılımı ile aynı dalda üç uzman bulunmaması hâlinde ise ilgili dal uzmanı ile birlikte öncelikle bu uzmanlık dalına en yakın uzmanlık dalından olmak üzere, başhekimin seçeceği diğer dallardan uzmanların katılımı ile üç uzman hekim ve kurul başkanından oluşturulacaktır.
 
 5b) Üç hekimli sağlık kurulunda, kurul aynı branşlardan oluşsa bile rapor öncesinde üç ayrı poliklinik muayenesinin yapılması gerekmektedir.
 
@@ -64,7 +58,7 @@ Sağlık Uzmanı başhekimin seçeceği diğer dallardan uzmanların katılımı
 
 11) Sağlık kurul raporlarında “Diğer” seçeneği geçici bir süre üç hekimli kurul olarak aktif tutulacaktır. 01.06.2026 tarihi itibari ile “Diğer” başlığı kapatılacaktır. Başvuruların Bakanlığımızca sistemde belirtilen verilme nedenlerine göre yürütülmesi, verilme nedeni olmayan durumlarda “Genel Tıbbi Değerlendirme” başlığına göre işlem seçilmesi gerekmektedir. Verilme nedeni belirlenmiş alanlarda kesinlikle başka başlıktan sağlık raporu düzenlenmeyecektir.
 
-12) Sosyal Güvenlik Kurumundan geçici iş göremezlik ödeneği hakkı bulunanların istirahat raporları SGK İşgöremezlik sistemi üzerinden düzenlenecek olup bunların haricindekilerin istirahat raporları Bakanlığımız eRapor sistemi üzerinden düzenlenecektir.
+12) Sosyal Güvenlik Kurumundan geçici iş göremezlik ödeneği hakkı bulunanların istirahat raporları SGK İşgöremezlik sistemi üzerinden düzenlenecek olup bunların haricindekilerin istirahat raporları Bakanlığımız e-Rapor sistemi üzerinden düzenlenecektir.
 
 13) Daha önce düzenlemesi bulunmayan patlayıcı madde işiyle iştigal edeceklere düzenlenecek sağlık kurulu raporu, evlilik öncesi durum bildirir sağlık raporu, atamaya esas sağlık kurulu raporu, evde eğitim, evde destek eğitimi ve öğrenim yeri değişikliği sağlık kurulu raporu, yaşlı bakım merkezleri, huzurevleri, kadın konuk evleri, yurt gibi toplu yaşam merkezlerinde kalmak amaçlı sağlık raporu ve sporcu lisansı sağlık raporuna ilişkin usul ve esaslar belirlenmiştir.
 
@@ -75,14 +69,6 @@ Sağlık Uzmanı başhekimin seçeceği diğer dallardan uzmanların katılımı
 16) Sağlık raporuna resmî kurumlar haricindeki kurum itirazlarında da 30 günlük itiraz süresi uygulanacaktır. 30 günlük süre, kişinin ilgili kuruma başvuru tarihinden veya raporu kuruma ibraz tarihinden itibaren işleyecektir. Kurum itiraz başvurusunda, kişinin kuruma başvurduğu tarihi veya raporu ibraz ettiği tarihi belirtecektir.
 
 17) Sağlık raporu itirazlarında, itirazdan vazgeçilmesi veya sevk edilen merciye başvurulması hallerinde işletilecek idari süreçler açıklanmıştır.
-
-2/3
-
-T.C. Sağlık Bakanlığı Üniversiteler Mahallesi Şehit Mehmet Bayraktar Caddesi No:
-
-3 Çankaya/ANKARA 06800 https://shgmsgudb.saglik.gov.tr/
-
-Sağlık Uzmanı
 
 18) Durum bildirir tek hekim sağlık raporuna itiraz edilmesi hâlinde kişi hakkında durum bildirir sağlık kurulu raporu düzenlenecektir.
 

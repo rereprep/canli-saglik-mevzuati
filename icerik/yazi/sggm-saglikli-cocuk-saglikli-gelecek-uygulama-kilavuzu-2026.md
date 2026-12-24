@@ -99,7 +99,9 @@ Sağlığın Geliştirilmesi Genel Müdürlüğü web sayfasında bulunan teorik
 
 #### 5. Uygulamalı Eğitim Süreci (İstasyon Modeli)
 
-- Sağlıklı Çocuk Sağlıklı Gelecek Eğitim Programının uygulamalı eğitim bölümü, çocukların aktif katılımını esas alan istasyon modeli ile yürütülür. Bu kapsamda;
+- Sağlıklı Çocuk Sağlıklı Gelecek Eğitim Programının uygulamalı eğitim bölümü, çocukların aktif katılımını esas alan istasyon modeli ile yürütülür.
+
+Bu kapsamda;
 
 - Teorik eğitimde ele alınan konu başlıklarına yönelik istasyonlar oluşturulmalı ve her istasyonda çocukların yaş ve gelişim özelliklerine uygun olarak hazırlanan etkinlikler uygulanmalıdır.
 

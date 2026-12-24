@@ -17,13 +17,11 @@ Sayı: E-19020089-104.01-304789187 13.02.2026
 
 Konu: İş Yeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik Kapsamında Değişiklik Yapılması
 
-DAĞITIM YERLERİNE 11.12.2025 tarih ve 33104 sayılı Resmî Gazete'de yayımlanan İş Yeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik kapsamında, söz konusu yönetmeliğin EK-2 Gayrisıhhi Müesseseler kısmında değişiklik yapılmış, daha önce toplam ısıl gücü 10 MW ve üzeri kapasitede olan Güneş Enerji Santralleri (GES)
+DAĞITIM YERLERİNE
 
-1. Sınıf Gayrisıhhi Müessese kapsamından,
+11.12.2025 tarih ve 33104 sayılı Resmî Gazete'de yayımlanan İş Yeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik kapsamında, söz konusu yönetmeliğin EK-2 Gayrisıhhi Müesseseler kısmında değişiklik yapılmış, daha önce toplam ısıl gücü 10 MW ve üzeri kapasitede olan Güneş Enerji Santralleri (GES) 1. Sınıf Gayrisıhhi Müessese kapsamından, 3. Sınıf Gayrisıhhi Müessese kapsamına alınmış ve bu sebeple sağlık koruma bandı bırakma zorunluluğu ortadan kalkmıştır.
 
-3. Sınıf Gayrisıhhi Müessese kapsamına alınmış ve bu sebeple sağlık koruma bandı bırakma zorunluluğu ortadan kalkmıştır. Buna istinaden, yukarıda anılan değişiklik öncesi yürürlükte olan İş Yeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında
-
-1. Sınıf Gayrisıhhi Müessese olarak tayin edilen ve etrafında sağlık koruma bandı bırakması doğrultusunda görüş verilen işletmelerin konu hakkında yeniden değerlendirme talep etmesi üzerine, söz konusu değerlendirme talepleri doğrultusunda yapılacak iş ve işlemlere esas teşkil etmek üzere oluşturulan görüşümüz ekte iletilmektedir.
+Buna istinaden, yukarıda anılan değişiklik öncesi yürürlükte olan İş Yeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelik kapsamında 1. Sınıf Gayrisıhhi Müessese olarak tayin edilen ve etrafında sağlık koruma bandı bırakması doğrultusunda görüş verilen işletmelerin konu hakkında yeniden değerlendirme talep etmesi üzerine, söz konusu değerlendirme talepleri doğrultusunda yapılacak iş ve işlemlere esas teşkil etmek üzere oluşturulan görüşümüz ekte iletilmektedir.
 
 Gereğini rica ederim.
 

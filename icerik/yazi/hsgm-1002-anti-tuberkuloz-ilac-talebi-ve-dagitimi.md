@@ -29,11 +29,7 @@ Bakanlığımızca 5.11.2025 tarihli ve E-11045126-010.04-293812904 sayılı yaz
 
 Tüberküloz hasta ve temaslılarının tedavilerinde kullanılmak üzere ücretsiz gönderilen anti-tüberküloz ilaçların talep, stok yönetimi ve lojistiğine ilişkin usul ve esaslar mezkûr yönerge dikkate alınarak güncellenmiştir.
 
-Bu kapsamda Daire Başkanlığımızca incelenmek üzere; ilgi tarih ve sayılı yazımız Ek' inde gönderilen 2024 ve 2025 yıllarında müdürlüğünüzce düzenlenmiş; <i>VSD- Hastanelere Gönderilen Birinci Seçenek Anti-</i>
-
-<i>Tüberküloz İlaçların Listesi, İkinci Seçenek Anti-Tüberküloz İlaç Verilen Hastaların Listesi, Referans</i>
-
-<i>Hastanelere Gönderilen İkinci Seçenek Anti-Tüberküloz İlaçların Listesi</i> eklerini incelenmesi amacıyla dijital (Excel/ Word) olarak Doküman Yönetim Sistemi ile Bakanlığımıza 20.01.2026 tarihi mesai bitimine kadar gönderilmesi sağlanmalıdır.
+Bu kapsamda Daire Başkanlığımızca incelenmek üzere; ilgi tarih ve sayılı yazımız Ek' inde gönderilen 2024 ve 2025 yıllarında müdürlüğünüzce düzenlenmiş; <i>VSD- Hastanelere Gönderilen Birinci Seçenek Anti-Tüberküloz İlaçların Listesi, İkinci Seçenek Anti-Tüberküloz İlaç Verilen Hastaların Listesi, Referans Hastanelere Gönderilen İkinci Seçenek Anti-Tüberküloz İlaçların Listesi</i> eklerini incelenmesi amacıyla dijital (Excel/ Word) olarak Doküman Yönetim Sistemi ile Bakanlığımıza 20.01.2026 tarihi mesai bitimine kadar gönderilmesi sağlanmalıdır.
 
 Müdürlüğünüzce anti-tüberküloz ilaçlarla ilgili yapılan yeni düzenlemelerin kesintisiz yürütülmesi amacıyla gerekli tedbirlerin alınması ve 2026 yılı itibari ile Ek'te gönderilen güncel formların kullanılması hususunda;
 
@@ -47,18 +43,36 @@ Halk Sağlığı Genel Müdürü
 
 Ek:
 
-1 - Anti-Tuberkuloz İlaçların Talep, Stok Yönetimi ve Lojistik İşlemleri 2 - Birinci Seçenek Anti-Tüberküloz İlaç Talep Formu 3 - Hastaneler İçin Birinci Seçenek Anti-Tüberküloz İlaç Talep Formu 4 - İl Sağlık Müdürlüğü Birinci Seçenek İlaç Talep Formu 5 - VSD ve Hastanelere Gönderilen Birinci Seçenek İlaç Listesi 6 - İkinci Seçenek Anti-Tüberküloz İlaç Talep Formu 7 - Hasta Bazlı İkinci Seçenek Anti-Tüberküloz İlaç Talep Formu 8 - TB Referans Hastaneleri İçin Anti-Tüberküloz İlaç Talep Formu
+1 - Anti-Tuberkuloz İlaçların Talep, Stok Yönetimi ve Lojistik İşlemleri
 
-Çankaya/Ankara 06000 Hemşire
+2 - Birinci Seçenek Anti-Tüberküloz İlaç Talep Formu
 
-1/2
+3 - Hastaneler İçin Birinci Seçenek Anti-Tüberküloz İlaç Talep Formu
 
-9 - İkinci Seçenek Anti-Tüberküloz İlaç Verilen Hastaların Listeleri 10 - Referans Hastanelere Gönderilen İkinci Seçenek Anti-TB İlaç Listesi 11 - Resmi Yazı TITCK Tüberküloz Dışı Mikobakteri 12 - İlaçlar ve Ecza Deposunda Bulundurulan Ürünler ile İlgili 13 - TB İlaç Komisyonu Değerlendirme Sonuçları 14 - Tüberküloz Referans Hastaneleri Listesi 15 - İş Akış Şemaları
+4 - İl Sağlık Müdürlüğü Birinci Seçenek İlaç Talep Formu
+
+5 - VSD ve Hastanelere Gönderilen Birinci Seçenek İlaç Listesi
+
+6 - İkinci Seçenek Anti-Tüberküloz İlaç Talep Formu
+
+7 - Hasta Bazlı İkinci Seçenek Anti-Tüberküloz İlaç Talep Formu
+
+8 - TB Referans Hastaneleri İçin Anti-Tüberküloz İlaç Talep Formu
+
+9 - İkinci Seçenek Anti-Tüberküloz İlaç Verilen Hastaların Listeleri
+
+10 - Referans Hastanelere Gönderilen İkinci Seçenek Anti-TB İlaç Listesi
+
+11 - Resmi Yazı TITCK Tüberküloz Dışı Mikobakteri
+
+12 - İlaçlar ve Ecza Deposunda Bulundurulan Ürünler ile İlgili
+
+13 - TB İlaç Komisyonu Değerlendirme Sonuçları
+
+14 - Tüberküloz Referans Hastaneleri Listesi
+
+15 - İş Akış Şemaları
 
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
-
-Çankaya/Ankara 06000 Hemşire
-
-2/2

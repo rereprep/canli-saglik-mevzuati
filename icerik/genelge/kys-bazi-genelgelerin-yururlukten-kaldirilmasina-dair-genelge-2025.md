@@ -17,7 +17,7 @@ T.C.
 SAĞLIK BAKANLIĞI
 Hukuk Hizmetleri Genel Müdürlüğü
 
-Sayı : E-11045126-010.06- 24.02.2025
+Sayı : E-11045126-010.06-269353822 24.02.2025
 Konu : Bazı Genelgelerin Yürürlükten Kaldırılmasına Dair Genelge
 
 GENELGE

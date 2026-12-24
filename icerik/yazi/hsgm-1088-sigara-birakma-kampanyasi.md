@@ -17,7 +17,7 @@ Sayı : E-86696344-281.02-272206037 26.03.2025
 Konu : Sigara Bırakma Kampanyası
 DAĞITIM YERLERİNE
 
-10.09.2024 tarihli Bağımlılıkla Mücadele Yüksek Kurulu Kararlarının 7 nolu kararı “<i>01.11.2024 tarihinden</i> <i>itibaren her ay 1 kurumun merkez ve taşra teşkilatına yönelik sigara bırakma kampanyası düzenlenerek sigarayı</i> <i>bırakanların 09.02.2025 tarihinde kamuoyu önünde başarı belgesi ile ödüllendirilmesi’</i> şeklindedir. Aynı zamanda 2024- 2028 Tütün Kontrolü Strateji Belgesi ve Eylem Planı “A2. Sigarayı Bırakma” başlığı altında “<i>3.4.Kamu kurumlarında</i> <i>sigara bırakma kampanyasının düzenlenmesi”</i> faaliyeti yer almaktadır.
+10.09.2024 tarihli Bağımlılıkla Mücadele Yüksek Kurulu Kararlarının 7 nolu kararı “<i>01.11.2024 tarihinden</i> <i>itibaren her ay 1 kurumun merkez ve taşra teşkilatına yönelik sigara bırakma kampanyası düzenlenerek sigarayı</i> <i>bırakanların 09.02.2025 tarihinde kamuoyu önünde başarı belgesi ile ödüllendirilmesi’</i> şeklindedir. Aynı zamanda 2024-2028 Tütün Kontrolü Strateji Belgesi ve Eylem Planı “A2. Sigarayı Bırakma” başlığı altında “<i>3.4.Kamu kurumlarında</i> <i>sigara bırakma kampanyasının düzenlenmesi”</i> faaliyeti yer almaktadır.
 
 Alınan bu karar ve eylem planı faaliyeti doğrultusunda, toplumda tütün kullanım durumunu azaltmak amacıyla sigara bırakma kampanyası hayata geçirilecektir. Sigara bırakma kampanyası çalışmaları kapsamında;
 
@@ -29,7 +29,9 @@ c) Eğitimlere katılarak kampanyaya dahil olanlara karbonmonoksit ölçümü ya
 
 d) Tütün ürünü kullanan ve sigara bırakma programlarına katılarak bırakmak isteyen kişilerin ilk muayeneleri kurumda yapılarak, iletişim bilgileri alınıp İl Sağlık Müdürlükleri aracılığıyla en kısa zamanda Sigara Bırakma Polikliniklerinden randevuları alınarak takipleri yapılacaktır.
 
-e) Kampanya kapsamında en az 30 gün boyunca sigarayı bırakan kişilere önemli gün ve haftalarda yapılacak aktivitelerde başarı belgesi verilecektir. Sigara bırakma kampanyası kapsamında ilinizde yürütülen tüm faaliyetlere yönelik, bilgi, belge ve dökümanlar tutun.mucadele@saglik.gov.tr adresine ve resmi yazıyla Bakanlığımıza iletilmesi hususlarında;
+e) Kampanya kapsamında en az 30 gün boyunca sigarayı bırakan kişilere önemli gün ve haftalarda yapılacak aktivitelerde başarı belgesi verilecektir.
+
+Sigara bırakma kampanyası kapsamında ilinizde yürütülen tüm faaliyetlere yönelik, bilgi, belge ve dökümanlar tutun.mucadele@saglik.gov.tr adresine ve resmi yazıyla Bakanlığımıza iletilmesi hususlarında;
 
 Gereğini önemle rica ederim
 Doç. Dr. Muhammed Emin DEMİRKOL

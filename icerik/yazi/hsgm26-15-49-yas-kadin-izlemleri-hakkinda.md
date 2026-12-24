@@ -38,9 +38,9 @@ Birleşmiş Milletler Binyıl Kalkınma Hedeflerinde sekiz hedef belirlenmiş ol
 
 Bu izlemler sırasında; Aile Hekimliği Bilgi Sisteminde (AHBS) yer alan "15-49 Yaş Kadın Risk Değerlendirme Formu" ile kişinin risk tespitinin yapılarak bilgilendirme, tedavi veya sevk işlemleri gerçekleştirilmeli, gebelik düşünen kişilere gebelik öncesi bakım hizmeti, gebelik istemeyen kişilere ise istenmeyen gebeliklerin önlenmesi konusunda danışmanlık verilmelidir.
 
-Aile Hekimliği Uygulama Yönetmeliğinin 4. maddesinin 1. bendinde "Aile hekimi, aile sağlığı merkezini yönetmek, birlikte çalıştığı ekibi denetlemek ve hizmet içi eğitimlerini sağlamak, Bakanlıkça ve Kurumca yürütülen özel sağlık programlarının gerektirdiği kişiye yönelik sağlık hizmetlerini yürütmekle yükümlüdür." 2. bendinde "aile hekimi, kendisine kayıtlı kişileri bir bütün olarak ele alıp kişiye yönelik koruyucu, tedavi ve rehabilite edici sağlık hizmetlerini bir ekip anlayışı içinde sunar." 3. bendinin f fıkrasında ise "kayıtlı kişilerin yaş, cinsiyet ve hastalık gruplarına yönelik izlem ve taramaları (kanser, kronik hastalıklar, gebe, lohusa, yenidoğan, bebek, çocuk sağlığı, adölesan (ergen), erişkin, yaşlı sağlığı ve benzeri) yapmak." denilmektedir.
+Aile Hekimliği Uygulama Yönetmeliğinin 4. Maddesinin 1. bendinde "Aile hekimi, aile sağlığı merkezini yönetmek, birlikte çalıştığı ekibi denetlemek ve hizmet içi eğitimlerini sağlamak, Bakanlıkça ve Kurumca yürütülen özel sağlık programlarının gerektirdiği kişiye yönelik sağlık hizmetlerini yürütmekle yükümlüdür." 2. bendinde "aile hekimi, kendisine kayıtlı kişileri bir bütün olarak ele alıp kişiye yönelik koruyucu, tedavi ve rehabilite edici sağlık hizmetlerini bir ekip anlayışı içinde sunar." 3. bendinin f fıkrasında ise "kayıtlı kişilerin yaş, cinsiyet ve hastalık gruplarına yönelik izlem ve taramaları (kanser, kronik hastalıklar, gebe, lohusa, yenidoğan, bebek, çocuk sağlığı, adölesan (ergen), erişkin, yaşlı sağlığı ve benzeri) yapmak." denilmektedir.
 
-Mevcut Sağlık Net-2 Karar Destek Sisteminde (KDS) yer alan 15-49 yaş kadın izlem verileri incelendiğinde, izlemlerin ve kadınlardaki modern yöntem kullanım sıklığının beklenen düzeyde olmadığı tespit edilmiştir. TNSA 2013 sonuçlarına göre ülkemizde 15-49 yaş dönemindeki kadınlarda modern yöntem kullanım oranı 47,4 olup Halk Sağlığı Müdürlüğünüzce KDS'de yer alan İlinize ait verilerin kontrol edilmesi ve düzenli veri girişinin sağlanması ile İlinizdeki 15-49 yaş grubundaki kadınların kayıtlı oldukları aile hekimleri tarafından Bakanlığımızca hizmet içi eğitimlerde kullanılmak üzere hazırlanmış ve Sağlık Bakanlığı e-kütüphanede yayınlanan "Cinsel Sağlık ve Üreme Sağlığı Modüler Eğitimi"nde yer alan standartlar doğrultusunda altı ay aralıklarla yılda iki kez nitelikli izlem yapılmasının sağlanması hususunda,
+Mevcut Sağlık Net-2 Karar Destek Sisteminde (KDS) yer alan 15-49 yaş kadın izlem verileri incelendiğinde, izlemlerin ve kadınlardaki modern yöntem kullanım sıklığının beklenen düzeyde olmadığı tespit edilmiştir. TNSA 2013 sonuçlarına göre ülkemizde 15-49 yaş dönemindeki kadınlarda modern yöntem kullanım oranı 47,4 olup Halk Sağlığı Müdürlüğünüzce KDS'de yer alan İlinize ait verilerin kontrol edilmesi ve düzenli veri girişinin sağlanması ile İlinizdeki 15-49 yaş grubundaki kadınların kayıtlı oldukları aile hekimleri tarafından Bakanlığımızca hizmet içi eğitimlerde kullanılmak üzere hazırlanmış ve Sağlık Bakanlığı e kütüphanede yayınlanan "Cinsel Sağlık ve Üreme Sağlığı Modüler Eğitimi"nde yer alan standartlar doğrultusunda altı ay aralıklarla yılda iki kez nitelikli izlem yapılmasının sağlanması hususunda,
 
 Bilgilerinizi ve ilgili tüm personele tebliği için gereğini rica ederim.
 
@@ -50,7 +50,7 @@ Bakan a.
 
 Kurum Başkanı V.
 
-Cinsel Sağlık ve Üreme Sağlığı Modüler Eğitiminde yer alan kitap isimleri ve bağlantı adresleri:
+Cinsel Sağlık ve Üreme Sağlığı Modüler Eğitiminde yer alan kitap isimleri ve Link Adresleri:
 
 - Güvenli Annelik: http://sbu.saglik.gov.tr/Ekutuphane/Yayin/424
 - Üreme Sağlığına Giriş: http://sbu.saglik.gov.tr/Ekutuphane/Yayin/327
@@ -58,8 +58,8 @@ Cinsel Sağlık ve Üreme Sağlığı Modüler Eğitiminde yer alan kitap isimle
 - Cinsel Yolla Bulaşan Enfeksiyonlar: http://sbu.saglik.gov.tr/Ekutuphane/Yayin/329
 - Gençlere Yönelik Üreme Sağlığı Hizmetleri: http://sbu.saglik.gov.tr/Ekutuphane/Yayin/328
 
-Dağıtım:
+Dağıtım;
 
 Gereği: 81 İl Valiliği (Halk Sağlığı Müdürlüğü)
 
-Bilgi: Birinci Basamak Sağlık Hizmetleri Başkan Yardımcılığı
+Bilgi: Birinci Basamak Sağlık Hizmetleri Bşk. Yrd.

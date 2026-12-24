@@ -1,6 +1,6 @@
 ---
 id: "hsgm-1117-misafir-anne-programi"
-baslik: "Misafir Anne Programı_"
+baslik: "Misafir Anne Programı"
 tur: "yazi"
 tarih: "2025-10-31"
 sayi: "E-57536863-231.01.09-293093526"

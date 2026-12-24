@@ -11,9 +11,17 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Halk Sağlığı Genel Müdürlüğü
+
 Sayı : E-19020089-115.01.01-297844799 12.12.2025
 
 Konu : İçme-kullanma Suyu İzleme Çalışmaları
+
+DAĞITIM YERLERİNE
 
 Ülkemizde 1593 Sayılı Umumi Hıfzıssıhha Kanunu ve 1 Sayılı Cumhurbaşkanlığı Kararnamesi gereğince içme-kullanma suları, ambalajlı sular, yüzme suları, havuz suları ve kaplıca sularının kalitesine ilişkin çalışmalar Bakanlığımız sorumluluğunda yer almaktadır.
 

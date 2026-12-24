@@ -45,11 +45,15 @@ b. 06.01.2006 tarih ve 276 sayılı yazımız.
 
 Bu Genelgede belirtilen kurallara titizlikle uyulması ve Genelgenin özel ve resmi bütün sağlık kuruluşlarına dağıtımının sağlanması hususunda bilgi ve gereğini önemle rica ederim.
 
-EKLER : Prof. Dr. Necdet ÜNÜVAR
+Prof. Dr. Necdet ÜNÜVAR
 
-1. Vaka tanımları, izlemleri ve Bakan a.
+Bakan a.
 
-sağlık kuruluşlarında yapılması gerekenler (4)sayfa Müsteşar
+Müsteşar
+
+EKLER :
+
+1. Vaka tanımları, izlemleri ve sağlık kuruluşlarında yapılması gerekenler (4)sayfa
 
 2. Vaka tespit ve bildirim formları ile Kullanma talimatları (8) sayfa
 
@@ -79,11 +83,16 @@ a) Hasta veya ölü kanatlı hayvanların
 
 b) H5N1 pozitif olduğu kesinleşmiş veya şüphelenilen hasta insanlarla yakın temasta bulunmak, çıkartılarına maruz kalmak veya bu çıkartılarla kirlenmiş yüzey ve eşyalara dokunmak.
 
-c) Sağlık ve veteriner teşkilatında laboratuvarda görev alanların enfekte materyallerle herhangi bir şekilde temas etmiş olması KLİNİK TANIMLAMA: Başka herhangi bir nedenle açıklanamayan,
+c) Sağlık ve veteriner teşkilatında laboratuvarda görev alanların enfekte materyallerle herhangi bir şekilde temas etmiş olması
 
-• Ani başlangıçlı, koltuk altından ölçülmüş 38 0 C üzerinde ateş ve aşağıdaki klinik bulgulardan en az birinin olması:
+KLİNİK TANIMLAMA: Başka herhangi bir nedenle açıklanamayan,
 
- Boğaz ağrısı  Öksürük  Yaygın kas ağrıları  Solunum zorluğu
+• Ani başlangıçlı, koltuk altından ölçülmüş 38 °C üzerinde ateş ve aşağıdaki klinik bulgulardan en az birinin olması:
+
+- Boğaz ağrısı
+- Öksürük
+- Yaygın kas ağrıları
+- Solunum zorluğu
 
 B. VAKA SINIFLAMASI
 
@@ -103,7 +112,9 @@ b. Korunma tedbirleri alınmamış ise, profilaksi verilecek ve hastalık bulgul
 
 RİSKLİ TEMAS (+), KLİNİK TANIMLAMA (+) : Bu vakalar OLASI VAKA olarak kabul edilecektir. Hastalar, yoğun bakım ünitesi olan hastanelere yatırılacak, örnekler alınacak, tedavi başlanacak ve takip edilecektir. Solunum zorluğu görülen vakalar KUVVETLE OLASI VAKA olarak değerlendirilecektir.
 
-RİSKLİ TEMAS (-), KLİNİK TANIMLAMA (+) : Bu vakalar öncelikle mevsimsel influenza başta olmak üzere, diğer hastalıklar yönünden değerlendirilmelidir. RİSKLİ TEMAS (-), KLİNİK TANIMLAMA (-) : Bu kişiler için hiçbir şey yapılmayacaktır.
+RİSKLİ TEMAS (-), KLİNİK TANIMLAMA (+) : Bu vakalar öncelikle mevsimsel influenza başta olmak üzere, diğer hastalıklar yönünden değerlendirilmelidir.
+
+RİSKLİ TEMAS (-), KLİNİK TANIMLAMA (-) : Bu kişiler için hiçbir şey yapılmayacaktır.
 
 Bkz. Tablo 1. Vakaların Klinik değerlendirilmesi.
 
@@ -117,11 +128,11 @@ A. SAĞLIK KURUMLARINDA ALINACAK ÖNLEMLER
 
 Hastalara standart temas ve damlacık yolu enfeksiyon kontrol önlemleri uygulanmalıdır. Bunlar;
 
-¾ Hastalar tek kişilik odalarda barındırılmalıdır. Bu hastalar için ayrılmış özel bir bölümde, çok yataklı odalarda, yataklar birbirinden en az 1 metre aralıklı olmalı ve tercihan fiziksel bir bariyer ile ayrılmalıdır.
+- Hastalar tek kişilik odalarda barındırılmalıdır. Bu hastalar için ayrılmış özel bir bölümde, çok yataklı odalarda, yataklar birbirinden en az 1 metre aralıklı olmalı ve tercihan fiziksel bir bariyer ile ayrılmalıdır.
 
-¾ Sağlık çalışanları etkin maskeler (N95 veya yoksa standart iyi filtre eden cerrahi maske), gözlük ve eldiven kullanmalıdır. Hasta ile yakın temas olmayacaksa, hasta odasına girerken standart cerrahi maske yeterlidir.
+- Sağlık çalışanları etkin maskeler (N95 veya yoksa standart iyi filtre eden cerrahi maske), gözlük ve eldiven kullanmalıdır. Hasta ile yakın temas olmayacaksa, hasta odasına girerken standart cerrahi maske yeterlidir.
 
-¾ Hasta ile doğrudan teması olan sağlık personelinin sayısı mümkün olduğunca azaltılmalıdır. Hastanın bulunduğu odaya girişler sınırlandırılmalıdır.
+- Hasta ile doğrudan teması olan sağlık personelinin sayısı mümkün olduğunca azaltılmalıdır. Hastanın bulunduğu odaya girişler sınırlandırılmalıdır.
 
 B. HASTA TABURCU PROTOKOLÜ
 
@@ -133,11 +144,26 @@ Hasta taburcu edilmeden önce kontrol numunesi almaya ihtiyaç bulunmamaktadır.
 
 Sağlık personeli ve hayvan itlaf ekibinde görevli kişiler;
 
-— N95 maske, yoksa standart cerrahi maske — Gözlük — İtlaf ekipleri için özel tulum, sağlık personeli için önlük (standart ameliyathane önlüğü kullanılır ve bu önlüklerin kumaş olanları 70o C’da en az 5 dakika yıkandıktan sonra tekrar kullanılabilir) — Eldiven ve galoş kullanarak, kişisel korunma önlemleri alacaklardır.
+— N95 maske, yoksa standart cerrahi maske
 
-— Koruyucu materyal giyilirken eller bol su ve sabun ile en az 30 saniye yıkanacaktır. — Koruyucu materyal çıkarılırken sırasıyla;
+— Gözlük
 
-¾ Önce eldivenler çıkarılır, ¾ Giysi ve galoş çıkarılır, ¾ Eller yıkanır veya dekontamine edilir, ¾ Gözlük çıkarılır, ¾ Maske veya gaz maskesi çıkarılır, ¾ Eller yeniden yıkanır veya dekontamine edilir, — El yıkama yerine alkollü el dezenfektanları (alkol derecesi % 60’ın üzerinde olmak kaydıyla) kullanılabilir.
+— İtlaf ekipleri için özel tulum, sağlık personeli için önlük (standart ameliyathane önlüğü kullanılır ve bu önlüklerin kumaş olanları 70 °C’da en az 5 dakika yıkandıktan sonra tekrar kullanılabilir)
+
+— Eldiven ve galoş kullanarak, kişisel korunma önlemleri alacaklardır.
+
+— Koruyucu materyal giyilirken eller bol su ve sabun ile en az 30 saniye yıkanacaktır.
+
+— Koruyucu materyal çıkarılırken sırasıyla;
+
+- Önce eldivenler çıkarılır,
+- Giysi ve galoş çıkarılır,
+- Eller yıkanır veya dekontamine edilir,
+- Gözlük çıkarılır,
+- Maske veya gaz maskesi çıkarılır,
+- Eller yeniden yıkanır veya dekontamine edilir,
+
+— El yıkama yerine alkollü el dezenfektanları (alkol derecesi % 60’ın üzerinde olmak kaydıyla) kullanılabilir.
 
 6. DEZENFEKSİYON İŞLEMLERİ
 
@@ -145,13 +171,9 @@ Cenaze hazırlama işlemlerinde damlacık izolasyonu önlemleri alınmalıdır. 
 
 Hastanın yaşadığı evin dezenfeksiyonu, 1/10 oranında sulandırılmış çamaşır suyu veya ev temizliğinde kullanılan deterjanlarla yapılmalıdır.
 
-TABLO 1. VAKALARIN KLİNİK DE
+TABLO 1. VAKALARIN KLİNİK DEĞERLENDİRMESİ
 
-ĞERLENDİRMESİ
-
-RİSKLİ TEMAS KLİNİK BULGULAR
-
-Var Yok Var Yok
+RİSKLİ TEMAS: Var, KLİNİK BULGULAR: Var
 
 1. Tespit edilmiş hastanelere yatır.
 
@@ -163,11 +185,23 @@ Var Yok Var Yok
 
 5. Bildirimini yap.
 
-Korunma Tedbirleri Korunma Tedbirleri Alınmış(*) Alınmamış 1.Ayaktan izle. 1. Profilaksi ver.
+RİSKLİ TEMAS: Var, KLİNİK BULGULAR: Yok
 
-2.E ğer klinik bulgu 2. Ayaktan izle.
+Korunma Tedbirleri Alınmış(*)
 
-çıkarsa hastaneye yatır. 3. E ğer klinik bulgu çıkarsa hastaneye yatır
+1. Ayaktan izle.
+
+2. Eğer klinik bulgu çıkarsa hastaneye yatır.
+
+Korunma Tedbirleri Alınmamış
+
+1. Profilaksi ver.
+
+2. Ayaktan izle.
+
+3. Eğer klinik bulgu çıkarsa hastaneye yatır
+
+RİSKLİ TEMAS: Yok, KLİNİK BULGULAR: Var
 
 1. Öncelikle Mevsimsel İnfluenza düşün.
 
@@ -175,6 +209,6 @@ Korunma Tedbirleri Korunma Tedbirleri Alınmış(*) Alınmamış 1.Ayaktan izle.
 
 3. Tanıyı koy, tedavilerini başla, gerekiyorsa yatır.
 
-(*) Korunma tedbirleri: N95 maske veya standart cerrahi maske, gözlük, eldiven, sa ğlık personeli için cerrahi önlük, itlaf ekipleri için tulum giyilecektir.
+(*) Korunma tedbirleri: N95 maske veya standart cerrahi maske, gözlük, eldiven, sağlık personeli için cerrahi önlük, itlaf ekipleri için tulum giyilecektir.
 
 Bu malzemeden herhangi birinin güvensiz kullanımı “korunma tedbirleri alınmamış” anlamına gelecektir.

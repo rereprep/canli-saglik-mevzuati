@@ -45,6 +45,4 @@ Dağıtım:
 
 81 İl Valiliğine (Sağlık Müdürlüğü)
 
-Halk Sağlığı Genel Müdürlüğü (Tüm Daire
-
-Başkanlıkları)
+Halk Sağlığı Genel Müdürlüğü (Tüm Daire Başkanlıkları)

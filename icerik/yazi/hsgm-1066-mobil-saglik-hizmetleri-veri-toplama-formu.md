@@ -18,7 +18,7 @@ DAĞITIM YERLERİNE
 
 Ülkemizde sağlık hizmetine ulaşımın zor olduğu belde, köy, mezra, uzak mahalleler ve benzeri yerleşim yerlerinde, koruyucu sağlık hizmetlerinin ulaşılabilirliğini, sürdürülebilirliğini ve etkinliğini sağlamak amacıyla uygulamaya geçen “Mobil Sağlık Hizmetleri” 19 Ekim 2018 tarihinde 2018/24 sayılı Genelge doğrultusunda sunulmaktadır.
 
-Sağlık Bilgi Sistemleri Genel Müdürlüğü ile koordineli olarak elektronik ortamda veri toplanabilmesi için çalışmalar yapılmaktadır. Sunulan mobil sağlık hizmetlerinin daha etkili izlenmesi ve değerlendirilebilmesi için veri tablosunda değişiklik öngörülmüştür. Elektronik ortamda veri girişi çalışmaları tamamlanana kadar; 2025 yılı Ocak ayı itibari ile mobil sağlık hizmetleri verileri, ekte yer alan tablo doldurularak her ayın en geç 15’ine kadar resmi yazıyla ve hatice.acartekoz@saglik.gov.tr, cigdem.baggul@saglik.gov.tr e-posta adresine Excel formatında gönderilmesi hususunda;
+Sağlık Bilgi Sistemleri Genel Müdürlüğü ile koordineli olarak elektronik ortamda veri toplanabilmesi için çalışmalar yapılmaktadır. Sunulan mobil sağlık hizmetlerinin daha etkili izlenmesi ve değerlendirilebilmesi için veri tablosunda değişiklik öngörülmüştür. Elektronik ortamda veri girişi çalışmaları tamamlanana kadar; 2025 yılı Ocak ayı itibari ile mobil sağlık hizmetleri verileri, ekte yer alan tablo doldurularak her ayın en geç 15’ine kadar resmi yazıyla ve hatice.acartekoz@saglik.gov.tr, cigdem.baggul@saglik.gov.tr mail adresine Excel formatında gönderilmesi hususunda;
 
 Bilgilerini ve gereğini rica ederim.
 

@@ -1,6 +1,6 @@
 ---
 id: "hsgm-1119-asker-yukumlulerine-uygulanan-bagisiklama-faaliyetler"
-baslik: "Asker Yükümlülerine Uygulanan Bağışıklama Faaliyetler"
+baslik: "Asker Yükümlülerine Uygulanan Bağışıklama Faaliyetleri"
 tur: "yazi"
 tarih: "2025-11-12"
 sayi: "E-21001706-131.06-294341514"
@@ -18,9 +18,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-21001706-131.06-294341514 12.11.2025
 
-Konu : Asker Yükümlülerine Uygulanan
-
-Bağışıklama Faaliyetleri
+Konu : Asker Yükümlülerine Uygulanan Bağışıklama Faaliyetleri
 
 DAĞITIM YERLERİNE
 
@@ -39,5 +37,3 @@ Halk Sağlığı Genel Müdür Yardımcısı
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
-
-Çankaya /ANKARA 06430 Doktor

@@ -17,7 +17,7 @@ T.C.
 SAĞLIK BAKANLIĞI
 Sağlık Araştırmaları Genel Müdürlüğü
 
-Sayı : 63772100/604.02/[?]
+Sayı : 63772100/604.02/
 Konu : Ar-Ge Ödeneği Talep Edilen Araştırma ve Geliştirme Projeleri Hakkında Genelge
 
 GENELGE
@@ -69,4 +69,4 @@ Ekler:
 7. Ek-VI: Proje Sonuç Raporu (2 sayfa)
 
 Dağıtım:
-A-Z Planı
+A-2 Planı

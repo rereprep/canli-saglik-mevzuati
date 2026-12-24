@@ -43,8 +43,6 @@ Vatandaşlarımızın sağlıklarını tehlikeye düşürecek davranışlardan u
 
 2.3. Yüksek risk grubunda olan kişilerin, grip ve pnömokoklara bağlı hastalıklardan korunmaları için grip aşısı ve pnömokok aşısı uygulatması gerekmektedir. Aşağıda belirtilen risk gruplarına konu hakkında bilgi verilecek, talepleri durumunda aşı şahıs tarafından temin edilip İl Sağlık Müdürlüğü tarafından uygulanacaktır.
 
-DAİMİ GENELGE
-
 Risk grubu;
 
 • 65 yaş ve üzerindeki kişiler
@@ -53,7 +51,9 @@ Risk grubu;
 
 • Diabetes Mellitüs dâhil herhangi bir kronik metobolik hastalığı, renal disfonksiyonu, hemoglobinopatisi veya immunosupresif olan erişkin ve çocuklar
 
-• 6 ay - 18 yaş arasında olan ve uzun süreli Aspirin tedavisi alan çocuk ve adölesanlar Ülkemizde halen "Bütçe Uygulama Talimatı" kapsamında yukarıda sayılan risk grubunda olan kişilerin durumlarını belgeleyen sağlık kurulu raporu bulunması halinde reçete edilen aşının bedeli kurumlarınca ödenmektedir.
+• 6 ay - 18 yaş arasında olan ve uzun süreli Aspirin tedavisi alan çocuk ve adölesanlar
+
+Ülkemizde halen "Bütçe Uygulama Talimatı" kapsamında yukarıda sayılan risk grubunda olan kişilerin durumlarını belgeleyen sağlık kurulu raporu bulunması halinde reçete edilen aşının bedeli kurumlarınca ödenmektedir.
 
 2.4. Ayrıca böbrek yetmezliği, kistik fıbrozis, KOAH, kanser, HIV/AIDS enfeksiyonu, splenektomi olan ve immünsüpresif tedavi alan kişilerde, bağışıklık durumu olumsuz etkilendiği için enfeksiyon hastalıkları daha ağır seyretmektedir. Bu kişilere, takiplerini yapan hekimleri ile görüşmeleri ve hekimlerinin önerdiği aşıları uygulatmaları konusunda bilgi verilecektir.
 
@@ -65,8 +65,14 @@ Prof. Dr. Recep AKDAĞ
 
 Sağlık Bakanı
 
-Dağıtım: Bilgi İçin:
+Dağıtım:
 
-Gereği İçin: Diyanet İşleri Başkanlığı A Planı
+Gereği İçin:
+
+A Planı
+
+Bilgi İçin:
+
+Diyanet İşleri Başkanlığı
 
 DAİMİ GENELGE

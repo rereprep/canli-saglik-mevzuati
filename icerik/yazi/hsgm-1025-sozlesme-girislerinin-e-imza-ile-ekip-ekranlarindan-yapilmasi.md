@@ -47,10 +47,6 @@ Dağıtım:
 
 Gereği: 81 İl Valiliğine (İl Sağlık Müdürlüğü)
 
-Bilgi: Yönetim Hizmetleri Genel Müdürlüğüne; Sağlık Bilgi Sistemleri Genel Müdürlüğüne
-
-81 İl Valiliğine (İl Sağlık Müdürlüğü) Yönetim Hizmetleri Genel Müdürlüğüne
-
+Bilgi:
+Yönetim Hizmetleri Genel Müdürlüğüne
 Sağlık Bilgi Sistemleri Genel Müdürlüğüne
-
-Çankaya/Ankara 06800 Büro Personeli

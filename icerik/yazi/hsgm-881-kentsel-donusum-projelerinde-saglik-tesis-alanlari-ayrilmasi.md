@@ -2,6 +2,8 @@
 id: "hsgm-881-kentsel-donusum-projelerinde-saglik-tesis-alanlari-ayrilmasi"
 baslik: "Kentsel Dönüşüm Projelerinde Sağlık Tesis Alanları Ayrılması"
 tur: "yazi"
+tarih: "2014-05-16"
+sayi: "2014.5679.35476/602.01.01"
 birim: "Birinci Basamak Sağlık Kuruluşları Planlama ve Organizasyon Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Kentsel_Donusum_Projelerinde_Saglik_Tesis_Alanlari_Ayrilmasi.pdf"
@@ -37,6 +39,3 @@ Gereği:
 
 Bilgi:
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
-
-Birinci Basamak Sağlık Kuruluşları Planlama ve Organizasyon Daire Başkanlığı          Bilgi için: S.YILMAZ
-Telefon: 0312 565 59 22  Belgegeçer:0312 565 59 24  e-posta:birincibasamak@saglik.gov.tr

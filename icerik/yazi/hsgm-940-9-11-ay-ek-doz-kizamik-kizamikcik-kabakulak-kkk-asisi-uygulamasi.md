@@ -27,19 +27,17 @@ DAĞITIM YERLERİNE
 
 Dünya Sağlık Örgütü Avrupa Bölgesi’nin kızamık eliminasyon hedefi doğrultusunda, ülkemizde 2002 yılından bu yana Kızamık Eliminasyon Programı yürütülmektedir. Kızamık ve Kızamıkçığın Eliminasyonu ile Konjenital Kızamıkçık Sendromu’nun Önlenmesi Programı kapsamında; Türkiye’de kızamık ve kızamıkçığın elimine edilmesi, konjenital kızamıkçık sendromunun önlenmesi ve bu durumun sürdürülebilirliğinin sağlanması amaçlanmaktadır.
 
-Kızamığa karşı en etkili korunma yönteminin aşılama olduğu bilinmekte olup, kızamık vakalarının kontrol altına alınması amacıyla 2012 yılından bu yana aralıklı olarak 9-11 aylık bebeklerde ek doz aşılama uygulaması yürütülmektedir.
-
-Bağışıklama Danışma Kurulu'nun tavsiye kararı doğrultusunda halihazırda uygulanmakta olan 9-11 ay ek doz aşısı tüm illerde **rutin olarak tüm çocuklara** Kızamık, Kızamıkçık, Kabakulak (KKK) aşısı şeklinde uygulanmaktadır.
+Kızamığa karşı en etkili korunma yönteminin aşılama olduğu bilinmekte olup, kızamık vakalarının kontrol altına alınması amacıyla 2012 yılından bu yana aralıklı olarak 9-11 aylık bebeklerde ek doz aşılama uygulaması yürütülmektedir. Bağışıklama Danışma Kurulu'nun tavsiye kararı doğrultusunda halihazırda uygulanmakta olan 9-11 ay ek doz aşısı tüm illerde **rutin olarak tüm çocuklara** Kızamık, Kızamıkçık, Kabakulak (KKK) aşısı şeklinde uygulanmaktadır.
 
 Birçok ülkede kızamık vakalarının görülmeye devam ettiği göz önünde bulundurulduğunda, 9-11 ay aralığında yapılan ek doz uygulamasında yüksek aşılama kapsayıcılığına ulaşılması büyük önem arz etmektedir. Bu doğrultuda, söz konusu aşılama uygulamasının Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği performans kriterleri kapsamına dahil edilmesi uygun görülmüş olup bu uygulama kapsamında belirlenen iş kuralları aşağıda sunulmaktadır:
 
- Aşı Takvimine 9-11 ay Ek Doz KKK aşısının eklenmesi (Aşı Kodu: 3; Aşı Dozu Kodu: 7),
+• Aşı Takvimine 9-11 ay Ek Doz KKK aşısının eklenmesi (Aşı Kodu: 3; Aşı Dozu Kodu: 7),
 
- Aşının 270-329 günler arasında uygulanması,
+• Aşının 270-329 günler arasında uygulanması,
 
- Takvim dışı aşı uygulamasına izin verilmemesi,
+• Takvim dışı aşı uygulamasına izin verilmemesi,
 
- Bu aşının performans değerlendirmelerine dahil edilmesi,
+• Bu aşının performans değerlendirmelerine dahil edilmesi,
 
 Uygulama gerekliliklerinin Aile Hekimliği Birimlerine iletilmesi ve ilgili tüm sağlık personelinin, **Eylül 2025** itibariyle Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği kapsamında hesaplanan performans kriterlerine 9-11 ay Ek Doz KKK aşısı uygulamasının dahil edildiği konusunda bilgilendirilmesi ile saha uygulamasının belirlenen iş kuralları doğrultusunda yürütülmesi hususunda;
 
@@ -52,5 +50,3 @@ Halk Sağlığı Genel Müdürü
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
-
-Çankaya /ANKARA 06430 Şef

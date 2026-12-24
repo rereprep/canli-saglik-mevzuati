@@ -1,13 +1,16 @@
 ---
 id: "hsgm-1039-legionella"
-baslik: "Legionella"
+baslik: "Su Numunelerinin Gönderileceği İllerin Listesi (Legionella)"
 tur: "yazi"
+sayi: "E-32305452-117.06-68"
+tarih: "2022-01-12"
 birim: "Zoonotik ve Vektörel Hastalıklar Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/LEGIONELLA.pdf"
 durum: "yürürlükte"
 ocr: true
 duzeltildi: true
+ayri: true
 ---
 
 T.C.

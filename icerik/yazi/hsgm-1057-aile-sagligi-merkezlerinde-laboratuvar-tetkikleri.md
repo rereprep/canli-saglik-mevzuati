@@ -17,15 +17,13 @@ SAĞLIK BAKANLIĞI
 
 Halk Sağlığı Genel Müdürlüğü
 
-Konu : Aile Sağlığı Merkezlerinde Laboratuvar
+Sayı : E-99858683-045.01-259929797 20.11.2024
 
-Tetkikleri
+Konu : Aile Sağlığı Merkezlerinde Laboratuvar Tetkikleri
 
 DAĞITIM YERLERİNE
 
-Aile Hekimliği Uygulama Yönetmeliği’nin “<i>Tetkik ve tahlil işlemleri”</i> başlıklı 27 inci maddesinde “<i>Teşhis</i> <i>ve takip için gerekli görülen basit görüntüleme ya da laboratuvar tetkikleri aile sağlığı merkezlerinde yapılabilir.</i>
-
-<i>Aile hekimlerinin istediği laboratuvar tetkikleri öncelikle halk sağlığı laboratuvarı olmak üzere müdürlüğün</i> <i>uygun gördüğü bir laboratuvarda yaptırılır.”</i> hükümleri, Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği’nin “<i>Aile hekimi ödeme esasları”</i> başlıklı 18 inci maddesinin ikinci fıkrasının üçüncü bendinde “<i>Sözleşmeyle</i> <i>çalıştırılan veya geçici aile hekiminin ihtiyaç duyduğu tetkikler, müdürlüğün belirlediği laboratuvarlarda</i> <i>yaptırılır. Bu tetkikler için gerekli sarf malzemelerini müdürlük temin eder. Müdürlüğün belirlediği</i> <i>laboratuvarlarda yaptırılan tetkikler için belge karşılığında laboratuvara ödeme yapılır. Belgelendirilemeyen</i> <i>kısım için herhangi bir ödeme yapılamaz. Tetkik ve sarf malzemeleri giderleri karşılığı aile hekimi için yapılacak</i> <i>toplam ödeme tutarının, tavan ücretin % 100’ünü geçmesi halinde, aile hekiminin laboratuvar tetkikleri</i> <i>incelemeye tabi tutulur. Ancak hormon ve ELISA tetkik giderleri bu orana dahil edilmez.”</i> hükümleri yer almaktadır.
+Aile Hekimliği Uygulama Yönetmeliği’nin “<i>Tetkik ve tahlil işlemleri”</i> başlıklı 27 inci maddesinde “<i>Teşhis</i> <i>ve takip için gerekli görülen basit görüntüleme ya da laboratuvar tetkikleri aile sağlığı merkezlerinde yapılabilir.</i> <i>Aile hekimlerinin istediği laboratuvar tetkikleri öncelikle halk sağlığı laboratuvarı olmak üzere müdürlüğün</i> <i>uygun gördüğü bir laboratuvarda yaptırılır.”</i> hükümleri, Aile Hekimliği Sözleşme ve Ödeme Yönetmeliği’nin “<i>Aile hekimi ödeme esasları”</i> başlıklı 18 inci maddesinin ikinci fıkrasının üçüncü bendinde “<i>Sözleşmeyle</i> <i>çalıştırılan veya geçici aile hekiminin ihtiyaç duyduğu tetkikler, müdürlüğün belirlediği laboratuvarlarda</i> <i>yaptırılır. Bu tetkikler için gerekli sarf malzemelerini müdürlük temin eder. Müdürlüğün belirlediği</i> <i>laboratuvarlarda yaptırılan tetkikler için belge karşılığında laboratuvara ödeme yapılır. Belgelendirilemeyen</i> <i>kısım için herhangi bir ödeme yapılamaz. Tetkik ve sarf malzemeleri giderleri karşılığı aile hekimi için yapılacak</i> <i>toplam ödeme tutarının, tavan ücretin % 100’ünü geçmesi halinde, aile hekiminin laboratuvar tetkikleri</i> <i>incelemeye tabi tutulur. Ancak hormon ve ELISA tetkik giderleri bu orana dahil edilmez.”</i> hükümleri yer almaktadır.
 
 Birinci basamak teşhis ve tedavi edici sağlık hizmetleri ile aile hekimliği hizmetlerinde önemli bir yeri olan kronik hastalık tarama ve takibine yönelik hizmetlerin daha nitelikli ve etkin sunulması, yapılan analizlerin doğru, güvenilir ve zamanında sonuçlandırılması ve sahada uygulama birliğinin sağlanması amacıyla aile sağlığı merkezlerinde yapılacak tetkiklere ilişkin olarak aşağıdaki hususlara uyulacaktır. Buna göre;
 
@@ -47,10 +45,6 @@ Halk Sağlığı Genel Müdürü
 
 Ek: Aile Sağlığı Merkezlerinde İstenilecek Tetkik Listesi
 
-Çankaya/Ankara 06800
-
 Dağıtım:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
-
-Çankaya/Ankara 06800

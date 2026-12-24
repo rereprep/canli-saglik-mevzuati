@@ -11,13 +11,13 @@ durum: "yürürlükte"
 kontrol_edildi: true
 ---
 
-HSGM GENEL MÜDÜR YARDIMCILIĞI 4
-
-BAŞKANLIĞI
-
 T.C.
 
+SAĞLIK BAKANLIĞI
+
 Halk Sağlığı Genel Müdürlüğü
+
+Sayı : E-99858683-045.01-300941021 12.01.2026
 
 Konu : Birinci Basamak Sağlık Kuruluşlarında
 
@@ -27,27 +27,17 @@ Standartları
 
 DAĞITIM YERLERİNE
 
-27/08/2025 tarihli ve 32999 sayılı Resmî Gazete’de yayımlanan “<i>Hizmet Kollarına Yönelik Mali ve Sosyal</i>
+İlgi : a) 08.10.2025 tarihli ve E-67598610-060-290908431 sayılı yazı.
 
-<i>Haklara İlişkin 2026-2027 Yıllarını Kapsayan 8. Dönem Toplu Sözleşme”</i> Tebliği’nin “<i>Sağlık Bakanlığı</i>
+b) 07.01.2026 tarihli ve E-87307621-409.99-300582494 sayılı yazı.
 
-<i>Personelinin Giyecek Yardımı”</i> başlıklı 44’üncü maddesinde;
+27/08/2025 tarihli ve 32999 sayılı Resmî Gazete’de yayımlanan “<i>Hizmet Kollarına Yönelik Mali ve Sosyal</i> <i>Haklara İlişkin 2026-2027 Yıllarını Kapsayan 8. Dönem Toplu Sözleşme”</i> Tebliği’nin “<i>Sağlık Bakanlığı</i> <i>Personelinin Giyecek Yardımı”</i> başlıklı 44’üncü maddesinde;
 
-<i>“(1) 14/09/1991 tarihli ve 91/2268 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Memurlara</i>
-
-<i>Yapılacak Giyecek Yardımı Yönetmeliği’ne ekli (I) sayılı Cetvelin (9), (10), (11), (12), (13), (14) ve (15) numaralı</i> <i>sıraları ile (II) sayılı Cetvelin Sağlık Hizmetleri ve Yardımcı Sağlık Hizmetleri Sınıfına ait bölümünün (1) ve (2)</i>
-
-<i>numaralı sıralarında belirtilen giyim eşyalarından hemşire forması, ebe forması, iş önlüğü, iş gömleği,</i> <i>laboratuvar kıyafeti ve ameliyathane kıyafeti, Sağlık Bakanlığına bağlı sağlık tesislerinde fiilen görev yapan</i> <i>sağlık hizmetleri ve yardımcı sağlık hizmetleri sınıfına dahil personele söz konusu Yönetmelikte hizmet sınıfı ve</i> <i>her bir kadro unvanı için belirlenmiş cins, miktar ve kullanma süresi göz önünde bulundurularak anılan</i>
-
-<i>Yönetmelikte belirlenmiş usul ve esaslar çerçevesinde ayni olarak verilir. Bu madde uyarınca ayni giyecek</i> <i>yardımı yapılan personele aynı giyim eşyası için anılan Yönetmeliğin ek 1 inci maddesi uyarınca nakden ödeme</i> <i>yapılmaz.</i>
+<i>“(1) 14/09/1991 tarihli ve 91/2268 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Memurlara</i> <i>Yapılacak Giyecek Yardımı Yönetmeliği’ne ekli (I) sayılı Cetvelin (9), (10), (11), (12), (13), (14) ve (15) numaralı</i> <i>sıraları ile (II) sayılı Cetvelin Sağlık Hizmetleri ve Yardımcı Sağlık Hizmetleri Sınıfına ait bölümünün (1) ve (2)</i> <i>numaralı sıralarında belirtilen giyim eşyalarından hemşire forması, ebe forması, iş önlüğü, iş gömleği,</i> <i>laboratuvar kıyafeti ve ameliyathane kıyafeti, Sağlık Bakanlığına bağlı sağlık tesislerinde fiilen görev yapan</i> <i>sağlık hizmetleri ve yardımcı sağlık hizmetleri sınıfına dahil personele söz konusu Yönetmelikte hizmet sınıfı ve</i> <i>her bir kadro unvanı için belirlenmiş cins, miktar ve kullanma süresi göz önünde bulundurularak anılan</i> <i>Yönetmelikte belirlenmiş usul ve esaslar çerçevesinde ayni olarak verilir. Bu madde uyarınca ayni giyecek</i> <i>yardımı yapılan personele aynı giyim eşyası için anılan Yönetmeliğin ek 1 inci maddesi uyarınca nakden ödeme</i> <i>yapılmaz.</i>
 
 <i>(2) Birinci fıkra uyarınca ayni giyecek yardımı yapılan memurlar ile aynı veya benzer unvana sahip</i> <i>sözleşmeli personelden Sağlık Bakanlığına bağlı sağlık tesislerinde fiilen görev yapanlar da birinci fıkra</i> <i>hükümlerinden aynı usul ve esaslar çerçevesinde yararlanır.</i>
 
-<i>(3) Sağlık tesislerinde görevli personelin herhangi bir nedenle bu tesislerde ya da Bakanlığa bağlı farklı</i> <i>birimlerde sağlık hizmetleri dışında başka bir görevde görevlendirilmesi halinde, kendilerine bu madde</i> <i>kapsamında ayni giyecek yardımı yapılmaz. Bu maddenin uygulamasına ilişkin usul ve esaslar Sağlık</i>
-
-<i>Bakanlığınca belirlenir.”</i> hükümleri yer almakta olup söz konusu hükümler kapsamında giyecek yardımının 01
-
-Ocak 2026 tarihi itibarıyla ayni olarak sağlanması düzenlenmiştir.
+<i>(3) Sağlık tesislerinde görevli personelin herhangi bir nedenle bu tesislerde ya da Bakanlığa bağlı farklı</i> <i>birimlerde sağlık hizmetleri dışında başka bir görevde görevlendirilmesi halinde, kendilerine bu madde</i> <i>kapsamında ayni giyecek yardımı yapılmaz. Bu maddenin uygulamasına ilişkin usul ve esaslar Sağlık</i> <i>Bakanlığınca belirlenir.”</i> hükümleri yer almakta olup söz konusu hükümler kapsamında giyecek yardımının 01 Ocak 2026 tarihi itibarıyla ayni olarak sağlanması düzenlenmiştir.
 
 Sağlığın Geliştirilmesi Genel Müdürlüğü (SGGM) tarafından Bakanlığımızın tüm birimlerinde, taşra teşkilatlarında ve bağlı kurumlarında ortak bir dil, tutarlı bir görsel yapı ve kurumsal bütünlük oluşturması amacıyla kurum kimliğini oluşturan tüm tasarım öğelerinin kullanım biçimlerini açıklamak üzere Kurumsal Kimlik Kılavuzu yayımlanmış, ilgi (a) da kayıtlı yazı ile Kurumsal Kimlik Kılavuzu’nun 19’uncu Bölümünde yer alan esaslar çerçevesinde sağlık çalışanları kıyafetlerinin 01 Haziran 2026 tarihine kadar kurumsal kimlik kılavuzuna uyumunun sağlanması hususu İl Sağlık Müdürlüklerine bildirilmiştir.
 
@@ -98,19 +88,13 @@ T.C.
 
 **GENEL ÖZELLİKLER**
 
-1.1 Bu teknik şartname, Bakanlığımıza bağlı birinci basmak sağlık hizmeti sunan İlçe Sağlık
+1.1 Bu teknik şartname, Bakanlığımıza bağlı birinci basmak sağlık hizmeti sunan İlçe Sağlık Müdürlüğü/ Toplum Sağlığı Merkezi ve bunlara bağlı tesislerde görev yapan (hekim, hemşire, ebe, eczacı, sağlık teknisyeni) görev sırasında giyeceği forma ve kıyafetlerin kumaş, model, renk, logo ve kalite özelliklerini kapsar.
 
-Müdürlüğü/ Toplum Sağlığı Merkezi ve bunlara bağlı tesislerde görev yapan (hekim, hemşire, ebe, eczacı, sağlık teknisyeni) görev sırasında giyeceği forma ve kıyafetlerin kumaş, model, renk, logo ve kalite özelliklerini kapsar.
-
-1.2 Tüm formalar standart dikilmiş olmalı dikiş hatası bulunmamalıdır. Dikiş ipliği artık bırakmayan yıkama esnasında yıpranmayan renk atmayan kalite ve sağlamlıkta olmalıdır.
-
-Kullanılan dikiş ipliklerinin en az TSE veya Uluslararası Standartlara uygunluk belgesi olacaktır.
+1.2 Tüm formalar standart dikilmiş olmalı dikiş hatası bulunmamalıdır. Dikiş ipliği artık bırakmayan yıkama esnasında yıpranmayan renk atmayan kalite ve sağlamlıkta olmalıdır. Kullanılan dikiş ipliklerinin en az TSE veya Uluslararası Standartlara uygunluk belgesi olacaktır.
 
 1.3 Ürünlerde yırtmaç birleşim yerleri, kol ağzı birleşim yerleri, ilik yerleri ve cep ağzı köşeleri tespit ve dayanıklılığı sağlayacak punteriz dikişle dikilmelidir. Dikişler en az 3 iplik overlok ve güçlendirilmiş çift dikiş tekniğinde olacaktır. Kol altı, cep kenarları ve yaka birleşimlerinde takviye dikişi yapılacaktır. Ana dikişler üzerinde spor dikiş olmalıdır.
 
-1.4 Ürünlerde kullanılan malzemeler (iplik, düğme, fermuar, çıtçıt, bağcık ipi, lastik vb.)
-
-tanımlanan forma rengiyle aynı tonda olmalıdır. Metal aparatlar paslanmaz özellikte olmalıdır.
+1.4 Ürünlerde kullanılan malzemeler (iplik, düğme, fermuar, çıtçıt, bağcık ipi, lastik vb.) tanımlanan forma rengiyle aynı tonda olmalıdır. Metal aparatlar paslanmaz özellikte olmalıdır.
 
 1.5 Ürünlerde kesik, yırtık, patlak, potluk, eğrilik ve olağan dışı rahatsız edici koku bulunmayacaktır.
 
@@ -118,15 +102,9 @@ tanımlanan forma rengiyle aynı tonda olmalıdır. Metal aparatlar paslanmaz ö
 
 1.7 Garanti süresi üretim ve işçilik hatalarına karşı 1 yıldır. Renkte bozulma, tüylenme, erken yıpranma, dikiş atması durumu garanti kapsamında olup ürün değişimi firmaya teslim tarihinden itibaren en geç 10 iş günü içerisinde yapılacaktır. Değişimi ile ilgili tüm nakliye, kargo, posta, laboratuvar vb. masrafları yüklenici firmaya ait olacaktır.
 
-1.8 Malzemelerin teknik şartnameye uygun olarak muayene kabul işlemleri ile ilgili İl Sağlık
+1.8 Malzemelerin teknik şartnameye uygun olarak muayene kabul işlemleri ile ilgili İl Sağlık Müdürlüğü bünyesinde oluşturulacak komisyonca yapılacaktır. İdare tarafından gerekli görülmesi durumunda test-analiz için kurum ve kuruluşlara gönderilerek kabulü yapılacaktır. Değişimi ile ilgili tüm nakliye, kargo, posta, laboratuvar vb. masrafları yüklenici firmaya ait olacaktır.
 
-Müdürlüğü bünyesinde oluşturulacak komisyonca yapılacaktır. İdare tarafından gerekli görülmesi durumunda test-analiz için kurum ve kuruluşlara gönderilerek kabulü yapılacaktır.
-
-Değişimi ile ilgili tüm nakliye, kargo, posta, laboratuvar vb. masrafları yüklenici firmaya ait olacaktır.
-
-1.9 Değerlendirmeler teknik şartname hükümlerine göre numune üzerinden yapılacaktır. Teklif eden firma tüm bedenlerin numunelerinden 2 adet teslim edecektir. Numuneler kullanım ortamında,10 iş günü ve en az 5 yıkama ve ütüleme işlemleri sonrasında uygunluk verilecektir.
-
-Numuneler ürün teslimatına kadar muhafaza edilerek, teslim edilen ürünler numune ile karşılaştırılacaktır. Muayene için numune olarak alınmak sureti ile eksilen miktar yüklenici firma tarafından karşılanacaktır.
+1.9 Değerlendirmeler teknik şartname hükümlerine göre numune üzerinden yapılacaktır. Teklif eden firma tüm bedenlerin numunelerinden 2 adet teslim edecektir. Numuneler kullanım ortamında,10 iş günü ve en az 5 yıkama ve ütüleme işlemleri sonrasında uygunluk verilecektir. Numuneler ürün teslimatına kadar muhafaza edilerek, teslim edilen ürünler numune ile karşılaştırılacaktır. Muayene için numune olarak alınmak sureti ile eksilen miktar yüklenici firma tarafından karşılanacaktır.
 
 1.10 Defolu, yanlış üretilen, isteğin dışında gelen ürünler teslimat sırasında veya teslimattan sonra tespit edildiğinde firma değişimi kabul edeceğini taahhüt etmelidir. Kusurlu ürünler firma tarafından teslim tarihinden sonra en geç 5 iş günü içinde değiştirilecektir.
 
@@ -136,9 +114,7 @@ Numuneler ürün teslimatına kadar muhafaza edilerek, teslim edilen ürünler n
 
 1.13 İmalat hatası (malzeme ve işçilik) beden ölçülerinde uyuşmazlığı bulunan ürünler dağıtımı yapılan illerin İl Sağlık Müdürlüğü tarafından toplanacaktır. Sözleşmede belirtilen teslim süresi olarak orantılı idarece verilecek süre içerisinde, yüklenici firma toplanan hatalı malzemeleri illerden teslim alarak yenisi ile değiştirilecektir. Değişimi yapılan malzemelerin teknik şartnameye uygun olarak muayene kabul işlemleri ile ilgili İl Sağlık Müdürlüğü bünyesinde oluşturulacak komisyonca yapılacaktır. İdare tarafından gerekli görülmesi durumunda test-analiz için kurum ve kuruluşlara gönderilerek kabulü yapılacaktır. Değişimi ile ilgili tüm nakliye, kargo, posta ve laboratuvar masrafları yüklenici firmaya ait olacaktır.
 
-1.14 Formalar istenilen ebat ve miktarda kadın ve erkek şeklinde ayrı kalıplarda olmalıdır.
-
-Forma bedenleri Avrupa beden standartlarına uygun olacak şekilde (XXS-6XL) muhtelif bedenler seçenek olarak sunulmalıdır. Bu beden numaraları hem üst ve hem de alt formaların içinde belirtilmiş olmalıdır. Ürünlerde kullanılan malzemelerin teknik özelliklerine uygun yıkama ve bakım talimatları iç kısmında bulunan etiketlerde belirtilecektir.
+1.14 Formalar istenilen ebat ve miktarda kadın ve erkek şeklinde ayrı kalıplarda olmalıdır. Forma bedenleri Avrupa beden standartlarına uygun olacak şekilde (XXS-6XL) muhtelif bedenler seçenek olarak sunulmalıdır. Bu beden numaraları hem üst ve hem de alt formaların içinde belirtilmiş olmalıdır. Ürünlerde kullanılan malzemelerin teknik özelliklerine uygun yıkama ve bakım talimatları iç kısmında bulunan etiketlerde belirtilecektir.
 
 1.15 Seri üretime başlamadan önce her bedenden getirilen ürünlerin, beden ölçüleri değerlendirilecektir. Ölçülerde değişim olması durumunda idarenin yazılı onayı ile değişen ölçüler yükleniciye bildirilecektir.
 
@@ -164,7 +140,9 @@ Forma bedenleri Avrupa beden standartlarına uygun olacak şekilde (XXS-6XL) muh
 
 1.2. Kan ve kan ürünleri, antiseptikler ve dezenfektanlar ile bulaşmış kumaş yıkanınca kolay temizlenmeli ve iz bırakmamalıdır.
 
-1.3. Kumaş özelliği %50 polyester (±2), %47 pamuk (±2), %3 ((±2)likralı olmalıdır 1.4. Kumaş ağırlığı 120 gr (±5) m2 ağırlığında olmalıdır.
+1.3. Kumaş özelliği %50 polyester (±2), %47 pamuk (±2), %3 ((±2)likralı olmalıdır
+
+1.4. Kumaş ağırlığı 120 gr (±5) m2 ağırlığında olmalıdır.
 
 1.5. Kumaş rengi solmayan indantren boyadan üretilmiş olmalıdır.
 
@@ -174,11 +152,7 @@ Forma bedenleri Avrupa beden standartlarına uygun olacak şekilde (XXS-6XL) muh
 
 2.1. Forma; V yaka -temizlik personeli hizmet kıyafetinde gömlek yaka, kısa/ uzun kollu, kol ağızları manşetsiz/lastiksiz (düz dikiş), üstte sol göğüs cebinde 1 ve etek bölümünde 2 cep, yanları yırtmaçlı/yırtmaçsız, pantolon lastikli veya kemerli, pantolonda iki yandan cepli/arka sağ tek cep, pantolon paçaları boru paça düz kesim olacaktır.
 
-2.2. Logonun kıyafet rengine göre uygulanması Kurumsal Kimlik Kılavuzu “Amblem Logotype” bölümünde belirtildiği şekilde yapılacaktır. Kıyafetin sağ göğüs ile omuz arasına, en az 8 cm çapında
-
-Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebin üst hizasında olacak şekilde yerleştirilecektir. Logo beyaz zemin üzerine kırmızı dokuma saten etiket olarak kıyafet üzerine nakış şeklinde aplike yapılacaktır. Kıyafetin sol kol dış kısmında; kurum ortalı logosu yer alacaktır.
-
-İlgili kurum/birim logosu tak-çıkart (cırt) olarak takılacaktır.
+2.2. Logonun kıyafet rengine göre uygulanması Kurumsal Kimlik Kılavuzu “Amblem Logotype” bölümünde belirtildiği şekilde yapılacaktır. Kıyafetin sağ göğüs ile omuz arasına, en az 8 cm çapında Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebin üst hizasında olacak şekilde yerleştirilecektir. Logo beyaz zemin üzerine kırmızı dokuma saten etiket olarak kıyafet üzerine nakış şeklinde aplike yapılacaktır. Kıyafetin sol kol dış kısmında; kurum ortalı logosu yer alacaktır. İlgili kurum/birim logosu tak-çıkart (cırt) olarak takılacaktır.
 
 2.3. Formaların yakası çok açık olmayan V yaka (cerrahi yaka) veya gizli pat çıtçıtlı dik yaka şeklinde tercih edilebilir olacaktır. Temizlik personeli hizmet kıyafetinde gömlek yaka kullanılacaktır.
 
@@ -186,9 +160,7 @@ Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebi
 
 2.5. Kısa kollu üst forma kol uzunluğu dirsekten en az 3 cm geride olacak şekilde olmalıdır. Uzun kollu forma bilekten manşetsiz-lastiksiz olmalıdır.
 
-2.6. Üst formada alt sağ-sol, sol göğüs hizasında ve sol kolda kalem cebi olmalıdır. Alt cepler 15 cm (±2) genişlik ve 20 cm (±2) derinlik, üst cep ise 12 cm (±2) derinlik ve 12 cm (±2) genişlik olmalıdır.
-
-Kalem cebi 3 cm genişlikte ve 12 cm uzunlukta olmalıdır.
+2.6. Üst formada alt sağ-sol, sol göğüs hizasında ve sol kolda kalem cebi olmalıdır. Alt cepler 15 cm (±2) genişlik ve 20 cm (±2) derinlik, üst cep ise 12 cm (±2) derinlik ve 12 cm (±2) genişlik olmalıdır. Kalem cebi 3 cm genişlikte ve 12 cm uzunlukta olmalıdır.
 
 2.7. Alt formada, yanlarda iki ve sağ arkada bir adet olmak üzere toplam 3 adet cep olmalıdır. Yan ceplerde cep açıklığı 14 cm (±2), cep derinliği 20 cm (±2), cep genişliği 16 cm (±2) olmalıdır. Arka cep ise cep açıklığı ve genişliği 14 cm (±2), cep derinliği 20 cm (±2) olmalıdır.
 
@@ -206,13 +178,39 @@ Kalem cebi 3 cm genişlikte ve 12 cm uzunlukta olmalıdır.
 
 3.2. Sağlık Hizmetlerinde Çalışan Diğer Meslek Mensupları Hizmet Kıyafeti: Pantone:19-1230 TCX Friar Brown
 
-3.3. Uzman Eczacı/ Eczacı Hizmet Kıyafeti: Pantone:18-0332 TCX Grasshopper 3.4. Hemşire Hizmet Kıyafeti: Pantone:19-3925 TCX Patriot Blue 3.5.Ebe Hizmet Kıyafeti : Pantone: 19-3138 TPX Byzantium 3.6.Sağlık Memuru Hizmet Kıyafeti: Pantone: 19-3925 TCX Patriot Blue 3.7.Diyetisyen Hizmet Kıyafeti: Pantone: 19-1650 TPX Biking Red 3.8.Fizyoterapist Hizmet Kıyafeti: Pantone: 19-1650 TPX Biking Red 3.9. Çocuk Gelişimci Hizmet Kıyafeti: Pantone: 19-1230 TPX Friar Brown 3.10. Psikolog Hizmet Kıyafeti: Pantone: 19-1230 TPX Friar Brown 3.11. Klinik Psikolog Hizmet Kıyafeti: Pantone: 19-1650 TPX Biking Red 3.12. Sosyal Çalışmacı/Sosyal Hizmet Uzmanı Hizmet Kıyafeti: Pantone: 19-1230 TPX Friar Brown 3.13. Teknik Hizmetler Sınıfı Hizmet Kıyafeti: Pantone: 17-4402 TPX Neutral Gray 3.14. SHM Yönlendirme Personeli (Vaka Koordinörü - Tıbbi Sekreter) Hizmet Kıyafeti: Pantone: 13- 0611 TCX Moth 3.15. Temizlik Personeli Hizmet Kıyafeti: Pantone: 18-3949 TPX Dazzling Blue 3.16. Klinik Destek Kadrosunda İstihdam Edilen Sürekli İşçi Hizmet Kıyafet: Pantone: 16-1253 TCX Orange Ochre.
+3.3. Uzman Eczacı/ Eczacı Hizmet Kıyafeti: Pantone:18-0332 TCX Grasshopper
+
+3.4. Hemşire Hizmet Kıyafeti: Pantone:19-3925 TCX Patriot Blue
+
+3.5.Ebe Hizmet Kıyafeti : Pantone: 19-3138 TPX Byzantium
+
+3.6.Sağlık Memuru Hizmet Kıyafeti: Pantone: 19-3925 TCX Patriot Blue
+
+3.7.Diyetisyen Hizmet Kıyafeti: Pantone: 19-1650 TPX Biking Red
+
+3.8.Fizyoterapist Hizmet Kıyafeti: Pantone: 19-1650 TPX Biking Red
+
+3.9. Çocuk Gelişimci Hizmet Kıyafeti: Pantone: 19-1230 TPX Friar Brown
+
+3.10. Psikolog Hizmet Kıyafeti: Pantone: 19-1230 TPX Friar Brown
+
+3.11. Klinik Psikolog Hizmet Kıyafeti: Pantone: 19-1650 TPX Biking Red
+
+3.12. Sosyal Çalışmacı/Sosyal Hizmet Uzmanı Hizmet Kıyafeti: Pantone: 19-1230 TPX Friar Brown
+
+3.13. Teknik Hizmetler Sınıfı Hizmet Kıyafeti: Pantone: 17-4402 TPX Neutral Gray
+
+3.14. SHM Yönlendirme Personeli (Vaka Koordinörü - Tıbbi Sekreter) Hizmet Kıyafeti: Pantone: 13-0611 TCX Moth
+
+3.15. Temizlik Personeli Hizmet Kıyafeti: Pantone: 18-3949 TPX Dazzling Blue
+
+3.16. Klinik Destek Kadrosunda İstihdam Edilen Sürekli İşçi Hizmet Kıyafet: Pantone: 16-1253 TCX Orange Ochre.
 
 3.17. Lisans ve Lisans Üstü Sağlık Meslek Mensupları Hizmet Kıyafeti: Pantone: 19-1650 TCX Biking Red.
 
-3.18. Teknik Hizmetler Sınıfı Hizmet Kıyafeti: Pantone: 17-4402 TCX Neutral Gray 3.19. Sağlık Hizmetinde Çalışan Teknisyen ve Teknikerler Hizmet Kıyafeti: Pantone: 13-0611 TCX
+3.18. Teknik Hizmetler Sınıfı Hizmet Kıyafeti: Pantone: 17-4402 TCX Neutral Gray
 
-Moth.
+3.19. Sağlık Hizmetinde Çalışan Teknisyen ve Teknikerler Hizmet Kıyafeti: Pantone: 13-0611 TCX Moth.
 
 3.20. Temizlik Personeli Hizmet Kıyafeti: Pantone: 18-3949 TCX Dazzling Blue.
 
@@ -226,11 +224,7 @@ Moth.
 
 **1.KUMAŞ ÖZELLİĞİ**
 
-1.1. Önlük terletmeyen, yıkama esnasında çekmeyen ve kırışmayan özellikte kumaştan olmalıdır.
-
-Kumaş dezenfektan ve kimyasal temizlik maddelerini içeren yıkamalara karşı renk dayanımına sahip olmalı, renk atması ve solma yapmamalıdır. Leke tutmayan ve sararma yapmayan özellikte olmalıdır.
-
-Kullanılan çıtçıtlar paslanmaz özellikte olmalıdır
+1.1. Önlük terletmeyen, yıkama esnasında çekmeyen ve kırışmayan özellikte kumaştan olmalıdır. Kumaş dezenfektan ve kimyasal temizlik maddelerini içeren yıkamalara karşı renk dayanımına sahip olmalı, renk atması ve solma yapmamalıdır. Leke tutmayan ve sararma yapmayan özellikte olmalıdır. Kullanılan çıtçıtlar paslanmaz özellikte olmalıdır
 
 1.2. Kumaş özelliği %50 polyester (±5), %45 pamuk (±5) %5 likralı olmalıdır. Kumaş iç göstermeyen özellikte olmalıdır. Dokuma özelliği 160-210 gr/m2 gramaj olmalıdır.
 
@@ -240,11 +234,7 @@ Kullanılan çıtçıtlar paslanmaz özellikte olmalıdır
 
 2.1. Önlük beyaz renkte olacaktır.
 
-2.2. Logonun kıyafet rengine göre uygulanması Kurumsal Kimlik Kılavuzu “Amblem Logotype” bölümünde belirtildiği şekilde yapılacaktır. Kıyafetin sağ göğüs ile omuz arasına, en az 8 cm çapında
-
-Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebin üst hizasında olacak şekilde yerleştirilecektir. Logo beyaz zemin üzerine kırmızı dokuma saten etiket olarak kıyafet üzerine nakış şeklinde aplike yapılacaktır. Kıyafetin sol kol dış kısmında; kurum ortalı logosu yer alacaktır.
-
-İlgili kurum/birim logosu tak-çıkart (cırt) olarak takılacaktır.
+2.2. Logonun kıyafet rengine göre uygulanması Kurumsal Kimlik Kılavuzu “Amblem Logotype” bölümünde belirtildiği şekilde yapılacaktır. Kıyafetin sağ göğüs ile omuz arasına, en az 8 cm çapında Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebin üst hizasında olacak şekilde yerleştirilecektir. Logo beyaz zemin üzerine kırmızı dokuma saten etiket olarak kıyafet üzerine nakış şeklinde aplike yapılacaktır. Kıyafetin sol kol dış kısmında; kurum ortalı logosu yer alacaktır. İlgili kurum/birim logosu tak-çıkart (cırt) olarak takılacaktır.
 
 2.3. Önlük; önden çıtçıtlı/ düğmeli, uzun veya kısa kollu, kıyafet boyu kısa boy, ara boy ve uzun boy olacak şekilde, kıyafetin yakası hâkim yaka/ erkek yaka, kol ağızları manşetsiz/ lastiksiz düz dikiş, sol göğüste 1 ve etek bölümünde 2 cep, önlük arkasında kendinden kemerli/ kemersiz/ serbest kemerli, arkası boya göre yırtmaçlı veya yırtmaçsız olmalıdır.
 
@@ -268,15 +258,13 @@ Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebi
 
 1.6. Arka boy ön boydan daha uzun ve ovaldir.
 
-1.8. Kumaş özelliği en az %100 polyester olmalıdır. Doku şekli çözgülü örme 3x1 file olmalıdır.
+1.7. Yelekte gümüş-gri renkli düz reflektif malzeme ve reflektif baskı kullanılacaktır. Sırtta birinci sınıf reflektif gümüş gri (#808080 RGB 128128128) transfer baskı ile Arial karakterinde 20 cm x 32 cm (dikey x yatay) alana sığdırılacak şekilde “HALK SAĞLIĞI” yazısı bulunacaktır. Roba üzerine yapılacak olan “Sağlık Bakanlığı” logosu 14 cm çapında olacaktır. Bu ölçüler Erkek-L beden baz alınarak yazılmıştır. Diğer bedenler için beden küçültme ve büyütmelere göre ölçü ayarlanarak hazırlanmalıdır.
 
-Metrekare ağırlığı en az 100 gr/m2 olmalıdır.
+1.8. Kumaş özelliği en az %100 polyester olmalıdır. Doku şekli çözgülü örme 3x1 file olmalıdır. Metrekare ağırlığı en az 100 gr/m2 olmalıdır.
 
 1.9. Yelek iç astarı %100 pamuk, doku şekli 1/1 bezayağı, metrekare ağırlığı en az 160 gr/m2, kopma mukavemeti en az çözgü yönü 300N ve atkı yönü 200N, yırtılma mukavemeti en az çözgü yönü 10N ve atkı yönü 15N olmalıdır.
 
-1.10. Yelekte kullanılan fermuarlar TSE standartlarına ve Uluslararası standartlara uygun olacaktır.
-
-Ürünlerde kullanılan malzemeler (iplik, düğme, fermuar, çıtçıt, bağcık ipi, lastik vb.) tanımlanan yelek rengi ile aynı tonda olmalıdır. Metal aparatlar paslanmaz özellikte olmalıdır.
+1.10. Yelekte kullanılan fermuarlar TSE standartlarına ve Uluslararası standartlara uygun olacaktır. Ürünlerde kullanılan malzemeler (iplik, düğme, fermuar, çıtçıt, bağcık ipi, lastik vb.) tanımlanan yelek rengi ile aynı tonda olmalıdır. Metal aparatlar paslanmaz özellikte olmalıdır.
 
 1.11. Kumaş rengi solmayan indantren boyadan üretilmiş olmalıdır.
 
@@ -348,9 +336,7 @@ J Yaka Yüksekliği 6 6 6 6 6 6 6 6
 
 1.7. Erkek ve kadın gömlekleri kısa kol ve uzun kol gömlek adetleri ve bedenleri idare tarafından bildirilecektir.
 
-1.8. Erkek ve kadın gömlek modelleri ayrı ayrı üretilmiş olmalıdır. Tüm bedenleri mevcut olmalıdır.
-
-Bedenleri Avrupa beden standartlarına uygun olacak şekilde XS-4XL aralığında ve muhtelif bedenler seçenek olarak sunulmalıdır. Bu beden numaraları gömleklerin içinde belirtilmiş olmalıdır. Ürünlerde kullanılan malzemelerin teknik özelliklerine uygun yıkama ve bakım talimatları iç kısmında bulunan etiketlerde belirtilecektir.
+1.8. Erkek ve kadın gömlek modelleri ayrı ayrı üretilmiş olmalıdır. Tüm bedenleri mevcut olmalıdır. Bedenleri Avrupa beden standartlarına uygun olacak şekilde XS-4XL aralığında ve muhtelif bedenler seçenek olarak sunulmalıdır. Bu beden numaraları gömleklerin içinde belirtilmiş olmalıdır. Ürünlerde kullanılan malzemelerin teknik özelliklerine uygun yıkama ve bakım talimatları iç kısmında bulunan etiketlerde belirtilecektir.
 
 1.9. Gömleğin yıkama işlemlerinden sonra çekme oranı genişlik ve uzunluk yönünde ortalama %3’ü geçmemelidir.
 
@@ -378,9 +364,7 @@ Bedenleri Avrupa beden standartlarına uygun olacak şekilde XS-4XL aralığınd
 
 1.3 Pantolon tıbbi sekreterler için siyah, şoför için lacivert renk olacaktır.
 
-1.4 Pantolonun kemer genişliği 3-4 cm arasında olmalıdır. Kemer yapısı bedenine uygun şekilde oturmalı büzülme yapmamalıdır. Kemer içinde tela kullanılmalı, terleme ve sürtünmeye karşı dayanıklı, nefes alabilirlik kumaşla kaplanmalıdır. Kemer tokası metal veya düğme kullanılabilir.
-
-Kemer köprüsü 5 veya 7 adet olmalıdır. Kemer köprüleri 1-1,2 cm genişliğinde olmalıdır. Bayan pantolonların kemer kısmında hareket kolaylığı için lastik bölme bulunabilir.
+1.4 Pantolonun kemer genişliği 3-4 cm arasında olmalıdır. Kemer yapısı bedenine uygun şekilde oturmalı büzülme yapmamalıdır. Kemer içinde tela kullanılmalı, terleme ve sürtünmeye karşı dayanıklı, nefes alabilirlik kumaşla kaplanmalıdır. Kemer tokası metal veya düğme kullanılabilir. Kemer köprüsü 5 veya 7 adet olmalıdır. Kemer köprüleri 1-1,2 cm genişliğinde olmalıdır. Bayan pantolonların kemer kısmında hareket kolaylığı için lastik bölme bulunabilir.
 
 1.5 Pantolonun fermuar rengi kumaş rengiyle aynı olmalıdır. Fermuar kapağı (pat), fermuar dikişi ve fermuar boyu standartlara uygun dayanıklı, sağlam dikişli olmalıdır. Fermuarda paslanma ve diş atlama olmamalıdır.
 
@@ -424,9 +408,7 @@ Kemer köprüsü 5 veya 7 adet olmalıdır. Kemer köprüleri 1-1,2 cm genişli�
 
 3.8 Ceket/yelek 30-40°C yıkanabilir olmalıdır.
 
-3.9 Ceket/yeleklerin yıkama işlemlerinden sonra çekme oranı genişlik ve uzunluk yönünde ortalama
-
-%1,5 cm geçmemelidir
+3.9 Ceket/yeleklerin yıkama işlemlerinden sonra çekme oranı genişlik ve uzunluk yönünde ortalama %1,5 cm geçmemelidir
 
 3.10 Klasik ceket yaka olmalıdır. Boyun kısmına düzgün oturmalı, simetrik ve dikiş hataları olmamalıdır. Yaka içinde beden etiketi bulunmalıdır.
 
@@ -440,9 +422,7 @@ Kemer köprüsü 5 veya 7 adet olmalıdır. Kemer köprüleri 1-1,2 cm genişli�
 
 3.15 Ceket/yeleklerin sol göğüs üzerinde ve ön altta iki adet standartlara uygun cep çalışılmalıdır.
 
-3.16 Ceket/yelek boy uzunluğu bedene göre midi boy (baseni kapatacak şekilde) olmalıdır. İsteğe göre
-
-+20 cm (±5) uzatabilecek şekilde olmalıdır.
+3.16 Ceket/yelek boy uzunluğu bedene göre midi boy (baseni kapatacak şekilde) olmalıdır. İsteğe göre +20 cm (±5) uzatabilecek şekilde olmalıdır.
 
 3.17 Ceket/yelek beden özellikleri “Drop Cetveline” göre oluşturulmalıdır.
 
@@ -468,15 +448,11 @@ T.C.
 
 1.1 Bu teknik şartname, Bakanlığımıza bağlı aile sağlığı merkezlerinde görev yapan aile hekimi ve aile sağlığı çalışanlarının görev sırasında giyeceği forma ve kıyafetlerin kumaş, model, renk, logo ve kalite özelliklerini kapsar.
 
-1.2 Tüm formalar standart dikilmiş olmalı dikiş hatası bulunmamalıdır. Dikiş ipliği artık bırakmayan yıkama esnasında yıpranmayan renk atmayan kalite ve sağlamlıkta olmalıdır.
-
-Kullanılan dikiş ipliklerinin en az TSE veya Uluslararası Standartlara uygunluk belgesi olacaktır.
+1.2 Tüm formalar standart dikilmiş olmalı dikiş hatası bulunmamalıdır. Dikiş ipliği artık bırakmayan yıkama esnasında yıpranmayan renk atmayan kalite ve sağlamlıkta olmalıdır. Kullanılan dikiş ipliklerinin en az TSE veya Uluslararası Standartlara uygunluk belgesi olacaktır.
 
 1.3 Ürünlerde yırtmaç birleşim yerleri, kol ağzı birleşim yerleri, ilik yerleri ve cep ağzı köşeleri tespit ve dayanıklılığı sağlayacak punteriz dikişle dikilmelidir. Dikişler en az 3 iplik overlok ve güçlendirilmiş çift dikiş tekniğinde olacaktır. Kol altı, cep kenarları ve yaka birleşimlerinde takviye dikişi yapılacaktır. Ana dikişler üzerinde spor dikiş olmalıdır.
 
-1.4 Ürünlerde kullanılan malzemeler (iplik, düğme, fermuar, çıtçıt, bağcık ipi, lastik vb.)
-
-tanımlanan forma rengiyle aynı tonda olmalıdır. Metal aparatlar paslanmaz özellikte olmalıdır.
+1.4 Ürünlerde kullanılan malzemeler (iplik, düğme, fermuar, çıtçıt, bağcık ipi, lastik vb.) tanımlanan forma rengiyle aynı tonda olmalıdır. Metal aparatlar paslanmaz özellikte olmalıdır.
 
 1.5 Ürünlerde kesik, yırtık, patlak, potluk, eğrilik ve olağan dışı rahatsız edici koku bulunmayacaktır.
 
@@ -484,13 +460,9 @@ tanımlanan forma rengiyle aynı tonda olmalıdır. Metal aparatlar paslanmaz ö
 
 1.7 Garanti süresi üretim ve işçilik hatalarına karşı 1 yıldır. Renkte bozulma, tüylenme, erken yıpranma, dikiş atması durumu garanti kapsamında olup ürün değişimi firmaya teslim tarihinden itibaren en geç 10 iş günü içerisinde yapılacaktır. Değişimi ile ilgili tüm nakliye, kargo, posta, laboratuvar vb. masrafları yüklenici firmaya ait olacaktır.
 
-1.8 Malzemelerin teknik şartnameye uygun olarak muayene kabul işlemleri ile ilgili İl Sağlık
+1.8 Malzemelerin teknik şartnameye uygun olarak muayene kabul işlemleri ile ilgili İl Sağlık Müdürlüğü bünyesinde oluşturulacak komisyonca yapılacaktır. İdare tarafından gerekli görülmesi durumunda test-analiz için kurum ve kuruluşlara gönderilerek kabulü yapılacaktır. Değişimi ile ilgili tüm nakliye, kargo, posta, laboratuvar vb. masrafları yüklenici firmaya ait olacaktır.
 
-Müdürlüğü bünyesinde oluşturulacak komisyonca yapılacaktır. İdare tarafından gerekli görülmesi durumunda test-analiz için kurum ve kuruluşlara gönderilerek kabulü yapılacaktır. Değişimi ile ilgili tüm nakliye, kargo, posta, laboratuvar vb. masrafları yüklenici firmaya ait olacaktır.
-
-1.9 Değerlendirmeler teknik şartname hükümlerine göre numune üzerinden yapılacaktır.
-
-Teklif eden firma tüm bedenlerin numunelerinden 2 adet teslim edecektir. Numuneler 1 kullanım ortamında,10 iş günü ve en az 5 yıkama ve ütüleme işlemleri sonrasında uygunluk verilecektir. Numuneler ürün teslimatına kadar muhafaza edilerek, teslim edilen ürünler numune ile karşılaştırılacaktır. Muayene için numune olarak alınmak sureti ile eksilen miktar yüklenici firma tarafından karşılanacaktır.
+1.9 Değerlendirmeler teknik şartname hükümlerine göre numune üzerinden yapılacaktır. Teklif eden firma tüm bedenlerin numunelerinden 2 adet teslim edecektir. Numuneler kullanım ortamında,10 iş günü ve en az 5 yıkama ve ütüleme işlemleri sonrasında uygunluk verilecektir. Numuneler ürün teslimatına kadar muhafaza edilerek, teslim edilen ürünler numune ile karşılaştırılacaktır. Muayene için numune olarak alınmak sureti ile eksilen miktar yüklenici firma tarafından karşılanacaktır.
 
 1.10 Defolu, yanlış üretilen, isteğin dışında gelen ürünler teslimat sırasında veya teslimattan sonra tespit edildiğinde firma değişimi kabul edeceğini taahhüt etmelidir. Kusurlu ürünler firma tarafından teslim tarihinden sonra en geç 5 iş günü içinde değiştirilecektir.
 
@@ -498,13 +470,9 @@ Teklif eden firma tüm bedenlerin numunelerinden 2 adet teslim edecektir. Numune
 
 1.12 Deneme süreci tamamlanmadan toplu üretime başlanamaz. Tedariki uygunsuzluk durumunda revize numune göndermekle firma yükümlüdür.
 
-1.13 İmalat hatası (malzeme ve işçilik) beden ölçülerinde uyuşmazlığı bulunan ürünler dağıtımı yapılan illerin İl Sağlık Müdürlüğü tarafından toplanacaktır. Sözleşmede belirtilen teslim süresi olarak orantılı idarece verilecek süre içerisinde, yüklenici firma toplanan hatalı malzemeleri illerden teslim alarak yenisi ile değiştirilecektir. Değişimi yapılan malzemelerin teknik şartnameye uygun olarak muayene kabul işlemleri ile ilgili İl Sağlık
+1.13 İmalat hatası (malzeme ve işçilik) beden ölçülerinde uyuşmazlığı bulunan ürünler dağıtımı yapılan illerin İl Sağlık Müdürlüğü tarafından toplanacaktır. Sözleşmede belirtilen teslim süresi olarak orantılı idarece verilecek süre içerisinde, yüklenici firma toplanan hatalı malzemeleri illerden teslim alarak yenisi ile değiştirilecektir. Değişimi yapılan malzemelerin teknik şartnameye uygun olarak muayene kabul işlemleri ile ilgili İl Sağlık Müdürlüğü bünyesinde oluşturulacak komisyonca yapılacaktır. İdare tarafından gerekli görülmesi durumunda test-analiz için kurum ve kuruluşlara gönderilerek kabulü yapılacaktır. Değişimi ile ilgili tüm nakliye, kargo, posta ve laboratuvar masrafları yüklenici firmaya ait olacaktır.
 
-Müdürlüğü bünyesinde oluşturulacak komisyonca yapılacaktır. İdare tarafından gerekli görülmesi durumunda test-analiz için kurum ve kuruluşlara gönderilerek kabulü yapılacaktır. Değişimi ile ilgili tüm nakliye, kargo, posta ve laboratuvar masrafları yüklenici firmaya ait olacaktır.
-
-1.14 Formalar istenilen ebat ve miktarda kadın ve erkek şeklinde ayrı kalıplarda olmalıdır.
-
-Forma bedenleri Avrupa beden standartlarına uygun olacak şekilde (XXS-6XL) muhtelif bedenler seçenek olarak sunulmalıdır. Bu beden numaraları hem üst ve hem de alt formaların içinde belirtilmiş olmalıdır. Ürünlerde kullanılan malzemelerin teknik özelliklerine uygun yıkama ve bakım talimatları iç kısmında bulunan etiketlerde belirtilecektir.
+1.14 Formalar istenilen ebat ve miktarda kadın ve erkek şeklinde ayrı kalıplarda olmalıdır. Forma bedenleri Avrupa beden standartlarına uygun olacak şekilde (XXS-6XL) muhtelif bedenler seçenek olarak sunulmalıdır. Bu beden numaraları hem üst ve hem de alt formaların içinde belirtilmiş olmalıdır. Ürünlerde kullanılan malzemelerin teknik özelliklerine uygun yıkama ve bakım talimatları iç kısmında bulunan etiketlerde belirtilecektir.
 
 1.15 Seri üretime başlamadan önce her bedenden getirilen ürünlerin, beden ölçüleri değerlendirilecektir. Ölçülerde değişim olması durumunda idarenin yazılı onayı ile değişen ölçüler yükleniciye bildirilecektir.
 
@@ -522,8 +490,6 @@ Forma bedenleri Avrupa beden standartlarına uygun olacak şekilde (XXS-6XL) muh
 
 1.22 Kıyafetler Sağlık Bakanlığı Kurumsal Kimlik Kılavuzu’nda (Bölüm 19) belirtilen standartlara uygun olacaktır.
 
-2
-
 **FORMA (SCRUBS) TEKNİK ŞARTNAME**
 
 **1. KUMAŞ ÖZELLİĞİ**
@@ -532,23 +498,19 @@ Forma bedenleri Avrupa beden standartlarına uygun olacak şekilde (XXS-6XL) muh
 
 1.2. Kan ve kan ürünleri, antiseptikler ve dezenfektanlar ile bulaşmış kumaş yıkanınca kolay temizlenmeli ve iz bırakmamalıdır.
 
-1.3. Kumaş özelliği %50 polyester (±2), %47 pamuk (±2), %3 ((±2)likralı olmalıdır 1.4. Kumaş ağırlığı 120 gr (±5) m2 ağırlığında olmalıdır.
+1.3. Kumaş özelliği %50 polyester (±2), %47 pamuk (±2), %3 ((±2)likralı olmalıdır
+
+1.4. Kumaş ağırlığı 120 gr (±5) m2 ağırlığında olmalıdır.
 
 1.5. Kumaş rengi solmayan indantren boyadan üretilmiş olmalıdır.
 
-1.6. Çamaşır makinesinde kumaş 40-60°C (ameliyathane formaları 60-90°C) yıkanabilir olmalıdır.
-
-Kumaşın yıkamadan sonraki boy değişimi çözgü yönünde %2, atkı yönünde %1 den fazla olmamalıdır.
+1.6. Çamaşır makinesinde kumaş 40-60°C (ameliyathane formaları 60-90°C) yıkanabilir olmalıdır. Kumaşın yıkamadan sonraki boy değişimi çözgü yönünde %2, atkı yönünde %1 den fazla olmamalıdır.
 
 **2. FORMA ÖZELLİĞİ**
 
 2.1. Forma; V yaka -temizlik personeli hizmet kıyafetinde gömlek yaka, kısa/ uzun kollu, kol ağızları manşetsiz/lastiksiz (düz dikiş), üstte sol göğüs cebinde 1 ve etek bölümünde 2 cep, yanları yırtmaçlı/yırtmaçsız, pantolon lastikli veya kemerli, pantolonda iki yandan cepli/arka sağ tek cep, pantolon paçaları boru paça düz kesim olacaktır.
 
-2.2. Logonun kıyafet rengine göre uygulanması Kurumsal Kimlik Kılavuzu “Amblem Logotype” bölümünde belirtildiği şekilde yapılacaktır. Kıyafetin sağ göğüs ile omuz arasına, en az 8 cm çapında
-
-Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebin üst hizasında olacak şekilde yerleştirilecektir. Logo beyaz zemin üzerine kırmızı dokuma saten etiket olarak kıyafet üzerine nakış şeklinde aplike yapılacaktır. Kıyafetin sol kol dış kısmında; kurum ortalı logosu yer alacaktır.
-
-İlgili kurum/birim logosu tak-çıkart (cırt) olarak takılacaktır.
+2.2. Logonun kıyafet rengine göre uygulanması Kurumsal Kimlik Kılavuzu “Amblem Logotype” bölümünde belirtildiği şekilde yapılacaktır. Kıyafetin sağ göğüs ile omuz arasına, en az 8 cm çapında Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebin üst hizasında olacak şekilde yerleştirilecektir. Logo beyaz zemin üzerine kırmızı dokuma saten etiket olarak kıyafet üzerine nakış şeklinde aplike yapılacaktır. Kıyafetin sol kol dış kısmında; kurum ortalı logosu yer alacaktır. İlgili kurum/birim logosu tak-çıkart (cırt) olarak takılacaktır.
 
 2.3. Formaların yakası çok açık olmayan V yaka (cerrahi yaka) veya gizli pat çıtçıtlı dik yaka şeklinde tercih edilebilir olacaktır.
 
@@ -556,9 +518,7 @@ Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebi
 
 2.5. Kısa kollu üst forma kol uzunluğu dirsekten en az 3 cm geride olacak şekilde olmalıdır. Uzun kollu forma bilekten manşetsiz-lastiksiz olmalıdır.
 
-2.6. Üst formada alt sağ-sol, sol göğüs hizasında ve sol kolda kalem cebi olmalıdır. Alt cepler 15 cm (±2) genişlik ve 20 cm (±2) derinlik, üst cep ise 12 cm (±2) derinlik ve 12 cm (±2) genişlik olmalıdır.
-
-Kalem cebi 3 cm genişlikte ve 12 cm uzunlukta olmalıdır.
+2.6. Üst formada alt sağ-sol, sol göğüs hizasında ve sol kolda kalem cebi olmalıdır. Alt cepler 15 cm (±2) genişlik ve 20 cm (±2) derinlik, üst cep ise 12 cm (±2) derinlik ve 12 cm (±2) genişlik olmalıdır. Kalem cebi 3 cm genişlikte ve 12 cm uzunlukta olmalıdır.
 
 2.7. Alt formada, yanlarda iki ve sağ arkada bir adet olmak üzere toplam 3 adet cep olmalıdır. Yan ceplerde cep açıklığı 14 cm (±2), cep derinliği 20 cm (±2), cep genişliği 16 cm (±2) olmalıdır. Arka cep ise cep açıklığı ve genişliği 14 cm (±2), cep derinliği 20 cm (±2) olmalıdır.
 
@@ -570,15 +530,11 @@ Kalem cebi 3 cm genişlikte ve 12 cm uzunlukta olmalıdır.
 
 2.11. Pantolonun bağlama ipi pamuk olmalı, ısıya dayanıklı olmalıdır. Bağlama ipi ucundaki aglet yıkama sıcaklığına dayanıklı olmalıdır.
 
-3
-
 **3. FORMA RENKLERİ**
 
-3.1. Uzman Hekim, Hekim Olmak Üzere Tüm Aile Hekimleri Hizmet Kıyafeti: Pantone:15-4225 TCX
+3.1. Uzman Hekim, Hekim Olmak Üzere Tüm Aile Hekimleri Hizmet Kıyafeti: Pantone:15-4225 TCX Alaskan Blue,
 
-Alaskan Blue,
-
-3.2. Aile Sağlığı Çalışanı Hizmet Kıyafeti: Pantone:14-5416 TCX Bermuda **3.1 3.2** 4
+3.2. Aile Sağlığı Çalışanı Hizmet Kıyafeti: Pantone:14-5416 TCX Bermuda
 
 **HEKİM ÖNLÜK TEKNİK ŞARTNAME**
 
@@ -586,11 +542,7 @@ Alaskan Blue,
 
 **1.KUMAŞ ÖZELLİĞİ**
 
-1.1. Önlük terletmeyen, yıkama esnasında çekmeyen ve kırışmayan özellikte kumaştan olmalıdır.
-
-Kumaş dezenfektan ve kimyasal temizlik maddelerini içeren yıkamalara karşı renk dayanımına sahip olmalı, renk atması ve solma yapmamalıdır. Leke tutmayan ve sararma yapmayan özellikte olmalıdır.
-
-Kullanılan çıtçıtlar paslanmaz özellikte olmalıdır
+1.1. Önlük terletmeyen, yıkama esnasında çekmeyen ve kırışmayan özellikte kumaştan olmalıdır. Kumaş dezenfektan ve kimyasal temizlik maddelerini içeren yıkamalara karşı renk dayanımına sahip olmalı, renk atması ve solma yapmamalıdır. Leke tutmayan ve sararma yapmayan özellikte olmalıdır. Kullanılan çıtçıtlar paslanmaz özellikte olmalıdır
 
 1.2. Kumaş özelliği %50 polyester (±5), %45 pamuk (±5) %5 likralı olmalıdır. Kumaş iç göstermeyen özellikte olmalıdır. Dokuma özelliği 160-210 gr/m2 gramaj olmalıdır.
 
@@ -600,14 +552,8 @@ Kullanılan çıtçıtlar paslanmaz özellikte olmalıdır
 
 2.1. Önlük beyaz renkte olacaktır.
 
-2.2. Logonun kıyafet rengine göre uygulanması Kurumsal Kimlik Kılavuzu “Amblem Logotype” bölümünde belirtildiği şekilde yapılacaktır. Kıyafetin sağ göğüs ile omuz arasına, en az 8 cm çapında
-
-Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebin üst hizasında olacak şekilde yerleştirilecektir. Logo beyaz zemin üzerine kırmızı dokuma saten etiket olarak kıyafet üzerine nakış şeklinde aplike yapılacaktır. Kıyafetin sol kol dış kısmında; kurum ortalı logosu yer alacaktır.
-
-İlgili kurum/birim logosu tak-çıkart (cırt) olarak takılacaktır.
+2.2. Logonun kıyafet rengine göre uygulanması Kurumsal Kimlik Kılavuzu “Amblem Logotype” bölümünde belirtildiği şekilde yapılacaktır. Kıyafetin sağ göğüs ile omuz arasına, en az 8 cm çapında Sağlık Bakanlığı Amblem Logotype-1 yer alacaktır. Logonun alt ucu sol cebin üst hizasında olacak şekilde yerleştirilecektir. Logo beyaz zemin üzerine kırmızı dokuma saten etiket olarak kıyafet üzerine nakış şeklinde aplike yapılacaktır. Kıyafetin sol kol dış kısmında; kurum ortalı logosu yer alacaktır. İlgili kurum/birim logosu tak-çıkart (cırt) olarak takılacaktır.
 
 2.3. Önlük; önden çıtçıtlı/ düğmeli, uzun veya kısa kollu, kıyafet boyu kısa boy, ara boy ve uzun boy olacak şekilde, kıyafetin yakası hâkim yaka/ erkek yaka, kol ağızları manşetsiz/ lastiksiz düz dikiş, sol göğüste 1 ve etek bölümünde 2 cep, önlük arkasında kendinden kemerli/ kemersiz/ serbest kemerli, arkası boya göre yırtmaçlı veya yırtmaçsız olmalıdır.
 
 2.4. Etek bölümündeki cepler en az; 16 cm (±2) x 18 cm (±2) (en x boy) boyutunda, sol göğüsteki cep en az 13 cm (±2) x 14 cm (±2) (en x boy) olmalıdır. Kadın ve erkek beden boyut artışına göre cep boyutlarında orantısal artış olmalıdır.
-
-5

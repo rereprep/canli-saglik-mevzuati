@@ -57,11 +57,7 @@ c) Uygulamalarda kullanılacak malzemeler, ilgili standartlara uygun olarak aile
 
 (3) İkamet izni bulunan yabancılar, aile hekimliği biriminden hizmet almak için altı ayda bir olmak üzere Sağlık Bakanlığınca belirlenen Kamu Sağlık Hizmetleri Fiyat Tarifesi **(Değişik 13/03/2026 tarihli ve E-11045126-010.99-308277787 sayılı Makam Oluru) EK-2'sinde** yer alan aile hekimliği için belirlenen ilgili bedeli ödeyerek hizmet alır. Bu kişilere aile hekimliğinde ücret karşılığı sunulacak akupunktur ve fıtoterapi uygulamaları ile özel amaçlı rapor bedelleri 4 üncü fıkraya göre ayrıca ücretlendirilir.
 
-(4) **(Değişik 13/03/2026 tarihli ve E-11045126-010.99-308277787 sayılı Makam Oluru)**
-
-İkamet izni bulunmayan yabancılara sunulacak sağlık hizmet bedeli Sağlık Bakanlığınca belirlenen
-
-Kamu Sağlık Hizmetleri Fiyat Tarifesi EK-2'sinde yer alan fiyatın bir katıdır.
+(4) **(Değişik 13/03/2026 tarihli ve E-11045126-010.99-308277787 sayılı Makam Oluru)** İkamet izni bulunmayan yabancılara sunulacak sağlık hizmet bedeli Sağlık Bakanlığınca belirlenen Kamu Sağlık Hizmetleri Fiyat Tarifesi EK-2'sinde yer alan fiyatın bir katıdır.
 
 **Sağlık raporlarının ücretlendirilmesi**
 
@@ -75,13 +71,7 @@ Kamu Sağlık Hizmetleri Fiyat Tarifesi EK-2'sinde yer alan fiyatın bir katıd�
 
 (2) Akupunktur ve fitoterapi hizmeti almak isteyen kişiler tercih ettiği yetkili aile hekimliği birimine başvuru yapar. Aile hekimince başvuran için uygun görülen akupunktur ve/veya fitoterapi hizmeti Sağlık Bakanlığınca geliştirilen bilgi sistemi vasıtasıyla seçilir. Seçilen bu hizmetler karşılığında üretilen benzersiz bir işlem kodu ile Sağlık Bakanlığınca belirlenen ödeme kanalları aracılığıyla başvuran tarafından ödeme işlemi gerçekleştirilir. Aile hekimliği birimince planlanan zamanda ilgili sağlık hizmeti verilir. Aile hekimliği birimine giderek Sağlık Bakanlığınca belirlenen süre içinde hizmet almayan kişilerden herhangi bir bedel alınmaz.
 
-(3) İkamet izni bulunmayan yabancılar istedikleri aile hekimliği birimine başvuru yapar. Aile hekimince başvuran için uygun görülen sağlık hizmetleri Sağlık Bakanlığınca geliştirilen bilgi sistemi vasıtasıyla seçilir. Seçilen bu hizmetler karşılığında üretilen benzersiz bir işlem kodu ile Sağlık
-
-Bakanlığınca belirlenen ödeme kanalları aracılığıyla başvuran tarafından ödeme işlemi gerçekleştirilir.
-
-Aile hekimliği birimince ilgili sağlık hizmeti verilir. Aile hekimliği birimine giderek Sağlık
-
-Bakanlığınca belirlenen süre içinde hizmet almayan kişilerden herhangi bir bedel alınmaz.
+(3) İkamet izni bulunmayan yabancılar istedikleri aile hekimliği birimine başvuru yapar. Aile hekimince başvuran için uygun görülen sağlık hizmetleri Sağlık Bakanlığınca geliştirilen bilgi sistemi vasıtasıyla seçilir. Seçilen bu hizmetler karşılığında üretilen benzersiz bir işlem kodu ile Sağlık Bakanlığınca belirlenen ödeme kanalları aracılığıyla başvuran tarafından ödeme işlemi gerçekleştirilir. Aile hekimliği birimince ilgili sağlık hizmeti verilir. Aile hekimliği birimine giderek Sağlık Bakanlığınca belirlenen süre içinde hizmet almayan kişilerden herhangi bir bedel alınmaz.
 
 (4) İkamet izni bulunan yabancılardan;
 
@@ -97,9 +87,7 @@ c) Altı aylık hizmet alma süresi sona erenler, hizmet alma süresini yenileme
 
 **MADDE 9-** (1) Bu Usul ve Esaslara göre tahsil edilen tutarların tamamı il sağlık müdürlüklerinin döner sermaye işletmelerinde bu amaçla açılacak olan hesaba gelir kaydedilir.
 
-(2) 8 inci maddenin birinci ve ikinci fikrasına göre tahsil edilen gelirler aylık olarak hesaplanır.
-
-Hesaplanan bu tutardan ilgili döner sermaye mevzuatı uyarınca yapılacak yasal kesintilerden sonra kalan tutarlardan; %50'si aile hekimine, %15'i aile sağlığı çalışanına, damga vergisi ve gelir vergisi düşülerek ödenir.
+(2) 8 inci maddenin birinci ve ikinci fikrasına göre tahsil edilen gelirler aylık olarak hesaplanır. Hesaplanan bu tutardan ilgili döner sermaye mevzuatı uyarınca yapılacak yasal kesintilerden sonra kalan tutarlardan; %50'si aile hekimine, %15'i aile sağlığı çalışanına, damga vergisi ve gelir vergisi düşülerek ödenir.
 
 (3) Aile hekimi ve aile sağlığı çalışanına ödeme yapıldıktan sonra kalan tutar, aile sağlığı merkezlerinin ilgili mevzuat ile il sağlık müdürlüğünce yapılması gereken harcamalarında kullanılır.
 

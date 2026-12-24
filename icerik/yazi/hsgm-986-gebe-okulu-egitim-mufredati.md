@@ -46,5 +46,3 @@ Bilgi:
 Kamu Hastaneleri Genel Müdürlüğüne
 Sağlık Hizmetleri Genel Müdürlüğüne
 Sağlığın Geliştirilmesi Genel Müdürlüğüne
-
-Çankaya/Ankara 06800

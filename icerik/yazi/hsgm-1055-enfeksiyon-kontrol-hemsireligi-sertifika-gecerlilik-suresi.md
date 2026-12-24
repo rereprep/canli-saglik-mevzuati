@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-13588366-771-257324121 22.10.2024
 
-Konu : Enfeksiyon Kontrol Hemşireliği Sertifika
-
-Geçerlilik Süresi
+Konu : Enfeksiyon Kontrol Hemşireliği Sertifika Geçerlilik Süresi
 
 DAĞITIM YERLERİNE
 

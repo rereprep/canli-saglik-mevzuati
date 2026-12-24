@@ -60,7 +60,9 @@ k) Uluslararası Hasta Destek Hattı: Uluslararası hastalar ve turistlerin Ülk
 
 l) Turist Sağlığı: Ülkemizde herhangi bir nedenle geçici süreli olarak bulunan turistlerin, ülkemizde bulundukları sırada ani gelişen hastalıklarda ve acil durumlarda sağlık hizmeti almasını,
 
-m) Hastane Yöneticisi: Birliklere bağlı hastanelerin en üst yöneticisini, İfade eder.
+m) Hastane Yöneticisi: Birliklere bağlı hastanelerin en üst yöneticisini,
+
+İfade eder.
 
 #### Genel Hususlar
 
@@ -80,9 +82,7 @@ m) Hastane Yöneticisi: Birliklere bağlı hastanelerin en üst yöneticisini, �
 
 (8) Bu yönerge kapsamında sağlık hizmeti verilen kişiler, Bakanlıkça oluşturulan web tabanlı sisteme kaydedilir.
 
-#### Tanıtım,
-
-#### Bilgilendirme ve Tercümanlık
+#### Tanıtım, Bilgilendirme ve Tercümanlık
 
 **Madde 5 –** (1) 1. ve 2. seviye illerde bulunan birlikler, uluslararası hasta birimi bulunan hastaneler, il sağlık turizmi birimi bulunan sağlık müdürlükleri, yurtdışına yönelik olarak sağlık turizmi potansiyeli ve sunulacak sağlık hizmetleri hakkında bilgilendirme için tanıtım yapabilir. Bu çalışmaların bedeli döner sermaye kaynaklarından karşılanır.
 

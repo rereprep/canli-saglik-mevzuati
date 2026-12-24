@@ -39,7 +39,9 @@ Bu amaçla;
 
 7) Eğitimlerde, Bakanlığımıza ait dosya transfer sistemine (SB Transfer) yüklenmiş olan ve https://transfer.saglik.gov.tr/index.php/s/L5gd6g2w6jYqSqq link adresinde yer alan dokümanların (katılımcıların mevcut sağlık durumları hakkında değerlendirme formu, ön test, sunumlar, sunum rehberleri, eğitim programı, son test, eğitim değerlendirme formu, katılım belgesi, el kitapçığı, afiş, davetiye, eğitim raporu formu) kullanılması,
 
-8) Eğitimin sonunda son test ile katılımcıların bilgi düzeyindeki değişimin ölçülmesi, Eğitime katılan herkese dijital ortamda SAHA El Kitapçığı verilmesi,
+8) Eğitimin sonunda son test ile katılımcıların bilgi düzeyindeki değişimin ölçülmesi,
+
+Eğitime katılan herkese dijital ortamda SAHA El Kitapçığı verilmesi,
 
 9) Eğitime katılımı teşvik etmek için 13 oturumu tamamlayan katılımcılara, örneği gönderilen katılım belgesinin verilmesi,
 
@@ -53,7 +55,9 @@ Bu amaçla;
 
 14) Verilen eğitime ait kayıt ve istatistiklerin tutulması,
 
-15) Eğitime ait raporların dijitalleşme süreci tamamlanana kadar formata uygun olarak üç ayda bir resmi yazı ile Genel Müdürlüğümüze gönderilmesi gerekmektedir. Bu eğitimlerle vatandaşlarımızın sağlık okur yazarlığını artırarak, sağlıklı hayatı teşvik etmek ve yaşam tarzı değişikliği oluşturmak amaçlanmakta olup eğitim hazırlıklarının bir an önce tamamlanması, programların haftalık ve aylık olarak oluşturulması, Nisan ayında eğitimlere başlanması ve sonrasında da eğitimlere devam edilmesi, konuya gereken hassasiyetin gösterilmesi hususlarında;
+15) Eğitime ait raporların dijitalleşme süreci tamamlanana kadar formata uygun olarak üç ayda bir resmi yazı ile Genel Müdürlüğümüze gönderilmesi gerekmektedir.
+
+Bu eğitimlerle vatandaşlarımızın sağlık okur yazarlığını artırarak, sağlıklı hayatı teşvik etmek ve yaşam tarzı değişikliği oluşturmak amaçlanmakta olup eğitim hazırlıklarının bir an önce tamamlanması, programların haftalık ve aylık olarak oluşturulması, Nisan ayında eğitimlere başlanması ve sonrasında da eğitimlere devam edilmesi, konuya gereken hassasiyetin gösterilmesi hususlarında;
 
 Bilgilerinizi ve gereğini arz/rica ederim.
 Doç. Dr. Muhammed Emin DEMİRKOL

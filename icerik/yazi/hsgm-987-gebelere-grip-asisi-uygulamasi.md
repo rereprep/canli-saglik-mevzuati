@@ -2,11 +2,14 @@
 id: "hsgm-987-gebelere-grip-asisi-uygulamasi"
 baslik: "Gebelere Grip Aşısı Uygulaması"
 tur: "yazi"
+tarih: "2021-10-19"
+sayi: "E-57536863-234.99-474"
 birim: "Kadın ve Üreme Sağlığı Dairesi Başkanlığı"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/GN_Yazi_Gorusler/Gebelere_Grip_Asisi_Uygulamasi.pdf"
 durum: "yürürlükte"
 kontrol_edildi: true
+ayri: true
 ---
 
 T.C.

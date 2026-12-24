@@ -520,27 +520,109 @@ T.C. Milli Eğitim Bakanlığı'nın 21.07.2011 tarih ve 2011/41 sayılı Okul K
 
 Tablo 3. Örnek Beslenme Dostu Okul Planı Formu
 
-Amaç: … ilinde … okulunda Beslenme Dostu Okul Programının … uygulamaları ile öğrencilerin ve okul çalışanlarının … süre sonunda … davranışlarını %… artırmak.
+Amaç: … ili, … okulunda Beslenme Dostu Okul Programının, … uygulamaları ile öğrencilerin ve okul çalışanlarının … süre sonunda … davranışları kazanmaları, … davranışını %… artırmak.
 
-(Örnekler 4 denetin başlığını içerecek şekilde çeşitlendirilir.)
+(Örnekler 4 denetim başlığını içerecek şekilde çeşitlendirilir.)
 
-Hedefler: Farkındalık kazandırmak, karşılaştırmak, farklarını saptamak, davranış oluşturmak, katılmak, katılımı artırmak, … oranında azaltmak, yapmak, örnek olmak, seçmek, uygulamak, paylaşmak, desteklemek, düzenlemek.
+Hedefler:
 
-Etkinlikler ve izlemle-değerlendirme
+- … farkındalık kazandırmak,
+- … karşılaştırmak,
+- … farklarını saptamak,
+- … davranışı oluşturmak,
+- … katmak,
+- … katılmak,
+- … %… oranında azaltmak,
+- … yapmak,
+- … örnek olmak,
+- … seçmek,
+- … uygulamak,
+- … kullanmak,
+- … desteklemek,
+- … düzenlemek.
+
+Etkinlikler ve izleme-değerlendirme
 
 Etkinlikler: Öğrenci, okul çalışanları ve ailelerin katılımı ile sağlıklı beslenme ve hareketli hayatı teşvik edecek yarışmalar, oyunlar, spor müsabakaları vb. etkinlikler içeren bir piknik organizasyonu.
 
 Uygulama zamanı: Mayıs 2017
 
-Açık hedef uygulandı mı?: Evet / Hayır
+Açık hedef uygulandı mı?: Evet / Hayır (Etkinliğin uygulanıp uygulanmadığı belirtilir.)
 
-İzleme-değerlendirme: Hedef ile ilgili sürece dair izleme ve değerlendirme kriterleri belirtilir.
+İzleme-değerlendirme: Hedef ile ilgili sürece dair izleme ve değerlendirmeler belirtilir.
 
 Beslenme ve Hareketli Yaşam Ekibi
 
 Yaşa Göre BKİ (5-19 Yaş - Erkek ve Kız) - WHO, 2007
 
-Tablo başlıkları: Yıl; Ay; Persentil (kg/m²): 3., 5., 15., 50., 85., 95., 97. Erkek ve kız çocuklar için yaşlara göre BKİ değerleri tabloda verilmiştir. 5-19 yaş grubundaki çocuk ve adolesanlarda fazla kiloluluk >85'inci yüzdelik, obezite ise >97'nci yüzdelik olarak tanımlanmaktadır.
+ERKEK - Persentil (kg/m²)
+
+| Yıl | Ay | 3. | 5. | 15. | 50. | 85. | 95. | 97. |
+|---|---|---|---|---|---|---|---|---|
+| 5 | 6 | 13.1 | 13.4 | 14.0 | 15.3 | 16.7 | 17.7 | 18.1 |
+| 6 | 0 | 13.2 | 13.4 | 14.0 | 15.3 | 16.8 | 17.9 | 18.3 |
+| 6 | 6 | 13.2 | 13.4 | 14.1 | 15.4 | 16.9 | 18.0 | 18.5 |
+| 7 | 0 | 13.3 | 13.5 | 14.2 | 15.5 | 17.1 | 18.3 | 18.8 |
+| 7 | 6 | 13.3 | 13.6 | 14.3 | 15.6 | 17.3 | 18.5 | 19.0 |
+| 8 | 0 | 13.4 | 13.7 | 14.4 | 15.7 | 17.5 | 18.8 | 19.4 |
+| 8 | 6 | 13.5 | 13.8 | 14.5 | 15.9 | 17.7 | 19.1 | 19.7 |
+| 9 | 0 | 13.6 | 13.9 | 14.6 | 16.0 | 18.0 | 19.5 | 20.1 |
+| 9 | 6 | 13.7 | 14.0 | 14.7 | 16.2 | 18.3 | 19.8 | 20.5 |
+| 10 | 0 | 13.9 | 14.1 | 14.9 | 16.4 | 18.6 | 20.2 | 21.0 |
+| 10 | 6 | 14.0 | 14.3 | 15.1 | 16.7 | 18.9 | 20.7 | 21.5 |
+| 11 | 0 | 14.2 | 14.5 | 15.3 | 16.9 | 19.3 | 21.1 | 22.0 |
+| 11 | 6 | 14.4 | 14.7 | 15.5 | 17.2 | 19.6 | 21.6 | 22.5 |
+| 12 | 0 | 14.6 | 14.9 | 15.7 | 17.5 | 20.1 | 22.1 | 23.1 |
+| 12 | 6 | 14.8 | 15.1 | 16.0 | 17.9 | 20.5 | 22.6 | 23.6 |
+| 13 | 0 | 15.1 | 15.4 | 16.3 | 18.2 | 20.9 | 23.1 | 24.2 |
+| 13 | 6 | 15.4 | 15.7 | 16.6 | 18.6 | 21.4 | 23.7 | 24.8 |
+| 14 | 0 | 15.6 | 16.0 | 16.9 | 19.0 | 21.9 | 24.2 | 25.3 |
+| 14 | 6 | 15.9 | 16.3 | 17.3 | 19.4 | 22.4 | 24.7 | 25.8 |
+| 15 | 0 | 16.2 | 16.5 | 17.6 | 19.8 | 22.8 | 25.2 | 26.4 |
+| 15 | 6 | 16.4 | 16.8 | 17.9 | 20.1 | 23.2 | 25.7 | 26.8 |
+| 16 | 0 | 16.7 | 17.1 | 18.2 | 20.5 | 23.7 | 26.1 | 27.3 |
+| 16 | 6 | 16.9 | 17.3 | 18.5 | 20.8 | 24.0 | 26.5 | 27.7 |
+| 17 | 0 | 17.1 | 17.5 | 18.7 | 21.1 | 24.4 | 26.9 | 28.0 |
+| 17 | 6 | 17.3 | 17.7 | 18.9 | 21.4 | 24.7 | 27.2 | 28.4 |
+| 18 | 0 | 17.5 | 17.9 | 19.2 | 21.7 | 25.0 | 27.5 | 28.6 |
+| 18 | 6 | 17.6 | 18.1 | 19.4 | 22.0 | 25.3 | 27.8 | 28.9 |
+| 19 | 0 | 17.8 | 18.2 | 19.5 | 22.2 | 25.6 | 28.1 | 29.1 |
+
+KIZ - Persentil (kg/m²)
+
+| Yıl | Ay | 3. | 5. | 15. | 50. | 85. | 95. | 97. |
+|---|---|---|---|---|---|---|---|---|
+| 5 | 6 | 12.8 | 13.1 | 13.8 | 15.2 | 17.0 | 18.2 | 18.7 |
+| 6 | 0 | 12.8 | 13.1 | 13.8 | 15.3 | 17.1 | 18.4 | 18.9 |
+| 6 | 6 | 12.8 | 13.1 | 13.8 | 15.3 | 17.2 | 18.6 | 19.2 |
+| 7 | 0 | 12.9 | 13.1 | 13.9 | 15.4 | 17.4 | 18.8 | 19.4 |
+| 7 | 6 | 12.9 | 13.2 | 14.0 | 15.5 | 17.6 | 19.1 | 19.8 |
+| 8 | 0 | 13.0 | 13.3 | 14.1 | 15.7 | 17.8 | 19.4 | 20.2 |
+| 8 | 6 | 13.1 | 13.4 | 14.2 | 15.9 | 18.1 | 19.8 | 20.6 |
+| 9 | 0 | 13.3 | 13.6 | 14.4 | 16.1 | 18.4 | 20.2 | 21.1 |
+| 9 | 6 | 13.4 | 13.7 | 14.6 | 16.3 | 18.8 | 20.7 | 21.6 |
+| 10 | 0 | 13.6 | 13.9 | 14.8 | 16.6 | 19.1 | 21.1 | 22.1 |
+| 10 | 6 | 13.8 | 14.1 | 15.0 | 16.9 | 19.5 | 21.6 | 22.6 |
+| 11 | 0 | 14.0 | 14.4 | 15.3 | 17.2 | 20.0 | 22.2 | 23.2 |
+| 11 | 6 | 14.3 | 14.6 | 15.6 | 17.6 | 20.4 | 22.7 | 23.8 |
+| 12 | 0 | 14.6 | 14.9 | 15.9 | 18.0 | 20.9 | 23.3 | 24.4 |
+| 12 | 6 | 14.8 | 15.2 | 16.2 | 18.4 | 21.4 | 23.9 | 25.0 |
+| 13 | 0 | 15.1 | 15.5 | 16.5 | 18.8 | 21.9 | 24.4 | 25.6 |
+| 13 | 6 | 15.4 | 15.8 | 16.9 | 19.2 | 22.4 | 25.0 | 26.1 |
+| 14 | 0 | 15.6 | 16.0 | 17.2 | 19.6 | 22.9 | 25.5 | 26.7 |
+| 14 | 6 | 15.9 | 16.3 | 17.4 | 19.9 | 23.3 | 25.9 | 27.1 |
+| 15 | 0 | 16.1 | 16.5 | 17.7 | 20.2 | 23.7 | 26.3 | 27.6 |
+| 15 | 6 | 16.2 | 16.7 | 17.9 | 20.5 | 24.0 | 26.7 | 27.9 |
+| 16 | 0 | 16.4 | 16.8 | 18.1 | 20.7 | 24.2 | 27.0 | 28.2 |
+| 16 | 6 | 16.5 | 16.9 | 18.2 | 20.9 | 24.5 | 27.2 | 28.4 |
+| 17 | 0 | 16.6 | 17.0 | 18.3 | 21.0 | 24.7 | 27.4 | 28.6 |
+| 17 | 6 | 16.6 | 17.1 | 18.4 | 21.2 | 24.8 | 27.5 | 28.8 |
+| 18 | 0 | 16.7 | 17.1 | 18.5 | 21.3 | 24.9 | 27.7 | 28.9 |
+| 18 | 6 | 16.7 | 17.2 | 18.5 | 21.3 | 25.0 | 27.7 | 29.0 |
+| 19 | 0 | 16.7 | 17.2 | 18.6 | 21.4 | 25.1 | 27.8 | 29.0 |
+| 19 | 0 | 17.8 | 18.2 | 19.5 | 22.2 | 25.6 | 28.1 | 29.1 |
+
+5-19 yaş grubundaki çocuklar ve adolesanlarda fazla kiloluluk >85'inci yüzdelik, obezite ise >97'nci yüzdelik olarak tanımlanmaktadır.
 
 EKLER
 

@@ -19,9 +19,7 @@ Halk Sağlığı Genel Müdürlüğü
 
 Sayı : E-19831278-422.99-271266594 15.03.2025
 
-Konu : SAHU Kapsamında Eğitim Sorumlusu
-
-Ödemelerinin Yapılması
+Konu : SAHU Kapsamında Eğitim Sorumlusu Ödemelerinin Yapılması
 
 DAĞITIM YERLERİNE
 

@@ -128,7 +128,7 @@ Halk Sağlığı Müdürlükleri, personel çalıştırılmasına yönelik iş v
 
 #### 8. Diğer Hususlar
 
-8.1 Halk Sağlığı Müdürlükleri, sağlık hizmetlerinin sunumu esnasında ihtiyaç duyacağı tüm mal ve hizmet alımlarını etkinlik, ekonomiklik ve verimlilik ilkelerini dikkate alarak temin İl Sağlık Müdürlüğü veya Kamu Hastane Birliklerinden temin edecek, temin edilememesi durumunda hizmet sunumunda aksaklığa sebebiyet vermeyecek şekilde alım yapacaklardır.
+8.1 Halk Sağlığı Müdürlükleri, sağlık hizmetlerinin sunumu esnasında ihtiyaç duyacağı tüm mal ve hizmet alımlarını etkinlik, ekonomiklik ve verimlilik ilkelerini dikkate alarak tercihen İl Sağlık Müdürlüğü veya Kamu Hastane Birliklerinden temin edecek, temin edilememesi durumunda hizmet sunumunda aksaklığa sebebiyet vermeyecek şekilde alım yapacaklardır.
 
 8.2 Merkez Teşkilatı Harcama Birimleri ile Halk Sağlığı Müdürlükleri, saymanlıklara intikal etmesi gereken belgelerin; zamanında gönderilmesinde, takibinin yapılmasında ve muhasebe kayıtlarının düzenli olarak kontrollerinin sağlanmasında azami dikkat göstereceklerdir.
 

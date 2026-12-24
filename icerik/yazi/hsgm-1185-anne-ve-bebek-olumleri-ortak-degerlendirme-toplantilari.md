@@ -15,7 +15,11 @@ T.C.
 
 SAĞLIK BAKANLIĞI
 
-Sayı : E-67414668-236-316324136 05.06.2026 Konu : Anne ve Bebek Ölümleri Ortak Değerlendirme Toplantıları
+Halk Sağlığı Genel Müdürlüğü
+
+Sayı : E-67414668-236-316324136 05.06.2026
+
+Konu : Anne ve Bebek Ölümleri Ortak Değerlendirme Toplantıları
 
 DAĞITIM YERLERİNE
 
@@ -33,7 +37,9 @@ Bu çerçevede;
 
 4. Toplantılarda alınan kararların ilgili birimler tarafından izlenmesi, değerlendirilmesi ve il düzeyindeki sağlık hizmeti planlamalarına yansıtılması,
 
-5. Ortak değerlendirme toplantılarında alınan kararları, tespit edilen öncelikli risk alanlarını, planlanan ve uygulanan iyileştirme faaliyetlerini içeren sonuç raporlarının altı aylık dönemler halinde hazırlanarak Bakanlığımız Halk Sağlığı Genel Müdürlüğüne gönderilmesi, hususlarında gerekli hassasiyetin gösterilmesi ve çalışmaların bu doğrultuda yürütülmesi konusunda;
+5. Ortak değerlendirme toplantılarında alınan kararları, tespit edilen öncelikli risk alanlarını, planlanan ve uygulanan iyileştirme faaliyetlerini içeren sonuç raporlarının altı aylık dönemler halinde hazırlanarak Bakanlığımız Halk Sağlığı Genel Müdürlüğüne gönderilmesi,
+
+hususlarında gerekli hassasiyetin gösterilmesi ve çalışmaların bu doğrultuda yürütülmesi konusunda;
 
 Gereğini rica ederim.
 

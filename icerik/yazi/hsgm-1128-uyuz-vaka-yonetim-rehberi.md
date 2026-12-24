@@ -15,6 +15,8 @@ Sayı : E-10712557-010.08-297841901 12.12.2025
 
 Konu : Uyuz Vaka Yönetim Rehberi
 
+DAĞITIM YERLERİNE
+
 Uyuz; yüksek bulaşıcılığı, toplumda yarattığı sağlık yükü ve toplu yaşam alanlarında salgınlara yol açma potansiyeli nedeniyle halk sağlığı açısından önemli bir enfestasyondur. Özellikle son yıllarda dünyada ve ülkemizde artan uyuz enfestasyonu, uyuzun tanı ve tedavisinde standart yaklaşımlara duyulan ihtiyacı artırmıştır.
 
 Bu kapsamda hazırlanan Uyuz Vaka Yönetim Rehberi ekte gönderilmekte olup ayrıca Halk Sağlığı Genel Müdürlüğü Zoonotik ve Vektörel Hastalıklar Daire Başkanlığı web sayfasında https://hsgm.saglik.gov.tr/depo/birimler/zoonotik-ve-vektorel-hastaliklar-db/Dokumanlar/Rehberler/Uyuz_Vaka_Yonetim.pdf adresinde yayınlanmıştır.

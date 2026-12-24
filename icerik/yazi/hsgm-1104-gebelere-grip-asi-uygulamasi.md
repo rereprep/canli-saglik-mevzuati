@@ -1,6 +1,6 @@
 ---
 id: "hsgm-1104-gebelere-grip-asi-uygulamasi"
-baslik: "Gebelere Grip Aşı Uygulaması"
+baslik: "Gebelere Grip Aşısı Uygulaması"
 tur: "yazi"
 tarih: "2025-09-29"
 sayi: "E-57536863-231.01.01-289345729"
@@ -9,6 +9,7 @@ kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.
 kaynak_url: "https://hsgm.saglik.gov.tr/depo/Mevzuat/Genel_Nitelikli_Yazi_ve_Gorusler/Gebelere_Grip_Asisi_Uygulamasi.pdf"
 durum: "yürürlükte"
 kontrol_edildi: true
+ayri: true
 ---
 
 T.C.
