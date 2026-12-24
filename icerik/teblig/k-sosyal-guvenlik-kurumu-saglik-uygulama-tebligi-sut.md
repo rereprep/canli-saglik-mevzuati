@@ -12,8 +12,8 @@ kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=17229&MevzuatTur=9&MevzuatTertip=5"
 durum: "yürürlükte"
 son_degisiklik: "2026-12-12"
-ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf"]
-not: "12.12.2026 tarihli ve 33458 sayılı değişiklik metne işlendi. (161) işaretli hükümler 1/1/2027’de yürürlüğe girer, o tarihe kadar önceki hükümler uygulanır. Bu maddelerden 1.4’ün 31.12.2026’ya kadar geçerli metni de sayfada yer alır. Değişen ekler için Resmî Gazete nüshasına bakınız."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf", "https://www.sgk.gov.tr/duyuru/detay/12122026-Tarihli-ve-33458-Sayili-Resm-Gazetede-Yayimlanan-Sosyal-Guvenlik-Kurumu-Saglik-Uygulama-Tebliginde-Degisiklik-Yapilmasina-Dair-Teblig-2026-12-15-09-29-45"]
+not: "12.12.2026 tarihli ve 33458 sayılı değişiklik metne işlendi. (161) işaretli hükümler 1/1/2027’de yürürlüğe girer, o tarihe kadar önceki hükümler uygulanır. Bu maddelerden 1.4’ün 31.12.2026’ya kadar geçerli metni de sayfada yer alır. Değişen eklerin indirilebilir dosyaları (EK-2/A ve EK-2/A-1 dâhil) ek kaynaklardaki SGK duyurusundadır."
 ---
 
 ### SOSYAL GÜVENLİK KURUMU SAĞLIK UYGULAMA TEBLİĞİ
