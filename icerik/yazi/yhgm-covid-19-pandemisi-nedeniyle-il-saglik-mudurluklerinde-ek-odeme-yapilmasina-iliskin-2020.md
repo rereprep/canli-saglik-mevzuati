@@ -27,7 +27,7 @@ DAĞITIM YERLERİNE
 
 Bilindiği üzere, İl Sağlık Müdürlükleri ve birimlerinde (birinci basamak sağlık kuruluşlarında) görevli personele 4/1/1961 tarihli ve 209 sayılı Sağlık Bakanlığına Bağlı Sağlık Kurumları İle Esenlendirme (Rehabilitasyon) Tesislerine Verilecek Döner Sermaye Hakkında Kanunun 5 inci maddesi uyarınca 28/11/2014 tarihli ve 29189 sayılı Resmi Gazetede yayımlanarak 01/12/2014 tarihinden geçerli olmak üzere yürürlüğe giren “Sağlık Bakanlığı ve Bağlı Kuruluşları Personeline Ek Ödeme Yapılmasına Dair Yönetmelik”te belirlenen usul ve esaslar uyarınca ek ödeme yapılmaktadır.
 
-Dünya genelinde ortaya çıkan Coronavirus (COVID- 19) pandemisi nedeniyle, salgından etkilenmeden veya en az etkiyle kurtulmayı temin amacıyla Ülkemiz genelinde gereken çalışmalar yapılmakta olup, bu kapsamda tüm sağlık hizmetleri öncelikli olarak söz konusu hastalığın önlenmesi, tetkiki ve tedavisine yönlendirilmiştir. Söz konusu hassas dönemde özveriyle görev yapan sağlık çalışanlarının herhangi bir maddi kayba uğramalarının önlenmesi, motivasyon ve teşviki ile Bakanlığımızın ek ödeme dağıtımına ilişkin uygulamalarında birlik sağlamak amacıyla Mart–Nisan Mayıs 2020 dönemlerine ilişkin olarak Bakanlık Makamından alınan 09/04/2020 tarihli ve 382 sayılı Onay kapsamında, İl Sağlık Müdürlükleri ve birimlerinde çalışan personele aşağıda belirtilen tavan oranları esas alınarak aktif çalışma gün katsayıları doğrultusunda hesaplanacak tutarda döner sermaye ek ödemesi yapılması sağlanacaktır.
+Dünya genelinde ortaya çıkan Coronavirus (COVID- 19) pandemisi nedeniyle, salgından etkilenmeden veya en az etkiyle kurtulmayı temin amacıyla Ülkemiz genelinde gereken çalışmalar yapılmakta olup, bu kapsamda tüm sağlık hizmetleri öncelikli olarak söz konusu hastalığın önlenmesi, tetkiki ve tedavisine yönlendirilmiştir. Söz konusu hassas dönemde özveriyle görev yapan sağlık çalışanlarının herhangi bir maddi kayba uğramalarının önlenmesi, motivasyon ve teşviki ile Bakanlığımızın ek ödeme dağıtımına ilişkin uygulamalarında birlik sağlamak amacıyla Mart–Nisan-Mayıs 2020 dönemlerine ilişkin olarak Bakanlık Makamından alınan 09/04/2020 tarihli ve 382 sayılı Onay kapsamında, İl Sağlık Müdürlükleri ve birimlerinde çalışan personele aşağıda belirtilen tavan oranları esas alınarak aktif çalışma gün katsayıları doğrultusunda hesaplanacak tutarda döner sermaye ek ödemesi yapılması sağlanacaktır.
 
 Bu kapsamda, İl Sağlık Müdürlüklerinin 2020 Yılı Mart-Nisan-Mayıs dönemi ek ödeme hesaplamalarına ilişkin olarak;
 
@@ -49,11 +49,7 @@ e) İl ve İlçe Umumi Hıfzıssıhha Kurul Üyesi olarak görev yapan tabiplere
 
 f) (a-b-c-d-e) de belirtilen yer/görevler dışındaki İl Sağlık Müdürlükleri ve birimlerinde görev yapan tabipler ile bu Yönetmelik kapsamında ek ödeme alan diğer tabiplerden pratisyen tabiplere ve diş tabiplerine %60’ı ile tıpta ve diş hekimliğinde uzmanlık mevzuatına göre uzman olanlara %55’i,
 
-T.C.
-
-SAĞLIK BAKANLIĞI
-
-Yönetim Hizmetleri Genel Müdürlüğü Esas alınarak aktif çalışma gün katsayıları doğrultusunda ek ödeme hesaplanması; aktif çalışma gün katsayısı hesaplamasında, İl Sağlık Müdürlüğünün belirlediği süre ve günlerde esnek mesai kapsamında dönüşümlü çalışan personel için bu kapsamda geçen süre ile COVID-19 tanısı konulan veya şüphesi nedeni ile karantina altına alınan personelin karantinada geçen süreleri ve tedavi sürelerinin çalışılmış gün olarak kabul edilmesi, bunların dışındaki idari izinlerin eksik gün olarak değerlendirilmesi suretiyle aktif çalışma gün katsayısı belirlenerek ek ödeme yapılması gerekmektedir.
+Esas alınarak aktif çalışma gün katsayıları doğrultusunda ek ödeme hesaplanması; aktif çalışma gün katsayısı hesaplamasında, İl Sağlık Müdürlüğünün belirlediği süre ve günlerde esnek mesai kapsamında dönüşümlü çalışan personel için bu kapsamda geçen süre ile COVID-19 tanısı konulan veya şüphesi nedeni ile karantina altına alınan personelin karantinada geçen süreleri ve tedavi sürelerinin çalışılmış gün olarak kabul edilmesi, bunların dışındaki idari izinlerin eksik gün olarak değerlendirilmesi suretiyle aktif çalışma gün katsayısı belirlenerek ek ödeme yapılması gerekmektedir.
 
 Bu itibarla,
 

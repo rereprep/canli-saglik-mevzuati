@@ -83,7 +83,7 @@ Daire Başkanlıkları ve Görevleri
 
 a) Kurum içi ve Kurum dışı yazışmaları Bakanlık ve Kurum imza yetkileri yönergeleri çerçevesinde yapmak.
 
-b) Mahkemeler, savcılıklar ve icra müdürlüklerinden gelen müzekkereleri, ara kararları, bilgi ve belge talebine ilişkin diğer talepleri gerektiğinde daireler arası koordinasyona gidilmesi süretiyle cevaplandırmak ve adli merciye doğrudan göndermek.
+b) Mahkemeler, savcılıklar ve icra müdürlüklerinden gelen müzekkereleri, ara kararları, bilgi ve belge talebine ilişkin diğer talepleri gerektiğinde daireler arası koordinasyona gidilmesi sûretiyle cevaplandırmak ve adli merciye doğrudan göndermek.
 
 c) Yargı kararı gereklerini yasal süreler içinde yerine getirmek.
 

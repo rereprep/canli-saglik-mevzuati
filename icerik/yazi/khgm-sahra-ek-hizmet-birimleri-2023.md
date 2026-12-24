@@ -33,9 +33,7 @@ A) Sahra Ek Hizmet Birimleri
 
 (1) Bakanlıkça afet ve acil durumlarda ihtiyaca binaen hizmet gereklerine göre ikinci veya üçüncü basamak kamu sağlık tesislerine bağlı sahra ek hizmet birimleri oluşturabilir. Sahra ek hizmet birimlerinin görevi, türlerine ve bağlı olduğu hastanenin hizmet rollerine uygun olarak tıbbi hizmetlerin hasta hakları ve çalışan güvenliği, hasta mahremiyeti ve veri gizliliğine göre özen gösterilerek sunulması esastır.
 
-(2) Sahra ek hizmet birimlerinin, kapasite ve ihtiyaca göre yönetiminden ve hizmetin yürütülmesinden sorumlu olarak başhekim yardımcısı veya sorumlu hekim görevlendirilir.
-
-Diğer hizmetleri yürütmek üzere sağlık bakım hizmetleri sorumlusu, idari hizmetler sorumlusu görevlendirilebilir. Sağlık bakım hizmetleri ve idari hizmetler için tek kişi görevlendirilebilir.
+(2) Sahra ek hizmet birimlerinin, kapasite ve ihtiyaca göre yönetiminden ve hizmetin yürütülmesinden sorumlu olarak başhekim yardımcısı veya sorumlu hekim görevlendirilir. Diğer hizmetleri yürütmek üzere sağlık bakım hizmetleri sorumlusu, idari hizmetler sorumlusu görevlendirilebilir. Sağlık bakım hizmetleri ve idari hizmetler için tek kişi görevlendirilebilir.
 
 (3) Bu birimlerde; acil, cerrahi müdahale, laboratuvar, görüntüleme, doğumhane, ayaktan ve yataklı sağlık ek hizmet biriminin kapasitesine uygun olarak asgari düzeyde personel ve donanım bulundurulmalıdır. Sahra ek hizmet biriminde çalışan personelin formaları ayırt edici şekilde olmalıdır.
 
@@ -47,19 +45,23 @@ Diğer hizmetleri yürütmek üzere sağlık bakım hizmetleri sorumlusu, idari 
 
 (7) Sahra ek hizmet biriminde organizasyon şeması örneği ekte yer almaktadır.
 
-B) Ayaktan Sağlık Hizmetleri Poliklinik hizmetleri; ayaktan muayene, tetkik, teşhis ve tedavi hizmetlerinin yapıldığı ilk müracaat üniteleridir.
+B) Ayaktan Sağlık Hizmetleri
 
-Sahra ek hizmet biriminde ihtiyaç duyulan uzmanlık dallarında poliklinik oluşturulur.
+Poliklinik hizmetleri; ayaktan muayene, tetkik, teşhis ve tedavi hizmetlerinin yapıldığı ilk müracaat üniteleridir.
 
-İhtiyaç olduğu takdirde aynı dalda birden fazla poliklinik de açılabilir.
+Sahra ek hizmet biriminde ihtiyaç duyulan uzmanlık dallarında poliklinik oluşturulur. İhtiyaç olduğu takdirde aynı dalda birden fazla poliklinik de açılabilir.
 
 Acil hizmetler ihtiyaca göre 24 saat esasına göre yürütülür. Acil vakalarda ilk müdahaleyi müteakip, yatırılması gereken hastalar mevcut imkânlarla en seri şekilde servise, bağlı bulundukları sağlık tesisine veya en yakın yataklı sağlık tesisine gönderilir.
 
-C) Yataklı Sağlık Hizmetleri Servis hizmetleri ve yoğun bakım hizmetleri fiziki imkânlar doğrultusunda sahra ek hizmet biriminde karşılanır. Servis hizmetleri ihtiyacının ve ilk müdahale yapıldıktan sonra yoğun bakım hizmeti ihtiyacının karşılanamadığı durumlarda en seri şekilde bağlı bulundukları sağlık tesisine veya en yakın yataklı sağlık tesisine gönderilir.
+C) Yataklı Sağlık Hizmetleri
+
+Servis hizmetleri ve yoğun bakım hizmetleri fiziki imkânlar doğrultusunda sahra ek hizmet biriminde karşılanır. Servis hizmetleri ihtiyacının ve ilk müdahale yapıldıktan sonra yoğun bakım hizmeti ihtiyacının karşılanamadığı durumlarda en seri şekilde bağlı bulundukları sağlık tesisine veya en yakın yataklı sağlık tesisine gönderilir.
 
 Yoğun bakımda hayati fonksiyonları izleyecek ve gereğinde destekleyecek cihazlar bulundurulur.
 
-D) Teşhis ve Tedaviye Yönelik Hizmetler Sahra ek hizmet birimlerinde görevli hekimler tarafından talep edilen tahlil, tetkik ve görüntüleme hizmetleri sahra ek hizmet birimlerinde yapılır. Röntgen ve Laboratuvar Hizmetleri mevcut koşullarda yapılamıyorsa, bağlı oldukları sağlık tesisinde veya en yakın sağlık tesisinde yapılarak sonuçlar ilgili polikliniğe bildirilir.
+D) Teşhis ve Tedaviye Yönelik Hizmetler
+
+Sahra ek hizmet birimlerinde görevli hekimler tarafından talep edilen tahlil, tetkik ve görüntüleme hizmetleri sahra ek hizmet birimlerinde yapılır. Röntgen ve Laboratuvar Hizmetleri mevcut koşullarda yapılamıyorsa, bağlı oldukları sağlık tesisinde veya en yakın sağlık tesisinde yapılarak sonuçlar ilgili polikliniğe bildirilir.
 
 Cerrahi müdahale hizmetleri, diyaliz hizmetleri ve doğumhane hizmetleri ilgili uzmanlarca personel, tıbbi cihaz ve fiziki koşulların elverdiği nispette yapılabilir.
 
@@ -115,13 +117,25 @@ Prof. Dr. Sabahattin AYDIN
 
 Bakan a.
 
-Bakan Yardımcısı Ek: Organizasyon Şeması (1 Sayfa)
+Bakan Yardımcısı
+
+Ek: Organizasyon Şeması (1 Sayfa)
 
 Dağıtım:
 
-Gereği: Bilgi:
+Gereği:
 
-Adana Valiliğine (İl Sağlık Müdürlüğü) Acil Sağlık Hizmetleri Genel Müdürlüğüne Adıyaman Valiliğine (İl Sağlık Müdürlüğü) Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğüne Diyarbakır Valiliğine (İl Sağlık Müdürlüğü) Sağlık Hizmetleri Genel Müdürlüğüne Gaziantep Valiliğine (İl Sağlık Müdürlüğü) Yönetim Hizmetleri Genel Müdürlüğüne Hatay Valiliğine (İl Sağlık Müdürlüğü) Strateji Geliştirme Başkanlığına Kahramanmaraş Valiliğine (İl Sağlık Müdürlüğü)
+Adana Valiliğine (İl Sağlık Müdürlüğü)
+
+Adıyaman Valiliğine (İl Sağlık Müdürlüğü)
+
+Diyarbakır Valiliğine (İl Sağlık Müdürlüğü)
+
+Gaziantep Valiliğine (İl Sağlık Müdürlüğü)
+
+Hatay Valiliğine (İl Sağlık Müdürlüğü)
+
+Kahramanmaraş Valiliğine (İl Sağlık Müdürlüğü)
 
 Kilis Valiliğine (İl Sağlık Müdürlüğü)
 
@@ -130,3 +144,15 @@ Malatya Valiliğine (İl Sağlık Müdürlüğü)
 Osmaniye Valiliğine (İl Sağlık Müdürlüğü)
 
 Şanlıurfa Valiliğine (İl Sağlık Müdürlüğü)
+
+Bilgi:
+
+Acil Sağlık Hizmetleri Genel Müdürlüğüne
+
+Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğüne
+
+Sağlık Hizmetleri Genel Müdürlüğüne
+
+Yönetim Hizmetleri Genel Müdürlüğüne
+
+Strateji Geliştirme Başkanlığına

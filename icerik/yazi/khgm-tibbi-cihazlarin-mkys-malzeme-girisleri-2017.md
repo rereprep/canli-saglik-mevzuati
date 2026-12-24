@@ -17,7 +17,9 @@ T.C.
 
 SAĞLIK BAKANLIĞI
 
-Türkiye Kamu Hastaneleri Kurumu Mali Hizmetler Kurum Başkan Yardımcılığı
+Türkiye Kamu Hastaneleri Kurumu
+
+Mali Hizmetler Kurum Başkan Yardımcılığı
 
 Sayı : 80981279-947.01-E.15 09.01.2017
 
@@ -37,7 +39,9 @@ e) 25.06.2015 tarihli ve 29397 sayılı Resmi Gazete'de yayınlanan "Tıbbi Ciha
 
 f) 07.07.2015 tarihli ve 2015/7 sayılı Genelge
 
-İlgi (a)’da yer alan “Tıbbi Cihaz Satış, Tanıtım ve Reklam Yönetmeliği” ve ilgi (b) yazısı sağlık tesislerimizde Tıbbi Cihaz nitelikli malzemelerin satın alma süreçlerinde yetkili tedarikçilerden temin edinilmesi hususundaki düzenlemeleri ve talimatları içermektedir. Kurumumuz, Genel Sekreterliklerimiz ve bağlı sağlık tesislerinde biyomedikal (dayanıklı taşınır ve tüketim) ve medikal (tıbbi sarf, laboratuvar, cerrahi alet) depo kapsamında edinilecek olan Türkiye İlaç ve Tıbbi Cihaz Ulusal Bilgi Bankasına (TİTUBB) kayıtlı malzemelerin bahse konu yönetmelik kapsamında ruhsatlandırılmış tedarikçilerden temin edilmesi zorunlu tutulmuştur.
+İlgi (a)’da yer alan “Tıbbi Cihaz Satış, Tanıtım ve Reklam Yönetmeliği” ve ilgi (b) yazısı sağlık tesislerimizde Tıbbi Cihaz nitelikli malzemelerin satın alma süreçlerinde yetkili tedarikçilerden temin edinilmesi hususundaki düzenlemeleri ve talimatları içermektedir.
+
+Kurumumuz, Genel Sekreterliklerimiz ve bağlı sağlık tesislerinde biyomedikal (dayanıklı taşınır ve tüketim) ve medikal (tıbbi sarf, laboratuvar, cerrahi alet) depo kapsamında edinilecek olan Türkiye İlaç ve Tıbbi Cihaz Ulusal Bilgi Bankasına (TİTUBB) kayıtlı malzemelerin bahse konu yönetmelik kapsamında ruhsatlandırılmış tedarikçilerden temin edilmesi zorunlu tutulmuştur.
 
 Biyomedikal ve medikal depo kapsamındaki dayanıklı taşınır ve tüketim malzemelerinde Malzeme Kaynakları Yönetim Sistemi (MKYS) üzerinden belirli cihazlarda Küresel Ürün No (Barkod / UBB) girişleri Kurum Başkanlığımız tarafından emsal ürünler ve mer'i mevzuatlar çerçevesinde zorunlu hale getirilmiştir. UBB girişi zorunlu olan malzemeler için Malzeme Giriş İşlemleri ekranlarında sadece satış merkezi yetki belgesi almış, ruhsatlı tedarikçi bilgileri listelenecektir.
 
@@ -87,8 +91,6 @@ B. Hizmet alımlarının tüm tedarik yöntemlerinde;
 
 5. UBB’ye tabi malzemeler için dördüncü hususa ek olarak hizmet sunucusundan malzeme tedarikçisine ait ilgi (a) kapsamında satış yeri yeterlilik belgesi ve UBB bilgisi istenir.
 
-
-
 6. Biyomedikal dayanıklı taşınırlar için dördüncü hususa ek olarak hizmet sunucusundan malzeme tedarikçisi tarafından hazırlanacak ilgi (e)’ye göre malzemenin tabi olduğu Ek 1'de sunulan yetki grubu bilgisi istenir.
 
 7. Hizmeti ifa / muayene ve kabul süreçlerinde malzeme üzerindeki bilgiler ile kullanıma sunulan / kullanılan malzeme listelerindeki bilgiler karşılaştırılır.
@@ -99,7 +101,9 @@ B. Hizmet alımlarının tüm tedarik yöntemlerinde;
 
 10. Biyomedikal dayanıklı taşınırlar için hizmet ifasını takiben envanter yönetim sistemine veri girişi tamamlanarak kare kod oluşturulup, taşınır üzerine iliştirilir.
 
-11. Tedarik zinciri içerisinde kullanılan, ilgi (f)'de belirtilen "Sağlık Bilgi Sistemleri Uygulamaları" konulu genelgenin 1. maddesinde tanımlanan tüm sağlık bilgi yönetim sistemlerinde (HBYS, KMBYS, İYS, DVYS gibi.) MKYS Malzeme Tanımları kullanılacaktır. Tesislere özel malzeme tanımlamaları ve eşleştirmeleri yapılmayacaktır. Bu gereklerin yerine getirilmesi sırasında biyomedikal depo yönetim kapsamındaki dayanıklı ve tüketim taşınırlarına yönelik yeni MKYS Malzeme Tanımı veya mevcut tanımlarda değişiklik yapılması talepleri Genel Sekreterlik Klinik Mühendislik Hizmetleri Birim Sorumluları tarafından tanim.biyomedikal@saglik.gov.tr elektronik posta adresine iletilmelidir. Bahse konu talepler ile tedarikçilerden edinilecek bilgiler Ek 2'de sunulan tablo formatında Ek 3'teki kılavuza göre doldurularak resmi elektronik posta adreslerinden gönderilmesi gerekmektedir.
+11. Tedarik zinciri içerisinde kullanılan, ilgi (f)'de belirtilen "Sağlık Bilgi Sistemleri Uygulamaları" konulu genelgenin 1. maddesinde tanımlanan tüm sağlık bilgi yönetim sistemlerinde (HBYS, KMBYS, İYS, DVYS gibi.) MKYS Malzeme Tanımları kullanılacaktır. Tesislere özel malzeme tanımlamaları ve eşleştirmeleri yapılmayacaktır.
+
+Bu gereklerin yerine getirilmesi sırasında biyomedikal depo yönetim kapsamındaki dayanıklı ve tüketim taşınırlarına yönelik yeni MKYS Malzeme Tanımı veya mevcut tanımlarda değişiklik yapılması talepleri Genel Sekreterlik Klinik Mühendislik Hizmetleri Birim Sorumluları tarafından tanim.biyomedikal@saglik.gov.tr elektronik posta adresine iletilmelidir. Bahse konu talepler ile tedarikçilerden edinilecek bilgiler Ek 2'de sunulan tablo formatında Ek 3'teki kılavuza göre doldurularak resmi elektronik posta adreslerinden gönderilmesi gerekmektedir.
 
 Yukarıda belirtilen hususlar doğrultusunda MKYS ile malzeme giriş işlemlerini yürüten kurum ve kuruluşlarımız ile genel sekreterlik ve bağlı sağlık tesislerinde (şehir hastaneleri dahil olmak üzere) mal ve hizmet alımı yoluyla temin edilecek tıbbi cihazların (Devlet Malzeme Ofisi Bölge Müdürlüklerinden temin edilecekler dahil) tedarik süreçlerinde görev alan tüm komisyon ve birimlere (ihtiyaç tespit, planlama, tedarik, satın alma, muayene ve kabul / hizmeti ifa komisyonları, ilgili depolar, saymanlıklar, muhasebe ve tahakkuk) bilgi verilmesi ve yukarıdaki gereklere uyulmaması durumunda ilgili tedarikçi, sorumlu birim / kişiler hakkında idari işlemlerin başlatılması hususunda;
 

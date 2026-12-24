@@ -41,7 +41,9 @@ Bu kapsamda gelen cevaplar değerlendirilmiş ve söz konusu durumun tekrar yaş
 
 3- Randevulu işlemlerde, muayenelerde ve rutin olarak yapılan işlemlerde HBYS tarafından otomatik olarak işlem girişi yapılmaması,
 
-4- Ölüm tarihinin sisteme kayıt edilmesinde azami dikkatin gösterilmesi gerektiği anlaşılmıştır.
+4- Ölüm tarihinin sisteme kayıt edilmesinde azami dikkatin gösterilmesi
+
+gerektiği anlaşılmıştır.
 
 Yukarıda belirtilen hususlar çerçevesince gerek hizmetlerin aksamaması gerekse idari ve cezai mağduriyetlerin ortaya çıkmaması için gerekli tedbirlerin alınması hakkında bağlı sağlık tesislerimizin talimatlandırılması ve konunun titizlikle takip edilmesi hususunda:
 

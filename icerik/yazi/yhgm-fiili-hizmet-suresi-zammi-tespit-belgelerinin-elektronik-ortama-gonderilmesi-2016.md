@@ -21,7 +21,7 @@ Yönetim Hizmetleri Genel Müdürlüğü
 
 Sayı : 37106781-903.06.99-E.7301 14.06.2016
 
-Konu : Fiili Hizmet Süresi Zammı Tespit Belgelerinin Elektronik Ortama Gönderilmesi
+Konu : Fiili Hizmet Süresi Zammı Tespit Belgelerinin Elekronik Ortama Gönderilmesi
 
 …………………VALİLİĞİNE
 
@@ -37,17 +37,11 @@ Bu kapsamda söz konusu işlerde çalışanların fiili hizmet süresi zammında
 
 Ancak bu yazışmalar esnasında Fiili Hizmet Süresi Zammı Tespit Belgelerinde istenilen bilgilerin içerik olarak uygun olmaması, eksik doldurulması gibi nedenlerle yazışmaların defalarca yapılmasına ve personelin fiili hizmet süresi zammının ne kadar yararlandırılacağının tespitine ilişkin işlemlerinin uzayarak mağduriyetlerine sebep olunmaktadır.
 
-Bu durumun önüne geçilmesi ve personelin fiili hizmet süresi zammından ne kadar yararlandırılacağının biran evvel sonuçlandırılması adına SGK tarafından, gerek 5434 sayılı Kanunun mülga32. Maddesinin (h)fıkrası, gerekse5510sayılı Kanunun40 ıncı maddesinin ikinci fıkrasının 11 inci bendi uyarınca fiili hizmet süresi zammından yararlandırılacak personelin bilgilerinin elektronik ortamda gönderilmesi için www.sgk.gov.tr portalının E-SGK başlığı altında bulunan “Diğer Uygulamalar” bölümünde yer alan Hizmet Takip Programına (HİTAP) (https://hitap.sgk.gov.tr/HitapWeb/) entegre edilen FHZ Tespit Belgesi Yeni Bildirim başlığı açılmıştır.
+Bu durumun önüne geçilmesi ve personelin fiili hizmet süresi zammından ne kadar yararlandırılacağının biran evvel sonuçlandırılması adına SGK tarafından, gerek 5434 sayılı Kanunun mülga 32. Maddesinin (h) fıkrası, gerekse 5510 sayılı Kanunun 40 ıncı maddesinin ikinci fıkrasının 11 inci bendi uyarınca fiili hizmet süresi zammından yararlandırılacak personelin bilgilerinin elektronik ortamda gönderilmesi için www.sgk.gov.tr portalının E-SGK başlığı altında bulunan “Diğer Uygulamalar” bölümünde yer alan Hizmet Takip Programına (HİTAP) (https://hitap.sgk.gov.tr/HitapWeb/) entegre edilen FHZ Tespit Belgesi Yeni Bildirim başlığı açılmıştır.
 
-SGK tarafından konuyla ilgili elektronik ortamda gönderilmesi istenilen mezkur tespit belgelerindeki bilgilerin nasıl düzenleneceğine ilişkin yapmış olduğu 23/05/2016 tarihli duyuru ile Fiili Hizmet Süresi Zammı Tespit Bildirimi Kullanım Kılavuzu, Bakanlığımızın Buna göre 01/06/2016 tarihinden itibaren Fiili Hizmet Süresi Zammı Tespit Bildirimi Kullanım Kılavuzu’ndan yararlanılarak ve anlaşılmayan hususların duyuruda bulunan iletişim bilgileri ile irtibata geçilerek Birliğinize bağlı sağlık tesislerinde kullanılan 3 nolu kullanıcı adı ve şifresi ile giriş yapılmak suretiyle Fiili Hizmet Süresi Zammı Tespit Belgelerinin eksiksiz vedoğru olarak doldurulmasını müteakiben elektronik ortamda gönderilmesi gerekmektedir.
+SGK tarafından konuyla ilgili elektronik ortamda gönderilmesi istenilen mezkur tespit belgelerindeki bilgilerin nasıl düzenleneceğine ilişkin yapmış olduğu 23/05/2016 tarihli duyuru ile Fiili Hizmet Süresi Zammı Tespit Bildirimi Kullanım Kılavuzu, Bakanlığımızın www.yhgm.saglik.gov.tr internet adresinde de yayınlanmıştır.
 
-T.C.
-
-SAĞLIK BAKANLIĞI
-
-Yönetim Hizmetleri Genel Müdürlüğü
-
-Sayı : 60438742/903.06.01/
+Buna göre 01/06/2016 tarihinden itibaren Fiili Hizmet Süresi Zammı Tespit Bildirimi Kullanım Kılavuzu’ndan yararlanılarak ve anlaşılmayan hususların duyuruda bulunan iletişim bilgileri ile irtibata geçilerek Birliğinize bağlı sağlık tesislerinde kullanılan 3 nolu kullanıcı adı ve şifresi ile giriş yapılmak suretiyle Fiili Hizmet Süresi Zammı Tespit Belgelerinin eksiksiz ve doğru olarak doldurulmasını müteakiben elektronik ortamda gönderilmesi gerekmektedir.
 
 Bu kapsamda;
 

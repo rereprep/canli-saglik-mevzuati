@@ -33,10 +33,6 @@ Tensiplerinize arz ederim.
 
 Doç. Dr. Şükrü YORULMAZ
 
-Daire Başkanı Uygun görüşle arz ederim.
-
-Doç. Dr. Şükrü YORULMAZ
-
 Daire Başkanı
 
 Uygun görüşle arz ederim.
@@ -53,8 +49,8 @@ Bakan Yardımcısı
 
 Ek:
 
-1- Afetlerde Sağlık Hizmetleri ve UMKE Bölge Koordinatörlüğü Haritası
+1- Afetlerde Sağlık Hizmetleri ve UMKE Bölge Koordinatörlüğü Haritası.pdf
 
-2- Afetlerde Sağlık Hizmetleri ve UMKE Bölge Koordinatörlüğü Listesi
+2- Afetlerde Sağlık Hizmetleri ve UMKE Bölge Koordinatörlüğü Listesi.xlsx
 
 Ek için resmî kaynağa bakınız.

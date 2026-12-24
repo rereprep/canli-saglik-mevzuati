@@ -48,7 +48,9 @@ g) Komisyon: Kurum tarafından sunulan hizmetlere ilişkin fiyatları belirlemek
 
 ğ) Kurum: Türkiye İlaç ve Tıbbi Cihaz Kurumunu,
 
-h) Mali yıl: 5018 Sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 3/o maddesine göre takvim yılını, ifade eder.
+h) Mali yıl: 5018 Sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 3/o maddesine göre takvim yılını,
+
+ifade eder.
 
 #### Genel esaslar
 
@@ -116,13 +118,41 @@ b) Mal ve Hizmet Alım Giderleri (Harcırah, personel servis/yemek, eğitim, tem
 
 **Madde 7 –** (1) Kurum tarafından sunulan hizmetler, hizmet birimi bazında aşağıda belirtilmiştir.
 
-a) İlaç ve Eczacılık Hizmetleri a-1) İlaç ruhsatlandırma ile ilgili işlemler a-2) Bitkisel ve destek ürünlere ilişkin işlemler a-3) Beşeri tıbbi ürünlerin klinik araştırmalarına ilişkin işlemler a-4) Farmakovijilans ve kontrole tabi maddelere ilişkin işlemler a-5) Eczacılık ile ilgili işlemler
+a) İlaç ve Eczacılık Hizmetleri
 
-b) Ekonomik Değerlendirmeler, İlaç Tedarik ve Laboratuvar Hizmetleri b-1) Ekonomik değerlendirmelere ilişkin işlemler b-2) Analiz ve kontrol laboratuvar hizmetlerine ilişkin işlemler b-3) Beşeri tıbbi ürünlerin tanıtım ve akılcı ilaç faaliyetleri ile ilgili işlemler
+a-1) İlaç ruhsatlandırma ile ilgili işlemler
 
-c) Denetim Hizmetleri c-1) Beşeri tıbbi ürünlere ilişkin denetim işlemleri c-2) Kozmetik ve biyosidal ürünlere ilişkin denetim işlemleri
+a-2) Bitkisel ve destek ürünlere ilişkin işlemler
 
-ç) Tıbbi cihaz ve Kozmetik Ürünlere İlişkin Hizmetler ç-1)Tıbbi cihazlara ilişkin işlemler ç-2)Kozmetik ve biyosidal ürünlere ilişkin işlemler d)Bilgi Sistemleri Hizmetleri Komisyon oluşturulması ve fiyatların belirlenmesi
+a-3) Beşeri tıbbi ürünlerin klinik araştırmalarına ilişkin işlemler
+
+a-4) Farmakovijilans ve kontrole tabi maddelere ilişkin işlemler
+
+a-5) Eczacılık ile ilgili işlemler
+
+b) Ekonomik Değerlendirmeler, İlaç Tedarik ve Laboratuvar Hizmetleri
+
+b-1) Ekonomik değerlendirmelere ilişkin işlemler
+
+b-2) Analiz ve kontrol laboratuvar hizmetlerine ilişkin işlemler
+
+b-3) Beşeri tıbbi ürünlerin tanıtım ve akılcı ilaç faaliyetleri ile ilgili işlemler
+
+c) Denetim Hizmetleri
+
+c-1) Beşeri tıbbi ürünlere ilişkin denetim işlemleri
+
+c-2) Kozmetik ve biyosidal ürünlere ilişkin denetim işlemleri
+
+ç) Tıbbi cihaz ve Kozmetik Ürünlere İlişkin Hizmetler
+
+ç-1)Tıbbi cihazlara ilişkin işlemler
+
+ç-2)Kozmetik ve biyosidal ürünlere ilişkin işlemler
+
+d)Bilgi Sistemleri Hizmetleri
+
+#### Komisyon oluşturulması ve fiyatların belirlenmesi
 
 **Madde 8 –** (1) Sunulan hizmetlere ilişkin fiyatların belirlenmesi amacıyla oluşturulan Komisyon, Kurum Başkanı Oluru ile belirlenir.
 

@@ -30,7 +30,19 @@ ayri: true
 
 **Madde 4 –** Bu Usul ve Esaslarda geçen;
 
-Usul ve Esaslar : Türkiye İlaç ve Tıbbi Cihaz Kurumu Eczacı Kadrolarına 657 sayılı Devlet Memurları Kanununun 74’üncü Maddesi Uyarınca Kamu Kurum ve Kuruluşlarından Yapılacak Naklen Atama İşlemlerine İlişkin Usul ve Esasları, Bakan : Sağlık Bakanını Kurum : Türkiye İlaç ve Tıbbi Cihaz Kurumunu, Başkan : Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanını Kanun : 657 sayılı Devlet Memurları Kanununu, Diğer Kurum: Sağlık Bakanlığı, Türkiye İlaç ve Tıbbi Cihaz Kurumu dışındaki Sağlık Bakanlığı bağlı kurum ve kuruluşları ile diğer kamu kurum ve kuruluşlarını, ifade eder.
+Usul ve Esaslar : Türkiye İlaç ve Tıbbi Cihaz Kurumu Eczacı Kadrolarına 657 sayılı Devlet Memurları Kanununun 74’üncü Maddesi Uyarınca Kamu Kurum ve Kuruluşlarından Yapılacak Naklen Atama İşlemlerine İlişkin Usul ve Esasları,
+
+Bakan : Sağlık Bakanını
+
+Kurum : Türkiye İlaç ve Tıbbi Cihaz Kurumunu,
+
+Başkan : Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanını
+
+Kanun : 657 sayılı Devlet Memurları Kanununu,
+
+Diğer Kurum: Sağlık Bakanlığı, Türkiye İlaç ve Tıbbi Cihaz Kurumu dışındaki Sağlık Bakanlığı bağlı kurum ve kuruluşları ile diğer kamu kurum ve kuruluşlarını,
+
+ifade eder.
 
 #### Temel İlkeler
 
@@ -38,7 +50,9 @@ Usul ve Esaslar : Türkiye İlaç ve Tıbbi Cihaz Kurumu Eczacı Kadrolarına 65
 
 a) Naklen atamalarda Kurum boş kadro olanakları göz önünde bulundurulurması,
 
-b) Atamaya ilişkin Kurum’un ihtiyaçları dikkate alınması, ilkelerini esas alır.
+b) Atamaya ilişkin Kurum’un ihtiyaçları dikkate alınması,
+
+ilkelerini esas alır.
 
 #### Naklen Atanmalara İlişkin Genel Esaslar
 

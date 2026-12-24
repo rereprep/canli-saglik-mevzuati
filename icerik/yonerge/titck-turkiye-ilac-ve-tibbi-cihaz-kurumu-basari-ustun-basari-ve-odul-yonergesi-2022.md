@@ -38,7 +38,9 @@ a) Kurum: Türkiye İlaç ve Tıbbi Cihaz Kurumunu,
 
 b) Bakan: Sağlık Bakanını,
 
-c) Başkan: Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanını, ç)Komisyon: Başkanın görevlendireceği Başkan Yardımcısı başkanlığında olmak üzere; Strateji Geliştirme Daire Başkanı, 1. Hukuk Müşaviri ve İnsan Kaynakları Daire Başkanından oluşan ve sekretarya hizmetlerini, İnsan Kaynakları Daire Başkanlığının yürüttüğü kurulu,
+c) Başkan: Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanını,
+
+ç)Komisyon: Başkanın görevlendireceği Başkan Yardımcısı başkanlığında olmak üzere; Strateji Geliştirme Daire Başkanı, 1. Hukuk Müşaviri ve İnsan Kaynakları Daire Başkanından oluşan ve sekretarya hizmetlerini, İnsan Kaynakları Daire Başkanlığının yürüttüğü kurulu,
 
 d) Personel: Kurumda 657 sayılı Devlet Memurları Kanunu’na tabi olarak görev yapan personeli,
 
@@ -60,7 +62,9 @@ j) Başarı Belgesi Değerlendirme Ölçüt Puan Tablosu: Görevli oldukları ku
 
 ### İKİNCİ BÖLÜM
 
-#### Başarı Belgesi Verilmesi ve Başarının Değerlendirilmesi Başarı Belgesi Verilmesi Teklif Edilecek Personelde Aranan Nitelikler
+Başarı Belgesi Verilmesi ve Başarının Değerlendirilmesi
+
+#### Başarı Belgesi Verilmesi Teklif Edilecek Personelde Aranan Nitelikler
 
 **MADDE 5 –** Başarı Belgesi verilmesi teklif edilecek personelde aranan nitelikler;
 
@@ -82,7 +86,9 @@ c) Önlenemez kamu zararlarının önemli ölçüde azaltılmasına katkı sağl
 
 ç) Kamusal fayda ve gelirlerin beklenenin üzerinde artırılmasında,
 
-d) Sunulan hizmetlerin etkinlik ve kalitesinin yükseltilmesinde, katkı sağladıkları, somut olaylara ve verilere dayalı olarak tespit edilen memurlara ilişkin; Başkan Yardımcıları, Strateji Geliştirme Daire Başkanı, 1. Hukuk Müşaviri ve İç Denetçiler ile Başkanlık Sekretaryasında, Strateji Geliştirme Daire Başkanlığında ve Hukuk Müşavirliğinde görev yapmakta olan personel için EK-1 tabloda yer alan; diğer personel için ise EK-2 tabloda yer alan Başarı Belgesi Değerlendirme Ölçüt Puan Tablosu düzenlenir. EK-1 Tablo için, 1 Nolu ve 2 Nolu Değerlendirme kriterlerinde uygun görülen puanın %80'i, 3 Nolu Değerlendirme kriterinde ise uygun görülen puanın %60'ı; EK-2 Tablo için ise, 1 Nolu ve 2 Nolu Değerlendirme kriterlerinde Puan A 'nın %50'si ve Puan B'nin %30'u, 3 Nolu Değerlendirme kriterinde ise Puan A 'nın %40'ı ve Puan B'nin %20'si dikkate alınarak toplam puan belirlenecektir. Anılan Değerlendirme Kriterlerinden her biri için en fazla 100 puan verilebilecek olup 1 Nolu ve 2 Nolu Değerlendirme satırlarından herhangi birinin ya da bu iki satırın toplamının 80 puan ve üzeri olması ve / veya 1 Nolu, 2 Nolu ve 3 Nolu Değerlendirme satırlarının toplamının 90 puan ve üzeri olması durumunda ilgili personelin değerlendirme ölçüt tablosu Komisyona gönderilir.
+d) Sunulan hizmetlerin etkinlik ve kalitesinin yükseltilmesinde,
+
+katkı sağladıkları, somut olaylara ve verilere dayalı olarak tespit edilen memurlara ilişkin; Başkan Yardımcıları, Strateji Geliştirme Daire Başkanı, 1. Hukuk Müşaviri ve İç Denetçiler ile Başkanlık Sekretaryasında, Strateji Geliştirme Daire Başkanlığında ve Hukuk Müşavirliğinde görev yapmakta olan personel için EK-1 tabloda yer alan; diğer personel için ise EK-2 tabloda yer alan Başarı Belgesi Değerlendirme Ölçüt Puan Tablosu düzenlenir. EK-1 Tablo için, 1 Nolu ve 2 Nolu Değerlendirme kriterlerinde uygun görülen puanın %80'i, 3 Nolu Değerlendirme kriterinde ise uygun görülen puanın %60'ı; EK-2 Tablo için ise, 1 Nolu ve 2 Nolu Değerlendirme kriterlerinde Puan A 'nın %50'si ve Puan B'nin %30'u, 3 Nolu Değerlendirme kriterinde ise Puan A 'nın %40'ı ve Puan B'nin %20'si dikkate alınarak toplam puan belirlenecektir. Anılan Değerlendirme Kriterlerinden her biri için en fazla 100 puan verilebilecek olup 1 Nolu ve 2 Nolu Değerlendirme satırlarından herhangi birinin ya da bu iki satırın toplamının 80 puan ve üzeri olması ve / veya 1 Nolu, 2 Nolu ve 3 Nolu Değerlendirme satırlarının toplamının 90 puan ve üzeri olması durumunda ilgili personelin değerlendirme ölçüt tablosu Komisyona gönderilir.
 
 e) Bir yıl içinde Yönergede belirtilen kriterler ve şartları taşıyanlara birden fazla Başarı Belgesi verilmesi teklif edilebilir.
 
@@ -98,23 +104,26 @@ f) Başarı Belgesi verilmesi teklif edilen her bir çalışan için somut gerek
 
 (3) Bu maddenin birinci ve ikinci fıkrasında belirtilenler dışında kalan memurlar için ise, Kurumun, aşağıda belirtilen yöneticileri tarafından düzenlenir (EK-2).
 
-Puanlaması Yapılan Personel Puan A Puan B
+| Puanlaması Yapılan Personel | Puan A | Puan B |
+| --- | --- | --- |
+| Daire Başkanları | Kurum Başkanı | Başkan Yardımcısı |
+| Daire Başkanlıkları personeli | Başkan Yardımcısı | Daire Başkanı |
 
-#### Daire Başkanları Kurum Başkanı Başkan Yardımcısı Daire Başkanlıkları personeli Başkan Yardımcısı Daire Başkanı Başarı Belgesi Verilmesi
+#### Başarı Belgesi Verilmesi
 
 **MADDE 8 –** Başarı belgesi verilmesi için düzenlenen Başarı Belgesi Değerlendirme Ölçüt Puan Tablosu gizli ve kapalı bir zarf içinde üst yazı ile Komisyona iletilmek üzere İnsan Kaynakları Daire Başkanlığına gönderilir. Komisyon başarı belgesi verilmesine ilişkin kararını Başkanlık Makamına arz eder. Başkanlık Makamınca uygun görülenler Başarı Belgesi verilmesi amacıyla Bakanlık Makamına teklif edilir. Sağlık Bakanı tarafından onaylanan Başarı Belgesi ilgilisine zimmet karşılığı teslim edilir.
 
 ### ÜÇÜNCÜ BÖLÜM
 
-#### Komisyon, Komisyonun Çalışması, Üstün Başarı Belgesi Verilmesi ve Ödüllendirme Komisyon
+Komisyon, Komisyonun Çalışması, Üstün Başarı Belgesi Verilmesi ve Ödüllendirme
+
+#### Komisyon
 
 **MADDE 9 –** Komisyon, Başkanın görevlendireceği Başkan Yardımcısı başkanlığında olmak üzere; Strateji Geliştirme Daire Başkanı ve 1. Hukuk Müşaviri ve İnsan Kaynakları Daire Başkanından oluşur. Sekretarya hizmetleri İnsan Kaynakları Dairesi Başkanlığı tarafından yürütülür.
 
 #### Komisyonun Çalışması
 
-**MADDE 10 –** (1) Komisyon, ilgili birimlerden gelen Başarı Belgesi Değerlendirme Ölçüt Puan Tablosunu değerlendirmek üzere Komisyon Başkanının daveti ile toplanır.
-
-Komisyon, değerlendirmelerini, gerekçeleri dikkate alarak sonuca bağlar. Komisyon kararları Başkanlık Makamına arz edilir. Başkanlık Makamınca yeniden değerlendirilmek üzere Komisyona gönderilebilir, fakat Başkanlık Makamınca onaylanan kararlar kesindir, itiraz edilemez.
+**MADDE 10 –** (1) Komisyon, ilgili birimlerden gelen Başarı Belgesi Değerlendirme Ölçüt Puan Tablosunu değerlendirmek üzere Komisyon Başkanının daveti ile toplanır. Komisyon, değerlendirmelerini, gerekçeleri dikkate alarak sonuca bağlar. Komisyon kararları Başkanlık Makamına arz edilir. Başkanlık Makamınca yeniden değerlendirilmek üzere Komisyona gönderilebilir, fakat Başkanlık Makamınca onaylanan kararlar kesindir, itiraz edilemez.
 
 (2) Birimler, Başarı Belgesi verilmesine ilişkin tekliflerini her yıl Mart, Haziran ve Eylül aylarının son günü itibariyle Komisyona iletilmek üzere İnsan Kaynakları Daire Başkanlığına gönderirler.
 
@@ -146,7 +155,9 @@ Komisyon, değerlendirmelerini, gerekçeleri dikkate alarak sonuca bağlar. Komi
 
 ### DÖRDÜNCÜ BÖLÜM
 
-#### Son Hükümler Hüküm bulunmayan haller
+Son Hükümler
+
+#### Hüküm bulunmayan haller
 
 **MADDE 13 –** Bu Yönergede hüküm bulunmayan hallerde 657 sayılı Devlet Memurları Kanunu ve ilgili diğer mevzuat hükümleri uygulanır.
 

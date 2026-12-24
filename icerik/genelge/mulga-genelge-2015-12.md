@@ -44,13 +44,7 @@ Diğer taraftan; hizmet binalarının kiralanmasına ilişkin usul ve esaslar 47
 
 6. Kiralama komisyonunca, kiralanacak hizmet binasına ilişkin can ve mal güvenliğinin sağlanması için teknik personelden (Mühendis, Tekniker, Teknisyen) destek alınacak ve kiralanacak hizmet binasının deprem ve yangın mevzuatına uygun olup olmadığı, yapı kullanım izni ile tapu takyidat kayıtları incelenerek değerlendirilecektir.
 
-7. Kiralama Komisyonu; kiralamaya konu binanın yıllık kira rayiç bedelini araştırmak üzere, kiralanacak binanın yerini, emsal satış bedelini, kiralanacak binanın bulunduğu mahallin piyasa değerini, binanın yaşını, piyasa rayici (kira bakımından) gibi kıstasları göz önünde
-
-T.C.
-
-SAĞLIK BAKANLIĞI
-
-Yönetim Hizmetleri Genel Müdürlüğü bulundurarak; serbest emlakçılar, belediye başkanlıkları, defterdarlık ve mal müdürlükleri ile ticaret ve sanayi odasından yazılı bilgi ve raporlar doğrultusunda değer tespitini yapacak ve öngörülen kiralama süresini ve kira rayiç bedelini tespit edecektir.
+7. Kiralama Komisyonu; kiralamaya konu binanın yıllık kira rayiç bedelini araştırmak üzere, kiralanacak binanın yerini, emsal satış bedelini, kiralanacak binanın bulunduğu mahallin piyasa değerini, binanın yaşını, piyasa rayici (kira bakımından) gibi kıstasları göz önünde bulundurarak; serbest emlakçılar, belediye başkanlıkları, defterdarlık ve mal müdürlükleri ile ticaret ve sanayi odasından yazılı bilgi ve raporlar doğrultusunda değer tespitini yapacak ve öngörülen kiralama süresini ve kira rayiç bedelini tespit edecektir.
 
 8. Kira rayiç değerinin tespitinde, hizmet alanları dışındaki alanların malike bırakılıp bırakılmamasına bağlı olarak hizmet sunumu dışındaki alanlardan malikin elde edeceği getiriler ile binanın araç ve gereçleri ve donanımının malik tarafından sağlanıp sağlanmayacağı gibi hususlar dikkate alınacaktır.
 
@@ -74,19 +68,13 @@ b) Ortak kullanımlı binalarda ısınma, elektrik, su ve benzeri giderlerin öd
 
 c) Bina malikinin kusurundan kaynaklanan hakkın tamamen kullanılmasını ve işin yürütülmesini engelleyen hukukî veya fiilî imkânsızlık durumunda, kira ödeme başlangıç zamanı bu sebeplerin ortadan kalkmasına kadar ertelenecektir.
 
-ç)Ortak kullanım alanların esaslı-kalıcı tadilat ve onarımlarının malsahibi tarafından yaptırılması, varsa demirbaş ve mefruşat gibi donanımlar kira sözleşmelerinde açıkça belirtilecektir.
+ç) Ortak kullanım alanların esaslı-kalıcı tadilat ve onarımlarının mal sahibi tarafından yaptırılması, varsa demirbaş ve mefruşat gibi donanımlar kira sözleşmelerinde açıkça belirtilecektir.
 
-d)Kiralanacak binanın; adresi,fiziki mekân özellikleri,arsa alanı,kapalı alanı,kapalı alandaki oda sayısı vb. bilgiler belirtilecektir.
+d) Kiralanacak binanın; adresi, fiziki mekân özellikleri, arsa alanı, kapalı alanı, kapalı alandaki oda sayısı vb. bilgiler belirtilecektir.
 
 e) Kira sözleşmesi sürelerinin uzun tutulmaması, taşınmaza ihtiyaç duyulmadığı takdirde idarenin sözleşme süresi dolmadan bir ay önce yazılı olarak haber vermek sureti ile taşınmazı boşaltılabileceği ve tazminat ödenmeyeceği sözleşmede açıkça belirtilecektir.
 
 f) Bina malikine bırakılacak alanlar ile kiralanan alanın ticari alanlarının kiraya verilmesi işlemlerinin kiracı tarafından yapılacağı belirtilecektir.
-
-T.C.
-
-SAĞLIK BAKANLIĞI
-
-Yönetim Hizmetleri Genel Müdürlüğü
 
 ğ) Taşınmazın kiralandığı, kiralanmaya konu taşınmazın tapu kaydına şerh edilecektir.
 
@@ -94,7 +82,7 @@ Yönetim Hizmetleri Genel Müdürlüğü
 
 17. Yönetim Hizmetleri Genel Müdürlüğü tarafından gerekli inceleme ve değerlendirme yapıldıktan sonra kiralanmasına karar verilen taşınmaz, bilgileriyle birlikte Başbakanlığa kiralama izni için gönderilecektir.
 
-18. Yönetim Hizmetleri Genel Müdürlüğü tarafından gerekli inceleme ve değerlendirme sonucunda kiralama talebi herhangi bir nedenle (kira bedeli veya öngörülen kiralama süresinin uygun bulunmaması vb.) uygun görülmeyenler, uygun görülmeme gerekçeleri ile birlikte iade edilecek. Kiralama komisyonu tarafından iade gerekçeleri gözden geçirilerek gerekli düzenleme yapıldıktansonraiziniçintekrarYönetimHizmetleriGenelMüdürlüğüne gönderilecek. Yönetim Hizmetleri Genel Müdürlüğü tarafından tekrar değerlendirme yapılacak ve uygun görülmesi halinde kiralama izni için işlemler başlatılacaktır.
+18. Yönetim Hizmetleri Genel Müdürlüğü tarafından gerekli inceleme ve değerlendirme sonucunda kiralama talebi herhangi bir nedenle (kira bedeli veya öngörülen kiralama süresinin uygun bulunmaması vb.) uygun görülmeyenler, uygun görülmeme gerekçeleri ile birlikte iade edilecek. Kiralama komisyonu tarafından iade gerekçeleri gözden geçirilerek gerekli düzenleme yapıldıktan sonra izin için tekrar Yönetim Hizmetleri Genel Müdürlüğüne gönderilecek. Yönetim Hizmetleri Genel Müdürlüğü tarafından tekrar değerlendirme yapılacak ve uygun görülmesi halinde kiralama izni için işlemler başlatılacaktır.
 
 19. Başbakanlıktan kiralama izni verildiğinde Yönetim Hizmetleri Genel Müdürlüğü tarafından kiralama talebinde bulunan harcama birimine kiralama işleminin başlatılması bildirilecektir.
 

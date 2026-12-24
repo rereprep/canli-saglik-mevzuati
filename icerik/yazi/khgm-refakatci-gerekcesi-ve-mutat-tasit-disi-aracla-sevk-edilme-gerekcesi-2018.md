@@ -37,15 +37,15 @@ Güncel SUT’un, "2.6.1.B-3 - Mutat taşıt dışı araçla nakile ilişkin sev
 
 a) Sevk eden sağlık kurumunca; hastalığın ne olduğu, mutat taşıt aracı ile seyahat edememe gerekçeleri ve taşıt tipinin belirtildiği sağlık kurulu raporu düzenlenmesi (bu rapor sadece tek sefer gidiş için geçerlidir),
 
-b) Sevk ile müracaat edilen sağlık kurumunca; tedavi sonrasında dönüş için mutat taşıt dışı araçla naklin öngörülmesi durumunda da (Ek: RG-21/03/2018-30367/ 6md.
+b) Sevk ile müracaat edilen sağlık kurumunca; tedavi sonrasında dönüş için mutat taşıt dışı araçla naklin öngörülmesi durumunda da (Ek: RG-21/03/2018-30367/ 6md. Yürürlük: 01/04/2018) hastalığın ne olduğu, mutat taşıt aracı ile seyahat edememe gerekçeleri ve taşıt tipinin belirtildiği sağlık kurulu raporunun ayrıca düzenlenmesi (bu rapor sadece tek sefer dönüş için geçerlidir),
 
-Yürürlük: 01/04/2018) hastalığın ne olduğu, mutat taşıt aracı ile seyahat edememe gerekçeleri ve taşıt tipinin belirtildiği sağlık kurulu raporunun ayrıca düzenlenmesi (bu rapor sadece tek sefer dönüş için geçerlidir),
+c) Acil hal nedeniyle sağlık kurulu raporu düzenlenmeksizin sevk edilen kişinin mutat taşıt dışı araç ile nakline ilişkin yol gideri, acil hal nedeniyle naklin gerektiğinin tıbbi gerekçeleriyle birlikte, sevk eden sağlık kurumunun ilgili hekimi tarafından imzalanmış belge ile belgelenmesi, ve Kurumca kabul edilmesi durumunda yol gideri ödenir."' hükmü ile,
 
-c) Acil hal nedeniyle sağlık kurulu raporu düzenlenmeksizin sevk edilen kişinin mutat taşıt dışı araç ile nakline ilişkin yol gideri, acil hal nedeniyle naklin gerektiğinin tıbbi gerekçeleriyle birlikte, sevk eden sağlık kurumunun ilgili hekimi tarafından imzalanmış belge ile belgelenmesi, ve Kurumca kabul edilmesi durumunda yol gideri ödenir."' hükmü ile, Finansal Analiz ve Faturalandırma Dairesi Başkanlığı Yine, Tebliğin "2.6.3 - Refakatçi giderleri (Ek: RG-21/03/2018- 30367/ 9-a md.
+Yine, Tebliğin "2.6.3 - Refakatçi giderleri (Ek: RG-21/03/2018- 30367/ 9-a md. Yürürlük: 01/04/2018) (yol, gündelik)" başlığı altında yer alan l inci maddesinde; " Genel sağlık sigortalısı ve bakmakla yükümlü olduğu kişilerin bir kişiyle sınırlı olmak üzere refakatçi giderlerinde; sevki düzenleyen sağlık hizmeti sunucusunca refakatin tıbben gerekli olduğunun, sevk ile müracaat edilen sağlık hizmeti sunucusunca refakatçi eşliğinde gelindiğinin ve/veya kalındığının elektronik ortamda veya SUT eki EK-2/F formunda belirtilmiş olması gerekmektedir…” hükmü yer almaktadır.
 
-Yürürlük: 01/04/2018) (yol, gündelik)" başlığı altında yer alan l inci maddesinde; " Genel sağlık sigortalısı ve bakmakla yükümlü olduğu kişilerin bir kişiyle sınırlı olmak üzere refakatçi giderlerinde; sevki düzenleyen sağlık hizmeti sunucusunca refakatin tıbben gerekli olduğunun, sevk ile müracaat edilen sağlık hizmeti sunucusunca refakatçi eşliğinde gelindiğinin ve/veya kalındığının elektronik ortamda veya SUT eki EK-2/F formunda belirtilmiş olması gerekmektedir…” hükmü yer almaktadır.
+Sağlık hizmeti sunucuları tarafından genel sağlık sigortalısı ve bakmakla yükümlü olduğu kişilerin yerleşim yeri dışındaki Kurumla sözleşmeli sağlık hizmeti sunucusuna refakatli veya mutat taşıt dışı araçla sevk edilmesine lüzum görülmesi halinde ise,
 
-Sağlık hizmeti sunucuları tarafından genel sağlık sigortalısı ve bakmakla yükümlü olduğu kişilerin yerleşim yeri dışındaki Kurumla sözleşmeli sağlık hizmeti sunucusuna refakatli veya mutat taşıt dışı araçla sevk edilmesine lüzum görülmesi halinde ise, Sevk belgesinde refakatin tıbben gerekli olduğunun gerekçesinin, mutat taşıt dışı araçla nakline ilişkin düzenlenen sağlık kurulu raporunda ise mutat taşıt aracı ile seyahat edememe gerekçesinin genel ifadelerle değil tıbbi tanısının yanında, kişilerin refakatçı eşliğinde/mutat taşıt dışı araçla sevk edilmesine ihtiyaç duyulan fiziksel/zihinsel zorluğuna ilişkin durumunun ayrıntılı bir şekilde yazılması gerekmektedir.
+Sevk belgesinde refakatin tıbben gerekli olduğunun gerekçesinin, mutat taşıt dışı araçla nakline ilişkin düzenlenen sağlık kurulu raporunda ise mutat taşıt aracı ile seyahat edememe gerekçesinin genel ifadelerle değil tıbbi tanısının yanında, kişilerin refakatçı eşliğinde/mutat taşıt dışı araçla sevk edilmesine ihtiyaç duyulan fiziksel/zihinsel zorluğuna ilişkin durumunun ayrıntılı bir şekilde yazılması gerekmektedir.
 
 Örneğin, "tıbben gereklidir, tıbben refakati uygundur, ihtiyaç vardır, 65 yaş üstü, uçakla seyahatı uygundur, hastalığı gereği, hastalığın doğası gereği, yaşlı hasta, bayan olmasından dolayı, doğum hastası, diyaliz hastası, kanser hastası" şeklindeki genel ifadelerle değil "hasta yatalak, genel durum bozukluğu, denge bozukluğu, baş dönmesi, yürüme güçlüğü, görme bozukluğu, ağır diyabet hastası v.b." şeklinde ayrıntılı tıbbi gerekçelerin yazılması gerekmektedir.
 
@@ -66,5 +66,7 @@ Gereği:
 Valilikler
 
 Bilgi:
+
+Sağlık Hizmetleri Daire Başkanlığı
 
 Sağlık Hizmetleri Genel Müdürlüğü

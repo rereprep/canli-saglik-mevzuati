@@ -50,7 +50,9 @@ g) Komisyon: Kurum tarafından sunulan hizmetlere ilişkin fiyatları belirlemek
 
 ğ) Kurum: Türkiye İlaç ve Tıbbi Cihaz Kurumunu,
 
-h) Mali yıl: 5018 Sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 3/o maddesine göre takvim yılını, ifade eder.
+h) Mali yıl: 5018 Sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 3/o maddesine göre takvim yılını,
+
+ifade eder.
 
 #### Genel esaslar
 
@@ -116,13 +118,41 @@ b) Mal ve Hizmet Alım Giderleri (Harcırah, personel servis/yemek, eğitim, tem
 
 **MADDE 7 –** (1) Kurum tarafından sunulan hizmetler, hizmet birimi bazında aşağıda belirtilmiştir.
 
-a) İlaç ve Eczacılık Hizmetleri a-1) İlaç ruhsatlandırma ile ilgili işlemler a-2) Eczacılık ile ilgili işlemler a-3) Bitkisel ve destek ürünlere ilişkin işlemler a-4) Beşeri tıbbi ürünlerin klinik araştırmalarına ilişkin işlemler a-5) Farmakovijilans ve kontrole tabi maddelere ilişkin işlemler
+a) İlaç ve Eczacılık Hizmetleri
 
-b) Tıbbi cihaz ve Kozmetik Ürünlere İlişkin Hizmetler b-1) Tıbbi cihazlara ilişkin işlemler b-2) Kozmetik ve biyosidal ürünlere ilişkin işlemler
+a-1) İlaç ruhsatlandırma ile ilgili işlemler
 
-c) Ekonomik Değerlendirmeler, İlaç Tedarik ve Laboratuvar Hizmetleri c-1) Ekonomik değerlendirmelere ilişkin işlemler c-2) Analiz ve kontrol laboratuvar hizmetlerine ilişkin işlemler c-3) Beşeri tıbbi ürünlerin tanıtım ve akılcı ilaç faaliyetleri ile ilgili işlemler
+a-2) Eczacılık ile ilgili işlemler
 
-ç) Denetim Hizmetleri ç-1) Beşeri tıbbi ürünlere ilişkin denetim işlemleri ç-2) Tıbbi cihazlara ilişkin denetim işlemleri ç-3) Kozmetik ve biyosidal ürünlere ilişkin denetim işlemleri Komisyon oluşturulması ve fiyatların belirlenmesi
+a-3) Bitkisel ve destek ürünlere ilişkin işlemler
+
+a-4) Beşeri tıbbi ürünlerin klinik araştırmalarına ilişkin işlemler
+
+a-5) Farmakovijilans ve kontrole tabi maddelere ilişkin işlemler
+
+b) Tıbbi cihaz ve Kozmetik Ürünlere İlişkin Hizmetler
+
+b-1) Tıbbi cihazlara ilişkin işlemler
+
+b-2) Kozmetik ve biyosidal ürünlere ilişkin işlemler
+
+c) Ekonomik Değerlendirmeler, İlaç Tedarik ve Laboratuvar Hizmetleri
+
+c-1) Ekonomik değerlendirmelere ilişkin işlemler
+
+c-2) Analiz ve kontrol laboratuvar hizmetlerine ilişkin işlemler
+
+c-3) Beşeri tıbbi ürünlerin tanıtım ve akılcı ilaç faaliyetleri ile ilgili işlemler
+
+ç) Denetim Hizmetleri
+
+ç-1) Beşeri tıbbi ürünlere ilişkin denetim işlemleri
+
+ç-2) Tıbbi cihazlara ilişkin denetim işlemleri
+
+ç-3) Kozmetik ve biyosidal ürünlere ilişkin denetim işlemleri
+
+#### Komisyon oluşturulması ve fiyatların belirlenmesi
 
 **MADDE 8 –** (1) Sunulan hizmetlere ilişkin fiyatların belirlenmesi amacıyla oluşturulan Komisyon, Kurum Başkanı Oluru ile belirlenir.
 
@@ -156,4 +186,4 @@ c) Ekonomik Değerlendirmeler, İlaç Tedarik ve Laboratuvar Hizmetleri c-1) Eko
 
 **MADDE 1 –** (1) 4736 sayılı Kamu Kurum ve Kuruluşlarının Ürettikleri Mal ve Hizmet Tarifeleri ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanunun ve 28/01/2002 tarih ve 2002/3654 sayılı Bakanlar Kurulu Kararına değişiklik yapan Cumhurbaşkanlığı Kararının uygulanmasının sağlanması amacıyla fiyat tarifesi 2023 yılı için altıncı maddede belirtilen şekilde belirlenir.
 
-**MADDE 2 –** (1) Bu Usul ve Esasların yürürlük tarihinden önce Kuruma yapılan başvurular mevcut hükümlere göre değerlendirilir. Mehmet Özenen
+**MADDE 2 –** (1) Bu Usul ve Esasların yürürlük tarihinden önce Kuruma yapılan başvurular mevcut hükümlere göre değerlendirilir.

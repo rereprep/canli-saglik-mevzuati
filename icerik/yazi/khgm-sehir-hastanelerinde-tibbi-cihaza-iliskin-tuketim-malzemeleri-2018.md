@@ -19,6 +19,8 @@ SAĞLIK BAKANLIĞI
 
 Kamu Hastaneleri Genel Müdürlüğü
 
+GÜNLÜDÜR
+
 Sayı : 80981279-947.01-E.995 13.09.2018
 
 Konu : Şehir Hastanelerinde Tıbbi Cihaza İlişkin Tüketim Malzemeleri
@@ -33,15 +35,15 @@ Konuyla ilgili sözleşme ve ilgili eklerinde sağlık hizmet sunumuna esas, has
 
 Tıbbi ekipmanların rutin bakımlarında kullanılan bakım sarfları, invaziv müdahale ile değiştirilen ve kullanımı ile değiştirilmesi gereken ve / veya miadlı yedek parça ve aksesuarlar ise Firma uhdesindedir. Bu malzemelerin tedarik, stok, ambar ve taşınır yönetimi ile uygulama iş ve işlemleri yüklenici Firma ve / veya alt alt yüklenicisi tarafından tarafından gerçekleştirilecektir.
 
-Konuyla malzeme bazında değerlendirmeler "TS 13833 Adlandırma ve Sınıflandırma
-
-– Sağlık teknolojilerinin adlandırılması ve sınıflandırılması ile ilgili kurallar" standardına göre altyapısı kurulmuş Malzeme Kaynakları Yönetim Sistemi üzerinden gerçekleştirilecektir. Biyomedikal tüketim depo malzemelerinin sınıflandırmasında Malzeme Niteliği ve Malzeme Cinsi bilgileri göz önüne alındığında;
+Konuyla malzeme bazında değerlendirmeler "TS 13833 Adlandırma ve Sınıflandırma – Sağlık teknolojilerinin adlandırılması ve sınıflandırılması ile ilgili kurallar" standardına göre altyapısı kurulmuş Malzeme Kaynakları Yönetim Sistemi üzerinden gerçekleştirilecektir. Biyomedikal tüketim depo malzemelerinin sınıflandırmasında Malzeme Niteliği ve Malzeme Cinsi bilgileri göz önüne alındığında;
 
 - Malzeme niteliği "yedek parça" olan malzemelerin Firmanın sorumluluğunda,
 
 - Malzeme niteliği "sarf" olup malzeme cinsi "bakım seti / takımı / kiti" olan malzemelerin Firmanın sorumluluğunda,
 
-- Malzeme niteliği "ortak sarf" veya "sarf" olup malzeme cinsi "kimyasal" olan ve kullanım amacı biyomedikal dayanıklı taşınırların rutin dezenfeksiyon, kalibrasyon, temizlenmesi amacıyla kullanılan malzemelerin Firmanın sorumluluğunda, olduğu değerlendirilmiştir.
+- Malzeme niteliği "ortak sarf" veya "sarf" olup malzeme cinsi "kimyasal" olan ve kullanım amacı biyomedikal dayanıklı taşınırların rutin dezenfeksiyon, kalibrasyon, temizlenmesi amacıyla kullanılan malzemelerin Firmanın sorumluluğunda,
+
+olduğu değerlendirilmiştir.
 
 Malzeme yönetimine yönelik bu süreçlerde yüklenici firmaların sözleşmelerin Hizmet Şartları başlıklı Ek-14'de 2.7.Hastane Bilgi Yönetim Sistemi (HBYS) Uygulama ve İşletme Hizmeti kapsamında kullanıma alınan yazılım / bilgi yönetim sistemlerinin Klinik Mühendislik Bilgi Yönetim Sistemlerinin Kayıt Tescil Sistem entegrasyonu ile ilgili malzeme bilgilerine erişim sağlayabilmektedir.
 
@@ -67,4 +69,4 @@ Bilgi:
 
 Sağlık Yatırımları Genel Müdürlüğü
 
-Türkiye İlaç ve Tıbbi Cihaz Kurumu Başkanlığı
+Türkiye İlaç Ve Tıbbi Cihaz Kurumu Başkanlığı

@@ -42,9 +42,7 @@ A- GEÇİCİ KORUMA KAPSAMINDA BULUNAN KİŞİLER;
 
 2- Sağlık hizmetlerinden; Göç İdaresi Başkanlığı tarafından düzenlenen “Geçici Koruma Kimlik Belgesi” veya “Kayıt Belgesi” bulunan kişiler MEDULA-Hastane sisteminden provizyon alınması koşuluyla faydalanır.
 
-3- Sağlık hizmet sunucularına istisnai haller olarak belirlenen acil hal, bildirimi zorunlu bulaşıcı hastalıklar ve madde bağımlılığı tedavisine yönelik sağlık hizmeti almak amacıyla başvuran, ancak MEDULA- Hastane sisteminden normal provizyon alınamayan kişiler için istisnai hal provizyonu alınmalıdır. Provizyon alınamayan kişiler ücretli hasta olarak değerlendirilecektir. Bu kişilere sunulan sağlık hizmetlerine ilişkin faturalandırma işlemleri Kamu Sağlık Hizmetleri Fiyat Tarifesinin ilgili maddesi kapsamında yapılacaktır.
-
- Bilgi için: Ali BATGA Tedavinin ardından kişiler kayıt işlemleri için bulunduğu ildeki İl Göç İdaresi Müdürlüğü’ne yönlendirilir. Tedavisi uzun sürecek olan veya İl Göç İdaresi Müdürlüğü’ne yönlendirilmesi mümkün olmayan kişilerin (vefat edenler dâhil), tedavisi devam ederken varsa kimlik bilgileri bulunduğu ildeki İl Göç İdaresi Müdürlüğü’ne resmi yazı ile bildirilir.
+3- Sağlık hizmet sunucularına istisnai haller olarak belirlenen acil hal, bildirimi zorunlu bulaşıcı hastalıklar ve madde bağımlılığı tedavisine yönelik sağlık hizmeti almak amacıyla başvuran, ancak MEDULA-Hastane sisteminden normal provizyon alınamayan kişiler için istisnai hal provizyonu alınmalıdır. Provizyon alınamayan kişiler ücretli hasta olarak değerlendirilecektir. Bu kişilere sunulan sağlık hizmetlerine ilişkin faturalandırma işlemleri Kamu Sağlık Hizmetleri Fiyat Tarifesinin ilgili maddesi kapsamında yapılacaktır. Tedavinin ardından kişiler kayıt işlemleri için bulunduğu ildeki İl Göç İdaresi Müdürlüğü’ne yönlendirilir. Tedavisi uzun sürecek olan veya İl Göç İdaresi Müdürlüğü’ne yönlendirilmesi mümkün olmayan kişilerin (vefat edenler dâhil), tedavisi devam ederken varsa kimlik bilgileri bulunduğu ildeki İl Göç İdaresi Müdürlüğü’ne resmi yazı ile bildirilir.
 
 4- Geçici koruma altındaki yabancıların tanı-tedavi işlemlerini yürüten sağlık hizmeti sunucuları MEDULA-Hastane sisteminden hak sahipliği sorgulaması (provizyon) yanı sıra hizmet kayıt, fatura kayıt ve dönem sonlandırma işlemlerini de yapacaklardır.
 
@@ -74,7 +72,7 @@ a) Bakanlığa bağlı sağlık hizmeti sunucularından il içi ya da il dışı
 
 b) Bakanlığa bağlı sağlık hizmeti sunucularından üniversite ya da özel sağlık hizmet sunucularına sevk usul ve esaslarına uygun şekilde sevk edilen hastaların, sevk edildiği üniversite ve özel sağlık hizmet sunucuları tarafından başka bir üniversite veya özel sağlık hizmet sunucusuna sevk edilmesi halinde düzenlenen faturalar, ilk sevki yapan Bakanlığımıza bağlı sağlık hizmeti sunucusu tarafından ödenecek olup, faturalar ödemeyi yapacak olan sağlık tesisinin bağlı olduğu İl Sağlık Müdürlüğü'ne gönderilecektir.
 
-c) Bakanlığımıza bağlı sağlık tesislerine hiç uğramadan direkt üniversite veya özel sağlık hizmet sunucularına acil hal ve yoğun bakım tedavileri için yapılan başvurular (gerek kişilerce yapılan doğrudan Bilgi için: Ali BATGA başvurular gerekse de 112 Komuta Kontrol Merkezi koordinasyonunda yapılan başvurular) neticesinde oluşan tedavi giderlerine ilişkin faturalar, tedavinin sağlandığı üniversite ve özel sağlık hizmet sunucusunun bulunduğu ilin İl Sağlık Müdürlüğüne gönderilecek olup, fatura bedeli Müdürlük tarafından belirlenecek sağlık hizmet sunucusu tarafından ödenecektir.
+c) Bakanlığımıza bağlı sağlık tesislerine hiç uğramadan direkt üniversite veya özel sağlık hizmet sunucularına acil hal ve yoğun bakım tedavileri için yapılan başvurular (gerek kişilerce yapılan doğrudan başvurular gerekse de 112 Komuta Kontrol Merkezi koordinasyonunda yapılan başvurular) neticesinde oluşan tedavi giderlerine ilişkin faturalar, tedavinin sağlandığı üniversite ve özel sağlık hizmet sunucusunun bulunduğu ilin İl Sağlık Müdürlüğüne gönderilecek olup, fatura bedeli Müdürlük tarafından belirlenecek sağlık hizmet sunucusu tarafından ödenecektir.
 
 d) Bakanlığımıza bağlı sağlık tesislerine hiç uğramadan direkt üniversite veya özel sağlık hizmet sunucularına acil hal ve yoğun bakım tedavileri için yapılan başvurular (gerek kişilerce yapılan doğrudan başvurular gerekse de 112 Komuta Kontrol Merkezi koordinasyonunda yapılan başvurular) sonrasında, söz konusu kişilerin başka bir ildeki üniversite ve özel sağlık hizmet sunucularına sevk edilmeleri halinde, sevk edildikleri üniversite ve özel hastaneler tarafından düzenlenen tedavi giderlerine ilişkin faturalar, tedavinin sağlandığı üniversite ve özel sağlık hizmet sunucusunun bulunduğu ilin İl Sağlık Müdürlüğüne gönderilecek olup, fatura bedeli Müdürlük tarafından belirlenecek sağlık hizmet sunucusu tarafından ödenecektir.
 
@@ -96,21 +94,27 @@ d) Bakanlığımıza bağlı sağlık tesislerine hiç uğramadan direkt üniver
 
 24- Söz konusu kişilere sunulan sağlık hizmetlerine ilişkin iş ve işlemler yukarıda açıklanan hususlar ile birlikte Genel Müdürlüğümüz web sayfasında yayımlanan/yayımlanacak güncel “Faturalandırma Algoritmaları” ve “Yabancı Uyruklu Kişiler İçin Hasta Bilgi Kartları” çerçevesinde yürütülecektir.
 
- Bilgi için: Ali BATGA
-
 25- Muhasebe işlemleri aşağıda belirtildiği şekilde yapılacaktır.
 
 Medula Provizyonu Alınanlar Tahakkuk Kaydı:
 
-120.01.53.01.01 Geçici Koruma Kapsamında Hast. Verilen Sağlık Hizm. Hes….....Borç 600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………………Alacak Kemik Yaşı Tespiti Raporları Tahakkuk Kaydı:
+120.01.53.01.01 Geçici Koruma Kapsamında Hast. Verilen Sağlık Hizm. Hes….....Borç
 
-120.01.53.09 Diğer Göç İdaresi Başkanlığı Hesabı……………………………........Borç 600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………………Alacak Ücretli Hasta Tahakkuk Kaydı:
+600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………………Alacak
 
-120.11.02.09 Yurtdışı Gerçek Kişilerden Diğer Al. Hes............................................Borç 601.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hes..........................................................Alacak
+Kemik Yaşı Tespiti Raporları Tahakkuk Kaydı:
 
-B- SURİYE’DEN TEDAVİ OLMAK AMACIYLA ÜLKEMİZE GELEN VE HAKKINDA V-174
+120.01.53.09 Diğer Göç İdaresi Başkanlığı Hesabı……………………………........Borç
 
-TAHDİT KAYDI GİRİLEN YABANCILAR;
+600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………………Alacak
+
+Ücretli Hasta Tahakkuk Kaydı:
+
+120.11.02.09 Yurtdışı Gerçek Kişilerden Diğer Al. Hes............................................Borç
+
+601.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hes..........................................................Alacak
+
+B- SURİYE’DEN TEDAVİ OLMAK AMACIYLA ÜLKEMİZE GELEN VE HAKKINDA V-174 TAHDİT KAYDI GİRİLEN YABANCILAR;
 
 1- Suriye'den tedavi olmak amacıyla ülkemize gelen ve hakkında V-174 tahdit kaydı girilen yabancılar, MEDULA-Hastane sisteminden geliş türü “V-174 tahdit kodu kapsamındaki yabancılar” seçilerek provizyon alınması koşuluyla sağlık hizmetlerinden faydalanabileceklerdir.
 
@@ -126,7 +130,7 @@ TAHDİT KAYDI GİRİLEN YABANCILAR;
 
 7- Yenidoğan bebekler için ilk 28 gün anne üzerinden provizyon alınabilecek olup, bu süre beklenmeden en kısa sürede İl Göç İdaresi Müdürlüğüne başvuru yapılarak V-174 tahdit kaydı yapılmasının sağlanması gerekmektedir.
 
-8- Bakanlık kornea nakli bilim kurulunca uygun görülen kornea nakil bedelleri, hastanın kendisince bulunmuş donörü olması ve etik kurul kararı ile uygun bulunması halinde canlı vericiden karaciğer, böbrek Bilgi için: Ali BATGA nakilleri ile donöre uygulanan işlemler, ailesinden verici bulunması kaydıyla, kemik iliği nakli tedavileri (otolog kemik iliği ve allojenik kemik iliği nakilleri dışındakiler ödenmez) götürü bedel tutarına dahil olup, bunlar dışında kalan organ nakil işlemleri protokol kapsamında olmadığından ödenmeyecektir.
+8- Bakanlık kornea nakli bilim kurulunca uygun görülen kornea nakil bedelleri, hastanın kendisince bulunmuş donörü olması ve etik kurul kararı ile uygun bulunması halinde canlı vericiden karaciğer, böbrek nakilleri ile donöre uygulanan işlemler, ailesinden verici bulunması kaydıyla, kemik iliği nakli tedavileri (otolog kemik iliği ve allojenik kemik iliği nakilleri dışındakiler ödenmez) götürü bedel tutarına dahil olup, bunlar dışında kalan organ nakil işlemleri protokol kapsamında olmadığından ödenmeyecektir.
 
 9- Özel prim gün sayısı şartı olan sağlık hizmetleri, yardımcı üreme yöntemi tedavileri, kök hücre vericisi kardeş doğmasına yönelik preimplantasyon genetik tanı ile sağlanan IVF tedavileri, sağlam çocuk doğmasına yönelik Preimplantasyon Genetik Tanı (PGT) ve IVF tedavisi, kaplıca tedavileri, yatarak tedavide kullanılan yurtdışı ilaçlar, ortodonti tedavileri, elektronik yüksek maliyetli cihazlar, yurtdışı tedavi ve tetkikleri ve SUT eki EK-1/C İstisnai Sağlık Hizmetleri Listesinde yer alan işlem bedelleri protokol kapsamında olmadığından ödenmeyecektir.
 
@@ -150,7 +154,7 @@ d) Bakanlığımıza bağlı sağlık tesislerine hiç uğramadan direkt üniver
 
 15- Söz konusu kişilere sunulan ancak ilgili mevzuatlar doğrultusunda geri ödeme kapsamında olmayan sağlık hizmetlerine ilişkin tedavi bedelleri, kişinin kendisinden tahsil edilecektir.
 
-16- MEDULA-Hastane sisteminden her ayın ilk ve son günü arasında verilen sağlık hizmetlerine ilişkin dönem sonlandırma işlemi yapılır. Herhangi bir nedenle döneminde faturalandırılamayan sağlık hizmeti, işlemin Bilgi için: Ali BATGA bittiği tarih itibarıyla faturalandırılması gereken dönemi takip eden en geç 30 gün içerisindeki dönem sonlandırılmasına dâhil edilir.
+16- MEDULA-Hastane sisteminden her ayın ilk ve son günü arasında verilen sağlık hizmetlerine ilişkin dönem sonlandırma işlemi yapılır. Herhangi bir nedenle döneminde faturalandırılamayan sağlık hizmeti, işlemin bittiği tarih itibarıyla faturalandırılması gereken dönemi takip eden en geç 30 gün içerisindeki dönem sonlandırılmasına dâhil edilir.
 
 17- Götürü bedel sözleşmeleri ve protokolleri belli bir yıl dönemini kapsadığından dolayı, mali mevzuatta yer alan dönemsellik ilkesi gereği döneminde fatura edilmeyen hizmet bedelleri ödenmeyecektir.
 
@@ -162,9 +166,15 @@ d) Bakanlığımıza bağlı sağlık tesislerine hiç uğramadan direkt üniver
 
 Medula Provizyonu Alınanlar Tahakkuk Kaydı:
 
-120.01.53.01.02 V-174 Tahdit Kaydı Girilen Yabancılar Hesabı………………....Borç 600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………...…...Alacak Ücretli Hasta Tahakkuk Kaydı:
+120.01.53.01.02 V-174 Tahdit Kaydı Girilen Yabancılar Hesabı………………....Borç
 
-120.11.02.09 Yurtdışı Gerçek Kişilerden Diğer Al. Hes..........................................Borç 601.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hes........................................................Alacak
+600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………...…...Alacak
+
+Ücretli Hasta Tahakkuk Kaydı:
+
+120.11.02.09 Yurtdışı Gerçek Kişilerden Diğer Al. Hes..........................................Borç
+
+601.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hes........................................................Alacak
 
 C- GERİ GÖNDERME MERKEZLERİNDEKİ YABANCILAR
 
@@ -172,17 +182,13 @@ C- GERİ GÖNDERME MERKEZLERİNDEKİ YABANCILAR
 
 2- Sevkli gelen kişilere sadece sevkine uygun ilgili branşta tedavi sunulacak olup, acil hallerde yapılan başvurularda ise sunulacak hizmetler acil hal ile sınırlıdır.
 
-3- Özel prim gün sayısı şartı olan sağlık hizmetleri, yardımcı üreme yöntemi tedavileri, kök hücre vericisi kardeş doğmasına yönelik preimplantasyon genetik tanı ile sağlanan IVF tedavileri, sağlam çocuk doğmasına yönelik Preimplantasyon Genetik Tanı (PGT) ve IVF tedavisi, kaplıca tedavileri, yatarak tedavide kullanılan yurtdışı ilaçlar, ortodonti tedavileri, elektronik yüksek maliyetli cihazlar, yurtdışı tedavi ve tetkikleri ve SUT eki
-
-EK-1/C İstisnai Sağlık Hizmetleri Listesinde yer alan işlem bedelleri protokol kapsamında olmadığından ödenmeyecektir.
+3- Özel prim gün sayısı şartı olan sağlık hizmetleri, yardımcı üreme yöntemi tedavileri, kök hücre vericisi kardeş doğmasına yönelik preimplantasyon genetik tanı ile sağlanan IVF tedavileri, sağlam çocuk doğmasına yönelik Preimplantasyon Genetik Tanı (PGT) ve IVF tedavisi, kaplıca tedavileri, yatarak tedavide kullanılan yurtdışı ilaçlar, ortodonti tedavileri, elektronik yüksek maliyetli cihazlar, yurtdışı tedavi ve tetkikleri ve SUT eki EK-1/C İstisnai Sağlık Hizmetleri Listesinde yer alan işlem bedelleri protokol kapsamında olmadığından ödenmeyecektir.
 
 4- Yukarıda protokol kapsamı dışında tutulduğu belirtilen sağlık hizmetlerine ek olarak tüm organ nakli tedavileri protokol kapsamı dışında olup bu hizmet bedelleri ödenmeyecektir.
 
 5- Bakanlığa bağlı ikinci ve üçüncü basamak sağlık hizmet sunucularınca tedavinin sağlanamadığı hallerde, öncelikle aynı ilde bulunan kamu üniversitesi hastanesine hastanın sevk edilmesi gerekir. Aynı ilde kamu üniversite hastanesinin bulunmaması veya üniversite hastanesinde tedavinin sağlanamaması halinde ise diğer illerdeki Bakanlığımıza bağlı sağlık tesislerine hasta sevk edilebilir.
 
 6- Kolluk kuvvetleri tarafından geri gönderme merkezlerine gönderilmek üzere sağlık hizmet sunucusuna getirilen yabancılara sunulan sağlık hizmetlerine ilişkin bedeller ile bu kapsamda düzenlenen rapor bedelleri götürü bedel tutarına dahildir. Kolluk kuvvetleri tarafından geri gönderme merkezlerinden sağlık tesisine getirilen, geri gönderme mevzuatı kapsamında idari gözetim altındaki kişilere düzenlenen rapor bedelleri götürü bedel tutarına dahildir.
-
- Bilgi için: Ali BATGA
 
 7- Geri gönderme merkezlerinde bulunan yabancıların merkeze geçici giriş çıkışlarında ya da merkezden sevk, sınır dışı edilme gibi kesin çıkış hallerinde veya kolluk kuvvetleri eşliğinde diğer sağlık kuruluşlarına götürüldüğü durumlarda düzenlenen darp cebir durumunu belirten rapor bedelleri götürü bedel tutarına dahildir.
 
@@ -210,7 +216,9 @@ EK-1/C İstisnai Sağlık Hizmetleri Listesinde yer alan işlem bedelleri protok
 
 Tahakkuk Kaydı (Raporlar Dahil):
 
-120.01.53.03 Geri Gönderme Merkezleri Hesabı……………………………….....Borç 600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...........………...Alacak
+120.01.53.03 Geri Gönderme Merkezleri Hesabı……………………………….....Borç
+
+600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...........………...Alacak
 
 D- AHISKA TÜRKLERİ
 
@@ -220,15 +228,11 @@ D- AHISKA TÜRKLERİ
 
 3- Sağlık hizmeti sunucuları tarafından, tedavi için başvuru aşamasında, acil hallerde ise acil halin sona ermesinden sonra kimlik tespiti yapılması ve söz konusu kişilerin İskanlı Göçmen Belgelerini ibraz etmeleri zorunludur.
 
- Bilgi için: Ali BATGA
-
 4- İskanlı Göçmen Belgesi bulunmayan kişiler sadece acil hal kapsamında sunulan sağlık hizmetlerinden ve halk sağlığını tehlikeye düşürebilecek bulaşıcı ve salgın hastalıklar ile birinci basamak sağlık hizmetlerinden Göç İdaresi Başkanlığının öngöreceği kanıtlayıcı belge doğrultusunda faydalanabilir.
 
 5- Bakanlık kornea nakli bilim kurulunca uygun görülen kornea nakil bedelleri, hastanın kendisince bulunmuş donörü olması ve etik kurul kararı ile uygun bulunması halinde canlı vericiden karaciğer, böbrek nakilleri ile donöre uygulanan işlemler, ailesinden verici bulunması kaydıyla, kemik iliği nakli tedavileri (otolog kemik iliği ve allojenik kemik iliği nakilleri dışındakiler ödenmez) götürü bedel tutarına dahil olup, bunlar dışında kalan organ nakil işlemleri protokol kapsamında olmadığından ödenmeyecektir.
 
-6- Özel prim gün sayısı şartı olan sağlık hizmetleri, yardımcı üreme yöntemi tedavileri, kök hücre vericisi kardeş doğmasına yönelik preimplantasyon genetik tanı ile sağlanan IVF tedavileri, sağlam çocuk doğmasına yönelik Preimplantasyon Genetik Tanı (PGT) ve IVF tedavisi, kaplıca tedavileri, yatarak tedavide kullanılan yurtdışı ilaçlar, ortodonti tedavileri, elektronik yüksek maliyetli cihazlar, yurtdışı tedavi ve tetkikleri, SUT eki
-
-EK-1/C İstisnai Sağlık Hizmetleri Listesinde yer alan işlem bedelleri protokol kapsamında olmadığından ödenmeyecektir.
+6- Özel prim gün sayısı şartı olan sağlık hizmetleri, yardımcı üreme yöntemi tedavileri, kök hücre vericisi kardeş doğmasına yönelik preimplantasyon genetik tanı ile sağlanan IVF tedavileri, sağlam çocuk doğmasına yönelik Preimplantasyon Genetik Tanı (PGT) ve IVF tedavisi, kaplıca tedavileri, yatarak tedavide kullanılan yurtdışı ilaçlar, ortodonti tedavileri, elektronik yüksek maliyetli cihazlar, yurtdışı tedavi ve tetkikleri, SUT eki EK-1/C İstisnai Sağlık Hizmetleri Listesinde yer alan işlem bedelleri protokol kapsamında olmadığından ödenmeyecektir.
 
 7- Yatarak tedavi gören hastaların tedavileri sırasında kullanılacak olan tıbbi malzeme ve ilaçlar (yurtdışından temin edilen ilaçlar hariç), sağlık hizmeti sunucusu tarafından temin edilecek olup, götürü bedel tutarına dahildir. Yine ayakta ve yatarak tedaviler sırasında yapılması gerekli görülen tetkik ve/veya tahlillerin tümü götürü bedel tutarına dahil olup sağlık hizmeti sunucusu tarafından yapılmalı veya hizmet alımı ile sağlanmalıdır.
 
@@ -256,9 +260,15 @@ EK-1/C İstisnai Sağlık Hizmetleri Listesinde yer alan işlem bedelleri protok
 
 Tahakkuk Kaydı:
 
-120.01.53.02 Ahıska Türkleri Hesabı……………………………….………....Borç Bilgi için: Ali BATGA 600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………...Alacak Ücretli Hasta Tahakkuk Kaydı:
+120.01.53.02 Ahıska Türkleri Hesabı……………………………….………....Borç
 
-120.11.02.09 Yurtdışı Gerçek Kişilerden Diğer Al. Hes.....................................Borç 601.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hes...................................................Alacak
+600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………...Alacak
+
+Ücretli Hasta Tahakkuk Kaydı:
+
+120.11.02.09 Yurtdışı Gerçek Kişilerden Diğer Al. Hes.....................................Borç
+
+601.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hes...................................................Alacak
 
 E- REFAKATSİZ ÇOCUKLAR
 
@@ -272,7 +282,9 @@ E- REFAKATSİZ ÇOCUKLAR
 
 Tahakkuk Kaydı (Raporlar Dahil):
 
-120.01.53.09 Diğer Göç İdaresi Başkanlığı Hesabı…………………………....Borç 600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………...Alacak
+120.01.53.09 Diğer Göç İdaresi Başkanlığı Hesabı…………………………....Borç
+
+600.01 Sağlık Hizmeti Gelirleri Hes. İlgili Alt Hesabı…………………...………...Alacak
 
 İlgi (a), (b), (c) ve (ç) kayıtlı yazıların yürürlükten kaldırılması, uygulamanın yukarıda yer alan açıklamalar doğrultusunda yürütülmesi amacı ile gerekli tedbirlerin alınması ve ilinizdeki ikinci ve üçüncü basamak tüm sağlık hizmet sunucularına (kamu, üniversite, vakıf üniversite hastaneleri, özel sağlık hizmet sunucuları) yazının tebliği hususunda;
 

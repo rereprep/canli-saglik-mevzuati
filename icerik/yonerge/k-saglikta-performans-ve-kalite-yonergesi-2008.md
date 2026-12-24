@@ -46,9 +46,23 @@ c) Müdürlük: İl Sağlık Müdürlüklerini,
 
 ç) Koordinatörlük: İl Performans ve Kalite Koordinatörlüklerini,
 
-d) Yönetmelik: 12/05/2006 tarih ve 26166 sayılı “Sağlık Bakanlığına Bağlı Sağlık Kurum ve Kuruluşlarında Görevli Personele Döner Sermaye Gelirlerinden Ek Ödeme Yapılmasına Dair Yönetmelik”i, (Değişik:30/03/2009-1954/2) e) Dönem: birinci ve ikinci dönemlerin her birini, (Değişik:30/03/2009-1954/2) f) 1. dönem: Ocak, Şubat, Mart, Nisan, Mayıs ve Haziran aylarını, (Değişik:30/03/2009-1954/2) g) 2. dönem: Temmuz, Ağustos, Eylül, Ekim, Kasım ve Aralık aylarını, (Mülga:30/03/2009 1954/2) ğ)
+d) Yönetmelik: 12/05/2006 tarih ve 26166 sayılı “Sağlık Bakanlığına Bağlı Sağlık Kurum ve Kuruluşlarında Görevli Personele Döner Sermaye Gelirlerinden Ek Ödeme Yapılmasına Dair Yönetmelik”i,
 
-h) Tabip: Kurum ve kuruluşlarda görevli uzman ve pratisyen tabipler ile diş tabiplerini, (Değişik:06/05/2009-2774/1) ı) Kurumsal performans katsayısı: Bu Yönerge usul ve esaslarına göre hesaplanan katsayıyı, (Ek:06/05/2009-2774/1) (i) Finansal Değerlendirme Katsayısı: Kurum ve kuruluşların aylık gelir-borç dengesinin hesaplanması suretiyle aylık kurumsal performans katsayısının hesaplanmasında kullanılan göstergeyi, (Ek:06/05/2009-2774/1) (j) Aylık Kurumsal performans Katsayısı: Finansal Değerlendirme Katsayısı dikkate alınarak her bir ay için ayrı olarak hesaplanan ve Yönetmelik çerçevesinde kurum ve kuruluşlarda dağıtılabilecek döner sermaye tutarının belirlenmesinde kullanılacak olan katsayıyı,
+(Değişik:30/03/2009-1954/2) e) Dönem: birinci ve ikinci dönemlerin her birini,
+
+(Değişik:30/03/2009-1954/2) f) 1. dönem: Ocak, Şubat, Mart, Nisan, Mayıs ve Haziran aylarını,
+
+(Değişik:30/03/2009-1954/2) g) 2. dönem: Temmuz, Ağustos, Eylül, Ekim, Kasım ve Aralık aylarını,
+
+(Mülga:30/03/2009 1954/2) ğ)
+
+h) Tabip: Kurum ve kuruluşlarda görevli uzman ve pratisyen tabipler ile diş tabiplerini,
+
+(Değişik:06/05/2009-2774/1) ı) Kurumsal performans katsayısı: Bu Yönerge usul ve esaslarına göre hesaplanan katsayıyı,
+
+(Ek:06/05/2009-2774/1) (i) Finansal Değerlendirme Katsayısı: Kurum ve kuruluşların aylık gelir-borç dengesinin hesaplanması suretiyle aylık kurumsal performans katsayısının hesaplanmasında kullanılan göstergeyi,
+
+(Ek:06/05/2009-2774/1) (j) Aylık Kurumsal performans Katsayısı: Finansal Değerlendirme Katsayısı dikkate alınarak her bir ay için ayrı olarak hesaplanan ve Yönetmelik çerçevesinde kurum ve kuruluşlarda dağıtılabilecek döner sermaye tutarının belirlenmesinde kullanılacak olan katsayıyı,
 
 k) Kurum: Bakanlığa bağlı ikinci ve üçüncü basamak sağlık kurumlarını,
 
@@ -56,7 +70,9 @@ l) Kuruluş: İl sağlık müdürlüğü bünyesindeki sağlık grup başkanlık
 
 m) Değerlendirici: Yönerge çerçevesinde kurumları hizmet kalite standartları çerçevesinde değerlendirmek ve Yönergede belirtilen diğer iş ve işlemler için Başkanlıkça görevlendirilen personeli,
 
-n) Hizmet Kalite Belgesi: Bakanlıkça belirlenecek usul ve esaslara göre Bakanlığa bağlı sağlık kurum ve kuruluşları ve diğer kamu, üniversite ve özel sağlık kurumlarına verilecek belgeyi, ifade eder.
+n) Hizmet Kalite Belgesi: Bakanlıkça belirlenecek usul ve esaslara göre Bakanlığa bağlı sağlık kurum ve kuruluşları ve diğer kamu, üniversite ve özel sağlık kurumlarına verilecek belgeyi,
+
+ifade eder.
 
 ### İKİNCİ BÖLÜM
 
@@ -106,9 +122,7 @@ h) Başkanlıkça görevlendirilecek Değerlendiricilere gerekli desteği sağla
 
 #### Kurum Performans ve Kalite Biriminin Görevleri
 
-**Madde 9 –** (1) Birim, performans ve kalite çalışmalarının karar ve yürütme organı olarak çalışır.
-
-Performans ve kalite birimi kurumun ihtiyaçları doğrultusunda çalışma usul ve esaslarına ilişkin prensipleri oluşturur. Kurumun ihtiyaçları doğrultusunda performans ve kalite geliştirme çalışmalarını yürütmek üzere çalışma grupları oluşturulabilir.
+**Madde 9 –** (1) Birim, performans ve kalite çalışmalarının karar ve yürütme organı olarak çalışır. Performans ve kalite birimi kurumun ihtiyaçları doğrultusunda çalışma usul ve esaslarına ilişkin prensipleri oluşturur. Kurumun ihtiyaçları doğrultusunda performans ve kalite geliştirme çalışmalarını yürütmek üzere çalışma grupları oluşturulabilir.
 
 (2) Performans ve kalite biriminin görevleri şunlardır:
 
@@ -136,11 +150,15 @@ h) Hizmet kalitesi standartları çerçevesindeki çalışmaları yürütmek,
 
 i) Çalışma grupları ve birimler tarafından hazırlanan performans ve kaliteye ilişkin dokümanları kontrol etmek ve yayımlamak,
 
-j) Performans ve kalite yönetimi çalışmaları konusunda koordinatörlük, diğer hastaneler ve kamu kuruluşlarıyla iletişim ve işbirliği yapmak, (Değişik: 30/03/2009-1954/5) k) Performansa dayalı ek ödeme verilerinin Bakanlıkça oluşturulan web tabanlı sistemlere zamanında ve tam olarak girilmesini sağlamak.
+j) Performans ve kalite yönetimi çalışmaları konusunda koordinatörlük, diğer hastaneler ve kamu kuruluşlarıyla iletişim ve işbirliği yapmak,
+
+(Değişik: 30/03/2009-1954/5) k) Performansa dayalı ek ödeme verilerinin Bakanlıkça oluşturulan web tabanlı sistemlere zamanında ve tam olarak girilmesini sağlamak.
 
 ### ÜÇÜNCÜ BÖLÜM
 
-#### Kurum Değerlendirme Kriterleri ve Katsayıları Muayeneye EriŞim Katsayısı
+Kurum Değerlendirme Kriterleri ve Katsayıları
+
+#### Muayeneye Erişim Katsayısı
 
 **Madde 10 –** (1) Muayeneye erişim katsayısı; kurumlarda poliklinik hizmetlerinde aktif olarak kullanılan ve her tabip için ayrı olarak tefriş edilmiş olan oda sayısı ile aktif kullanılan diş üniti sayısı toplamının, tabip sayısına bölünmesi suretiyle bulunur. Ağız ve diş sağlığı merkezlerinde oda sayısı hesaplamada kullanılmaz. Vardiya usulü hizmet verilen ağız ve diş sağlığı merkezlerinde vardiyada kullanılan diş ünitleri de hesaplamaya dahil edilir. Muayeneye erişim katsayısının hesaplanmasında tabip sayısına; klinik şef ve şef yardımcıları, asistanlar, anestezi, laboratuar, acil servis/poliklinik ve idari hizmetleri yürüten tabipler ile yoğun bakım, yenidoğan, yanık, diyaliz, kanser erken teşhis tarama ve eğitim merkezi gibi tıbbi bölümlerde sürekli çalışan tabipler ve temel tıp bilimleri uzmanları dahil edilmez.
 
@@ -152,9 +170,7 @@ j) Performans ve kalite yönetimi çalışmaları konusunda koordinatörlük, di
 
 #### Hizmet Kalite Katsayısı
 
-**Madde 11 –** (1) Koordinatörlük, her dönem ilde bulunan tüm kurumları (Entegre ilçe hastaneleri hariç) ilgili dönem sonuna kadar Hizmet Kalitesi Standartları çerçevesinde değerlendirmeye tabi tutarak
-
-(0) ile (1) arasında değişen hizmet kalite katsayısını tespit eder.
+**Madde 11 –** (1) Koordinatörlük, her dönem ilde bulunan tüm kurumları (Entegre ilçe hastaneleri hariç) ilgili dönem sonuna kadar Hizmet Kalitesi Standartları çerçevesinde değerlendirmeye tabi tutarak (0) ile (1) arasında değişen hizmet kalite katsayısını tespit eder.
 
 Hizmet kalite katsayısı aşağıdaki şekilde hesaplanır:
 
@@ -178,9 +194,13 @@ Hizmet Kalite Katsayısı: Verilen Toplam Puan/(Toplam Puan-Değerlendirme Dış
 
 Memnuniyet katsayısı aşağıdaki şekilde hesaplanır:
 
-Memnuniyet katsayısı = Ayaktan Hasta Memnuniyet Katsayısı + Yatan Hasta Memnuniyet Katsayısı Ayaktan Hasta Memnuniyet Katsayısı =(Anketlerden elde edilen puanların toplamı / Anket uygulanan kişi sayısı) X 0,50
+Memnuniyet katsayısı = Ayaktan Hasta Memnuniyet Katsayısı + Yatan Hasta Memnuniyet Katsayısı
 
-Yatan Hasta Memnuniyet Katsayısı =(Anketlerden elde edilen puanların toplamı / Anket uygulanan kişi sayısı) X 0,50 (Değişik:30/03/2009-1954/7) (3) Hastanelerde her dönem anket uygulanacak kişi sayısı her bir anket seti için 75’in altında olamaz. Ancak o dönem yatan hastanın bulunmadığı veya yatan hasta sayısının 75 hastanın altında olduğu kurumlarda sadece ayaktan hasta memnuniyet anketi uygulanır. Bu durumda; memnuniyet katsayısı şu şekilde hesaplanır:
+Ayaktan Hasta Memnuniyet Katsayısı =(Anketlerden elde edilen puanların toplamı / Anket uygulanan kişi sayısı) X 0,50
+
+Yatan Hasta Memnuniyet Katsayısı =(Anketlerden elde edilen puanların toplamı / Anket uygulanan kişi sayısı) X 0,50
+
+(Değişik:30/03/2009-1954/7) (3) Hastanelerde her dönem anket uygulanacak kişi sayısı her bir anket seti için 75’in altında olamaz. Ancak o dönem yatan hastanın bulunmadığı veya yatan hasta sayısının 75 hastanın altında olduğu kurumlarda sadece ayaktan hasta memnuniyet anketi uygulanır. Bu durumda; memnuniyet katsayısı şu şekilde hesaplanır:
 
 Memnuniyet katsayısı = Ayaktan Hasta Memnuniyet Katsayısı = (Anketlerden elde edilen puanların toplamı / Anket uygulanan kişi sayısı)
 
@@ -208,7 +228,9 @@ c) Kurum verimlilik katsayısı hesaplanmasına esas işlemler ilgili kurumları
 
 ### DÖRDÜNCÜ BÖLÜM
 
-#### KuruluŞ Kriter ve Katsayıları Muayeneye EriŞim Katsayısı
+Kuruluş Kriter ve Katsayıları
+
+#### Muayeneye Erişim Katsayısı
 
 **Madde 14 –** (1) Muayeneye erişim katsayısı, il genelinde bulunan kuruluşlardaki poliklinik hizmetlerinde aktif kullanılan ve her tabip için ayrı olarak tefriş edilmiş olan muayene oda sayısı ile aktif kullanılan diş üniti sayısı toplamının, tabip sayısına bölünmesi sonucu bulunur. Muayeneye erişim katsayısının hesaplanmasında tabip sayısına; sağlık müdürlüğü ve sağlık grup başkanlıklarında idari hizmetleri yürüten tabipler, 112 acil sağlık hizmetlerinde çalışan tabipler ile sürekli eğitim ve koruyucu sağlık hizmetlerinde görevli tabipler dahil edilmez.
 
@@ -234,13 +256,19 @@ c) İstasyon sayısı 6 ve üzerinde olan illerde bir önceki dönem vaka sayıs
 
 d) Aynı istasyonlar, ardışık iki dönemde değerlendirilmeye tabi tutulmaz. Ancak, değerlendirilecek başka istasyon bulunmadığı hallerde bu istasyonlar yeniden değerlendirilir.
 
-e) Değerlendirme dışı bırakılacak standartlar gerekçesi belirtilerek tutanak altına alınır. (Değişik:30/03/2009-1954/9) f) 112 Hizmet Kalite Katsayısı aşağıdaki şekilde hesaplanır;
+e) Değerlendirme dışı bırakılacak standartlar gerekçesi belirtilerek tutanak altına alınır.
+
+(Değişik:30/03/2009-1954/9) f) 112 Hizmet Kalite Katsayısı aşağıdaki şekilde hesaplanır;
 
 İstasyon Puanı = İstasyona Verilen Toplam Puan / (İstasyon Bölümünün Toplam Standart Puanı-Değerlendirme Dışı Puan Toplamı)
 
-İstasyon Ortalama Puanı = Her Bir İstasyon İçin Elde Edilen Puanların Toplamı / İstasyon
+İstasyon Ortalama Puanı = Her Bir İstasyon İçin Elde Edilen Puanların Toplamı / İstasyon Sayısı
 
-Sayısı Başhekimlik Puanı = Başhekimliğe Verilen Toplam Puan / ( Başhekimlik Bölümünün Toplam Standart Puanı -Değerlendirme Dışı Puan Toplamı) Komuta Kontrol Merkezi Puanı = Komuta Kontrol Merkezine Verilen Toplam Puan / (Komuta Kontrol Merkezi Bölümünün Toplam Standart Puanı -Değerlendirme Dışı Puan Toplamı) Birden fazla Komuta Kontrol Merkezi’nin olduğu illerde Komuta Kontrol Merkezlerinin tamamı değerlendirilerek hesaplamada komuta kontrol merkezlerinin aritmetik ortalama puanı dikkate alınır.
+Başhekimlik Puanı = Başhekimliğe Verilen Toplam Puan / ( Başhekimlik Bölümünün Toplam Standart Puanı -Değerlendirme Dışı Puan Toplamı)
+
+Komuta Kontrol Merkezi Puanı = Komuta Kontrol Merkezine Verilen Toplam Puan / (Komuta Kontrol Merkezi Bölümünün Toplam Standart Puanı -Değerlendirme Dışı Puan Toplamı)
+
+Birden fazla Komuta Kontrol Merkezi’nin olduğu illerde Komuta Kontrol Merkezlerinin tamamı değerlendirilerek hesaplamada komuta kontrol merkezlerinin aritmetik ortalama puanı dikkate alınır.
 
 112 Hizmet Kalite Katsayısı = (İstasyon Ortalama Puanı + Başhekimlik Puanı + Komuta Kontrol Merkezi Puanı) / 3 (2) 112 Hizmet Kalite katsayısının tespitine esas değerlendirmenin Başkanlıkça yapılması veya yaptırılması esastır. Başkanlık, kurumlarda bir sonraki dönemin ilk ayının 14 üncü günü sonuna kadar, 112 Hizmet Kalite katsayısının tespitine esas değerlendirme yapabilir.
 
@@ -260,29 +288,47 @@ Komisyon en geç (Değişik:30/03/2009-1954/10) ilk ayının son gününe kadar 
 
 #### Koruyucu Hizmet Katsayısı
 
-**Madde 17 –** (1) Koruyucu hizmet standartları içinde yer alan kriterler, kabul edilebilir değer ve diğer uygulama esasları çerçevesinde (0) ile (1) arasında değişen koruyucu hizmet katsayısı hesaplanır. (Ek:12/09/2008-3166/3) (2) Bu yönergenin 13 üncü maddesi uyarınca teşkil edilen komisyon en geç (Değişik:30/03/2009-1954/11) bir sonraki dönemin ilk ayının son gününe kadar koruyucu hizmet katsayısını tutanakla tespit eder.
+**Madde 17 –** (1) Koruyucu hizmet standartları içinde yer alan kriterler, kabul edilebilir değer ve diğer uygulama esasları çerçevesinde (0) ile (1) arasında değişen koruyucu hizmet katsayısı hesaplanır.
 
-BEşİNCİ BÖLÜM
+(Ek:12/09/2008-3166/3) (2) Bu yönergenin 13 üncü maddesi uyarınca teşkil edilen komisyon en geç (Değişik:30/03/2009-1954/11) bir sonraki dönemin ilk ayının son gününe kadar koruyucu hizmet katsayısını tutanakla tespit eder.
 
-#### Kurumsal Performans Katsayısı ve Diğer Hükümler Kurumsal Performans Katsayısı
+BEŞİNCİ BÖLÜM
 
-**Madde 18 –** (Değişik:12/09/2008-3166/4) (1) Kurumsal performans katsayısı kurum ve kuruluşlarda, en geç (Değişik:30/03/2009-1954/12) bir sonraki dönemin ilk ayının son gününe kadar kesinleştirilir. Kurumsal performans katsayısı, takip eden dönemde kurum ve kuruluşların Yönetmelik uyarınca dağıtılabilecek ek ödeme tutarının belirlenmesine esas teşkil eder.
+Kurumsal Performans Katsayısı ve Diğer Hükümler
+
+#### Kurumsal Performans Katsayısı
+
+**Madde 18 –** (Değişik:12/09/2008-3166/4) (1) Kurumsal performans katsayısı kurum ve kuruluşlarda, en geç (Değişik:30/03/2009-1954/12) bir sonraki dönemin ilk ayının son gününe kadar kesinleştirilir.
+
+Kurumsal performans katsayısı, takip eden dönemde kurum ve kuruluşların Yönetmelik uyarınca dağıtılabilecek ek ödeme tutarının belirlenmesine esas teşkil eder.
 
 (2) Kurumsal performans katsayısı aşağıdaki şekilde hesaplanır:
 
 (Değişik:30/03/2009-1954/12) a) Kurumlarda;
 
-Kurumsal performans katsayısı = [(Muayeneye Erişim Katsayısı + Hizmet Kalite Katsayısı + Memnuniyet Katsayısı + Kurum Verimlilik Katsayısı ) /4] (Değişik:30/03/2009-1954/12) b) Ağız ve diş sağlığı merkezlerinde (Diş hastaneleri dahil);
+Kurumsal performans katsayısı = [(Muayeneye Erişim Katsayısı + Hizmet Kalite Katsayısı + Memnuniyet Katsayısı + Kurum Verimlilik Katsayısı ) /4]
 
-Kurumsal performans katsayısı = [(Muayeneye Erişim Katsayısı + Hizmet Kalite Katsayısı + Memnuniyet katsayısı + Kurum verimlilik katsayısı) /4 ] (Değişik:30/03/2009-1954/12) c) 0–49 yataklı kurumlarda;
+(Değişik:30/03/2009-1954/12) b) Ağız ve diş sağlığı merkezlerinde (Diş hastaneleri dahil);
 
-kurumsal performans katsayısı = [(Muayeneye Erişim Katsayısı X 0,50) + (Hizmet Kalite Katsayısı X 0,10) + (Memnuniyet Katsayısı X 0,20) + (Kurum Verimlilik Katsayısı X 0,20) ] (Değişik:12/09/2008-3166/4) ç) Kuruluşlarda;
+Kurumsal performans katsayısı = [(Muayeneye Erişim Katsayısı + Hizmet Kalite Katsayısı + Memnuniyet katsayısı + Kurum verimlilik katsayısı) /4 ]
 
-Kurumsal performans katsayısı = (Muayeneye erişim katsayısı + 112 hizmet kalite katsayısı + Koruyucu hizmet katsayısı + 112 verimlilik katsayısı) / 4 (Ek:12/09/2008-3166/4) d) Aile hekimliği uygulanan kuruluşlarda;
+(Değişik:30/03/2009-1954/12) c) 0–49 yataklı kurumlarda;
 
-Kurumsal performans katsayısı = (112 hizmet kalite katsayısı + Koruyucu hizmet katsayısı + 112 verimlilik katsayısı) / 3 (Ek:30/03/2009-1954/12) Entegre ilçe hastanelerinde;
+kurumsal performans katsayısı = [(Muayeneye Erişim Katsayısı X 0,50) + (Hizmet Kalite Katsayısı X 0,10) + (Memnuniyet Katsayısı X 0,20) + (Kurum Verimlilik Katsayısı X 0,20) ]
 
-Kurumsal performans katsayısı = (Muayeneye erişim katsayısı / 1 (Ek:19/11/2008-4258/1) e) Entegre ilçe hastanelerinde (Aile Hekimliğine geçilen illerde);
+(Değişik:12/09/2008-3166/4) ç) Kuruluşlarda;
+
+Kurumsal performans katsayısı = (Muayeneye erişim katsayısı + 112 hizmet kalite katsayısı + Koruyucu hizmet katsayısı + 112 verimlilik katsayısı) / 4
+
+(Ek:12/09/2008-3166/4) d) Aile hekimliği uygulanan kuruluşlarda;
+
+Kurumsal performans katsayısı = (112 hizmet kalite katsayısı + Koruyucu hizmet katsayısı + 112 verimlilik katsayısı) / 3
+
+(Ek:30/03/2009-1954/12) Entegre ilçe hastanelerinde;
+
+Kurumsal performans katsayısı = (Muayeneye erişim katsayısı / 1
+
+(Ek:19/11/2008-4258/1) e) Entegre ilçe hastanelerinde (Aile Hekimliğine geçilen illerde);
 
 Kurumsal Performans Katsayısı = Muayeneye Erişim Katsayısı / 1
 
@@ -296,7 +342,9 @@ b) Hizmet niteliği Bakanlıkça değiştirilen hastanelerde (genel hastane iken
 
 (Ek:06/05/2009-2774/2) (5) Kurum ve kuruluşlarda bu maddenin ikinci fıkrası uyarınca her bir dönem için hesaplanan “kurumsal performans katsayısı” belirlendikten sonra hesaplanan katsayıdan, her bir ay için Yönergeye ekli Ek (13) “Finansal Değerlendirme Göstergesi” doğrultusunda tespit edilen “Finansal Değerlendirme Katsayısı” çıkarılmak suretiyle her ay için ayrı bir “Aylık Kurumsal Performans Katsayısı” hesaplanır. Aylık kurumsal performans katsayısı, kurum ve kuruluşların Yönetmelik uyarınca dağıtılabilecek ek ödeme tutarının belirlenmesinde kullanılır. Aylık Kurumsal Performans Katsayısı aşağıdaki şekilde hesaplanır:
 
-#### Aylık Kurumsal performans katsayısı = Kurumsal Performans Katsayısı – Finansal Değerlendirme Katsayısı Kayıtların Tutulması
+Aylık Kurumsal performans katsayısı = Kurumsal Performans Katsayısı – Finansal Değerlendirme Katsayısı
+
+#### Kayıtların Tutulması
 
 **Madde 19 –** (1) a) Bu Yönerge ile ilgili yapılan işlemler, kararlar, tutanaklar ve raporlar kurum veya kuruluş amiri tarafından onaylanarak bir dosyada kayıt altına alınır.
 

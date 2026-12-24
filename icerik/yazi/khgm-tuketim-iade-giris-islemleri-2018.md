@@ -43,8 +43,6 @@ Bu itibarla; Birim/Servis depolarında tüketilmek üzere talep edilmiş ancak h
 
 - MKYS Taşınır İşlem Fişi (TİF) düzenlenir ve Muhasebe Müdürlüğüne gönderilir..
 
-Tedarik Planlama, Stok ve Lojistik Yönetimi Dairesi Başkanlığı
-
 Konu ile ilgili uygulamaya esas hazırlanan kılavuz ekte sunulmuş olup; Bakanlığımıza bağlanan hastanelerinin bu doğrultuda işlem tesis etmeleri hususunda;
 
 Bilgilerinizi ve gereğini rica ederim.

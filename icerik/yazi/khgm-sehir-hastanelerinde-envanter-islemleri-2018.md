@@ -19,6 +19,8 @@ SAĞLIK BAKANLIĞI
 
 Kamu Hastaneleri Genel Müdürlüğü
 
+GÜNLÜDÜR
+
 Sayı : 80981279-809.05-E.990 13.09.2018
 
 Konu : Şehir Hastanelerinde Envanter İşlemleri
@@ -33,19 +35,17 @@ c) 17/05/2017 tarihli ve 75730711-719-89 sayılı yazı.
 
 Yapım işi tamamlanarak Sağlık Yatırımları Genel Müdürlüğü tarafından sözleşme ve eklerine göre İşletme Dönemindeki tüm iş ve işlemlerini yürütmek üzere sözleşme ve ekleri Genel Müdürlüğümüze devir edilerek Kamu Özel İşbirliği Modeli ile sağlık hizmet sunumuna başlayan sağlık tesislerimizde yüklenici tarafından temin edilen tıbbi ekipman ve mefruşat ile Kurumlarımızdan devir alınan taşınırlar kullanıma alınmıştır.
 
-Bilindiği üzere Kamu Özel İşbirliği Modeli ile hizmet sunumuna başlayan sağlık tesislerimizde kullanıma alınan varlıkların 8 Temmuz 2015 tarihli ve 29410 sayılı Resmi Gazetede yayınlanan Kamu Özel İşbirliği Uygulamalarının Muhasebe İşlemleri başlıklı Maliye Bakanlığı Muhasebat Genel Müdürlüğü Genel Tebliğine (Sıra No : 45) göre envanter kayıtları esastır. Kamu Özel İşbirliği Modeli ile hizmet sunumuna başlayan sağlık tesislerimizde sözleşme ve eklerine göre
+Bilindiği üzere Kamu Özel İşbirliği Modeli ile hizmet sunumuna başlayan sağlık tesislerimizde kullanıma alınan varlıkların 8 Temmuz 2015 tarihli ve 29410 sayılı Resmi Gazetede yayınlanan Kamu Özel İşbirliği Uygulamalarının Muhasebe İşlemleri başlıklı Maliye Bakanlığı Muhasebat Genel Müdürlüğü Genel Tebliğine (Sıra No : 45) göre envanter kayıtları esastır. Kamu Özel İşbirliği Modeli ile hizmet sunumuna başlayan sağlık tesislerimizde sözleşme ve eklerine göre Ek-13 (P1) ve Ek-14 (P2) varlıkları ile Genel Müdürlüğümüze bağlı sağlık tesisleri tarafından temin edilerek devir alınan taşınırların Malzeme Kaynakları Yönetim Sistemine (MKYS) kayıt işlemleri ilgili mevzuatları kapsamında yürütülecek gerekli işlem basamakları ve görev, sorumluluk dağılımları aşağıda detaylandırılmıştır.
 
-Ek-13 (P1) ve Ek-14 (P2) varlıkları ile Genel Müdürlüğümüze bağlı sağlık tesisleri tarafından temin edilerek devir alınan taşınırların Malzeme Kaynakları Yönetim Sistemine (MKYS) kayıt işlemleri ilgili mevzuatları kapsamında yürütülecek gerekli işlem basamakları ve görev, sorumluluk dağılımları aşağıda detaylandırılmıştır.
+Ek-13 (P1) varlıkların kayıtları
 
-Ek-13 (P1) varlıkların kayıtları Sözleşmelerin Ekipmanlar başlıklı Ek-13'te belirtilen Tıbbi Ekipmanlar ile Mefruşatın kayıt işlemleri, Kamu Özel İşbirliği Uygulamalarının Muhasebe İşlemleri başlıklı Maliye Bakanlığı Muhasebat Genel Müdürlüğü Genel Tebliğinin (Sıra No : 45) Yap-Kirala-Devret modelinde varlık ve yükümlülük kayıtları başlıklı 11. maddesine göre gerçekleştirilecektir. Buna göre Kamu Özel İşbirliği Modeli ile işletme dönemindeki sağlık tesislerinin tüm taraflarının (Firma, Müşavir Firma, İdare) gerçekleştirmesi gereken iş ve işlemler aşağıda açıklanmıştır.
+Sözleşmelerin Ekipmanlar başlıklı Ek-13'te belirtilen Tıbbi Ekipmanlar ile Mefruşatın kayıt işlemleri, Kamu Özel İşbirliği Uygulamalarının Muhasebe İşlemleri başlıklı Maliye Bakanlığı Muhasebat Genel Müdürlüğü Genel Tebliğinin (Sıra No : 45) Yap-Kirala-Devret modelinde varlık ve yükümlülük kayıtları başlıklı 11. maddesine göre gerçekleştirilecektir. Buna göre Kamu Özel İşbirliği Modeli ile işletme dönemindeki sağlık tesislerinin tüm taraflarının (Firma, Müşavir Firma, İdare) gerçekleştirmesi gereken iş ve işlemler aşağıda açıklanmıştır.
 
 1. İdare, nihai P1 listesinin muayene ve kabul tutanakları ile teslim aldığı Tıbbi Ekipman ve Mefruşat listesini ilişkilendirerek Firma ve Müşavir Firma ile müştereken imza altına alır.
 
 2. İdare, imza altına alınan nihai P1 listesindeki Tıbbi Ekipman ve Mefruşatın MKYS Malzeme İşlemleri Ekranı üzerinden veri girişi için gerekli idari (TİTUBB / ÜTS Barkodu, MKYS Tür - Tanım, Marka, Model, Seri No, Tedarikçi Bilgisi gibi) ve mali (birim fiyat, KDV oranı gibi) bilgileri sözleşmeye esas olarak Firma'dan yazılı olarak talep eder.
 
-3. İdare, imza altına alınan P1 listesindeki Tıbbi Ekipman ve Mefruşatın bahse konu tebliğin
-
-11. maddesinin birinci ve ikinci bendine esas gerçeğe uygun değerinin (birim fiyat) belirlenerek raporlanmasını Müşavir Firma'dan yazılı olarak talep eder.
+3. İdare, imza altına alınan P1 listesindeki Tıbbi Ekipman ve Mefruşatın bahse konu tebliğin 11. maddesinin birinci ve ikinci bendine esas gerçeğe uygun değerinin (birim fiyat) belirlenerek raporlanmasını Müşavir Firma'dan yazılı olarak talep eder.
 
 4. İdare, Müşavir Firma tarafından düzenlenecek Gerçeğe Uygun Değer Tespit Raporunu değerlendirerek müspet veya menfi olarak Müşavir Firmaya geri bildirimde bulunur. İdare gerek görmesi halinde Gerçeğe Uygun Değer Tespit Raporu üzerinde düzenleme gerçekleştirebilir.
 
@@ -57,7 +57,9 @@ Ek-13 (P1) varlıkların kayıtları Sözleşmelerin Ekipmanlar başlıklı Ek-1
 
 8. Taşınır Kayıt İşlemleri tamamlanan P1 listesinde yer alan varlıklar, Firma tarafından MKYS üzerinden üretilen tekil künye numarası üzerinde yer alacak şekilde etiketlenecektir. Etiket üzerinde taşınırın P1 listesinde yer aldığına yönelik belirleyici bir tanımlama bulunacaktır.
 
-Ek-14 (P2) varlıkların kayıtları Sözleşmelerin Hizmet Şartları başlıklı Ek-14'te belirtilen Tıbbi Destek Hizmetleri kapsamında alt yüklenici / alt alt yükleniciler aracılığı ile sağlık hizmet sunumunda işletmeye alınan biyomedikal nitelikli dayanıklı taşınırların kayıt işlemleri MKYS Dayanıklı Taşınır Hizmet Alım Ekranı üzerinden ilgi (b) yazıda belirtilen hususlara göre gerçekleştirilecektir. Buna göre Kamu Özel İşbirliği Modeli ile işletme dönemindeki sağlık tesisinin tüm taraflarının (Firma, Müşavir Firma, İdare) gerçekleştirmesi gereken iş ve işlemler aşağıda açıklanmıştır.
+Ek-14 (P2) varlıkların kayıtları
+
+Sözleşmelerin Hizmet Şartları başlıklı Ek-14'te belirtilen Tıbbi Destek Hizmetleri kapsamında alt yüklenici / alt alt yükleniciler aracılığı ile sağlık hizmet sunumunda işletmeye alınan biyomedikal nitelikli dayanıklı taşınırların kayıt işlemleri MKYS Dayanıklı Taşınır Hizmet Alım Ekranı üzerinden ilgi (b) yazıda belirtilen hususlara göre gerçekleştirilecektir. Buna göre Kamu Özel İşbirliği Modeli ile işletme dönemindeki sağlık tesisinin tüm taraflarının (Firma, Müşavir Firma, İdare) gerçekleştirmesi gereken iş ve işlemler aşağıda açıklanmıştır.
 
 1. İdare, nihai P2 listesi ile işletmeye almaya yönelik ilgili tutanaklarda belirtilen hizmet sunumunda kullanıma sunulan biyomedikal nitelikli dayanıklı taşınırların listesini ilişkilendirerek Firma ve Müşavir Firma ile müştereken imza altına alır.
 
@@ -65,7 +67,9 @@ Ek-14 (P2) varlıkların kayıtları Sözleşmelerin Hizmet Şartları başlıkl
 
 3. Taşınır Kayıt İşlemleri tamamlanan P2 listesinde yer alan varlıklar, Firma tarafından MKYS üzerinden üretilen tekil künye numarası üzerinde yer alacak şekilde etiketlenecektir. Etiket üzerinde taşınırın P2 listesinde yer aldığına yönelik belirleyici bir tanımlama bulunacaktır.
 
-Devir Alınan Dayanıklı Taşınırlar Edinim türünden bağımsız olarak (bağış, hibe, devir, satın alma gibi) Genel Müdürlük ve bağlı birimlerinin maliki olduğu ve işletme döneminde sağlık hizmet sunumunda kullanılmak üzere kullanıma alınan taşınırların varlık kayıtları Taşınır Mal Yönetmeliği'nde belirtilen usul ve esaslara uygun olarak gerçekleştirilecektir. Taşınır Kayıt İşlemleri tamamlanan varlıklar, Firma tarafından MKYS üzerinden üretilen tekil künye numarası üzerinde yer alacak şekilde etiketlenecektir.
+Devir Alınan Dayanıklı Taşınırlar
+
+Edinim türünden bağımsız olarak (bağış, hibe, devir, satın alma gibi) Genel Müdürlük ve bağlı birimlerinin maliki olduğu ve işletme döneminde sağlık hizmet sunumunda kullanılmak üzere kullanıma alınan taşınırların varlık kayıtları Taşınır Mal Yönetmeliği'nde belirtilen usul ve esaslara uygun olarak gerçekleştirilecektir. Taşınır Kayıt İşlemleri tamamlanan varlıklar, Firma tarafından MKYS üzerinden üretilen tekil künye numarası üzerinde yer alacak şekilde etiketlenecektir.
 
 Varlık kayıt işlemlerinin tamamlanmasını müteakip P1 ve P2 listelerinde yer alan biyomedikal nitelikli dayanıklı taşınırların klinik mühendislik hizmetleri kapsamında envanterin teknik künye bilgileri MKYS üzerinden tanımlanarak ilgili depo taşınır kayıt yetkilisi tarafından P1 varlıkları için zimmet işlemleri ve P2 varlıkları için sorumlu personel tanımlama işlemleri tamamlanacaktır.
 

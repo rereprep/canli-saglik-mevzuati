@@ -46,8 +46,8 @@ Gereği:
 
 81 İl Valiliğine (İl Sağlık Müdürlüğü)
 
-Yükseköğretim Kurulu Başkanlığı
-
 Bilgi:
 
 Türkiye Kamu Hastaneleri Kurumu
+
+Yükseköğretim Kurulu Başkanlığı

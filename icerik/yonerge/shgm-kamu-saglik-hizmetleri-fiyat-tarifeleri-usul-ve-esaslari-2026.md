@@ -29,7 +29,7 @@ KSHFT : Kamu Sağlık Hizmetleri Fiyat Tarifeleri
 
 SHFT : Sağlık Hizmetleri Fiyat Tarifesi (Ek-2)
 
-STFT : Sağlık Turizmi ve Turistin Sağlığı Kapsamında Sunulan Sağlık Hizmetleri Fiyat Listesi (Ek-2A) (Değişiklik 16.02.2026 tarih ve 304497667 sayılı Makam Olur’u)
+STFT : Sağlık Turizmi ve Turistin Sağlığı Kapsamında Sunulan Sağlık Hizmetleri Fiyat Listesi (Ek-2A) [belgede üstü çizilidir] (Değişiklik 16.02.2026 tarih ve 304497667 sayılı Makam Olur’u)
 
 SUT : Sağlık Uygulama Tebliği
 
@@ -73,15 +73,15 @@ a) Ayaktan tedavide hizmet başına faturalandırma uygulamasında, sağlık tes
 
 b) Hizmet başı fiyatlandırmada sağlık hizmeti sunumunda kullanılan/uygulanan ilaç ve tıbbi malzemeler ayrıca faturalandırılır.
 
-c) Hastanın aynı sağlık kurumuna ayaktan başvurduğu gün dâhil, 10 (on) gün içindeki aynı uzmanlık dalına ayaktan başvurularında; hastalardan tekrar muayene işlem bedeli alınmaz.
-
-Ancak muayene dışında yapılan işlemler, ilaçlar ve tıbbi malzemelere ait bedeller faturalandırılacaktır.
+c) Hastanın aynı sağlık kurumuna ayaktan başvurduğu gün dâhil, 10 (on) gün içindeki aynı uzmanlık dalına ayaktan başvurularında; hastalardan tekrar muayene işlem bedeli alınmaz. Ancak muayene dışında yapılan işlemler, ilaçlar ve tıbbi malzemelere ait bedeller faturalandırılacaktır.
 
 ç) Muayene sonrası aynı sağlık kurumunda randevu verilmek suretiyle ileri bir tarihte işlemlerin yapılması durumunda, ikinci defa muayene bedeli alınmaz.
 
 d) Aynı seansta birden fazla işlem yapıldığı durumlarda;
 
-d.1- Aynı kesiden yapılan işlemlerden fiyatı yüksek olan işlemin fiyatı tam, sonraki işlemlerin fiyatı ise her birinin %30'u alınarak, d.2- Ayrı kesiden yapılan işlemlerde fiyatı yüksek olan işlemin fiyatı tam, sonraki işlemlerin fiyatı ise her birinin %50'si alınarak, faturalandırılır.
+d.1- Aynı kesiden yapılan işlemlerden fiyatı yüksek olan işlemin fiyatı tam, sonraki işlemlerin fiyatı ise her birinin %30'u alınarak,
+
+d.2- Ayrı kesiden yapılan işlemlerde fiyatı yüksek olan işlemin fiyatı tam, sonraki işlemlerin fiyatı ise her birinin %50'si alınarak, faturalandırılır.
 
 d.3- İşlemler farklı uzmanlık dallarında yapılmışsa yüzdelik oranlar 25 puan artırılarak uygulanır.
 
@@ -269,7 +269,13 @@ a) Palyatif bakım tedavisi, Sağlık Bakanlığınca palyatif bakım merkezi ol
 
 b) Palyatif bakım tedavisi yalnızca palyatif bakım yatağında ve evde aşağıda belirtilen endikasyonlarda verilebilir.
 
-c) Palyatif bakım tedavisi aşağıdaki hizmetleri kapsamaktadır. c.1) Beslenmesi fiziksel ve psikolojik/nörolojik nedenlerle bozulup enteral, parenteral beslenme desteğine ihtiyaç duyanlar, c.2) Enfeksiyon, kas ve nörolojik hastalıklar nedeniyle solunumu bozulmuş olup, invaziv ve noninvaziv mekanik ventilasyon desteğine ihtiyacı olan hastalar, c.3) Enfekte yatak yarası açılan, ostomi bölgelerinde enfeksiyon, kaçak sorunları olan (trakeotomi, gastrostomi, ileostomi, kolostomi vs.), kateteri olup tıkanan, kırılan, giriş yeri enfeksiyonu olan ya da katetere bağlı fonksiyon bulguları bulunan (diyaliz kateteri, santral venöz kateteri, şant kateterleri, ağrı portu ve kateteri, perkütan plevral kateter, perkütan mesane kateteri) hastalarının tedavisi ve tıbbi sorunlarının giderilmesi,
+c) Palyatif bakım tedavisi aşağıdaki hizmetleri kapsamaktadır.
+
+c.1) Beslenmesi fiziksel ve psikolojik/nörolojik nedenlerle bozulup enteral, parenteral beslenme desteğine ihtiyaç duyanlar,
+
+c.2) Enfeksiyon, kas ve nörolojik hastalıklar nedeniyle solunumu bozulmuş olup, invaziv ve noninvaziv mekanik ventilasyon desteğine ihtiyacı olan hastalar,
+
+c.3) Enfekte yatak yarası açılan, ostomi bölgelerinde enfeksiyon, kaçak sorunları olan (trakeotomi, gastrostomi, ileostomi, kolostomi vs.), kateteri olup tıkanan, kırılan, giriş yeri enfeksiyonu olan ya da katetere bağlı fonksiyon bulguları bulunan (diyaliz kateteri, santral venöz kateteri, şant kateterleri, ağrı portu ve kateteri, perkütan plevral kateter, perkütan mesane kateteri) hastalarının tedavisi ve tıbbi sorunlarının giderilmesi,
 
 ç) Palyatif bakım tedavisi günde en fazla 1(bir) kez faturalandırılır. Basit tıbbi sarf malzemeleri dışında kullanılan tıbbi malzeme ve ilaçlar ayrıca fatura edilir.
 
@@ -293,13 +299,11 @@ g) Sağlık hizmet sunucuları bünyesinde yer alan ortez-protez merkezlerinde �
 
 ğ) (Değişiklik:03.05.2021 tarih ve 954 sayılı Makam Olur’u) Ayakta veya yatarak tedavi kapsamında kullanılan tüm ilaç ve malzemeler sağlık hizmet sunucusu tarafından temin edilir. Hastalara hiçbir şekilde dışardan ilaç, (Değişiklik:01.03.2022 tarih ve 383 sayılı Makam Olur’u) tıbbi cihaz veya malzeme aldırılamaz.
 
-8- 112 ACİL VE AMBULANS HİZMETLERİNİN FİYATLANDIRILMASI
+### 8- 112 ACİL VE AMBULANS HİZMETLERİNİN FİYATLANDIRILMASI
 
 a) 112 Acil ve Ambulans Hizmetleri SA Kodu ile başlayan işlemler üzerinden fatura edilir.
 
-b) 05.05.2005 tarih ve 25806 sayılı Resmi Gazetede yayımlanan 4736 Sayılı Kanunun 1 inci Maddesinin Birinci Fıkrası Hükmünden Muaf Tutulacakların Tespitine Dair 28/1/2002 Tarihli ve 2002/3654 Sayılı Kararnamenin Eki Kararda Değişiklik Yapılmasına İlişkin Karar ;
-
-“Madde 25- Hiçbir sosyal güvencesi olmayan vatandaşlarımız, acil hastalık ve/veya yaralanma hallerinde Sağlık Bakanlığına bağlı 112 Acil Sağlık Hizmetleri kapsamında verilen hastane öncesi acil tıbbi yardım ve ambulans hizmetleri ile şehir içi veya şehir dışındaki diğer bir sağlık kurum veya kuruluşuna ambulansla şevkinin gerektiği ilgili hekim tarafından tevsik edilen ve hasta nakli amacını taşıyan ambulans hizmetlerinden yararlanmada, 8/1/2002 tarihli ve 4736 sayılı Kanunun 1 inci maddesinin birinci fıkrası hükmünden muaftır” gereği sosyal güvencesi olmayan vatandaşlardan herhangi bir ad altında ücret talep edilmeyecektir.
+b) 05.05.2005 tarih ve 25806 sayılı Resmi Gazetede yayımlanan 4736 Sayılı Kanunun 1 inci Maddesinin Birinci Fıkrası Hükmünden Muaf Tutulacakların Tespitine Dair 28/1/2002 Tarihli ve 2002/3654 Sayılı Kararnamenin Eki Kararda Değişiklik Yapılmasına İlişkin Karar ; “Madde 25- Hiçbir sosyal güvencesi olmayan vatandaşlarımız, acil hastalık ve/veya yaralanma hallerinde Sağlık Bakanlığına bağlı 112 Acil Sağlık Hizmetleri kapsamında verilen hastane öncesi acil tıbbi yardım ve ambulans hizmetleri ile şehir içi veya şehir dışındaki diğer bir sağlık kurum veya kuruluşuna ambulansla şevkinin gerektiği ilgili hekim tarafından tevsik edilen ve hasta nakli amacını taşıyan ambulans hizmetlerinden yararlanmada, 8/1/2002 tarihli ve 4736 sayılı Kanunun 1 inci maddesinin birinci fıkrası hükmünden muaftır” gereği sosyal güvencesi olmayan vatandaşlardan herhangi bir ad altında ücret talep edilmeyecektir.
 
 c) Acil Sağlık Hizmetleri Yönetmeliğinin 37’nci maddesi gereği acil sağlık hizmeti kapsamında hastane öncesi ve hastaneler arası hasta nakil hizmetleri sırasında sunulan hizmetlerin bedeli, bağlı olduğu döner sermaye saymanlığı tarafından hastaların bağlı oldukları resmi veya özel sosyal güvenlik kuruluşlarına tahakkuk ettirilir ve tahsil edilir. Sosyal güvencesi olmayıp ödeme gücü olmayanlardan ücret talep edilmez.
 
@@ -313,19 +317,21 @@ f) “Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmel
 
 g) (Değişiklik 16.02.2026 tarih ve 304497667 sayılı Makam Olur’u) “Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik” kapsamındaki kişilere Sunulan 112 acil ve ambulans hizmetleri Tarife eki Ek-2 Sağlık Hizmetleri Fiyat Listesi işlem bedelleri %50 oranında arttırılarak faturalandırılır.
 
-g.1- Sağlık Turizmi ve Turistin Sağlığı Kapsamında Sunulacak Sağlık Hizmetlerinden İl Sağlık Müdürlüklerinin sunmuş oldukları 112 Ambulans Hizmetlerine ilişkin fatura hastanın bir hastaneye nakil edilmesi durumunda, İl Sağlık Müdürlüklerince hastane adına kesilecektir. Hastaneler de sağlık hizmeti sunulan kişiye yâda sigorta şirketine topluca fatura edecektir. Hastanenin fatura bedelini tahsil etmesi sonrasında tahsil edilen 112 Ambulans hizmet bedeli İl Sağlık Müdürlüklerine aktarılacaktır. 112 Ambulans ekibi hastaya uygulanan işlemlerin detaylı dökümünü vaka sırasında mutlaka hastaneye teslim edecektir. g.2- Hastanece fatura bedeli tahsil edilemediği durumlarda İl Sağlık Müdürlüklerine ödeme yapılmaz. Fatura bedelinin tahsil edilemediği durumlarda alacak takibi hastanenin bildirimi üzerine İl Sağlık Müdürlüklerince yürütülür.
+g.1- Sağlık Turizmi ve Turistin Sağlığı Kapsamında Sunulacak Sağlık Hizmetlerinden İl Sağlık Müdürlüklerinin sunmuş oldukları 112 Ambulans Hizmetlerine ilişkin fatura hastanın bir hastaneye nakil edilmesi durumunda, İl Sağlık Müdürlüklerince hastane adına kesilecektir. Hastaneler de sağlık hizmeti sunulan kişiye yâda sigorta şirketine topluca fatura edecektir. Hastanenin fatura bedelini tahsil etmesi sonrasında tahsil edilen 112 Ambulans hizmet bedeli İl Sağlık Müdürlüklerine aktarılacaktır. 112 Ambulans ekibi hastaya uygulanan işlemlerin detaylı dökümünü vaka sırasında mutlaka hastaneye teslim edecektir.
+
+g.2- Hastanece fatura bedeli tahsil edilemediği durumlarda İl Sağlık Müdürlüklerine ödeme yapılmaz. Fatura bedelinin tahsil edilemediği durumlarda alacak takibi hastanenin bildirimi üzerine İl Sağlık Müdürlüklerince yürütülür.
 
 g.3- Sağlık Turizmi ve Turistin Sağlığı Kapsamında Sunulacak Sağlık Hizmetleri kapsamında hastaya olay yerinde müdahale edilerek işlemin sonlandırılması halinde fatura tahsilatı İl Sağlık Müdürlüğünce yapılır.
 
-g.4- Sağlık Turizmi ve Turistin Sağlığı Kapsamında Sunulacak Sağlık Hizmetlerinde faturalar TL cinsinden düzenlenecek ve TL cinsinden tahsilat yapılacaktır. Ancak, fatura üzerinde gösterilecek TL’yi karşılayacak miktarda döviz ile de tahsilat gerçekleştirilebilir.
-
-İşletmelerin hesaplarında döviz bulundurmaları halinde gerek dövizi TL ye çevirirken gerek ise yıl sonunda yapacakları değerlemede o günkü Türkiye Cumhuriyet Merkez Bankası döviz alış kuru esas alınarak hesaplama yapılır.
+g.4- Sağlık Turizmi ve Turistin Sağlığı Kapsamında Sunulacak Sağlık Hizmetlerinde faturalar TL cinsinden düzenlenecek ve TL cinsinden tahsilat yapılacaktır. Ancak, fatura üzerinde gösterilecek TL’yi karşılayacak miktarda döviz ile de tahsilat gerçekleştirilebilir. İşletmelerin hesaplarında döviz bulundurmaları halinde gerek dövizi TL ye çevirirken gerek ise yıl sonunda yapacakları değerlemede o günkü Türkiye Cumhuriyet Merkez Bankası döviz alış kuru esas alınarak hesaplama yapılır.
 
 g.5- “Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik” kapsamında acil sağlık hizmetlerinden elde edilen gelir, hastaya ilk müdahale eden il sağlık müdürlüğü döner sermaye hesabına yatırılır.
 
 g.6- “Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik” kapsamındaki hastaların ambulans ile yurtdışından getirilmesi halinde ambulans nakil hizmet bedeli hastanın getirildiği ilin il sağlık müdürlüğü döner sermaye hesabına yatırılır.
 
-g.7- Hava ambulansı talepleri, yurtiçinde 112 acil komuta kontrol merkezi tarafından vaka nakil formu ve yurtdışındaki talepler Türkiye konsoloslukları aracılığıyla yapılır. g.8- (Değişiklik:01.03.2022 tarih ve 383 sayılı Makam Olur’u) Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik kapsamında olmayan yabancı uyruklu hastalara sunulan 112 Acil Sağlık Hizmetlerine ilişkin fatura tahsilatı İl Sağlık Müdürlüğünce yapılır.
+g.7- Hava ambulansı talepleri, yurtiçinde 112 acil komuta kontrol merkezi tarafından vaka nakil formu ve yurtdışındaki talepler Türkiye konsoloslukları aracılığıyla yapılır.
+
+g.8- (Değişiklik:01.03.2022 tarih ve 383 sayılı Makam Olur’u) Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik kapsamında olmayan yabancı uyruklu hastalara sunulan 112 Acil Sağlık Hizmetlerine ilişkin fatura tahsilatı İl Sağlık Müdürlüğünce yapılır.
 
 ### 9- ADLİ TIP HİZMETLERİNİN FİYATLANDIRILMASI
 
@@ -369,13 +375,13 @@ g) Adalet Bakanlığı’nın 03.02.2016 tarih ve 90951161/869-04/65-E.83477 say
 
 3308 sayılı Mesleki Eğitim Kanunun 3’üncü maddesinde, Mesleki ve Teknik Eğitim Okul ve Kurumları işyeri olarak değil bir eğitim-öğretim kurumu olarak ele alınmaktadır. Bu nedenle bu kurumlara öğrenci kayıtlarında gerekli olan raporlardan öğrenci belgesi veya ön kayıt neticesinde E-Devlet üzerinden alınan öğrenci belgelerinin ibrazı koşuluyla ücret tahsil edilmeyecektir.
 
-belge sahibinin T.C. kimlik numarası ve belge üzerindeki barkod numarası girilerek sağlık hizmet sunucusunca kayıt esnasında doğrulanacaktır.
+Belgeler e-Devlet kapısı internet sitesi üzerinde bulunan belge doğrulama sekmesinden, belge sahibinin T.C. kimlik numarası ve belge üzerindeki barkod numarası girilerek sağlık hizmet sunucusunca kayıt esnasında doğrulanacaktır.
 
 ğ.2- Gazilerin (sadece gazinin kendisi), şehit dul ve yetimlerin (şehidin eş ve çocukları) talep ettikleri her türlü sağlık raporlarından ücret talep edilmeyecektir.
 
-ğ.3- Engelliler tarafından talep edilen silah ruhsatı, ehliyet raporları ve ÖTV indirimli araç için gerekli raporlardan ücret talep edilecektir. ğ.4- Engelli sağlık kurulu raporu için başvuran kişilere “Engelli Sağlık Kurulu Raporu Ücretlendirmesi Bilgilendirme ve Onam Formunun (EK-5) imzalatılarak bilgilendirilecektir.
+ğ.3- Engelliler tarafından talep edilen silah ruhsatı, ehliyet raporları ve ÖTV indirimli araç için gerekli raporlardan ücret talep edilecektir.
 
-Engelli çıkmayanlardan (Engellilik oranı %1 dahi olsa engelli kabul edilecektir) rapor ücreti tahsil edilecektir.
+ğ.4- Engelli sağlık kurulu raporu için başvuran kişilere “Engelli Sağlık Kurulu Raporu Ücretlendirmesi Bilgilendirme ve Onam Formunun (EK-5) imzalatılarak bilgilendirilecektir. Engelli çıkmayanlardan (Engellilik oranı %1 dahi olsa engelli kabul edilecektir) rapor ücreti tahsil edilecektir.
 
 ğ.5- Kamu kurumlarının itirazı dışında engelli raporlarına kişi itirazı sonucu düzenlenecek hakem hastane raporlarından ücret tahsil edilecektir.
 
@@ -395,13 +401,15 @@ h.5- Emniyet Genel Müdürlüğü eğitim kurumlarına alınacak öğrenci adayl
 
 h.6- Emniyet hizmetleri sınıfı dışında Emniyet Genel Müdürlüğünce istihdam edilen kişilerin işe giriş raporlarından ücret talep edilecektir. Ancak bu kişilerin göreve başlamasından sonra talep edilen durum bildirir sağlık kurulu raporları için sevkli gelmek koşuluyla Bakanlığımıza bağlı sağlık hizmeti sunucularında ücret talep edilmeyecektir.
 
-h.7- Kamu kurum ve kuruluşlarınca ilgili mevzuatı gereğince görevde bulunan personel için talep edilen durum bildirir sağlık kurulu raporları için sevkli gelmek koşuluyla Bakanlığımıza bağlı sağlık hizmeti sunucularında ücret talep edilmeyecektir. Hizmet alımı amacıyla yapılan sözleşmeler gereğince yüklenici aracılığıyla çalıştırılanlar ise kamu personeli olarak değerlendirilemez. Bu kişilerden sağlık raporlarına yönelik işlemlerden ücret talep edilir. h.8- 6331 sayılı İş Sağlığı ve Güvenliği Kanunu çerçevesinde talep edilen sağlık hizmetleri (periyodik muayene, portör taraması ve bunlara yönelik tetkik, tahlil, görüntüleme hizmetleri) Kanun’un 15’ inci maddesi gereği işverence karşılanır. Bu hizmetlere yönelik mağduriyet oluşmaması için talep edilen hizmet bedellerinin işverence karşılanacağına dair sevk yazısı ile personelin sağlık hizmet sunucularına gönderilmesi gerekmektedir.
+h.7- Kamu kurum ve kuruluşlarınca ilgili mevzuatı gereğince görevde bulunan personel için talep edilen durum bildirir sağlık kurulu raporları için sevkli gelmek koşuluyla Bakanlığımıza bağlı sağlık hizmeti sunucularında ücret talep edilmeyecektir. Hizmet alımı amacıyla yapılan sözleşmeler gereğince yüklenici aracılığıyla çalıştırılanlar ise kamu personeli olarak değerlendirilemez. Bu kişilerden sağlık raporlarına yönelik işlemlerden ücret talep edilir.
+
+h.8- 6331 sayılı İş Sağlığı ve Güvenliği Kanunu çerçevesinde talep edilen sağlık hizmetleri (periyodik muayene, portör taraması ve bunlara yönelik tetkik, tahlil, görüntüleme hizmetleri) Kanun’un 15’ inci maddesi gereği işverence karşılanır. Bu hizmetlere yönelik mağduriyet oluşmaması için talep edilen hizmet bedellerinin işverence karşılanacağına dair sevk yazısı ile personelin sağlık hizmet sunucularına gönderilmesi gerekmektedir.
 
 ı) Sağlık hizmet sunucusunda sağlık kurulu raporuna esas olarak nihai karar verilebilmesi amacı ile kişiler laboratuvar ve görüntüleme veya konsültasyon için başka bir sağlık hizmet sunucusuna sevk edilebilir. Sevkin yapıldığı sağlık hizmet sunucusunda yapılan işlem bedelleri tahsil edilen paket fiyat içerisinde değerlendirilmek sureti ile raporu düzenleyecek sağlık hizmet sunucusu tarafından sevkin yapıldığı sağlık hizmet sunucusuna hizmet başı olarak ödenecek, kişilerden ayrıca bir ücret alınmayacaktır. Ücretsiz düzenlenecek sağlık raporları için talep edilen hizmetler için sevki yapan sağlık hizmet sunucusundan ücret talep edilemez.
 
 i) 5510 Sayılı Kanun’un Geçici 20’nci maddesi kapsamında yer alan banka ve sandık kapsamındaki iştirakçiler ile kamu ve özel hukuk tüzel kişilerinin mensuplarına yönelik ödeme amacı ile hak sahiplerinden talep ettikleri tedavi amaçlı ilaç, tıbbi malzeme ve işlem raporları muayenenin bir parçası olarak değerlendirilecek ayrıca rapor ücreti adı altında herhangi bir ücret talep edilmeyecektir.
 
-12- “ULUSLARARASI SAĞLIK TURİZMİ VE TURİSTİN SAĞLIĞI HAKKINDA YÖNETMELİK” KAPSAMINDAKİ KİŞİLERE SUNULAN SAĞLIK HİZMETLERİNİN FİYATLANDIRMA USUL VE ESASLARI
+### 12- “ULUSLARARASI SAĞLIK TURİZMİ VE TURİSTİN SAĞLIĞI HAKKINDA YÖNETMELİK” KAPSAMINDAKİ KİŞİLERE SUNULAN SAĞLIK HİZMETLERİNİN FİYATLANDIRMA USUL VE ESASLARI
 
 a) (Değişiklik: 16.02.2026 tarih ve 304497667 sayılı Makam Olur’u) Sağlık Hizmetleri Fiyat Tarifesi (EK-2)’de yer alan işlem fiyatları; kamu ve özel tüm sağlık hizmet sunucularında Uluslararası Sağlık Turizmi Ve Turistin Sağlığı Hakkında Yönetmelik kapsamındaki kişilere verilen sağlık hizmetleri için TABAN fiyattır.
 
@@ -425,9 +433,7 @@ h) Savaş, afet, açlık vb. olağanüstü durumlarda, Cumhurbaşkanlığı veya
 
 ı) Bakanlığımız, Türk İş birliği ve Koordinasyon Ajansı Başkanlığı (TİKA) veya Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı tarafından uygun görülen sivil toplum kuruluşları tarafından Balkanlardan ve Türk-i Cumhuriyetlerinden ülkemize tedavi amaçlı getirilen hastalara Sağlık Hizmetleri Fiyat Tarifesi (EK-2) hükümlerine göre işlem tesis edilir. (Değişiklik: 16.02.2026 tarih ve 304497667 sayılı Makam Olur’u) Bu kişilerin dosyasında ilgili kurumun sevk yazısı bulunmak zorundadır.
 
-i) Türk İş birliği ve Koordinasyon Ajansı Başkanlığı (TİKA) tarafından getirilen hastalara Sağlık Hizmetleri Fiyat Tarifesi (EK-2) hükümlerine göre işlem tesis edilir.
-
-(Değişiklik: 16.02.2026 tarih ve 304497667 sayılı Makam Olur’u) Bu kişilerin dosyasında ilgili kurumun sevk yazısı bulunmak zorundadır.
+i) Türk İş birliği ve Koordinasyon Ajansı Başkanlığı (TİKA) tarafından getirilen hastalara Sağlık Hizmetleri Fiyat Tarifesi (EK-2) hükümlerine göre işlem tesis edilir. (Değişiklik: 16.02.2026 tarih ve 304497667 sayılı Makam Olur’u) Bu kişilerin dosyasında ilgili kurumun sevk yazısı bulunmak zorundadır.
 
 j) Türkiye Cumhuriyeti’nin imzalamış olduğu ikili sosyal güvenlik anlaşmaları kapsamında Sosyal Güvenlik Kurumu sağlık yardımından faydalanan yurtdışı sigortalılara sunulan ve ilgili anlaşmalar uyarınca ödeme kapsamında olmayan sağlık hizmetleri Sağlık Hizmetleri Fiyat Tarifesi (EK-2) hükümlerine göre fiyatlandırılır.
 
@@ -447,11 +453,7 @@ p) (Değişiklik:16.12.2021 tarih ve 2336 sayılı Makam Olur’u) (Değişiklik
 
 r) Kuzey Kıbrıs Türk Cumhuriyeti vatandaşları 06.01.2000 tarih ve 23928 sayılı Resmi Gazetede yayımlanan Türkiye Cumhuriyeti Hükümeti ile Kuzey Kıbrıs Türk Cumhuriyeti Hükümeti Arasında Kuzey Kıbrıs Türk Cumhuriyeti Vatandaşlarına İlave Kolaylıklar Tanınmasına İlişkin Anlaşma ve Başbakanlığın 05.02.2001 tarih ve 2001/7 sayılı genelgeleriyle yayımlanan Kuzey Kıbrıs Türk Cumhuriyeti'nin Güçlendirilmesi Eylem Planıyla "Türk Soylu Yabancılar" kapsamından çıkarılarak, Türk vatandaşlarına tanınan ikamet, çalışma, mülk edinme gibi sosyal haklardan aynen yararlanma hakkına kavuşmuşlardır. Bu doğrultuda Kuzey Kıbrıs Türk Cumhuriyeti vatandaşlarına da Türk vatandaşları gibi (Genel Sağlık Sigortasından faydalanamayan kişiler) Sağlık Hizmetleri Fiyat Tarifesi (EK-2) uygulanacaktır.
 
-### 13- KEMİK İLİĞİ NAKİLLERİ VE TÜRKİYE KÖK HÜCRE
-
-KOORDİNASYON MERKEZİNCE (TÜRKÖK) SUNULAN SAĞLIK
-
-HİZMETLERİNİN FİYATLANDIRMASI
+### 13- KEMİK İLİĞİ NAKİLLERİ VE TÜRKİYE KÖK HÜCRE KOORDİNASYON MERKEZİNCE (TÜRKÖK) SUNULAN SAĞLIK HİZMETLERİNİN FİYATLANDIRMASI
 
 a) Türkiye Kök Hücre Merkezince sunulan hizmetler Tarife Eki EK-6 TÜRKÖK Yurt Dışı Fiyat Tarifesi’ ne göre faturalandırılır.
 
@@ -461,7 +463,9 @@ c) Türk vatandaşlarına kemik iliği/ kordon kanı temininde SP704951 kodlu Yu
 
 ç) Ülkemizde tedavi gören sağlık turizmi kapsamındaki kişilere kemik iliği/ kordon kanı temininde SP704952 kodlu Sağlık Turizmi hastalarına kemik iliği/PBSC temini işlem bedeli paket olarak fatura edilir. Bu bedele, sağlık turizmi fiyat kat sayısı uygulanmaz ve vericinin ileri testleri, sağlık kontrol masrafları, kemik iliği/kordon kanının toplanması, saklanması, alınan kemik iliği/kordon kanının yine Türkiye’deki bir nakil merkezine götürülmesi ve gerektiğinde vericinin ya da kemik iliği/kordon kanının taşınması için görevlendirilen kuryenin ulaşım ve konaklaması dâhildir.
 
-d) (Değişiklik:21.01.2021 tarih ve 133 sayılı Makam Olur’u) Ülkemizde Tedavi Gören Sağlık Turizmi Kapsamındaki Kişilere Kemik iliği/kordon kanı temin sürecinde, hastaya bağlı nedenlerle kök hücre toplanmasının ertelenmesi ya da iptali halinde, o aşamaya kadar yapılan işlemler SP705500, SP705510, SP705520, SP705530 kodlu işlem bedelleri üzerinden faturalandırılır. d.1- G-CSF Uygulama aşamasında işlemin ertelenmesi veya iptali halinde, SP705510 kodlu işlem bedeline SP705520 işlem bedeli ilave edilerek toplam tutar fatura edilir.
+d) (Değişiklik:21.01.2021 tarih ve 133 sayılı Makam Olur’u) Ülkemizde Tedavi Gören Sağlık Turizmi Kapsamındaki Kişilere Kemik iliği/kordon kanı temin sürecinde, hastaya bağlı nedenlerle kök hücre toplanmasının ertelenmesi ya da iptali halinde, o aşamaya kadar yapılan işlemler SP705500, SP705510, SP705520, SP705530 kodlu işlem bedelleri üzerinden faturalandırılır.
+
+d.1- G-CSF Uygulama aşamasında işlemin ertelenmesi veya iptali halinde, SP705510 kodlu işlem bedeline SP705520 işlem bedeli ilave edilerek toplam tutar fatura edilir.
 
 d.2- Hücresel ürün toplandıktan sonra işlemin ertelenmesi veya iptali halinde, SP705510 kodlu işlem bedeli, SP705520 işlem bedelinin beş günlük tutarı ve SP705530 kodlu işlem bedeli fatura edilir.
 

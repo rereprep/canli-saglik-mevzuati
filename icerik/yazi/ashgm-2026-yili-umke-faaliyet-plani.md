@@ -65,8 +65,70 @@ Bakan Yardımcısı
 
 Ek:
 
-1- 2026 Yılı UMKE Faaliyet Planı Uygulama Talimatı ile Eğitim ve Tatbikat Programı
+1- 2026 Yılı UMKE Faaliyet Planı Uygulama Talimatı İle Eğitim ve Tatbikat Programı
 
-2- Otuz bölgenin faaliyet planları, Sağlık Afet Planı Uygulama Talimatı ve 2026 Yılı Sağlık Afet Planı
+2- 1. Bölge Adana (Adana, Hatay, Osmaniye, Mersin)
+
+3- 2. Bölge Van (Van, Ağrı, Bitlis, Hakkari)
+
+4- 3. Bölge Afyonkarahisar (Afyonkarahisar, Isparta, Burdur)
+
+5- 4. Bölge Malatya (Malatya, Elazığ)
+
+6- 5. Bölge Samsun (Samsun, Çorum, Amasya, Ordu)
+
+7- 6. Bölge Ankara
+
+8- 7. Bölge Antalya
+
+9- 8. Bölge Sivas (Sivas, Tokat)
+
+10- 9. Bölge İstanbul
+
+11- 10. Bölge Balıkesir (Balıkesir, Çanakkale, Manisa)
+
+12- 11. Bölge Kayseri (Kayseri, Nevşehir, Niğde)
+
+13- 12. Bölge Bingöl (Bingöl, Muş)
+
+14- 13. Bölge Konya (Konya, Karaman, Aksaray)
+
+15- 14. Bölge Bolu (Bolu, Düzce, Zonguldak, Karabük, Bartın)
+
+16- 15. Bölge Trabzon (Trabzon, Giresun, Gümüşhane, Rize, Artvin)
+
+17- 16. Bölge Bursa
+
+18- 17. Bölge Kocaeli (Kocaeli, Sakarya, Düzce)
+
+19- 18. Bölge İzmir
+
+20- 19. Bölge Şanlıurfa (Şanlıurfa, Adıyaman)
+
+21- 20. Bölge Denizli (Denizli, Muğla, Aydın, Uşak)
+
+22- 21. Bölge Diyarbakır
+
+23- 22. Bölge Edirne (Edirne, Kırklareli, Tekirdağ)
+
+24- 23. Bölge Kastamonu (Kastamonu, Çankırı, Sinop)
+
+25- 24. Bölge Erzincan (Erzincan, Tunceli, Bayburt)
+
+26- 25. Bölge Erzurum
+
+27- 26. Bölge Eskişehir (Eskişehir, Bilecik, Kütahya)
+
+28- 27. Bölge Gaziantep (Gaziantep, Kahramanmaraş, Kilis)
+
+29- 28. Bölge Kırıkkale (Kırıkkale, Kırşehir, Yozgat)
+
+30- 29. Bölge Kars (Kars, Ardahan, Iğdır)
+
+31- 30. Bölge Mardin (Mardin, Batman, Siirt, Şırnak)
+
+32- Sağlık Afet Planı Uygulama Talimatı
+
+33- 2026 Yılı Sağlık Afet Planı
 
 Ek için resmî kaynağa bakınız.

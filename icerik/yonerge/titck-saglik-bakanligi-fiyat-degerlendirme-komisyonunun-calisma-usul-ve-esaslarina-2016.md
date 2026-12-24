@@ -48,15 +48,17 @@ e) Kurum: Türkiye İlaç ve Tıbbi Cihaz Kurumunu,
 
 f) Sekretarya: Komisyonun görev alanına giren konularda, sekretarya hizmetini yürüten ilgili Daire Başkanlığını,
 
-g) Tebliğ: Bakanlar Kurulu’nun 2015/7752 Kararına istinaden 11/12/2015 tarihli ve 29559 sayılı Resmî Gazete’de yayımlanan Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliği, ifade eder.
+g) Tebliğ: Bakanlar Kurulu’nun 2015/7752 Kararına istinaden 11/12/2015 tarihli ve 29559 sayılı Resmî Gazete’de yayımlanan Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliği,
+
+ifade eder.
 
 ### İKİNCİ BÖLÜM
 
-#### Kuruluş ve Görevler Komisyona Katılacak Temsilciler
+Kuruluş ve Görevler
 
-**MADDE 5 –** (1) Fiyat Değerlendirme Komisyonu; Sağlık Bakanlığının koordinatörlüğünde, Maliye Bakanlığından, Kalkınma Bakanlığından, Hazine Müsteşarlığından ve Sosyal Güvenlik Kurumundan imza yetkisini haiz birer temsilcinin katılımıyla 5 (beş) asil üyeden oluşur.
+#### Komisyona Katılacak Temsilciler
 
-Toplantılara, asil üyeler, asil üye ile aynı kurumdan olmak üzere teknik personel getirebilirler.
+**MADDE 5 –** (1) Fiyat Değerlendirme Komisyonu; Sağlık Bakanlığının koordinatörlüğünde, Maliye Bakanlığından, Kalkınma Bakanlığından, Hazine Müsteşarlığından ve Sosyal Güvenlik Kurumundan imza yetkisini haiz birer temsilcinin katılımıyla 5 (beş) asil üyeden oluşur. Toplantılara, asil üyeler, asil üye ile aynı kurumdan olmak üzere teknik personel getirebilirler.
 
 (2) Asil üye sayısının iki katı kadar imza yetkisini haiz yedek üyeler belirlenir. Herhangi bir nedenle görevinden ayrılan Komisyon üyelerinin yerine görevlendirilenler, sekretaryaya bildirilir. Komisyon asil üyelerinin toplantılara katılım sağlayamadığı durumlarda yedek üyeler toplantılara katılır. Üyeler ve teknik personel dışındaki kişiler toplantılara ancak davet edilmeleri halinde katılabilirler.
 

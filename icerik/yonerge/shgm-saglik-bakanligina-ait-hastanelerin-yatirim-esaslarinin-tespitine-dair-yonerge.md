@@ -42,11 +42,15 @@ b) Bakanlık: Sağlık Bakanlığı’nı,
 
 c) Hastane: Bakanlık veya üçüncü kişiler tarafından (hibe, kiralama, şartlı bağış yolları ile yapılacak devirler de dahil olmak üzere) Bakanlığa bağlı genel hastane ve özel dal hastanesi olarak faaliyet göstermek üzere kurulması ve yatırım programına alınması teklif edilen yataklı tedavi kurumlarını,
 
-d) Komisyon: Bakanlık nezdinde oluşturulan Yatırım Değerlendirme Komisyonu’nu, ifade eder.
+d) Komisyon: Bakanlık nezdinde oluşturulan Yatırım Değerlendirme Komisyonu’nu,
+
+ifade eder.
 
 ### İKİNCİ BÖLÜM
 
-#### Yatırım Değerlendirme Komisyonu Komisyon
+Yatırım Değerlendirme Komisyonu
+
+#### Komisyon
 
 **Madde 5 –** Hastane kurulmasına ilişkin yatırım faaliyetlerinin rasyonel kriterler çerçevesinde belirlenmesi ve yatırım tekliflerinin incelenmesi ve değerlendirilmesi ile ilgili görüş belirtmek üzere Bakanlık nezdinde bir değerlendirme komisyonu oluşturulur.
 
@@ -64,7 +68,9 @@ Komisyon’un sekreterya hizmetlerini Tedavi Hizmetleri Genel Müdürlüğü Yat
 
 ### ÜÇÜNCÜ BÖLÜM
 
-#### Yatırım Tekliflerinin İncelenmesi ve Değerlendirilmesi Genel esaslar
+Yatırım Tekliflerinin İncelenmesi ve Değerlendirilmesi
+
+#### Genel esaslar
 
 **Madde 7 –** Hastanelere ilişkin yatırımların yapılmasında ve hastane kurulmasında Kanun’un 3 üncü maddesine uygun olarak aşağıdaki genel esaslara uyulur:
 

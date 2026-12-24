@@ -29,7 +29,9 @@ DAĞITIM YERLERİNE
 
 Yayınlanan yönerge ile Tedarik Planlama, Stok ve Lojistik Yönetimi Daire Başkanlığına ait görevler "Kamu Hastaneleri Hizmetleri Başkanlığı Hizmet Birimleri" başlığının 4. maddesinde tanımlanmıştır.
 
-Belirtilen görevler kapsamında bulunan iş ve işlemlerin İl Sağlık Müdürlükleri ve bağlı sağlık tesislerinde yürütülmesi, gerekli koordinasyonun sağlanabilmesi amacıyla yeni teşkilat yapısına uygun olarak sorumluların görevlendirilmesi ihtiyacı oluşmuştur. Buna göre; İl Sağlık Müdürlükleri Kamu Hastaneleri Hizmetleri Başkanlığı bünyesinde bulunan Tedarik Planlama, Stok ve Lojistik Yönetimi Birimlerinde, ekte detaylandırılan görev ve sorumlulukları yerine getirmek amacıyla;
+Belirtilen görevler kapsamında bulunan iş ve işlemlerin İl Sağlık Müdürlükleri ve bağlı sağlık tesislerinde yürütülmesi, gerekli koordinasyonun sağlanabilmesi amacıyla yeni teşkilat yapısına uygun olarak sorumluların görevlendirilmesi ihtiyacı oluşmuştur.
+
+Buna göre; İl Sağlık Müdürlükleri Kamu Hastaneleri Hizmetleri Başkanlığı bünyesinde bulunan Tedarik Planlama, Stok ve Lojistik Yönetimi Birimlerinde, ekte detaylandırılan görev ve sorumlulukları yerine getirmek amacıyla;
 
 1. Hastane Eczacılığı Hizmetleri
 
@@ -39,7 +41,9 @@ Belirtilen görevler kapsamında bulunan iş ve işlemlerin İl Sağlık Müdür
 
 4. Biyomedikal Mühendislik Hizmetleri
 
-5. Taşınır İşlemleri Yönetimi olmak üzere; belirtilen niteliklerde uzman/sorumlu personelin usul ve esaslara uygun olarak 01.01.2020 tarihi mesai bitimine kadar görevlendirilmesi ve tarafımıza bildirilmesi hususunda;
+5. Taşınır İşlemleri Yönetimi
+
+olmak üzere; belirtilen niteliklerde uzman/sorumlu personelin usul ve esaslara uygun olarak 01.01.2020 tarihi mesai bitimine kadar görevlendirilmesi ve tarafımıza bildirilmesi hususunda;
 
 Gereğini bilgilerinize rica ederim.
 

@@ -42,7 +42,9 @@ d) Muvazaa: Eczacının sahip ve mesul müdürü olarak göründüğü eczaneyi 
 
 e) TEB: Türk Eczacıları Birliğini,
 
-f) Yönetmelik: 12.04.2014 tarihli ve 28970 sayılı Resmi Gazete' de yayımlanarak yürürlüğe giren Eczacılar ve Eczaneler Hakkında Yönetmeliği, ifade eder.
+f) Yönetmelik: 12.04.2014 tarihli ve 28970 sayılı Resmi Gazete' de yayımlanarak yürürlüğe giren Eczacılar ve Eczaneler Hakkında Yönetmeliği,
+
+ifade eder.
 
 #### Muvazaa Değerlendirme Komisyonunun teşekkülü
 
@@ -88,9 +90,7 @@ d) Dosya içeriğinde bulunan tüm bilgi ve belgelerin okunaklı şekilde olmas�
 
 (2) İl sağlık müdürlüğünce bir yıllık periyot içinde eczaneye üç farklı zamanda yapılacak denetimin her birinde eczane sahip ve mesul müdürü eczacının mazeretsiz olarak bulunmadığının tespiti muvazaaya karine teşkil eder. Eczacının söz konusu denetimlerden 24 saat sonra yapılan eksiklik denetimlerinde eczanede bulunduğu tespit edilse dahi muvazaa şüphesi devam eder. Bu eczacılar hakkında araştırmaların titizlikle yapılması gerekir.
 
-(3) Muvazaa araştırması Bu belge, başlatılmasına ilişkin güvenli elektronik kararın imza ile eczacı odasına bildirildiği tarihten imzalanmıştır.
-
-itibaren en geç doksan gün içinde eczacı odası yetkililerince somut bilgi ve belgelere dayanılarak hazırlanan, kanaati de içeren muvazaa değerlendirme raporu, temin edilen tüm bilgi ve belgelerle birlikte il sağlık müdürlüğüne gönderilir.
+(3) Muvazaa araştırması başlatılmasına ilişkin kararın eczacı odasına bildirildiği tarihten itibaren en geç doksan gün içinde eczacı odası yetkililerince somut bilgi ve belgelere dayanılarak hazırlanan, kanaati de içeren muvazaa değerlendirme raporu, temin edilen tüm bilgi ve belgelerle birlikte il sağlık müdürlüğüne gönderilir.
 
 (4) İl sağlık müdürlüğü yetkililerince; muvazaa konusunda eczacı odasınca düzenlenen muvazaa değerlendirme raporunun verildiği tarihten veya en geç üçüncü fıkrada belirtilen doksan günlük sürenin bitiminden itibaren on beş gün içinde eczacı odasının muvazaa değerlendirme raporu ile eki bilgi, belgeler ve il sağlık müdürlüğü incelemeleri ile elde edilen bilgi, belgeler değerlendirilerek karar verilir. İl sağlık müdürlüğünce verilecek kararın somut bilgi ve belgelerle gerekçelendirilmesi esastır.
 

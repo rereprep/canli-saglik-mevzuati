@@ -49,6 +49,42 @@ Devlet Malzeme Ofisi Genel Müdürlüğü
 
 Kamu Hastaneleri Genel Müdürlüğü
 
+T.C.
+
+SAĞLIK BAKANLIĞI
+
+Müsteşarlık
+
+Sayı : 39608046-929-88351 28.12.2017
+
+Konu : Sağlık Bakanlığı - Devlet Malzeme Ofisi Tedarik İşbirliği Protokolü
+
+DAĞITIM YERLERİNE
+
+Bakanlığımız ve Maliye Bakanlığı arasında 22.12.2017 tarihinde “Sağlık Bakanlığı İle Devlet Malzeme Ofisi Genel Müdürlüğü Tedarik İşbirliği Protokolü” imzalanmıştır.
+
+Söz konusu Protokol kapsamındaki iş ve işlemler Kamu Hastaneleri Genel Müdürlüğü koordinasyonunda Strateji Geliştirme Başkanlığı ile yürütülmesi, konunun hassasiyet ve titizlikle takip edilmesi hususunda;
+
+Bilgilerinizi ve gereğini rica ederim.
+
+Prof. Dr. Eyüp GÜMÜŞ
+
+Müsteşar
+
+Dağıtım:
+
+Gereği:
+
+Strateji Geliştirme Başkanlığı
+
+Kamu Hastaneleri Genel Müdürlüğü
+
+Bilgi:
+
+Devlet Malzeme Ofisi Genel Müdürlüğü
+
+Ek: Protokol ve ekleri (7 sayfa)
+
 ### SAĞLIK BAKANLIĞI İLE DEVLET MALZEME OFİSİ GENEL MÜDÜRLÜĞÜ TEDARİK İŞBİRLİĞİ PROTOKOLÜ
 
 #### Amaç
