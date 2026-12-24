@@ -732,7 +732,14 @@
   "son_degisiklik": "2026-11-26"
  },
  "k-sosyal-sigortalar-ve-genel-saglik-sigortasi-kanunu": {
-  "son_degisiklik": "2026-12-10"
+  "son_degisiklik": "2026-12-10",
+  "not": "Uygulama bağlantıları (24.12.2026 / 33470): 12142 sayılı Karar, 5510 md. 60/1-a(2) veya (g) kapsamında olup md. 67 koşulları nedeniyle sağlık hizmeti alamayan Türk vatandaşları ve bakmakla yükümlü oldukları kişilerin Sağlık Bakanlığı tesisleri ile devlet üniversitesi hastanelerinde yararlandığı 2002/3654 sayılı Kararın geçici 77. maddesindeki muafiyeti 31.12.2027’ye kadar uzatır; 01.01.2027’de yürürlüğe girer. 12145 sayılı Karar, imalat sektöründe işveren prim indirimine ilişkin 5510 geçici md. 108’in uygulanma süresini 31.12.2027’ye kadar uzatır. Bu kararlar 5510 sayılı Kanunun metnini değiştirmez.",
+  "ek_kaynaklar": [
+   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm",
+   "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/KanunMetni/b29d6a9b-9f3e-46ea-9fba-ac5df00efbd7.htm",
+   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-14.pdf",
+   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-17.pdf"
+  ]
  },
  "hsgm-990-misafir-anne-programi": {
   "ayri": true

@@ -10,6 +10,8 @@ konu: "Yataklı tedavi kurumlarının organizasyonu, yönetimi ve sağlık hizme
 etiketler: ["yatakli tedavi", "hastane isletme", "nobet", "gorev tanimlari"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=85319&MevzuatTur=3&MevzuatTertip=5"
+son_degisiklik: "2026-12-24"
+not: "12147 sayılı Kararın eki Yönetmeliğin 3. maddesiyle kıyafet görselleri ve Ek No: 17 (Form No: 68), Ek-18 (Form No: 69), Ek No: 19 (Form No: 70) ve Ek No: 52 (Form No: 111) yürürlükten kaldırıldı."
 durum: "yürürlükte"
 ---
 
@@ -1817,95 +1819,7 @@ Doğum odasında kendisine düşen kayıtları yapar, evrakları düzenler doğu
 
 **C – Kıyafet:**
 
-**Madde 189 –** Kurumun kadrosunda bulunan tüm personel, hizmet süresinde aşağıdaki hükümlere uygun olarak giyinir.
-
-1) Tabipler, Diştabibleri, Eczacılar beyaz patiska veya ketenden önden tek sıra dört düğmeli, açık devrik yakalı, arkası yırtmaçlı ve kemerli bir gömlek giyerler.
-
-Gömleğin iki yan, bir göğüs cebi vardır. Bu göğüs cebi üzerine adı ve soyadı kırmızı iplikle işlenir. Gömlek boyu diz kapağının 5 cm altındadır.
-
-2) **(Değişik: 1/4/2005-2005/8720 K.)** Başhemşire ve muavinleri; kıyafetleri lacivert renkli, alpaka yada terilen kumaştan, tunik ve astarlı pantolon veya etek tarzındadır. Ayakkabıları; anatomik, terletmeyen ayakkabı veya terlik olmalıdır.
-
-3) **(Değişik: 1/4/2005-2005/8720 K.)** Hemşire; formaları alpaka yada terilen kumaştan, tunik ve astarlı pantolon veya etek tarzında, başhemşirenin belirlediği renktedir. Çalışılan alanın özelliğine göre anatomik, terletmeyen, ayakkabı veya terlik giyilir. Hizmet verilen yerlerin özelliğine göre farklı renklerde forma giyilebilir.
-
-4 – Hemşire Yardımcısı:
-
-Hemşire Yardımcısının forması, hemşire formasının aynısı olup, etek ceket şeklindedir.
-
-Kepin kalkan kısmının arka kenarından 1 cm. mesafede kalkan boyunca ve 1 cm. genişliğinde mavi kordela bulunur.
-
-Ayakkabı ve çorap hemşireninki gibidir.
-
-5 – **(Değişik: 1/4/2005-2005/8720 K.)** Ebelerin kıyafeti de hemşirenin kıyafetinin aynısıdır.
-
-6 – Bayan Tıbbi Teknisyenler:
-
-(Laboratuvar, röntgen, sağlık tedavi, eczacı, diş, narkoz, ameliyathane ve diğer tıbbi teknisyenlerle Sosyal Hizmetler ve Diyetisyenler.)
-
-Sağ göğüs cepli, beyaz poplinden sol yandan düğmeli kısa kollu bir buluz ile mavi ketenden düz bir etek giyerler. Etek boyu diz kapağının 10 cm. altındadır.
-
-Ayakkabı ve çorap hemşireninki gibidir.
-
-Kep giymezler.
-
-7 – Erkek Tıbbi Teknisyen:
-
-(Laboratuvar, röntgen, sağlık tedavi, eczacı, diş, narkoz, ameliyathane ve diğer tıbbi teknisyenlerle Sosyal Hizmetler ve Diyetisyenler.)
-
-Erkek tıbbi teknisyenler, beyaz patiskadan, kapalı ve dik yakalı önden beş düğmeli uzun bir gömlek giyerler. Bu gömleğin ön ve arkası 2 şer parçadan yapılmış olup, uzun kolludur. Sol göğüs ve yanlarda cepleri vardır. Gömlek boyu diz kapağının 15 cm. altındadır.
-
-8 – Kadın müstahdem ve terzi:
-
-Gri patiskadan bebe yakalı önden aşağıya kadar düğmeli uzun ve arkaları kemerli, iki yan bir sol göğüs cebi bulunan gömlek giyerler.
-
-Gömlek boyu diz kapağının 10 cm. altındadır.
-
-Bone: Önden 4 parmak kıvrılıp bastırılmış, arkası daha ince kıvrılarak lastik geçirilmiş ve saçları önden tamamen, arkadan kısmen içine alan gri patiskadan olacaktır.
-
-9 – Erkek Müstahdem ve terzi:
-
-Gri Patiskadan dik yakalı aşağıya kadar önden düğmeli uzun ve arkadan kemerli iki yan, bir sol göğüs cebi bulunan gömlek giyerler. Gömlek boyu diz kapağının 15 cm. altındadır.
-
-Bundan başka gömlek renğine uygun koyu bir kumaş pantolon giyerler.
-
-Kadın ve Erkek Müstahdemler: Vazife esnasında altı lastik veya plastik siyah ayakkabı giyerler.
-
-10 – Berberler:
-
-Beyaz patiskadan, açık devrik yakalı iki yan ve bir göğüs cebi bulunan önden düğmeli arkadan kemerli ceket giyerler.
-
-11 – Ameliyathane kıyafeti:
-
-Kadın tabip ile yardımcı kadın personel, yeşil veya mavi renkli keten veya bezden (V) yakalı kısa kollu, beli arkadan bağlanan kuşaklı gömlek giyer.
-
-Erkek tabip ile personel aynı renkten (V) yaka kısa kollu ceket ile pantolon giyer.
-
-12 – İdari ve mali personel (Erkek memurlar):
-
-Mesai saatleri içinde gri renkli ketenden, açık devrik yakalı iki yan ve bir göğüs cebi bulunan önden düğmeli arkası kemerli ceket giyerler.
-
-İmamlar da aynı kıyafeti giyer.
-
-13 – İdari ve mali (Kadın memurlar):
-
-Aynı erkek memurların kumaşından açık devrik yakalı önden aşağı kadar 7 cm. ara ile dikilmiş düğmelerle iliklenen bir gömlek giyerler. Gömleğin solda bir göğüs cebi iki yandan gizli cepleri vardır. Gömlek ön ve arkada dörder parçadan müteşekkildir. Gömlek boyu diz kapağının 10 cm. altındadır.
-
-14 – Teknik Personel:
-
-a)Baş Teknisyen:
-
-Koyu mavi patiska veya ketenden, önden tek sıra düğmeli, açık devrik yakalı arkası yırtmaçlı ve kemerli, iki yan, bir göğüs cebi (solda) bulunan uzun gömlek giyerler.(Gömlek boyu diz kapağının 10.cm. altındadır.)
-
-b) Teknisyen ve yardımcıları, makinist, demirci, elektrikçi, marangoz, boyacı, bahçıvan, vs.: Koyu mavi renkli tulum giyerler.
-
-15 – Aşçıbaşı:
-
-Koyu gri devrik yakalı önden düğmeli, yanlarda üstten cepli kısa ceket ve düz pantolon üzerine beyaz Amerikan bezinden yapılmış askılı önlük giyer.
-
-Başlık: Başa geçen bir çember kısım ile üzerinden yüksek, büzgülü ve kabarık aşçıbaşı başlığı giyer.
-
-16 – Aşçı yamağının kıyafeti aşçıbaşınınkinin aynı olup, yanlız başlığı takke şeklindedir.
-
-17 – Şoför, kapıcı ve dış işlerde çalışan hizmetlilere verilecek kıyafetin şekli ve rengi kendi işlerine uygun renk ve nitelikte olur.
+**Madde 189 –** (Değişik:RG-24/12/2026-33470-CK-12147/1 md.) Kurumun kadrosunda bulunan personelin hizmet sunumu esnasında giyeceği kıyafetlerin türü, modeli, rengi ve bunlara ilişkin usul ve esaslar; ünvan, hizmetin ve görevin niteliği, çalışma ortamının özellikleri, enfeksiyon kontrolü ile iş sağlığı ve güvenliği kuralları gözetilerek Sağlık Bakanlığınca belirlenir.
 
 **D – Lojmanlarda Oturma Koşulları:**
 
@@ -1929,9 +1843,7 @@ Kurum içinde hiç bir suretle alkollü içki kullanılmaz ve bulundurulmaz.
 
 ### HASTA HAKLARI UYGULAMASI:
 
-**Ek Madde 1 –** (Ek: 1/4/2005-2005/8720 K.) Sağlık kurumlarında, hasta hakları ihlalleri ile bunlara bağlı olarak ortaya çıkan sorunların önlenmesi, hasta hakları konusunda hasta ve personelin eğitilmesi, gerektiğinde hukuki korunma yollarının fiilen kullanılabilmesi için hasta haklarına dair uygulamaları yürütmek üzere hasta hakları birimleri ile hasta hakları kurulları oluşturulur.
-
-Bu birimlerin ve kurulların işleyişi Sağlık Bakanlığınca çıkarılacak bir Yönerge ile belirlenir.
+**Ek Madde 1 –** (Mülga:RG-24/12/2026-33470-CK-12147/2 md.)
 
 **H – Yürürlük ve Yürütme Hükümleri:**
 
@@ -2935,13 +2847,17 @@ Sorumlu Saymanı
 
 Form No : 85
 
-| 10/09/1982 TARİH VE 8/5319 SAYILI BAKANLAR KURULU KARARI İLE YÜRÜRLÜĞE KONULAN YÖNETMELİĞE EK VE DEĞİŞİKLİK GETİREN YÖNETMELİKLERİN YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTEREN ÇİZELGE |
-| Ek ve Değişiklik Getiren Yönetmeliği Yürürlüğe Koyan Kararnamenin |
-| Tarihi | Numarası | Değiştirilen Maddeler | Yürürlüğe Giriş Tarihi |
-| 1/4/2005 17/3/2006 5/2/2007 | 2005/8720 2006/10224 2007/11620 | 2, 3, 5, 8, 10, 12, 14, 16, 18, 22, 29, 30, 32, 38, 51, 55, 56, 57, 58, 59, 73, 86, 88, 100, 106/A, 110, 146/A, 147, 177, 189, 192 ve Ek Madde 1 22 Madde 147, 148 | 5/5/2005 6/4/2006 20/2/2007 |
-| Ek ve Değişiklik Getiren Yönetmeliği Yürürlüğe Koyan Cumhurbaşkanı Kararının |
-| Tarihi | Numarası | Değiştirilen Maddeler | Yürürlüğe Giriş Tarihi |
-| 18/12/2018 | 477 | 89 | 19/12/2018 |
+## DEĞİŞİKLİK LİSTESİ
+
+| Resmî Gazete tarihi | Resmî Gazete sayısı | Değişen maddeler |
+|---|---|---|
+| 13.01.1983 | 17927 (Mükerrer) | İlk yayım |
+| 05.05.2005 | 25806 | 2, 3, 5, 8, 10, 12, 14, 16, 18, 22, 29, 30, 32, 38, 51, 55, 56, 57, 58, 59, 73, 86, 88, 100, 106/A, 110, 146/A, 147, 177, 189, 192 ve Ek Madde 1 |
+| 06.04.2006 | 26131 | 22 |
+| 20.02.2007 | 26440 | 147, 148 |
+| 19.12.2018 | 30630 | 89 |
+| 24.10.2026 | 33410 | 22–29 (mülga) |
+| 24.12.2026 | [33470](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-19.pdf) | 189; Ek Madde 1, kıyafet görselleri ve Ek No: 17, 18, 19, 52 (mülga) |
 
 <small>[1] <i>Bu madde başlığı “SAĞLIK HİZMETLERİ:” iken, 1/4/2005 tarihli ve 2005/8720 sayılı Bakanlar Kurulu Kararının eki Yönetmeliğin 3 üncü maddesiyle metne işlendiği şekilde değiştirilmiştir.</i></small>
 
