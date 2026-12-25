@@ -709,3 +709,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-24 / SUT: 12.12.2026/33458 sayılı değişiklik tebliğinin md. 35’ine göre YZ özetindeki yürürlük tarihleri düzeltildi; 01.01.2027’ye bırakılan 1.4, 2.2 ve ek değişiklikleri ayrıştırıldı. Tebliğ metni ve iki tarihli 1.4 bloğu değişmedi. SGK’nın indirilebilir ekleri içeren duyurusu künyeye bağlandı.
 
 - 2026-12-25 / RG 33470: Yataklı Tedavi Kurumları İşletme Yönetmeliğinin form dizininde yalnız 68, 69, 70 ve 111 numaralı formlar 24.12.2026’da mülga olarak işaretlendi. Ek Madde 1 yanına Hasta Hakları Yönetmeliği md. 42/B–42/C bağlantısı eklendi. Yönetmelik metni, tarih ve Form 109–110 değişmedi.
+
+- 2026-12-26 / RG 33472: İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ (11 madde ve Geçici Madde 1) resmî HTML’den eklendi. Ek-1 sertifika örneği ve Ek-2 eğitim modülleri resmî iki sayfalık PDF’ye ayrı ayrı bağlandı. YZ özeti ve ilk yayım künyesi eklendi; 25–26 Aralık mükerrer arşiv adresleri 404.
