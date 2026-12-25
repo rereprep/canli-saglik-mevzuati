@@ -707,3 +707,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-24 (2): Ekleri sitede olmayan 250 kadar yazı, genelge, protokol ve yönergeye kaynağa giden bağlantı kondu (kural AGENTS.md'de). Yönetmelik ve tebliğlerdeki bağlantısız 87 "tıklayınız" satırı gerçek ek dosyasına bağlandı; adresi değiştiği için açılmayan 31 tebliğ eki bağlantısı düzeltildi. 1999/4 Sakız Tebliği RG 23765 s. 16-17 görüntüsüyle karşılaştırıldı.
 
 - 2026-12-24 / SUT: 12.12.2026/33458 sayılı değişiklik tebliğinin md. 35’ine göre YZ özetindeki yürürlük tarihleri düzeltildi; 01.01.2027’ye bırakılan 1.4, 2.2 ve ek değişiklikleri ayrıştırıldı. Tebliğ metni ve iki tarihli 1.4 bloğu değişmedi. SGK’nın indirilebilir ekleri içeren duyurusu künyeye bağlandı.
+
+- 2026-12-25 / RG 33470: Yataklı Tedavi Kurumları İşletme Yönetmeliğinin form dizininde yalnız 68, 69, 70 ve 111 numaralı formlar 24.12.2026’da mülga olarak işaretlendi. Ek Madde 1 yanına Hasta Hakları Yönetmeliği md. 42/B–42/C bağlantısı eklendi. Yönetmelik metni, tarih ve Form 109–110 değişmedi.

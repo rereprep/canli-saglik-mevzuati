@@ -1845,6 +1845,8 @@ Kurum içinde hiç bir suretle alkollü içki kullanılmaz ve bulundurulmaz.
 
 **Ek Madde 1 –** (Mülga:RG-24/12/2026-33470-CK-12147/2 md.)
 
+Yayın notu: Ek Madde 1’in kaldırılması, [Hasta Hakları Yönetmeliği](https://rereprep.github.io/canli-saglik-mevzuati/mevzuat/yonetmelik/k-hasta-haklari-yonetmeligi.html) md. 42/B ve 42/C’deki birim, kurul ve başvuru hükümlerini değiştirmemiştir.
+
 **H – Yürürlük ve Yürütme Hükümleri:**
 
 **Madde 195 –** 3.11.1973 gün ve 7/7387 sayılı kararname ile yürürlüğe giren Yataklı Tedavi Kurumları İşletme Yönetmeliği ve değişiklikleri yürürlükten kaldırılmıştır.
@@ -2076,6 +2078,8 @@ Kronik Hastanelerde normali % 95 - 100 dür.
 
 Hastane yataklarının yeterli kullanılıp kullanılmadığını gösterir.
 
+Yayın notu: Tabloda mülga olarak işaretlenen dört form, [24.12.2026 tarihli ve 33470 sayılı Resmî Gazete’de yayımlanan değişiklikle](https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-19.pdf) (md. 3–4) yürürlükten kaldırılmıştır.
+
 | FORM NO | F0RMUN ADI | EK NO |
 | 51 | Hasta tabelası | 1 |
 | 52 | Hastalık istatistik fişi | 2 |
@@ -2093,9 +2097,9 @@ Hastane yataklarının yeterli kullanılıp kullanılmadığını gösterir.
 | 65 | Laboratuvar istek fişi | 14 |
 | 66 | Çıkış özeti (epikriz) | 15 |
 | 67 | Hastanın muayene istek formu | 16 |
-| 68 | Sağlık kurulu muayene kağıdı | 17 |
-| 69 | Sağlık kurulu raporu | 18 |
-| 70 | Doğum raporu | 19 |
+| 68 | Sağlık kurulu muayene kağıdı (24.12.2026’da mülga) | 17 |
+| 69 | Sağlık kurulu raporu (24.12.2026’da mülga) | 18 |
+| 70 | Doğum raporu (24.12.2026’da mülga) | 19 |
 | 71 | Hasta izin belgesi | 20 |
 | 72 | Arşiv Dosyası | 21 |
 | 73 | S.S.Y.B. bağlı yataklı tedavi kurumlarında ücretsiz tedavi edileceklere ait belge | 22 |
@@ -2128,7 +2132,7 @@ Hastane yataklarının yeterli kullanılıp kullanılmadığını gösterir.
 | 108 | Röntgen laboratuvarı defteri | 49 |
 | 109 | Doğum kayıt defteri | 50 |
 | 110 | Ameliyat kayıt defteri | 51 |
-| 111 | Sağlık Kurulu kayıt defteri | 52 |
+| 111 | Sağlık Kurulu kayıt defteri (24.12.2026’da mülga) | 52 |
 | 112 | Ölüm kayıt defteri | 53 |
 
 T.C. Ek No : 11
