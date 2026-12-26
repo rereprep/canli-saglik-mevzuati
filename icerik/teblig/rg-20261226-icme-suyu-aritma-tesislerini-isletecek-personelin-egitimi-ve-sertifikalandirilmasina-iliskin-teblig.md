@@ -164,3 +164,7 @@ Ek-1 Tesis İşletme Sertifikası
 Ek-2 İçme Suyu Arıtma Tesisi Eğitim Modülleri
 
 *Ek dosyaları: [Ek-1 Tesis İşletme Sertifikası](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-9-1.pdf#page=1) · [Ek-2 İçme Suyu Arıtma Tesisi Eğitim Modülleri](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-9-1.pdf#page=2).*
+
+### İLGİLİ MEVZUAT (EDİTÖR NOTU)
+
+Tebliğin 3. maddesinde atıf yapılan dayanak: [İçme Suyu Temin Edilen Suların Kalitesi ve Arıtılması Hakkında Yönetmelik, md. 8/2](https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=32653&MevzuatTertip=5&MevzuatTur=7) (06.07.2019 / 30823). Tebliğ bu hükmü uygular; yönetmelik metnini değiştirmez.
