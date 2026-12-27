@@ -847,5 +847,23 @@
    "mulga yonerge"
   ],
   "ayri": true
+ },
+ {
+  "id": "shgm-eriskin-palyatif-bakim-klinik-rehberi-2026",
+  "baslik": "Erişkin Palyatif Bakım Klinik Rehberi",
+  "tur": "yazi",
+  "tarih": "2026-12",
+  "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
+  "konu": "Erişkin palyatif bakımda kabul, sevk, taburculuk ve ekip uygulamalarına ilişkin klinik rehber. Bakanlık yayın no. 4271, ISBN 978-625-8644-15-9. Sitede künyesi bulunur; tam metin için resmî kaynağa bakınız.",
+  "kaynak": "SHGM internet sitesi (shgm.saglik.gov.tr)",
+  "kaynak_url": "https://dosyamerkez.saglik.gov.tr/Eklenti/57056/0/eriskin-palyatif-bakim-klinik-rehberi-16122026pdf.pdf",
+  "ek_kaynaklar": [
+   "https://shgm.saglik.gov.tr/TR-129276/eriskin-palyatif-bakim-klinik-rehberi-yayimlandi.html"
+  ],
+  "etiketler": [
+   "klinik rehber",
+   "palyatif bakım"
+  ],
+  "ayri": true
  }
 ]

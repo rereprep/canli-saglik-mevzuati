@@ -713,3 +713,6 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-26 / RG 33472: İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ (11 madde ve Geçici Madde 1) resmî HTML’den eklendi. Ek-1 sertifika örneği ve Ek-2 eğitim modülleri resmî iki sayfalık PDF’ye ayrı ayrı bağlandı. YZ özeti ve ilk yayım künyesi eklendi; 25–26 Aralık mükerrer arşiv adresleri 404.
 
 - 2026-12-26 / RG 33472: İçme suyu arıtma personeli tebliğine 2019 Yönetmeliği md. 8/2 için resmî MBS dayanak bağlantısı eklendi; YZ özetinde geçiş şartlarının tarihi, belgelendirme ve başvuru mercii netleştirildi. Tebliğ metni değişmedi.
+
+- 2026-12-27 / Bakanlık taraması: SHGM’nin 24.12.2026 duyurusundaki uygulamalı eğitim ve gözlemcilik yönergesi (21.12.2026 Olur, E-11045126-010.04-340624684) resmî PDF ile karşılaştırılarak eklendi (17 madde). SHGM’nin TR-9269 duyuru dizini ile TR-10004 yönerge dizini ayrı kontrol edilmeli; duyuru birim alt alanına yönlenebilir. Resmî Gazete takvimi değişmedi.
+- 2026-12-27 / SHGM: Erişkin Palyatif Bakım Klinik Rehberi (Aralık 2026, 4271) künye olarak eklendi; resmî PDF ve duyuru bağlantıları korundu. Rehber bir mevzuat değişikliği değildir.
