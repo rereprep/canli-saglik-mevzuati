@@ -716,3 +716,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 
 - 2026-12-27 / Bakanlık taraması: SHGM’nin 24.12.2026 duyurusundaki uygulamalı eğitim ve gözlemcilik yönergesi (21.12.2026 Olur, E-11045126-010.04-340624684) resmî PDF ile karşılaştırılarak eklendi (17 madde). SHGM’nin TR-9269 duyuru dizini ile TR-10004 yönerge dizini ayrı kontrol edilmeli; duyuru birim alt alanına yönlenebilir. Resmî Gazete takvimi değişmedi.
 - 2026-12-27 / SHGM: Erişkin Palyatif Bakım Klinik Rehberi (Aralık 2026, 4271) künye olarak eklendi; resmî PDF ve duyuru bağlantıları korundu. Rehber bir mevzuat değişikliği değildir.
+
+- 2026-12-28 / RG 33474: 2026/17 sayılı IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) hakkındaki Cumhurbaşkanlığı Genelgesi (27.12.2026 imza) RG PDF görüntüsünden dört paragrafıyla aktarıldı; 28.12.2026 tarihli YZ özeti eklendi. Genelge, politika belgesinin ÇSGB sitesinde yayımlanacağını belirtir; politika belgesinin kendisi bu RG yayımında ek değildir. 27–28 Aralık mükerrer M1–M10 arşiv bağlantıları 00.05 kontrolünde 404.
