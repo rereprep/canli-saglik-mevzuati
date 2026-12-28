@@ -718,3 +718,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-27 / SHGM: Erişkin Palyatif Bakım Klinik Rehberi (Aralık 2026, 4271) künye olarak eklendi; resmî PDF ve duyuru bağlantıları korundu. Rehber bir mevzuat değişikliği değildir.
 
 - 2026-12-28 / RG 33474: 2026/17 sayılı IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) hakkındaki Cumhurbaşkanlığı Genelgesi (27.12.2026 imza) RG PDF görüntüsünden dört paragrafıyla aktarıldı; 28.12.2026 tarihli YZ özeti eklendi. Genelge, politika belgesinin ÇSGB sitesinde yayımlanacağını belirtir; politika belgesinin kendisi bu RG yayımında ek değildir. 27–28 Aralık mükerrer M1–M10 arşiv bağlantıları 00.05 kontrolünde 404.
+
+- 2026-12-28 / Bakanlık taraması: KHGM’nin TR-129306 sayfasında aile hekimlerinin evde sağlık hizmetlerine 01.01.2027 itibarıyla dâhil olacağı duyurusu doğrulandı. Mevcut Evde Sağlık ve Palyatif Bakım Yönetmeliğinin künyesine uygulama notu ve duyuru bağlantısı eklendi (md. 15/2, yürürlük md. 32); yönetmelik metni ve tarihleri değişmedi.

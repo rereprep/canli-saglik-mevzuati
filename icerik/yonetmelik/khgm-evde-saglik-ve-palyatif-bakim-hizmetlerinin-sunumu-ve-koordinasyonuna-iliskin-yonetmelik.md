@@ -7,6 +7,8 @@ rg_tarih: "2026-06-23"
 rg_sayi: "33289"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=46186&MevzuatTur=7&MevzuatTertip=5"
+ek_kaynaklar: ["https://khgm.saglik.gov.tr/TR-129306/evde-saglik-hizmetlerinde-yeni-bir-donem.html"]
+not: "Uygulama notu: Kamu Hastaneleri Genel Müdürlüğü, aile hekimlerinin 1 Ocak 2027 itibarıyla evde sağlık hizmetlerine dâhil olacağını duyurdu. Yönetmeliğin 15/2. maddesi ilk başvuruların ilgili aile hekimliğine de iletilmesini ve aile hekiminin ön değerlendirmesini düzenler. 1 Ocak, duyurulan uygulama tarihidir; Yönetmeliğin yürürlük tarihi değişmedi."
 durum: "yürürlükte"
 ---
 
