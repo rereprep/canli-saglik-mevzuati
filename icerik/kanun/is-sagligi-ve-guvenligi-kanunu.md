@@ -8,7 +8,9 @@ rg_tarih: "2012-06-30"
 rg_sayi: "28339"
 konu: "İş Sağlığı Ve Güvenliği Kanunu ile belirlenen yasal esaslar, haklar ve yükümlülükler."
 etiketler: ["mevzuat", "birinci-basamak"]
-kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 66-80"
+kaynak: "Halk Sağlığı Hizmetleri Mevzuat Kitabı (2025), s. 66-80; güncellenen hükümler: Mevzuat Bilgi Sistemi"
+kaynak_url: "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.htm"
+son_degisiklik: "2025-12-09"
 durum: "yürürlükte"
 ---
 
@@ -706,9 +708,9 @@ c) 69 uncu maddesinin dördüncü, beşinci ve altıncı fıkraları.
 
 4857 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (f) bendinde yer alan “İş sağlığı ve güvenliği hükümleri saklı kalmak üzere” ifadesi ile 98 inci maddesinin birinci fıkrasında yer alan “85 inci madde kapsamındaki işyerlerinde ise çalıştırılan her işçi için bin Yeni Türk Lirası,” ifadesi metinden çıkartılmıştır.
 
-**EK MADDE 1 –** (Ek: 2/7/2018-KHK-703/210 md.)<sup>[16]</sup>
+**EK MADDE 1 –** (Ek: 2/7/2018-KHK-703/210 md.) (İptal: AYM E. 2021/125, K. 2023/213)<sup>[16]</sup> (Yeniden Düzenleme: 18/6/2025-7551/19 md.)
 
-(1) Mevzuatta Ulusal İş Sağlığı ve Güvenliği Konseyine yapılmış olan atıflar, Cumhurbaşkanınca belirlenen kurul veya mercie yapılmış sayılır.
+(1) Mevzuatta Ulusal İş Sağlığı ve Güvenliği Konseyine yapılmış olan atıflar, Cumhurbaşkanınca belirlenen kurul veya merciye yapılmış sayılır.
 
 #### Atıflar
 
@@ -726,7 +728,7 @@ c) 69 uncu maddesinin dördüncü, beşinci ve altıncı fıkraları.
 
 <sup>[15]</sup>Bu maddede yer alan kadrolar için 30/6/2012 tarihli ve 28339 sayılı Resmî Gazete’ye bakınız.
 
-<sup>[16]</sup>Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2021/125, K: 2023/213 Sayılı Kararı ile bu madde iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak oniki ay sonra (5/6/2025) yürürlüğe gireceği hüküm altına alınmıştır
+<sup>[16]</sup>Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2021/125, K: 2023/213 Sayılı Kararı ile bu madde iptal edilmiştir. Kararın Resmî Gazete’de yayımlanmasından başlayarak oniki ay sonra (5/6/2025) yürürlüğe gireceği hüküm altına alınmıştır. Madde 7551 sayılı Kanunun 19 uncu maddesi ile 1/7/2025 tarihinde yeniden düzenlenmiştir.
 
 #### İş güvenliği uzmanı görevlendirme yükümlülüğü
 
@@ -768,7 +770,7 @@ Bu Kanunun 30 uncu maddesinin birinci fıkrasının (ğ) bendinde halen faaliyet
 
 a) (Değişik: 12/7/2013-6495/56 md.) 6 ve 7 nci maddeleri;
 
-1) 4857 sayılı İş Kanununun mülga 81 inci maddesi kapsamında çalışanlar hariç kamu kurumları ile 50’den az çalışanı olan ve az tehlikeli sınıfta yer alan işyerleri için 31/12/2024 tarihinde,
+1) 4857 sayılı İş Kanununun mülga 81 inci maddesi kapsamında çalışanlar hariç kamu kurumları ile 50’den az çalışanı olan ve az tehlikeli sınıfta yer alan işyerleri için (…)<sup>[20]</sup> tarihinde,<sup>[18][19]</sup>
 
 2) 50’den az çalışanı olan tehlikeli ve çok tehlikeli sınıfta yer alan işyerleri için 1/1/2014 tarihinde,
 
@@ -787,6 +789,8 @@ yürürlüğe girer.
 <sup>[18]</sup>23/7/2020 tarihli ve 7252 sayılı Kanunun 10 uncu maddesiyle, bu alt bentte yer alan “1/7/2020” ibaresi “31/12/2023” şeklinde değiştirilmiştir.
 
 <sup>[19]</sup>27/12/2023 tarihli ve 7491 sayılı Kanunun 71 inci maddesi ile bu alt bentte yer alan “31/12/2023” ibaresi “31/12/2024” şeklinde değiştirilmiştir.
+
+<sup>[20]</sup> Anayasa Mahkemesinin 22/7/2025 tarihli ve E. 2024/54, K. 2025/163 sayılı Kararı ile bu alt bentte yer alan “31/12/2024” ibaresi iptal edilmiştir.
 
 ### 6331 SAYILI KANUNA EK VE DEĞİŞİKLİK GETİREN MEVZUATIN VEYA ANAYASA MAHKEMESİ İPTAL KARARLARININ YÜRÜRLÜĞE GİRİŞ TARİHLERİNİ GÖSTERİR LİSTE
 
@@ -855,3 +859,18 @@ olmak üzere yayımı tarihinde
 7495 24, 24/A, 26 3/2/2024
 
 7538 3, 6, 8, 15, 31 15/1/2025
+
+AYM E. 2021/125, K. 2023/213 — Ek Madde 1 — 05/06/2025
+
+7551 — Ek Madde 1 — 01/07/2025
+
+AYM E. 2024/54, K. 2025/163 — Madde 38 — 09/12/2025
+
+## DEĞİŞİKLİK LİSTESİ
+
+| Resmî Gazete tarihi | Resmî Gazete sayısı | Değişen maddeler |
+| --- | --- | --- |
+| 30.06.2012 | [28339](https://www.resmigazete.gov.tr/eskiler/2012/06/20120630-1.htm) | İlk yayım |
+| 05.06.2024 | [32567](https://www.resmigazete.gov.tr/eskiler/2024/06/20240605.htm) | Ek Madde 1: AYM E. 2021/125, K. 2023/213; iptal 05.06.2025’te yürürlüğe girdi |
+| 01.07.2025 | [32943](https://www.resmigazete.gov.tr/eskiler/2025/07/20250701-1.htm) | Ek Madde 1: 7551 sayılı Kanunun 19. maddesiyle yeniden düzenlendi |
+| 09.12.2025 | [33102](https://www.resmigazete.gov.tr/eskiler/2025/12/20251209-13.pdf#page=92) | Madde 38/1-a-1: yalnız “31/12/2024” ibaresi iptal edildi (AYM E. 2024/54, K. 2025/163) |

@@ -720,3 +720,7 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-28 / RG 33474: 2026/17 sayılı IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) hakkındaki Cumhurbaşkanlığı Genelgesi (27.12.2026 imza) RG PDF görüntüsünden dört paragrafıyla aktarıldı; 28.12.2026 tarihli YZ özeti eklendi. Genelge, politika belgesinin ÇSGB sitesinde yayımlanacağını belirtir; politika belgesinin kendisi bu RG yayımında ek değildir. 27–28 Aralık mükerrer M1–M10 arşiv bağlantıları 00.05 kontrolünde 404.
 
 - 2026-12-28 / Bakanlık taraması: KHGM’nin TR-129306 sayfasında aile hekimlerinin evde sağlık hizmetlerine 01.01.2027 itibarıyla dâhil olacağı duyurusu doğrulandı. Mevcut Evde Sağlık ve Palyatif Bakım Yönetmeliğinin künyesine uygulama notu ve duyuru bağlantısı eklendi (md. 15/2, yürürlük md. 32); yönetmelik metni ve tarihleri değişmedi.
+
+- 2026-12-28 / 6331 sayılı Kanun: Ek Madde 1’in 7551 md. 19 ile 01.07.2025’te yeniden düzenlenmesi ve md. 38/1-a-1’deki “31/12/2024” ibaresinin AYM E.2024/54, K.2025/163 ile iptali güncel MBS üzerinden doğrulanarak mevcut kayda işlendi. Önceki iptal ve yürürlük bilgileri korundu; kaynaklar ve YZ özeti eklendi. Md. 6 ve 7 değiştirilmedi.
+
+- 2026-12-28 / Arşiv: Cumhurbaşkanlığının 2025/11 sayılı Ulusal İş Sağlığı ve Güvenliği Konseyi Genelgesi (21.06.2025/32933) dizinde başka adla bulunmadı; asıl RG taramasından dört paragrafıyla ve YZ özetiyle eklendi. 2026/17 politika belgesi genelgesinden ayrı düzenlemedir.
