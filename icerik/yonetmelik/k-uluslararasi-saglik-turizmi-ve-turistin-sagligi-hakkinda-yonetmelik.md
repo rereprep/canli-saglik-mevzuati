@@ -10,6 +10,7 @@ konu: "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetme
 etiketler: ["yonetmelik", "saglik mevzuati"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42376&MevzuatTur=7&MevzuatTertip=5"
+son_degisiklik: "2026-12-29"
 durum: "yürürlükte"
 ---
 
@@ -107,11 +108,18 @@ b) Başvuru evraklarında eksiklik veya kriterlere uygunsuzluk bulunmadığı an
 
 a) Başvuru evrakları incelenir ve inceleme sonucunda başvuru evraklarında eksiklik veya kriterlere uygunsuzluk tespit edilmesi hâlinde, 15 iş günü içinde başvurucuya bildirilir. Başvuru evraklarında eksiklik veya uygunsuzluk bulunduğu bildirilen başvurucunun 30 iş günü içinde eksikliklerini tamamlayamaması halinde başvurusu reddedilmiş sayılır.
 
-b) Başvuru evraklarında eksiklik veya kriterlere uygunsuzluk bulunmadığı anlaşılan başvurucu USHAŞ tarafından oluşturulan inceleme ekibi tarafından yerinde incelenir. Yerinde inceleme neticesinde USHAŞ tarafından uygun görülmesi halinde 15 iş günü içinde EK-3/B’de bulunan yetki belgesi düzenlenir.
+b) **(Değişik:RG-29/12/2026-33475)** Başvuru evraklarında eksiklik veya kriterlere uygunsuzluk bulunmadığı anlaşılan başvurucu USHAŞ tarafından oluşturulan inceleme ekibi tarafından yerinde incelenir. Yerinde inceleme neticesinde USHAŞ tarafından uygun görülmesi halinde başvurucuya yetki belgesi ücretinin ödenmesi için bir yıl süre verilir. Bu süre içinde ücretin ödenmesi halinde EK-3/B’de bulunan yetki belgesi USHAŞ tarafından 15 iş günü içinde düzenlenir. Yetki belgesi ücretinin ödenmemesi hâlinde başvuru reddedilmiş sayılır. Yerinde incelemeye ilişkin usul ve esaslar USHAŞ tarafından belirlenir.
 
-(4) Aracı kuruluş sahibi tüzel kişi tarafından ikinci bir aracı kuruluş veya şube açılmak istenmesi durumunda, her bir aracı kuruluş veya şube için yeni yetki belgesi alınması zorunludur. Bu şekilde yetkilendirilmeyen ikinci bir aracı kuruluş veya şubede sağlık turizmi faaliyetleri yürütülemez.
+(4) **(Değişik:RG-29/12/2026-33475)** Aracı kuruluş yetki belgesi başvurusu, kuruluş adına yapılır. Aracı kuruluş tarafından şube açılmak istenmesi durumunda, kuruluş adına düzenlenen yetki belgesi bu şubeler için de geçerlidir. Yetki belgesi bulunmayan aracı kuruluşlar sağlık turizmi faaliyetleri yürütemez.
 
 (5) Uluslararası sağlık turizmi yetki belgesi devredilemez.
+
+(6) **(Ek:RG-29/12/2026-33475)** Aracı kuruluş yetki belgesinde ticaret unvanı dışında farklı bir ad veya ibareye yer verilmesini talep eden aracı kuruluşların, bu ad veya ibareye ilişkin marka tescil belgesini ya da marka tescil başvurusunun yapıldığını gösteren belgeyi USHAŞ’a sunmaları zorunludur. Aracı kuruluşların ticaret unvanı, işletme adı veya markası, sağlık hizmeti sunulduğu veya sağlık tesisi işletildiği izlenimini uyandıracak nitelikte olamaz.
+
+(7) **(Ek:RG-29/12/2026-33475)** Aracı kuruluşlar ve sağlık tesisleri; yetki belgesinin zayi olması, çalınması veya herhangi bir nedenle kullanılamaz hale gelmesi durumunda, bu hali olayın gerçekleştiği tarihten itibaren en geç 15 gün içinde bildirmek ve belge yenileme sürecini başlatmakla yükümlüdür. Söz konusu bildirim ve yenileme başvuruları; sağlık tesisleri tarafından Bakanlığa, aracı kuruluşlar tarafından ise USHAŞ’a yapılır.
+
+(8) **(Ek:RG-29/12/2026-33475)** Aracı kuruluş yetki belgesi, düzenlendiği tarihten itibaren beş yıl süreyle geçerlidir. Yetki belgesinin yenilenmesi için geçerlilik süresinin sona ermesinden en az altmış gün önce USHAŞ’a başvurulması zorunludur. Yenileme başvuruları, değerlendirme tarihinde yürürlükte bulunan mevzuat hükümleri ile başvuru, yeterlilik ve değerlendirme kriterleri esas alınarak değerlendirilir. Gerekli şartların sağlandığının tespit edilmesi hâlinde yetki belgesi yenilenir.
+
 
 #### Hizmet standartları
 
@@ -133,9 +141,15 @@ e) Sağlık tesisi, aracı kuruluşça yerine getirilmesi gereken faaliyetlerde,
 
 a) Aracı kuruluşların konaklama, ulaşım ve transfer hizmetlerini 14/9/1972 tarihli ve 1618 sayılı Seyahat Acentaları ve Seyahat Acentaları Birliği Kanunu kapsamında yetkili seyahat acentaları vasıtasıyla yerine getirmesi zorunludur. Bu hizmetler, aracı kuruluşun yetkili seyahat acentası olması halinde aracı kuruluş tarafından bizzat yürütülebilir.
 
-b) Aracı kuruluş, gelen çağrıları karşılamak amacıyla en az iki yabancı dilde ve 7 gün 24 saat esasına uygun olarak hizmet verebilecek bir alt yapıya sahip olmak ya da bu alt yapıyı sağlayabilecek bir çağrı merkezi ile hizmet alımı sözleşmesi yapmak zorundadır.
+b) **(Ek ibare:RG-29/12/2026-33475)** Aracı kuruluş, gelen çağrıları karşılamak amacıyla en az iki yabancı dilde ve 7 gün 24 saat esasına uygun olarak hizmet verebilecek bir alt yapıya sahip olmak ya da bu alt yapıyı sağlayabilecek bir çağrı merkezi ile hizmet alımı sözleşmesi yapmak veya bu hizmeti USHAŞ’tan aldığını tevsik edici belgeleri ibraz etmek zorundadır.
 
 c) Uluslararası sağlık turizmi hizmetlerinde görevlendirilen personel, aynı anda ikiden fazla aracı kuruluşta çalışamaz.
+
+ç) **(Ek:RG-29/12/2026-33475)** Aracı kuruluş, Portalda kayıtlı adreslerinde, bu Yönetmelikte belirlenen nitelikteki personeli ile beyan edilen çalışma saatlerinde faaliyet gösterir.
+
+d) **(Ek:RG-29/12/2026-33475)** Aracı kuruluş, personel, adres, hisse devri, iletişim bilgisi, internet adresi gibi sağlık turizmi faaliyetlerini doğrudan etkileyen ve Portalda yer alan bilgilerini değişiklik tarihinden itibaren 15 iş günü içinde Portalda günceller.
+
+e) **(Ek:RG-29/12/2026-33475)** Aracı kuruluş, yetki belgesi olmayan sağlık tesislerine sağlık turizmi hizmeti için aracılık faaliyetinde bulunamaz.
 
 (3) Uluslararası sağlık turistinin ülkemizde bulunduğu süre içinde alacağı sağlık hizmeti ve aracılık hizmetlerinden sağlık tesisi ve aracı kuruluş, sunulan hizmetin türüne bağlı olarak sorumludur. Sunulan sağlık hizmeti sonrası ortaya çıkabilecek **(Danıştay Onuncu Dairesinin 25/12/2025 tarihli ve E.:2025/3198 sayılı kararı ile yürütmesi durdurulan ibare:** <i>komplikasyon ve )</i> tıbbi kötü uygulamalar da bu sorumluluk kapsamındadır.
 
@@ -149,9 +163,9 @@ c) Uluslararası sağlık turizmi hizmetlerinde görevlendirilen personel, aynı
 
 (2) Uluslararası sağlık turizmi biriminde çalışan personelin en az birinin yabancı dil bilmesi ve bunun belgelendirilmesi zorunludur.
 
-(3) Uluslararası sağlık turizmi biriminde çalışan personel bilgilerinin EKİP üzerinden il/ilçe sağlık müdürlüğüne bildirilmesi zorunludur.
+(3) **(Değişik:RG-29/12/2026-33475)** Uluslararası sağlık turizmi biriminde çalışan personel bilgileri EKİP üzerinden il/ilçe sağlık müdürlüğüne bildirilir. Personel değişikliklerinde 15 iş günü içinde güncelleme yapılması zorunludur.
 
-(4) Sağlık tesisine başvuran uluslararası sağlık turisti için uluslararası sağlık turizmi biriminde çalışan bir personel, sorumlu personel olarak belirlenir. Uluslararası sağlık turisti için belirlenmiş sorumlu personel bilgileri Portala kaydedilir.
+(4) **(Değişik ibare:RG-29/12/2026-33475)** Sağlık tesisine başvuran uluslararası sağlık turisti için uluslararası sağlık turizmi biriminde çalışan bir personel, sorumlu personel olarak belirlenir. Uluslararası sağlık turisti için belirlenmiş sorumlu personel bilgileri EKİP ve Portal üzerinden kaydedilir.
 
 (5) Uluslararası sağlık turizmi biriminde, turistin sağlığı kapsamında bulunan kişiler ile milletlerarası sosyal güvenlik sözleşmesi ve sağlık alanında milletlerarası ikili iş birliği anlaşmaları gereği sağlık hizmeti almak için ülkemize gelen kişilere, yönlendirme ve rehberlik hizmetleri de sunulur.
 
@@ -163,15 +177,18 @@ c) Uluslararası sağlık turizmi hizmetlerinde görevlendirilen personel, aynı
 
 (3) Sağlık tesisi ve aracı kuruluş, Bakanlıkça istenen bilgi ve belgeleri göndermekle yükümlüdür.
 
-(4) Sağlık tesisi ve aracı kuruluşlar Portala üye olmak ve veri girişini tam, doğru ve güncel yapmak zorundadır.
+(4) **(Değişik:RG-29/12/2026-33475)** Sağlık tesisi ve aracı kuruluşların Portala üye olması zorunludur. Portala girilmesi istenen verilerin kapsamı, türü ve giriş usulleri Portal üzerinden duyurulur. Sağlık tesisi ve aracı kuruluşların yayınlanan bu duyurularla talep edilen verileri tam, doğru ve güncel bir şekilde Portala girmeleri zorunludur.
 
 (5) Sağlık tesisi ve aracı kuruluşlar, sağlık turizmi amacıyla yurt içinde ve yurt dışında oluşturacakları tüm hizmet birimlerini Portal üzerinden bildirir.
 
 (6) En az biri sorumlu personel olmak üzere uluslararası sağlık turizmi hizmetlerinde görevlendirilen tüm personel aracı kuruluş tarafından Portala kaydedilir.
 
+(7) **(Ek:RG-29/12/2026-33475)** Sağlık tesisleri ve aracı kuruluşlar, uluslararası sağlık turizmi faaliyetlerine ilişkin iş ve işlemlerde kullanılmak üzere kayıtlı elektronik posta adresi edinmek, bu adresi Portal üzerinden bildirmek, güncel tutmak ve Bakanlık ile USHAŞ tarafından bu adrese gönderilen yazışmaları takip ederek gereğini yerine getirmekle yükümlüdür.
+
+
 #### Performans kriterleri ve değerlendirme
 
-**MADDE 9 –** (1) Sağlık tesisi ve aracı kuruluşlar, EK-2’de yer alan performans kriterleri doğrultusunda USHAŞ tarafından yılda en az bir kez değerlendirilir. Yapılan değerlendirme neticesinde sağlık tesisi ve aracı kuruluşların yeterliliği Portal üzerinden ilgililere bildirilir.
+**MADDE 9 –** (1) **(Değişik:RG-29/12/2026-33475)** Sağlık tesisi ve aracı kuruluşların uluslararası sağlık turizmi faaliyetleri, performans kriterleri esas alınarak USHAŞ tarafından izlenir ve değerlendirilir. Performans kriterleri ve bu kriterlerin değerlendirilmesine ilişkin usul ve esaslar; hasta memnuniyeti, hasta taleplerine cevap verme süresi, randevu bekleme süresi, hasta şikayetleri ve finansal performans gibi hususların değerlendirilmesi ile USHAŞ’ın görüşü alınarak Bakanlıkça belirlenir ve Portal üzerinden ilan edilir. Bu usul ve esaslar çerçevesinde elde edilen sonuçlar ilgili taraflara bildirilir.
 
 (2) Performans kriterleri bakımından kısmen yeterli ya da yetersiz olarak değerlendirilen sağlık tesisi ve aracı kuruluş tespit tarihinden itibaren üç ay içinde kontrol değerlendirmesine tabi tutulur. Kontrol değerlendirmesi sonucunda yeterliliğin sağlanamadığının tespiti halinde;
 
@@ -205,6 +222,9 @@ süreyle yetki belgesi askıya alınır. Yetki belgesi askıya alınan sağlık 
 
 (2) Sağlık tesisi, Bakanlıkça belirlenen sağlık turizmi fiyat tarifesinde belirlenen usul ve esaslara uymakla yükümlüdür.
 
+(3) **(Ek:RG-29/12/2026-33475)** Ani gelişen hastalıklarda ve acil durumlarda sunulan sağlık hizmetlerinde, Bakanlıkça belirlenen kamu sağlık hizmetleri fiyat tarifesinde yer alan bedellerin en fazla iki katına kadar ücret alınabilir.
+
+
 #### Fatura düzenlenmesi ve verilecek belgeler
 
 **MADDE 12 –** (1) Sağlık tesisi tarafından, sağlık turizmi kapsamında hizmet alanlar için ilgili mevzuatına göre satış fişi veya fatura düzenlenmesi zorunludur. Satış fişi veya fatura ekinde hastaya sunulan sağlık hizmetinin ayrıntılı dökümünü ve birim fiyatlarını gösteren belge düzenlenir. Ayrıca, hizmet alan kişiler tarafından istenildiğinde, aşağıda belirtilen belgelerin de ücretsiz olarak verilmesi zorunludur:
@@ -223,9 +243,9 @@ b) Aracı kuruluş tarafından;
 
 #### Tanıtım ve bilgilendirme
 
-**MADDE 13 –** (1) Sağlık tesisi ve aracı kuruluşlarda, 29/7/2023 tarihli ve 32263 sayılı Resmî Gazete’de yayımlanan Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik hükümleri uygulanır.
+**MADDE 13 –** (1) **(Değişik ibare:RG-29/12/2026-33475)** Sağlık tesisi ve aracı kuruluşlarda, 12/11/2025 tarihli ve 33075 sayılı Resmî Gazete’de yayımlanan Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik hükümleri uygulanır.
 
-(2) Sağlık tesisi ve aracı kuruluşlar için yabancı dil seçeneği bulunan internet sitesi oluşturulması zorunludur. İnternet sitesinde yer alan kuruluş ismi ve unvanlar sağlık tesisi ve aracı kuruluş için yetki belgesindeki unvan ve sahiplik adı ile uyumlu olmak zorundadır. Sağlık tesisi bu Yönetmelik kapsamında almış olduğu akreditasyon belgesi veya sertifikayı internet sitesinde yayınlamak zorundadır.
+(2) **(Mülga:RG-29/12/2026-33475)**
 
 ### BEŞİNCİ BÖLÜM
 
@@ -235,9 +255,14 @@ b) Aracı kuruluş tarafından;
 
 **MADDE 14 –** (1) Uluslararası sağlık turizmi alanında gerçekleştirilecek sertifikalı eğitimler, 4/2/2014 tarihli ve 28903 sayılı Resmî Gazete’de yayımlanan Sağlık Bakanlığı Sertifikalı Eğitim Yönetmeliği kapsamında, Bakanlıkça eğitim vermek üzere yetkilendirilmiş merkezler tarafından verilir.
 
+(2) **(Ek:RG-29/12/2026-33475)** Aracı kuruluşta görev yapacak personelin 663 sayılı Kanun Hükmünde Kararnamenin ek 2 nci maddesinin ikinci fıkrasının (a) bendi kapsamında USHAŞ tarafından yayımlanacak usul ve esaslar ile belirlenen eğitimleri tamamlaması zorunludur.
+
+
 #### Denetim
 
 **MADDE 15 –** (1) Sağlık tesisi ve aracı kuruluş, 17/11/2023 tarihli ve 32372 sayılı Resmî Gazete’de yayımlanan Özel Sağlık Tesislerinin Denetimi Hakkında Yönetmelik hükümlerine uygun olarak, EK-4 ve EK-5’te yer alan denetim, sorgu ve idari yaptırım formlarında belirtilen kriterlere göre denetlenir.
+
+*Uygulama notu: Madde 15/1 metni değişmemiştir. Bu fıkranın 2023 tarihli Yönetmeliğe yaptığı atıf, 1 Ocak 2027’den itibaren [Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmeliğe](https://rereprep.github.io/canli-saglik-mevzuati/mevzuat/yonetmelik/rg-20261229-saglik-hizmetlerinin-denetimine-iliskin-usul-ve-esaslar-hakkinda-yonetmelik.html) yapılmış sayılır (29.12.2026/33475, md. 40/2 ve 41).*
 
 (2) Bu Yönetmelikte belirtilen usul ve esaslara uymadığı için sağlık turizmi faaliyeti durdurulan, yetki belgesi askıya alınan veya iptal edilen sağlık tesisi ve aracı kuruluş, Ticaret Bakanlığı ile Kültür ve Turizm Bakanlığına Bakanlıkça bildirilir.
 
@@ -251,9 +276,9 @@ b) Aracı kuruluş tarafından;
 
 (3) Sağlık tesisi ve aracı kuruluş kayıtlarının incelenmesi sonucunda kayıtların uygunsuz olarak tutulduğunun tespit edilmesi durumunda yetki belgesi altı ay süreyle askıya alınır. Aynı fiilin bir yıl içinde tekrarlanması halinde yetki belgesi iptal edilir.
 
-(4) Son bir yıl içinde sağlık turizmi kapsamında faaliyet göstermeyen sağlık tesisi ve aracı kuruluşun yetki belgesi iptal edilir.
+(4) **(Mülga ibare:RG-29/12/2026-33475)** Son bir yıl içinde sağlık turizmi kapsamında faaliyet göstermeyen aracı kuruluşun yetki belgesi iptal edilir.
 
-(5) Yetki belgesi iptal edilen kuruluşlar için bir yıl süre ile yeni yetki belgesi düzenlenmez.
+(5) **(Değişik ibare:RG-29/12/2026-33475)** EK-4 ve EK-5’te yer alan idari yaptırımlar neticesinde yetki belgesi iptal edilen kuruluşlar için bir yıl süre ile yeni yetki belgesi düzenlenmez.
 
 #### Yürürlükten kaldırılan yönetmelik
 
@@ -265,7 +290,16 @@ b) Aracı kuruluş tarafından;
 
 (2) Sağlık tesisi, 6 ncı maddenin birinci fıkrasının (c) bendinde yer alan yükümlülükleri 31/12/2025 tarihine kadar sağlar.
 
-(3) Sağlık tesisi, 6 ncı maddenin birinci fıkrasının (b) bendinde yer alan yükümlülüğü 31/12/2026 tarihine kadar sağlar.
+(3) **(Değişik ibare:RG-29/12/2026-33475)** Sağlık tesisi, 6 ncı maddenin birinci fıkrasının (b) bendinde yer alan yükümlülüğü 1/7/2028 tarihine kadar sağlar.
+
+(4) **(Ek:RG-29/12/2026-33475)** Bu fıkranın yürürlüğe girdiği tarihte yetki belgesi bulunan aracı kuruluş, 5 inci maddenin altıncı fıkrasının ikinci cümlesinde ve 14 üncü maddenin ikinci fıkrasında yer alan yükümlülükleri 1/7/2027 tarihine kadar sağlar.
+
+(5) **(Ek:RG-29/12/2026-33475)** Bu fıkranın yürürlüğe girdiği tarihte yetki belgesi bulunan sağlık tesisi ve aracı kuruluş, 8 inci maddenin yedinci fıkrasında yer alan yükümlülükleri 1/7/2027 tarihine kadar sağlar.
+
+#### Yetki belgesi yenileme yükümlülüğüne uyum
+
+**GEÇİCİ MADDE 2 –** **(Ek:RG-29/12/2026-33475)** (1) Bu maddenin yürürlüğe girdiği tarihte faaliyette bulunan aracı kuruluşların yetki belgeleri 1/1/2032 tarihine kadar geçerlidir. Bu süre sonunda 5 inci maddenin sekizinci fıkrası hükümlerine göre yetki belgesini yenilemeyen aracı kuruluşların mevcut yetki belgeleri başka bir işleme gerek olmaksızın iptal edilmiş sayılır.
+
 
 #### Yürürlük
 
@@ -275,4 +309,15 @@ b) Aracı kuruluş tarafından;
 
 **MADDE 19 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42376-Ek.zip).**
+#### Ekler
+
+- EK-1/A, EK-1/B, EK-3/B, EK-4 ve EK-5: (Değişik:RG-29/12/2026-33475). [Güncel ekler PDF](https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3-1.pdf)
+- EK-2: (Mülga:RG-29/12/2026-33475).
+- EK-3/A: Değişmedi. [İlk yayım ekleri PDF](https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2-1.pdf).
+
+## DEĞİŞİKLİK LİSTESİ
+
+| Resmî Gazete tarihi | Resmî Gazete sayısı | Değişen maddeler |
+| --- | --- | --- |
+| 26.04.2025 | [32882](https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm) | İlk yayım |
+| 29.12.2026 | [33475](https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm) | Madde 5, 6, 7, 8, 9, 11, 13, 14, 16; Geçici Madde 1 ve 2; EK-1/A, EK-1/B, EK-2, EK-3/B, EK-4 ve EK-5 |

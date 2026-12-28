@@ -11,6 +11,7 @@ etiketler: ["yonetmelik", "saglik mevzuati"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40421&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
+konu_ek: "29.12.2026 tarihli ve 33475 sayılı Resmî Gazete’de yayımlanan Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 40 ve 41. maddeleri uyarınca yürürlükten kaldırılma tarihi 01.01.2027’dir."
 ---
 
 ### ÖZEL SAĞLIK TESİSLERİNİN DENETİMİ

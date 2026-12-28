@@ -139,6 +139,27 @@ class GuncellemeTest(unittest.TestCase):
         self.assertNotIn('Yayımlandığı Resmî Gazete’nin', b['govde'])
         self.assertIn('| 25/8/2026 | 33351 | 1 |', b['govde'])
 
+    def test_ileri_yururluk_mulgayi_ertele(self):
+        eski = {"id": "eski", "baslik": "Özel Sağlık Tesislerinin Denetimi Hakkında Yönetmelik",
+                "tur": "yonetmelik", "rg_tarih": "2023-11-17", "rg_sayi": "32372",
+                "durum": "yürürlükte"}
+        yeni = {"id": "yeni", "baslik": "Sağlık Hizmetlerinin Denetimi Yönetmeliği",
+                "tur": "yonetmelik", "rg_tarih": "2026-12-29", "rg_sayi": "33475",
+                "durum": "yürürlükte", "yururluk_tarihi": "2027-01-01",
+                "govde": "17/11/2023 tarihli ve 32372 sayılı Resmî Gazete’de yayımlanan "
+                         "Özel Sağlık Tesislerinin Denetimi Hakkında Yönetmelik yürürlükten kaldırılmıştır."}
+        belgeler = {"eski": eski, "yeni": yeni}
+        with patch.object(site, "turkiye_bugun", return_value=dt.date(2026, 12, 31)):
+            site.yururluk_denetimi(belgeler)
+            self.assertFalse(site.mulga(eski))
+            self.assertTrue(site.ileri_yururluk(yeni))
+            self.assertIn(("Durum", "Henüz yürürlükte değil"), site.kunye(yeni))
+        with patch.object(site, "turkiye_bugun", return_value=dt.date(2027, 1, 1)):
+            site.yururluk_denetimi(belgeler)
+            self.assertTrue(site.mulga(eski))
+            self.assertEqual(eski["kaldiran"], "yeni")
+            self.assertIn(("Durum", "Yürürlükte"), site.kunye(yeni))
+
     def test_turkiye_gece_yarisi_anasayfa_yz(self):
         # GitHub Actions still has the previous UTC calendar date when a new
         # Resmî Gazete has already appeared in Türkiye.

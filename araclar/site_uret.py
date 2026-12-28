@@ -247,6 +247,17 @@ def mulga_son_degisiklik(belgeler):
 _KALDIRMA = re.compile(r"(\d{1,2})/(\d{1,2})/(\d{4}) tarihli ve (\d{4,5}) (?:mükerrer |\d\.? ?mükerrer )?sayılı Resm[iî] Gazete[’']?\s?[dt]e yayımlanan ([^.;]{5,400}?)(?=,? ?(?:\d{1,2}/\d{1,2}/\d{4} tarihli)|yürürlükten kaldırılmıştır)")
 
 
+def ileri_yururluk(b, bugun=None):
+    """Açıkça belirtilen, henüz gelmemiş yürürlük tarihi."""
+    tarih = b.get("yururluk_tarihi")
+    if not tarih:
+        return False
+    try:
+        return dt.date.fromisoformat(tarih) > (bugun or turkiye_bugun())
+    except (TypeError, ValueError):
+        return False
+
+
 def yururluk_denetimi(belgeler):
     """Bir düzenlemenin metnindeki "… tarihli ve … sayılı Resmî Gazete'de yayımlanan X yürürlükten kaldırılmıştır"
     hükmü sitedeki bir kaydı gösteriyorsa o kayıt kendiliğinden mülga sayılır ve kaldıran düzenlemeye bağlanır."""
@@ -254,7 +265,10 @@ def yururluk_denetimi(belgeler):
     for b in belgeler.values():
         if b.get("rg_sayi") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", b.get("rg_tarih") or ""):
             dizin.setdefault((b["rg_tarih"], re.sub(r"\D.*", "", b["rg_sayi"])), []).append(b)
+    bugun = turkiye_bugun()
     for b in belgeler.values():
+        if ileri_yururluk(b, bugun):
+            continue
         govde = b.get("govde") or ""
         if "yürürlükten kaldırılmıştır" not in govde or b.get("tur") not in ("yonetmelik", "teblig", "tuzuk", "kanun", "khk", "cbk", "bkk", "ck"):
             continue
@@ -1676,8 +1690,12 @@ def kunye(b):
         satirlar.append(("Yayımlayan Birim", b["birim"]))
     if dayanak_kaldirildi(b):
         satirlar.append(("Durum", "Dayanağı kaldırılmış (açıkça yürürlükten kaldırılmamıştır)"))
+    elif ileri_yururluk(b):
+        satirlar.append(("Durum", "Henüz yürürlükte değil"))
     elif b.get("durum"):
         satirlar.append(("Durum", b["durum"].capitalize()))
+    if b.get("yururluk_tarihi"):
+        satirlar.append(("Yürürlük Tarihi", tarih_tr(b["yururluk_tarihi"])))
     if b.get("konu") or b.get("konu_ek"):
         satirlar.append(("Açıklama", b.get("konu_ek") or b["konu"]))
     if b.get("kaynak"):

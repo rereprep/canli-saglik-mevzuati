@@ -724,3 +724,7 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-28 / 6331 sayılı Kanun: Ek Madde 1’in 7551 md. 19 ile 01.07.2025’te yeniden düzenlenmesi ve md. 38/1-a-1’deki “31/12/2024” ibaresinin AYM E.2024/54, K.2025/163 ile iptali güncel MBS üzerinden doğrulanarak mevcut kayda işlendi. Önceki iptal ve yürürlük bilgileri korundu; kaynaklar ve YZ özeti eklendi. Md. 6 ve 7 değiştirilmedi.
 
 - 2026-12-28 / Arşiv: Cumhurbaşkanlığının 2025/11 sayılı Ulusal İş Sağlığı ve Güvenliği Konseyi Genelgesi (21.06.2025/32933) dizinde başka adla bulunmadı; asıl RG taramasından dört paragrafıyla ve YZ özetiyle eklendi. 2026/17 politika belgesi genelgesinden ayrı düzenlemedir.
+
+- 2026-12-29 / RG 33475: Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik resmî ilk yayım HTML’sinden 42 madde ve 2 geçici madde ile aktarıldı, resmî eki bağlandı. Yürürlük 01.01.2027 (md. 41); 17.11.2023/32372 tarihli önceki Yönetmeliğin ilgası da bu tarihte gerçekleşir (md. 40).
+
+- 2026-12-29 / RG 33475: Sağlık turizmi değişikliği asıl 26.04.2025/32882 kaydına 29.12.2026 yürürlük, güncel ekler, geçiş hükümleri ve YZ özetiyle işlendi. Md. 15/1’in metni değişmedi; 01.01.2027’den itibaren denetim atfının yeni yönetmeliğe yapılmış sayıldığı (33475, md. 40/2 ve 41) uygulama notuyla belirtildi. Denetim yönetmeliğinin ileri yürürlük tarihi künyede gösterilir; eski kaydın otomatik mülga işareti Türkiye tarihi 01.01.2027’ye kadar ertelenir.
