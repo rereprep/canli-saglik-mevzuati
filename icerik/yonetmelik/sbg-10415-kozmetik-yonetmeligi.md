@@ -9,6 +9,8 @@ birim: "Türkiye İlaç ve Tıbbi Cihaz Kurumu"
 kaynak: "Sağlık Bakanlığı (metin); Mevzuat Bilgi Sistemi"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40405&MevzuatTur=7&MevzuatTertip=5"
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.titck.gov.tr/duyuru/kozmetik-firmalarinin-dikkatine-1"]
+not: "Uygulama notu (29.12.2026): TİTCK, 21. madde kapsamında hayvan testlerine ilişkin kuralları hatırlattı. Kurum, Kozmetik Ürünler Üzerinde Yapılan Hayvan Deneylerine Alternatif Test Metotlarına İlişkin Kılavuzun (Sürüm 1.0) 06.11.2019 itibarıyla yürürlükten kaldırıldığını ve geçerli olmadığını belirtti. Duyuru, Yönetmelik metninde değişiklik yapmaz."
 ---
 
 ## KOZMETİK ÜRÜNLER YÖNETMELİĞİ
