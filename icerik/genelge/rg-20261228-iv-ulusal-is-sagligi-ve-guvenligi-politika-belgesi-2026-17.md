@@ -11,6 +11,8 @@ konu: "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) k
 etiketler: ["iş sağlığı ve güvenliği", "iş kazası", "meslek hastalığı"]
 kaynak: "Resmî Gazete, 28.12.2026, Sayı 33474"
 kaynak_url: "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-6.pdf"
+ek_kaynaklar: ["https://www.csgb.gov.tr/duyurular/20272031-ulusal-is-sagligi-ve-guvenligi-politika-belgesi-yayinlanmistir/", "https://www.csgb.gov.tr/Media/iwpoc5bg/politika-belgesi-2027-2031-ciltsiz-tablo.pdf"]
+not: "Çalışma ve Sosyal Güvenlik Bakanlığı, 2027–2031 Politika Belgesinin tam metnini 28.12.2026 tarihinde sitesinde yayımladı. Belge, Resmî Gazete’de yayımlanan genelgenin eki değildir. Belgenin 3.3 bölümünde, 2031 sonuna kadar 2025’e göre yüz bin çalışan başına ölümlü iş kazası sıklığının %30 azaltılması ve meslek hastalığı ön tanı oranının iki katına çıkarılması hedefleniyor."
 durum: "yürürlükte"
 ocr: true
 ---

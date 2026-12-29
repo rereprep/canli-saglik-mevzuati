@@ -732,3 +732,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-29 / RG 33475: İki denetim yönetmeliği künye üzerinden karşılıklı bağlandı. 01.01.2027 öncesinde önceki kayıtta yürürlük durumu korunur, yeni kaydın “Yürürlükten Kaldırdığı” satırında ilga tarihi gösterilir. 01.01.2027 derlemesinde mülga durumu ve kalıcı bağlantılar uygulanır (md. 40–41).
 
 - 2026-12-29 / Öğle taraması: TİTCK’nin 29.12.2026 tarihli duyurusu, Kozmetik Ürünler Yönetmeliği md. 21 için uygulama kaynağı olarak bağlandı. Duyuru eski Sürüm 1.0 alternatif test kılavuzunun 06.11.2019 itibarıyla geçersiz olduğunu teyit ediyor; yeni kılavuz ya da yönetmelik değişikliği değil. 28–29 Aralık mükerrer arşiv adresleri M1–M10 kontrolünde 404.
+
+- 2026-12-29 / 2026/17: ÇSGB’nin 28.12.2026 duyurusu ve yayımladığı 2027–2031 İSG Politika Belgesi 2026/17 genelgesine ayrı resmî kaynaklar olarak bağlandı. 2031 hedefleri belge bölüm 3.3 ile doğrulandı; belge RG eki değildir, genelge metni ve YZ özeti değişmedi.
