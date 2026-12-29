@@ -728,3 +728,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-29 / RG 33475: Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik resmî ilk yayım HTML’sinden 42 madde ve 2 geçici madde ile aktarıldı, resmî eki bağlandı. Yürürlük 01.01.2027 (md. 41); 17.11.2023/32372 tarihli önceki Yönetmeliğin ilgası da bu tarihte gerçekleşir (md. 40).
 
 - 2026-12-29 / RG 33475: Sağlık turizmi değişikliği asıl 26.04.2025/32882 kaydına 29.12.2026 yürürlük, güncel ekler, geçiş hükümleri ve YZ özetiyle işlendi. Md. 15/1’in metni değişmedi; 01.01.2027’den itibaren denetim atfının yeni yönetmeliğe yapılmış sayıldığı (33475, md. 40/2 ve 41) uygulama notuyla belirtildi. Denetim yönetmeliğinin ileri yürürlük tarihi künyede gösterilir; eski kaydın otomatik mülga işareti Türkiye tarihi 01.01.2027’ye kadar ertelenir.
+
+- 2026-12-29 / RG 33475: İki denetim yönetmeliği künye üzerinden karşılıklı bağlandı. 01.01.2027 öncesinde önceki kayıtta yürürlük durumu korunur, yeni kaydın “Yürürlükten Kaldırdığı” satırında ilga tarihi gösterilir. 01.01.2027 derlemesinde mülga durumu ve kalıcı bağlantılar uygulanır (md. 40–41).

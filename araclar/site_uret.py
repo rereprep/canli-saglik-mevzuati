@@ -267,8 +267,6 @@ def yururluk_denetimi(belgeler):
             dizin.setdefault((b["rg_tarih"], re.sub(r"\D.*", "", b["rg_sayi"])), []).append(b)
     bugun = turkiye_bugun()
     for b in belgeler.values():
-        if ileri_yururluk(b, bugun):
-            continue
         govde = b.get("govde") or ""
         if "yürürlükten kaldırılmıştır" not in govde or b.get("tur") not in ("yonetmelik", "teblig", "tuzuk", "kanun", "khk", "cbk", "bkk", "ck"):
             continue
@@ -285,6 +283,10 @@ def yururluk_denetimi(belgeler):
                     k2 = {w[:6] for w in sade(ad).split() if len(w) > 3}
                     tam_ad = re.search(r"(Yönetmeli[kğ]i?|Tebliğ[iî]?|Tüzü[kğ]ü?|Nizamname(si)?|Talimatname(si)?|Kararı?|Kanunu?|Esasları?|Yönerge(si)?)(\s*\([^)]*\))?\s*(ile|ve)?\s*$", ad)
                     if k1 and tam_ad and len(k1 & k2) / len(k1) >= 0.7:
+                        if ileri_yururluk(b, bugun):
+                            hedef["kaldiracak"] = b["id"]
+                            continue
+                        hedef.pop("kaldiracak", None)
                         hedef["durum"] = "yürürlükten kaldırıldı"
                         hedef["kaldiran"] = b["id"]
                         hedef.setdefault("konu_ek", f"{tarih_tr(b.get('rg_tarih'))} tarihli ve {b.get('rg_sayi')} sayılı Resmî Gazete’de yayımlanan {b['baslik']} ile yürürlükten kaldırılmıştır.")
@@ -1805,6 +1807,8 @@ def belge_sayfasi(b):
         return f'<a href="{kok}mevzuat/{e(tur_)}/{e(k2)}.html">{e(h.get("baslik", k2))}</a>' + (f" ({onek}{e(ek)})" if ek else "")
     if b.get("kaldiran") and _bag(b["kaldiran"]):
         k += f'<tr><th>Yürürlükten Kaldıran</th><td>{_bag(b["kaldiran"])}</td></tr>'
+    elif b.get("kaldiracak") and _bag(b["kaldiracak"]):
+        k += f'<tr><th>Yürürlükten Kaldıracak</th><td>{_bag(b["kaldiracak"])}</td></tr>'
     if b["id"] in _DAY_HTML:
         k += f'<tr><th>Dayanak</th><td>{_DAY_HTML[b["id"]]}</td></tr>'
     geri = sorted((x for x in _DAY_GERI.get(b["id"], []) if x in _BELGE and x != b["id"]),
@@ -1815,9 +1819,13 @@ def belge_sayfasi(b):
               f'<ul class="dayanan">{lis}</ul></details></td></tr>')
     if b.get("yerine") and _bag(b["yerine"]):
         k += f'<tr><th>Yerine Geçen</th><td>{_bag(b["yerine"])}</td></tr>'
-    onceki = [x["id"] for x in _BELGE.values() if b["id"] in (_KIMLIK.get(x.get("yerine") or "", (0, 0))[1], _KIMLIK.get(x.get("kaldiran") or "", (0, 0))[1])]
+    onceki = [_bag(x["id"]) for x in _BELGE.values() if b["id"] in (_KIMLIK.get(x.get("yerine") or "", (0, 0))[1], _KIMLIK.get(x.get("kaldiran") or "", (0, 0))[1])]
+    if ileri_yururluk(b):
+        tarih = e(tarih_tr(b["yururluk_tarihi"]))
+        onceki.extend(f'{_bag(x["id"])} (Yürürlükten kalkış: {tarih})'
+                      for x in _BELGE.values() if x.get("kaldiracak") == b["id"] and not mulga(x))
     if onceki:
-        k += ('<tr><th>Yürürlükten Kaldırdığı</th><td>' + "<br>".join(_bag(i) for i in onceki) + '</td></tr>')
+        k += ('<tr><th>Yürürlükten Kaldırdığı</th><td>' + "<br>".join(onceki) + '</td></tr>')
     if b.get("degistirdigi"):
         satir = []
         for d in b["degistirdigi"]:

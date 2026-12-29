@@ -152,12 +152,14 @@ class GuncellemeTest(unittest.TestCase):
         with patch.object(site, "turkiye_bugun", return_value=dt.date(2026, 12, 31)):
             site.yururluk_denetimi(belgeler)
             self.assertFalse(site.mulga(eski))
+            self.assertEqual(eski["kaldiracak"], "yeni")
             self.assertTrue(site.ileri_yururluk(yeni))
             self.assertIn(("Durum", "Henüz yürürlükte değil"), site.kunye(yeni))
         with patch.object(site, "turkiye_bugun", return_value=dt.date(2027, 1, 1)):
             site.yururluk_denetimi(belgeler)
             self.assertTrue(site.mulga(eski))
             self.assertEqual(eski["kaldiran"], "yeni")
+            self.assertNotIn("kaldiracak", eski)
             self.assertIn(("Durum", "Yürürlükte"), site.kunye(yeni))
 
     def test_turkiye_gece_yarisi_anasayfa_yz(self):
