@@ -10,6 +10,7 @@ konu: "Sağlık hizmeti alan kişilerin hakları, bilgilendirme, rıza ve başvu
 etiketler: ["hasta haklari", "tibbi etik", "aydinlatilmis onam", "saglik hizmetleri"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4847&MevzuatTur=7&MevzuatTertip=5"
+son_degisiklik: "2026-12-30"
 durum: "yürürlükte"
 ---
 
@@ -433,67 +434,191 @@ d) İlgili mevzuata göre öncelik tanınan hastalar ile diğer hastaların ve p
 
 e) Personele sözlü ve fiziki saldırıya yönelik davranışlarda bulunmaz.
 
-f) Haklarının ihlal edildiğini düşündüğünde veya sorun yaşadığında **(Değişik İbare:RG-23/12/2016-29927)** hasta hakları birimine başvurur.
+f) Haklarının ihlal edildiğini düşündüğünde veya sorun yaşadığında **(Değişik ibare:RG-30/12/2026-33476)** hasta ve çalışan hakları iletişim birimine başvurur.
 
-#### Hasta Hakları Birimleri (1) Hasta Hakları Kurulları, Sertifikalı Eğitim
+**Madde 42/B –** (Mülga:RG-30/12/2026-33476)
 
-**Madde 42/B –** (Ek:RG-8/5/2014-28994)
+**Madde 42/C –** (Mülga:RG-30/12/2026-33476)
 
-Hasta hakları uygulamalarının yürütülmesi amacıyla sağlık kurum ve kuruluşları bünyesinde **(Değişik İbare:RG-23/12/2016-29927)** hasta hakları birimleri oluşturulur.
+#### Hasta ve çalışan haklarının korunmasına ilişkin başvuru esasları
 
-İl sağlık müdürlüğü; üniversite hastaneleri, **(Mülga ibare:RG-16/1/2019-30657)(…)** özel sağlık kurum ve kuruluşları, kamu hastaneleri, ağız diş sağlığı merkezleri, aile sağlığı merkezleri ve toplum sağlığı merkezlerinden gelen başvuruları değerlendirmek, karara bağlamak, öneri sunmak ve düzeltici işlemleri belirlemek üzere Hasta Hakları Kurulu oluşturur.
+**Madde 42/Ç –** (Ek:RG-30/12/2026-33476) Hasta ve çalışanların talep, şikâyet, teşekkür, görüş ve öneri niteliğindeki başvuruları; Hasta ve Çalışan Hakları Başvuru Sisteminin internet adresi veya Bakanlıkça oluşturulan mobil uygulaması üzerinden ya da doğrudan ilgili sağlık kurum ve kuruluşunun hasta ve çalışan hakları iletişim birimine veya hasta ve çalışan hakları il koordinatörlüğüne yapılabilir. Birime ve koordinatörlüğe doğrudan yapılan başvurular, hastanın vekili veya kanuni temsilcisi ile çalışanın vekili, sendika temsilcisi veya üyesi olduğu kamu kurumu niteliğindeki meslek kuruluşu tarafından da yapılabilir.
 
-Kurul, başkan dahil aşağıdaki üyelerden oluşur. İl sağlık müdürü veya müdürlük temsilcisi Kurulun başkanıdır.
+Adli soruşturma ve kovuşturmalar ile idari soruşturmaya konu olan başvurular, incelenmez.
 
-**(Değişik dördüncü fıkra:RG-16/1/2019-30657)** Diğer üyeler şunlardır: Şikayet edilen personelin varsa üyesi olduğu kamu kurumu niteliğindeki meslek kuruluşlarından bir temsilci, şikayet edilen personelin varsa üyesi olduğu işyeri sendika temsilcisi, şikayet edilen personelin görev yaptığı kurumun ildeki üst yöneticisi tarafından görevlendirilen bir kurum temsilcisi, özel sağlık kuruluşlarında ise kuruluşun üst yöneticisi tarafından belirlenen bir temsilci, hasta hakları derneklerinden yoksa tüketici derneklerinden bir temsilci, ildeki insan hakları kurulundan bir temsilci, valilikçe görevlendirilen bir vatandaş.
+Tıbbi hata iddialarına ilişkin başvurular, çalışanın özlük ve sendikal haklarına yönelik başvurular ile iş sağlığı ve güvenliğine yönelik başvurular, ön değerlendirme yapılarak ilgili birime gönderilir.
 
-Birden fazla hasta hakları derneğinin veya tüketici derneğinin başvurması durumunda, dernek temsilcisi il sağlık müdürlüğünce kura yoluyla belirlenir.
+Hasta ve çalışanların başvuruları gizlidir. Başvuruyu yönlendiren görevliler ile inceleyen üyeler de bu gizliliğe riayet etmekle yükümlüdür. Başvuru kapsamındaki bilgi ve belgeler, resmî olarak talep edilmesi ve gizliliğe riayet edilmesi kaydıyla yalnızca idari soruşturma yapan incelemeciye ya da adli mercilere verilir.
 
-İl sağlık müdürlüğü ihtiyaç halinde birden fazla kurul oluşturabilir.
+Hasta hakkında beyaz kod başvurusunda bulunulmuş olması, hastanın başvuru hakkını engellemez.
 
-Bu Yönetmelik kapsamında yapılacak sertifikalı eğitimler 4/2/2014 tarihli ve 28903 sayılı Resmî Gazete’de yayımlanan Sağlık Bakanlığı Sertifikalı Eğitim Yönetmeliği hükümlerine tabidir.
+#### Hasta ve çalışan hakları iletişim birimi
 
-#### Kurulun Görevleri, Çalışma Usul ve Esasları
+**Madde 42/D –** (Ek:RG-30/12/2026-33476) Kurumsal iletişimin etkin şekilde sürdürülmesine yönelik faaliyetlerin yürütülmesi ile hasta ve çalışan haklarına ilişkin başvuru, şikâyet ve çözüm süreçlerinin yönetiminin sağlanması amacıyla hastaneler, sağlık uygulama ve araştırma merkezleri, ağız ve diş sağlığı tesisleri, tıp merkezleri, poliklinikler, il ambulans servisi başhekimliği, ilçe sağlık müdürlüğü ve toplum sağlığı merkezleri bünyesinde hasta ve çalışan hakları iletişim birimleri oluşturulur.
 
-**Madde 42/C –** (Ek:RG-8/5/2014-28994)
+Birinci fıkrada sayılanlar dışındaki sağlık kurum ve kuruluşları için ilçe sağlık müdürlüğü ve toplum sağlığı merkezlerine başvuru yapılır.
 
-Kurulun görevleri ile çalışma usul ve esasları şunlardır;
+Hasta ve çalışan hakları iletişim biriminin görevleri şunlardır:
 
-a) Kurul, sağlık kurum ve kuruluşu tarafından yerinde çözülemeyen yazılı ve/veya elektronik başvuruları değerlendirir.
+a) Hasta ve çalışan hakları kapsamında Cumhurbaşkanlığı İletişim Merkezi, Sağlık Bakanlığı İletişim Merkezi ve Hasta ve Çalışan Hakları Başvuru Sistemi üzerinden ya da doğrudan hasta ve çalışan hakları iletişim birimine yapılan başvurular ile hasta ve çalışan hakları il koordinatörlüğü tarafından gönderilen başvuruları inceleyerek yerinde çözmek ve gerektiğinde taraflarla görüşerek uzlaşı yoluna gidilmesini sağlamak. Yerinde çözülemeyen başvuruları hasta ve çalışan hakları komisyonuna, komisyon bulunmayan hallerde hasta ve çalışan hakları kuruluna göndermek.
 
-b) Hasta hakları uygulamalarına veya etik ilkelere aykırı davranış sebebiyle kurul tarafından verilen ihlal kararları, ilgili sağlık kurum ve kuruluşuna ve ilgili personele yazılı olarak tebliğ edilir. Son altı ay içerisinde ikiden fazla hak ihlali kararı verilen sağlık meslek mensubu hakkındaki dosya 663 sayılı Sağlık Bakanlığı ve Bağlı Kuruluşlarının Teşkilat ve Görevleri Hakkında Kanunun 23 üncü maddesinin yedinci fıkrasının (b) bendi hükmüne göre Sağlık Meslekleri Kuruluna gönderilir.
+b) Çalışanların psikososyal risk faktörlerinden korunması amacıyla çalışan geri bildirimleri ve kurumsal verileri değerlendirerek psikososyal risklerin azaltılmasına yönelik öneriler geliştirmek ve bu doğrultuda ekip ruhunu güçlendirici kurumsal etkinliklerin planlanması, uygulanması ve takibini koordine etmek.
 
-c) Kurul, gerek görürse hasta hakları ihlaline sebep olabilecek uygulamaları inceler ve hasta haklarının geliştirilmesi için öneri ve düzeltici işlem belirlenmesine karar verir. Sağlık kurum ve kuruluşu belirlenen süre içinde gerekli önlemleri alır, girişimlerde bulunur ve yapılan işlem hakkında kurulu bilgilendirir.
+c) Psikososyal desteğe ihtiyaç duyan çalışanın talebi halinde; gerekli yönlendirmeleri gerçekleştirmek, sürecin gizlilik esasları çerçevesinde takibini yapmak ve çalışanın işe uyum sürecini destekleyici faaliyetleri ilgili birimlerle koordinasyon içinde yürütmek.
 
-ç) **(Mülga Cümle:RG-23/12/2016-29927)** (…) Sekretarya hizmetleri il sağlık müdürlüğü hasta hakları koordinatörlüğünce yürütülür.
+ç) Beyaz kod, hukuki yardım, psikososyal destek ve hizmetten çekilme kapsamındaki iş ve işlemleri, Bakanlıkça belirtilen usul ve esaslar doğrultusunda yürütmek.
 
-d) Kurul, başvurunun kurula ulaştığı tarihten itibaren otuz gün içerisinde başvuru hakkında karar verir.
+d) Görev alanı kapsamındaki eğitim programlarının hazırlanmasına ve yürütülmesine katkı sağlamak.
 
-e) Kurul, üye tam sayısının salt çoğunluğu ile toplanır ve toplantıya katılan üyelerin salt çoğunluğu ile karar alır. Karara itirazı olan üyelerin karşı oy gerekçeleri, kararın altına özet olarak yazılır.
+e) 7 nci maddede sayılan bilgi vermeye ilişkin görevleri yerine getirmek.
 
-f) Kararlar, üyeler tarafından imzalanarak dosyalanır. Kararlar ilgili sağlık kurum ve kuruluşu ile başvurana bildirilir.
+f) Hasta ve çalışan hakları komisyonu teşkil edilen sağlık kurum ve kuruluşlarında komisyonun sekretaryasını yürütmek.
 
-g) **(Değişik İbare:RG-23/12/2016-29927)** Hasta hakları birimine yapılan başvurular ve kurulda görüşülen dosyalar gizlidir, hiçbir şekilde üçüncü kişilere bilgi verilemez. Bilgi ve dosyalar resmi olarak talep edilmesi kaydıyla idari soruşturma yapan incelemeciye ya da adli mercilere gizliliğe riayet edilerek verilir. Kurul üyeleri gizliliğe riayet etmekle yükümlüdür.
+Hasta ve çalışan hakları iletişim birimi sorumlusunun nitelikleri ve görevlendirilme usulü Bakanlıkça belirlenir.
 
-ğ) Kurul gerek gördüğünde ilgilileri kurula davet edebilir.
+#### Hasta ve çalışan hakları komisyonu
 
-h) Sivil toplum temsilcisi ve sendika temsilcisi olan üyelerin görev süresi takvim yılıdır. Komisyon üyelerinin görev süresi iki yıldır. Süresi dolan üyeler tekrar görevlendirilebilir. Kurul toplantılarına mazeretsiz olarak üst üste üç defa katılmayan üyenin üyeliği sona erer ve bu kişiler üç yıl süreyle yeniden üye olarak seçilemez. Herhangi bir sebeple boşalan üyelik için kalan süreyi tamamlamak üzere yeni üye seçilir.
+**Madde 42/E –** (Ek:RG-30/12/2026-33476) 200 ve üstü yatak bulunan hastaneler ile 50 ve üstü ünit bulunan ağız ve diş sağlığı tesislerinde hasta ve çalışan hakları iletişim birimlerince çözülemeyen başvuruları değerlendirmek, karara bağlamak, öneri sunmak ve düzeltici iyileştirici faaliyetleri belirlemek üzere hasta ve çalışan hakları komisyonu kurulur. Birden fazla başhekimliği bulunan şehir hastanelerinde koordinatör başhekimliğe bağlı bir hasta ve çalışan hakları komisyonu oluşturulur. Hasta ve çalışan hakları komisyonu bulunmayan sağlık kurum ve kuruluşlarında hasta ve çalışan hakları iletişim birimlerince çözülemeyen başvurular, hasta ve çalışan hakları kurulunda görüşülür.
 
-ı) Tıbbi hata iddialarına ilişkin başvurular kurul tarafından değerlendirilmez.
+Hasta ve çalışan hakları komisyonu, sağlık kurum ve kuruluşu üst yöneticisi tarafından görevlendirilecek bir yardımcısı başkanlığında aşağıdaki üyelerden oluşur:
 
-İl sağlık müdürlüğünce bu Yönetmelik uygulamalarına aykırı davranışı tespit edilen kurul üyelerinin üyeliğine son verilir ve bunlar beş yıl süreyle yeniden üye olarak seçilemez.
+a) Hasta ve çalışan hakları iletişim birimi sorumlusu.
 
-Hasta hakları kurulu kararlarının özeti, şikayet edilen kişi isimlerine yer verilmeksizin il sağlık müdürlüğünün internet sayfasında duyurulur.
+b) Kalite yönetim sorumlusu.
+
+c) Hasta hakları derneklerinden, bulunmaması halinde tüketici derneklerinden bir temsilci.
+
+ç) Başvuru ile ilgili çalışanın varsa üyesi olduğu kamu kurumu niteliğindeki meslek kuruluşundan veya sendikadan bir temsilci.
+
+d) Hastanın şikâyet ettiği çalışanın birim yöneticisi.
+
+Hasta ve çalışan hakları komisyonunun görevleri şunlardır:
+
+a) Hasta ve çalışan hakları iletişim birimlerince çözülemeyen başvuruları hasta veya çalışan haklarına ilişkin etik ilkeler ve mevzuat doğrultusunda inceleyerek 30 gün içinde ihlal, tavsiye veya ret kararı vermek ya da nihai karar verilemeyen başvuruları aynı süre içinde hasta ve çalışan hakları il koordinatörlüğüne göndermek.
+
+b) İhlal ve tavsiye kararlarını sağlık kurum ve kuruluşu yönetimine bildirmek.
+
+c) Başvuruları altı ayda bir analiz ederek tekrar eden sorunlu alanları belirlemek ve bunların giderilmesine yönelik tavsiye kararını sağlık kurum ve kuruluşu yönetimine sunmak.
+
+Komisyon kararlarına 10 gün içinde itiraz edilebilir. İtirazlar, değerlendirilmek üzere hasta ve çalışan hakları kuruluna iletilir.
+
+Hasta ve çalışan hakları komisyonunun çalışma usulleri, Bakanlıkça belirlenir.
+
+#### Hasta ve çalışan hakları il koordinatörlüğü
+
+**Madde 42/F –** (Ek:RG-30/12/2026-33476) İl sağlık müdürlüğü bünyesinde; hasta ve çalışan hakları uygulamalarının il genelinde yürütülmesini sağlamak ve koordine etmek üzere hasta ve çalışan hakları il koordinatörlüğü kurulur.
+
+Hasta ve çalışan hakları il koordinatörlüğünün görevleri şunlardır:
+
+a) Hasta ve çalışan hakları kurulunun sekretarya hizmetlerini yürütmek.
+
+b) Hasta ve çalışan hakları uygulamalarını koordine etmek, rehberlik yapmak, uygulamaları yerinde izlemek ve değerlendirmek; ihlale sebep olabilecek hususları yerinde incelemek veya inceletmek.
+
+c) Hasta ve çalışan hakları ile ilgili seminer, toplantı ve eğitim düzenlemek.
+
+ç) Cumhurbaşkanlığı İletişim Merkezi, Sağlık Bakanlığı İletişim Merkezi ve Hasta ve Çalışan Hakları Başvuru Sistemi üzerinden yapılan başvuruların koordinasyonunu sağlamak.
+
+d) Doğrudan hasta ve çalışan hakları il koordinatörlüğüne yapılan başvuruları hasta ve çalışan hakları iletişim birimine göndermek veya başvurunun niteliği ile çalışanın gizliliği ve güvenliğini dikkate alarak hasta ve çalışan hakları kurulunun gündemine almak.
+
+e) Hasta ve çalışan hakları iletişim birimi sorumluları ile birlikte yılda en az iki kez izleme ve değerlendirme toplantısı düzenlemek.
+
+f) Hasta ve çalışan hakları iletişim birimlerinden gelen başvuru verilerini, hasta ve çalışan hakları komisyon ve kurul kararlarını, çalışan haklarına ilişkin tekrar eden başvuru konularını, psikososyal riskleri, hizmetten çekilme ve hukuki yardım süreçleri ile düzeltici ve iyileştirici faaliyetlerin uygulanma durumlarını analiz ederek sistemsel sorunlara ve iyileştirme önerilerine de yer verilen raporu her yıl aralık ayı içinde il sağlık müdürüne ve Sağlık Hizmetleri Genel Müdürlüğüne sunmak, gerekli görülen hususlarda ilgili sağlık kurum ve kuruluşlarına geri bildirimde bulunmak.
+
+#### Hasta ve çalışan hakları kurulu
+
+**Madde 42/G –** (Ek:RG-30/12/2026-33476) İl sağlık müdürlüğü bünyesinde, sağlık kurum ve kuruluşlarının hasta ve çalışan hakları iletişim birimlerinden veya hasta ve çalışan hakları komisyonlarından gelen başvuru ve itirazları incelemek ve karara bağlamak üzere hasta ve çalışan hakları kurulu oluşturulur.
+
+İl sağlık müdürlüğü ihtiyaca göre birden fazla kurul oluşturabilir.
+
+Hasta ve çalışan hakları kurulu, il sağlık müdürü veya görevlendireceği bir hizmet başkanı ya da yardımcısı başkanlığında aşağıdaki üyelerden oluşur:
+
+a) Hasta ve çalışan hakları il koordinatörü.
+
+b) Sağlık hizmetlerinden sorumlu başkan ya da başkan yardımcısı.
+
+c) Kamu hastaneleri hizmetlerinden sorumlu başkan ya da başkan yardımcısı.
+
+ç) Personel hizmetlerinden sorumlu başkan ya da başkan yardımcısı.
+
+d) Başvuru ile ilgili çalışanın varsa üyesi olduğu kamu kurumu niteliğindeki meslek kuruluşundan veya sendikadan bir temsilci.
+
+e) Başvuru ile ilgili çalışanın görev yaptığı kurumun ildeki üst yöneticisi tarafından görevlendirilen bir kurum temsilcisi.
+
+f) İl sağlık müdürlüğünde görevli avukat.
+
+g) Hasta hakları derneklerinden bir temsilci, hasta hakları derneği yoksa ya da temsilci bildirmemişse tüketici derneklerinden bir temsilci.
+
+ğ) İldeki insan hakları kurulundan bir temsilci.
+
+h) Valilik tarafından belirlenecek bir vatandaş.
+
+Üçüncü fıkranın (g), (ğ) ve (h) bentlerinde sayılan üyeler çalışan hakları ile ilgili toplantılara, aynı fıkranın (b), (c) ve (ç) bentlerinde sayılan üyeler ise hasta hakları ile ilgili toplantılara katılamaz. Diğer üyeler toplantıların tamamına katılır.
+
+Hasta ve çalışan hakları kurulunun görevleri şunlardır:
+
+a) Komisyon bulunmayan sağlık kurum ve kuruluşlarındaki hasta ve çalışan hakları iletişim birimlerince çözülemeyen başvurular ile hasta ve çalışan hakları il koordinatörlüğünce gündeme alınan başvuruları, hasta ve çalışan haklarına ilişkin etik ilkeler ve mevzuat doğrultusunda inceleyerek 30 gün içinde ihlal, tavsiye veya ret kararı vermek.
+
+b) İhlal ve tavsiye kararlarını sağlık kurum ve kuruluşu yönetimine bildirmek.
+
+c) Hasta ve çalışan hakları komisyonu kararlarına yapılan itirazları değerlendirmek.
+
+ç) Hizmetten çekilme taleplerine ilişkin sağlık kurum ve kuruluşu yönetimince yapılan uygulamaların usule uygunluğunu ilgili mevzuat ve Bakanlık düzenlemeleri kapsamında değerlendirmek.
+
+Beşinci fıkranın (a) bendi uyarınca verilen kararlara, 10 gün içinde itiraz edilebilir.
+
+İtiraz üzerine verilen hasta ve çalışan hakları kurulu kararları kesindir.
+
+Kurulun çalışma usulleri, Bakanlıkça belirlenir.
 
 #### Sağlık Kurum ve Kuruluşlarının Sorumluluğu
 
-**Madde 43 –** Hasta haklarının ihlali halinde, personeli istihdam eden kurum ve kuruluş aleyhine maddi veya manevi veyahut hem maddi ve hem de manevi tazminat davası açılabilir.
+**Madde 43 –** (Değişik:RG-30/12/2026-33476) Hasta ve çalışan haklarına yönelik başvuruların mevzuat çerçevesinde değerlendirilmesinde ve hasta ve çalışan hakları iletişim birimleri ile komisyonların mevzuata uygun işleyişinin sağlanmasında sağlık kurum veya kuruluşu üst yöneticisi, birinci derecede sorumludur.
 
-Ancak, aleyhine dava açılacak merciin kamu kurum ve kuruluşu olması halinde;
+Sağlık kurum ve kuruluşları, hasta ve çalışan hakları komisyon ve kurul kararlarının gereğini yerine getirir ve yapılan işlemler sonucunda komisyon ve kurula bilgi verir.
 
-a) 2577 sayılı İdari Yargılama Usulü Kanunu'nun 12 nci maddesine göre; hakkın bir idari işlem dolayısı ile ihlal edilmesi halinde ilgililer, doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi ilk önce iptal davası açarak bu davanın karara bağlanması üzerine dava açma süresi içerisinde tam yargı davası açabilirler.
+Bu Yönetmelik kapsamında yapılan başvurular nedeniyle hiçbir hasta veya çalışan olumsuz bir muameleye tabi tutulamaz.
 
-b) Aynı Kanun'un 13 üncü maddesi uyarınca, zarar verici eylemin öğrenildiği tarihten itibaren en geç bir yıl içinde maddi ve manevi tazminat olarak istenilen tazminat miktarı ayrı ayrı gösterilerek idareye müracaat edilmesi ve talebin açıkça veya zımnen reddi halinde kanuni süresi içinde idari yargı mercilerinde dava açılması gerekir.
+Çalışanlar ile ilgili aşağıdaki ilkelere uyulması sağlık kurum ve kuruluşunun sorumluluğundadır:
+
+a) Çalışana hakkaniyet ve eşitlik içinde davranmak, mesleki saygınlığını ve insan onurunu korumak.
+
+b) Çalışanın mesleki bilgi, bilimsel gereklilik ve etik ilkeler doğrultusunda karar verme ve sağlık hizmeti sunma bağımsızlığına saygı göstermek, bu süreçte mesleki değerlendirmelerini etkileyebilecek baskı ve müdahalelere karşı gerekli tedbirleri almak.
+
+c) İş sağlığı ve güvenliği açısından gerekli tedbirleri almak.
+
+ç) Çalışanın, psikososyal anlamda karşılaşabileceği risklerin önlenmesi ve çalışma barışının korunmasına yönelik gerekli tedbirleri almak.
+
+d) Çalışanın görev yükü, nöbet ve mesai süresi dikkate alınarak gerekli planlamaları yapmak ve çalışma düzenini sağlamak.
+
+e) Çalışana; mesleki gelişimini, bilimsel etkinliklere katılımını ve güncel bilgi ile uygulamalara erişimini destekleyecek eğitim ve gelişim fırsatları sağlamak.
+
+f) Çalışanın, motivasyonunu artırmak amacıyla çalışma ortamına ilişkin görüşlerini alarak imkânlar dahilinde karar alma süreçlerine katılımını sağlamak.
+
+g) Sağlıkta şiddeti önleme programı oluşturmak ve bu program kapsamında belirlenen faaliyetleri gerçekleştirmek, gerçekleşen veya ramak kala olaylar sonrası psikososyal destek sağlamak, hukuki yardım süreçlerini takip etmek, kök neden analizi yapmak ve gerekli iyileştirici düzenlemeleri yapmak.
+
+ğ) Gerçekleştirilen düzeltici ve iyileştirici faaliyetlerin etkinliğini en az altı ayda bir değerlendirmek ve kayıt altına almak.
+
+h) Hasta-çalışan ve çalışan-çalışan iletişimi, hukuki sorumluluk, etik, hasta ve çalışan hakları, psikososyal riskler, sağlıkta şiddetin önlenmesi, beyaz kod, hukuki yardım ve hizmetten çekilme konularında çalışanlarına yılda en az bir kez eğitim düzenlemek.
+
+#### Çalışan hakları
+
+**Madde 43/A –** (Ek:RG-30/12/2026-33476) Sağlık kurum ve kuruluşlarında çalışanlar; ulusal mevzuat ve uluslararası sözleşmeler ile tanımlanan özlük, mesleki güvenlik ve sağlık, sendikal, psikososyal, mesleki gelişim ve eğitim, gizlilik ve mahremiyet haklarına sahiptir. Bu haklara ilişkin uygulamalar, ilgili mevzuat hükümleri doğrultusunda düzenlenir ve yürütülür.
+
+#### Hizmetten çekilme
+
+**Madde 43/B –** (Ek:RG-30/12/2026-33476) Sağlık hizmeti sunumu sırasında veya bu görevlerden dolayı kendisine fiziksel ya da psikolojik şiddet uygulanmış çalışan, acil verilmesi gereken hizmetler hariç olmak üzere hizmetten çekilme talebinde bulunabilir. Bu talep, kurumun üst yöneticisi veya görevlendireceği bir yöneticiye sözlü veya yazılı olarak bildirilir.
+
+Bildirim üzerine yetkili yönetici, olayı derhal değerlendirerek hizmetten çekilme talebinin uygun olup olmadığı hakkında gecikmeksizin karar verir.
+
+Yetkili yönetici, hizmetten çekilme talebini uygun bulduğu takdirde hastanın sağlık hizmeti almasına ve tedavisinin devamına yönelik tedbirler ile güvenlik tedbirlerini alır. Bu kapsamda hastanın sağlık hizmetini devam ettirecek yeni sağlık çalışanını belirler, kurum içinde bunun mümkün olmaması halinde hastanın hizmet alabileceği başka bir sağlık kurumuna sevkini ve hizmet alımını sağlar. Hizmetten çekilen çalışan, hastaya ait bilgi ve belgeleri hastayı devralan çalışana iletir. Bu süreçte hastanın tedavisi aksatılmaz.
+
+Hizmetten çekilme talebinin uygun bulunamadığı durumlarda, hasta ve çalışanın güvenliğini sağlamaya yönelik tüm tedbirler alınır.
+
+#### Hukuki yardım
+
+**Madde 43/C –** (Ek:RG-30/12/2026-33476) Bakanlık ve bağlı kuruluşlarında sağlık hizmeti sunumunda görev alan çalışanlar ile sağlık hizmetinin sevki, idaresi, güvenliği ve desteklenmesinde görev alan diğer çalışanlara karşı hizmetin sunumu sırasında veya bu görevlerinden dolayı işlenen suçlarda, suçtan zarar görenin ya da kanuni mirasçısının talebi üzerine hukuki yardım yapılır.
+
+Hukuki yardım, Bakanlığı temsile yetkili avukat ve hukuk müşavirleri tarafından sağlanır. Avukat ve hukuk müşavirleri akdi vekalet ilişkisi ve vekaletname olmaksızın ilgili çalışanı temsil eder. Temsil yetkisi, birinci fıkra kapsamında gerçekleştirilen ceza soruşturması ve kovuşturması sırasında yapılan işlemler ile adli yargı mercilerince hükmedilecek kanuni vekalet ücretinin tahsil ve talebine yönelik işlemlerle sınırlıdır.
 
 #### Devlet Memuru veya Diğer Kamu Görevlisi Personelin Sorumluluğu
 
@@ -541,11 +666,11 @@ c) Kamu görevlisi olmayan personel hakkında, ceza hukukuna göre suç teşkil 
 
 **Madde 49 –** Milli güvenliğin, kamu düzeninin, kamu yararının, genel ahlakın ve genel sağlığın korunması maksatları ve kanun hükümleri ile getirilen özel düzenlemeler ve sınırlamalar saklıdır.
 
-**Geçiş Hükmü**
+**GEÇİCİ MADDE 1 –** (Mülga:RG-30/12/2026-33476)
 
-**GEÇİÇİ MADDE 1 – (Ek:RG-8/5/2014-28994) (Değişik:RG-23/12/2016-29927)**
+#### Sağlık kurum ve kuruluşlarının birim ve komisyon hükümlerine uyumu
 
-Sağlık kurum ve kuruluşları bünyesinde bulunan hasta iletişim birimleri, en geç bir ay içerisinde hasta hakları birimine dönüştürülür.
+**GEÇİCİ MADDE 2 –** (Ek:RG-30/12/2026-33476) Sağlık kurum ve kuruluşları, 42/D ve 42/E maddeleri hükümlerine bu maddenin yayımı tarihinden itibaren altı ay içinde uyum sağlar. Bu süre Bakanlıkça altı ay uzatılabilir.
 
 #### Yürürlük
 
@@ -555,17 +680,12 @@ Sağlık kurum ve kuruluşları bünyesinde bulunan hasta iletişim birimleri, e
 
 **Madde 51 –** Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-______________________
+## DEĞİŞİKLİK LİSTESİ
 
-<i>(1) 23/12/2016 tarihli ve 29927 sayılı Resmi Gazete’de yayımlanan değişiklik ile Yönetmeliğin 42/B maddesinin başlığında yer alan “hasta iletişim birimleri” ibaresi “hasta hakları birimleri” olarak değiştirilmiştir.</i>
-
-(2)
-
-| Yönetmeliğin Yayımlandığı Resmî Gazete'nin |
-| Tarihi | Sayısı |
-| 1/8/1998 | 23420 |
-| Yönetmelikte Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazete'nin |
-| Tarihi | Sayısı |
-| 1- | 8/5/2014 | 28994 |
-| 2- | 23/12/2016 | 29927 |
-| 3- | 16/1/2019 | 30657 |
+| Resmî Gazete tarihi | Resmî Gazete sayısı | Değişen maddeler |
+| --- | --- | --- |
+| 01.08.1998 | [23420](https://www.resmigazete.gov.tr/arsiv/23420.pdf) | İlk yayım |
+| 08.05.2014 | [28994](https://www.resmigazete.gov.tr/eskiler/2014/05/20140508-3.htm) | 3, 4, 15, 18, 20, 24, 26, 31, 42/A, 42/B, 42/C, Geçici 1 |
+| 23.12.2016 | [29927](https://www.resmigazete.gov.tr/eskiler/2016/12/20161223-17.htm) | 42/A, 42/B, 42/C, Geçici 1 |
+| 16.01.2019 | [30657](https://www.resmigazete.gov.tr/eskiler/2019/01/20190116-10.htm) | 3, 10, 42/B |
+| 30.12.2026 | [33476](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-2.htm) | 42/A, 42/B ve 42/C (mülga), 42/Ç–42/G (ek), 43, 43/A–43/C (ek), Geçici 1 (mülga), Geçici 2 (ek) |

@@ -736,3 +736,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-29 / 2026/17: ÇSGB’nin 28.12.2026 duyurusu ve yayımladığı 2027–2031 İSG Politika Belgesi 2026/17 genelgesine ayrı resmî kaynaklar olarak bağlandı. 2031 hedefleri belge bölüm 3.3 ile doğrulandı; belge RG eki değildir, genelge metni ve YZ özeti değişmedi.
 
 - 2026-12-29 / Akşam taraması: 28–29 Aralık M1–M10 resmî arşiv adresleri tekrarlarla 404, 33475 asıl daha önce işlendi. TİTCK’nin 29.12.2026 tarihli E-90751371-512.99-341617497 sayılı Olur duyurusu, TTS analizlerine özgü uygulama notu ve resmî kaynak olarak 2026/1 biyosidal ürünler kaydına bağlandı; genelge metni değişmedi.
+
+- 2026-12-30 / RG 33476: Hasta Hakları Yönetmeliğinde 42/A, 43, yeni 42/Ç–42/G ve 43/A–43/C ile Geçici 2 RG HTML’den işlendi; 42/B, 42/C ve Geçici 1 mülga. 30.12.2026 yürürlük, 42/D–42/E için altı aylık uyum süresi ve YZ özeti eklendi. Yataklı Tedavi Yönetmeliğindeki 24 Aralık işlemine ilişkin yayın notuna tarih ayrımı ve yeni RG bağlantısı kondu; mevzuat metni değişmedi.

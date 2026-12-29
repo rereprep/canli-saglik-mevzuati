@@ -1845,7 +1845,7 @@ Kurum içinde hiç bir suretle alkollü içki kullanılmaz ve bulundurulmaz.
 
 **Ek Madde 1 –** (Mülga:RG-24/12/2026-33470-CK-12147/2 md.)
 
-Yayın notu: Ek Madde 1’in kaldırılması, [Hasta Hakları Yönetmeliği](https://rereprep.github.io/canli-saglik-mevzuati/mevzuat/yonetmelik/k-hasta-haklari-yonetmeligi.html) md. 42/B ve 42/C’deki birim, kurul ve başvuru hükümlerini değiştirmemiştir.
+Yayın notu: Ek Madde 1’in kaldırılması, [Hasta Hakları Yönetmeliği](https://rereprep.github.io/canli-saglik-mevzuati/mevzuat/yonetmelik/k-hasta-haklari-yonetmeligi.html) md. 42/B ve 42/C’deki birim, kurul ve başvuru hükümlerini 24.12.2026 tarihinde değiştirmemiştir. Bu maddeler [30.12.2026 tarihli ve 33476 sayılı Resmî Gazete’deki ayrı değişiklikle](https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-2.htm) kaldırılmış; başvuru ve inceleme düzeni 42/Ç–42/G maddelerinde yeniden düzenlenmiştir.
 
 **H – Yürürlük ve Yürütme Hükümleri:**
 
