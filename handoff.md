@@ -734,3 +734,5 @@ mevzuat.gov.tr benzeri sağlık mevzuatı sitesi: kanun, CBK, KHK, tüzük, yön
 - 2026-12-29 / Öğle taraması: TİTCK’nin 29.12.2026 tarihli duyurusu, Kozmetik Ürünler Yönetmeliği md. 21 için uygulama kaynağı olarak bağlandı. Duyuru eski Sürüm 1.0 alternatif test kılavuzunun 06.11.2019 itibarıyla geçersiz olduğunu teyit ediyor; yeni kılavuz ya da yönetmelik değişikliği değil. 28–29 Aralık mükerrer arşiv adresleri M1–M10 kontrolünde 404.
 
 - 2026-12-29 / 2026/17: ÇSGB’nin 28.12.2026 duyurusu ve yayımladığı 2027–2031 İSG Politika Belgesi 2026/17 genelgesine ayrı resmî kaynaklar olarak bağlandı. 2031 hedefleri belge bölüm 3.3 ile doğrulandı; belge RG eki değildir, genelge metni ve YZ özeti değişmedi.
+
+- 2026-12-29 / Akşam taraması: 28–29 Aralık M1–M10 resmî arşiv adresleri tekrarlarla 404, 33475 asıl daha önce işlendi. TİTCK’nin 29.12.2026 tarihli E-90751371-512.99-341617497 sayılı Olur duyurusu, TTS analizlerine özgü uygulama notu ve resmî kaynak olarak 2026/1 biyosidal ürünler kaydına bağlandı; genelge metni değişmedi.

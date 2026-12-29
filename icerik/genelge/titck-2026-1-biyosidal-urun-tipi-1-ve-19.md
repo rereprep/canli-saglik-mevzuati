@@ -9,7 +9,8 @@ konu: "İnsan vücuduna doğrudan temas eden ürün tipi-1 ve ürün tipi-19 biy
 etiketler: ["biyosidal ürün", "ruhsatlandırma", "TİTCK"]
 kaynak: "Türkiye İlaç ve Tıbbi Cihaz Kurumu (titck.gov.tr)"
 kaynak_url: "https://titck.gov.tr/storage/Archive/2026/announcement/Ek2BiyosidalrnTipi1vernTipi19aYnelikUslveEsaslar5Sayfa_8f6c38c4-0c0b-4121-a992-12deb693a1c8.pdf"
-ek_kaynaklar: ["https://www.titck.gov.tr/storage/Archive/2026/contentFile/Ek1_Genelge%20%281%20Sayfa%29%20%281%29-birle%C5%9Ftirildi_9d872880-8f88-4665-a769-187a147a114f.pdf", "https://titck.gov.tr/duyuru/biyosidal-firmalarinin-dikkatine"]
+ek_kaynaklar: ["https://www.titck.gov.tr/storage/Archive/2026/contentFile/Ek1_Genelge%20%281%20Sayfa%29%20%281%29-birle%C5%9Ftirildi_9d872880-8f88-4665-a769-187a147a114f.pdf", "https://titck.gov.tr/duyuru/biyosidal-firmalarinin-dikkatine", "https://www.titck.gov.tr/duyuru/biyosidal-firmalarinin-dikkatine-1"]
+not: "Uygulama notu (29.12.2026, E-90751371-512.99-341617497): TİTCK, akreditasyonu 21.10.2026’da geri çekilen TTS Laboratuvarının bu tarihten itibaren raporladığı analizlerin kabul edilmeyeceğini bildirdi. Bu tarihten önceki ruhsata esas TTS analizleri, geçerli tip-1 ve tip-19 ürün ruhsatları için altı ay içinde başka bir akredite laboratuvarda ilgili Talimata göre tekrarlanacak; aksi durumda ruhsat askıya alınacak. Duyuru, değerlendirme ve süre uzatımı başvuruları ile piyasa denetimi sonucu askıya alınan belirli ürünler için de tekrar koşullarını açıklıyor. Genelge metni değişmedi."
 durum: "yürürlükte"
 ayri: true
 son_degisiklik: "2026-11-11"
