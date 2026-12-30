@@ -97,7 +97,9 @@
     var V; try{V=JSON.parse(zv.textContent);}catch(x){return;}
     var kay=document.getElementById("zaman-kaydir"), ti=document.getElementById("zaman-tarih"), durum=document.getElementById("zaman-durum"),
         cizgi=document.getElementById("zaman-cizgi"), yal=document.getElementById("zaman-yalniz"), pan=document.getElementById("zaman"), secili="";
-    var bugun=new Date().toISOString().slice(0,10), tum=V.n.concat([bugun]);
+    var tarihParca=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()), trBugun={};
+    tarihParca.forEach(function(p){trBugun[p.type]=p.value;});
+    var bugun=trBugun.year+"-"+trBugun.month+"-"+trBugun.day, tum=V.n.filter(function(t){return t<bugun;}).concat([bugun]);
     var ms=function(t){return Date.parse((t+"-01-01").slice(0,10));};
     kay.min=0; kay.max=tum.length-1; kay.step=1; kay.value=tum.length-1;
     var t0=ms(tum[0]), t1=ms(bugun), dugmeler=[];
@@ -107,16 +109,23 @@
     var u0=document.createElement("span");u0.className="zn-uc";u0.textContent=tr(tum[0]);cizgi.appendChild(u0);
     var u1=document.createElement("span");u1.className="zn-uc sag";u1.textContent="Bugün";cizgi.appendChild(u1);
     // RG değişiklik metinlerinden kurulmuş tarihli sürümler
-    var surumler=null, surumSoz=null, asilHtml=zm.innerHTML, gsec=document.getElementById("zaman-goster");
+    var surumler=null, surumSoz=null, surumUyari="", asilHtml=zm.innerHTML, gsec=document.getElementById("zaman-goster");
     function surumYukle(){if(!V.v)return Promise.resolve(null);if(surumSoz)return surumSoz;
       var ad=location.pathname.split("/").pop().replace(/\.html$/,"");
-      surumSoz=fetch("../../surum/"+ad+".json").then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(x){surumler=x;return x;}).catch(function(){surumSoz=null;return null;});return surumSoz;}
-    function surumGoster(D){var v=null;(surumler||[]).forEach(function(x){if(x.t<=D)v=x;});if(!v)return false;
+      surumSoz=fetch("../../surum/"+ad+".json").then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(x){surumler=x;return x;}).catch(function(){surumler=[];return null;});return surumSoz;}
+    function surumGoster(D){var v=null;(surumler||[]).forEach(function(x){if(x.t<=D)v=x;});
+      if(!v){surumUyari="Seçilen tarihe ait metin yüklenemedi veya arşivde bulunmuyor.";return false;}
+      // A later amendment may already be listed on the page but absent from the snapshot dataset.
+      // Never silently label the older snapshot as the text at the requested date.
+      var atlanan=(V.n||[]).filter(function(t){return t>v.t&&t<=D;});
+      if(atlanan.length){surumUyari="Seçilen tarihteki metin kesinleştirilemedi: "+atlanan.map(tr).join(", ")+" tarihli değişiklik için tarihli sürüm eksik. Aşağıda güncel metin üzerindeki değişiklik işaretleri gösteriliyor.";return false;}
       zm.innerHTML=v.h;var i=surumler.indexOf(v),son=i===surumler.length-1;
       var kay=surumler.slice(0,i+1).map(function(x){return (x.url?'<a href="'+e(x.url)+'" target="_blank" rel="noopener">':"")+tr(x.t)+(x.ilk?" (ilk yayım)":"")+(x.url?"</a>":" (metni bulunamadı)");}).join(", ");
-      durum.innerHTML="<p><strong>"+tr(D)+" tarihindeki metin gösteriliyor.</strong> "+(v.ilk?"Bu, Resmî Gazete'de ilk yayımlanan metindir.":"İlk yayım metnine "+tr(v.t)+" tarihine kadarki değişiklikler Resmî Gazete'deki değişiklik metinlerinden işlenerek oluşturulmuştur.")
+      durum.innerHTML="<p><strong>"+tr(D)+(v.hata?" için eksik tarihli metin":" tarihindeki metin")+" gösteriliyor.</strong> "+(v.ilk?"Bu, Resmî Gazete'de ilk yayımlanan metindir.":v.elle?"Bu sürüm "+tr(v.t)+" tarihi için resmî metinlerden kontrol edilerek hazırlanmıştır.":"İlk yayım metnine "+tr(v.t)+" tarihine kadarki değişiklikler Resmî Gazete'deki değişiklik metinlerinden işlenerek oluşturulmuştur.")
         +(v.belirsiz?" "+v.belirsiz+" maddenin metni kesinleştirilemedi; bu maddeler işaretlidir.":"")
-        +(surumler.slice(0,i+1).some(function(x){return x.eksik;})?" Bazı değişiklik metinleri bulunamadığı için ilgili maddeler eksik kalmış olabilir.":"")
+        +(v.hata?" <strong>Bu sürüm kesinleştirilemedi:</strong> "+v.hata+" işlenmemiş veya doğrulanamamış değişiklik bulundu; eksik ya da hatalı olabilir.":"")
+        +(!v.elle&&surumler.slice(0,i+1).some(function(x){return x.eksik;})?" Bazı değişiklik metinleri bulunamadığı için ilgili maddeler eksik kalmış olabilir.":"")
+        +(v.not?" "+e(v.not):"")+(v.ek_url?' <a href="'+e(v.ek_url)+'" target="_blank" rel="noopener">Ek resmî kaynak</a>':"")
         +(son?"":" Bu tarihten sonra "+(surumler.length-1-i)+" değişiklik daha yapılmıştır.")
         +"</p><p class=\"zaman-kaynak\">Kaynak Resmî Gazete sayıları: "+kay+"</p>";
       return true;}
@@ -134,13 +143,13 @@
       var d=document.createElement("div");d.className="zn "+cls;d.innerHTML="<strong>"+e(m)+"</strong>"+ayr.map(function(x){return "<br><small>"+e(x)+"</small>";}).join("");return d;}
     function temizle(){zm.querySelectorAll(".zn").forEach(function(x){x.remove();});
       zm.querySelectorAll(".z-yok,.z-farkli,.z-kalkti,.z-gizli").forEach(function(x){x.classList.remove("z-yok","z-farkli","z-kalkti","z-gizli");});}
-    function uygula(){if(zm.querySelector(".zn.belirsiz")||zm.getAttribute("data-surum")){zm.innerHTML=asilHtml;zm.removeAttribute("data-surum");}temizle();var D=secili;
+    function uygula(){if(zm.querySelector(".zn.belirsiz")||zm.getAttribute("data-surum")){zm.innerHTML=asilHtml;zm.removeAttribute("data-surum");}temizle();surumUyari="";var D=secili;
       dugmeler.forEach(function(d,i){d.classList.toggle("aktif",D?(tum[i]<=D&&(i===tum.length-1||tum[i+1]>D)):i===tum.length-1);});
       if(!D){durum.innerHTML="";return;}
       if(V.v&&(!gsec||gsec.checked)&&(!V.b||D>=V.b)&&!(V.s&&V.s.t&&D>=V.s.t)){
         if(surumler){if(surumGoster(D)){zm.setAttribute("data-surum","1");return;}}
         else{durum.innerHTML="<p>Bu tarihteki metin yükleniyor…</p>";surumYukle().then(function(){if(secili===D)uygula();});return;}}
-      var h="<p><strong>"+tr(D)+" tarihindeki durum.</strong> ";
+      var h=(surumUyari?"<p class=\"zn belirsiz\"><strong>"+e(surumUyari)+"</strong></p>":"")+"<p><strong>"+tr(D)+" tarihindeki durum.</strong> ";
       if(V.b&&D<V.b){var o=(V.o||[]).filter(function(x){return !x.b||x.b<=D;});
         durum.innerHTML=h+"Bu "+e(V.tur).toLocaleLowerCase("tr")+" o tarihte henüz yürürlükte değildi (tarihi: "+tr(V.b)+")."+(o.length?" O tarihte yürürlükte olan önceki düzenleme: "+o.map(function(x){return '<a href="'+e(x.u)+'?tarih='+D+'">'+e(x.a)+"</a>";}).join(", ")+".":" Önceki düzenlemenin metni sitede bulunmuyor.")+"</p>";return;}
       if(V.s&&V.s.t&&D>=V.s.t){durum.innerHTML=h+"Bu düzenleme o tarihte yürürlükten kalkmıştı ("+tr(V.s.t)+"). Yerine geçen ya da kaldıran düzenleme: <a href=\""+e(V.s.u)+"?tarih="+D+"\">"+e(V.s.a)+"</a>.</p>";return;}

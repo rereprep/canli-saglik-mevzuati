@@ -241,5 +241,31 @@ class GuncellemeTest(unittest.TestCase):
         self.assertEqual([m[0] for m in b.maddeler()], ["5", "gecici-1"])
 
 
+    def test_hasta_haklari_tarihli_surumler(self):
+        sv = site.surumleri_yukle({"id": "k-hasta-haklari-yonetmeligi"})
+        d = {v["t"]: v for v in sv}
+        self.assertIn("hasta iletişim birimine başvurur", d["2014-05-08"]["h"])
+        self.assertIn("Kurul en geç on beş günde bir toplanır", d["2014-05-08"]["h"])
+        self.assertIn("hasta hakları birimine başvurur", d["2016-12-23"]["h"])
+        self.assertNotIn("Kurul en geç on beş günde bir toplanır", d["2016-12-23"]["h"])
+        self.assertIn("özürlüler hakkında", d["2016-12-23"]["h"])
+        self.assertIn("engelliler hakkında", d["2019-01-16"]["h"])
+        self.assertIn("tazminat davası açılabilir", d["2019-01-16"]["h"])
+        self.assertIn("GEÇİCİ MADDE 1", d["2019-01-16"]["h"])
+        self.assertIn("Hizmetten çekilme", d["2026-12-30"]["h"])
+        self.assertIn("GEÇİCİ MADDE 2", d["2026-12-30"]["h"])
+
+    def test_aile_hekimligi_tarihli_surumler(self):
+        sv = site.surumleri_yukle({"id": "aile-hekimligi-uygulama-yonetmeligi"})
+        d = {v["t"]: v for v in sv}
+        self.assertTrue(d["2013-07-19"]["hata"])
+        self.assertTrue(d["2023-04-28"]["hata"])
+        self.assertNotIn("ikametine yakın farklı aile sağlığı merkezi", d["2025-02-21"]["h"])
+        self.assertIn("ikametine yakın farklı aile sağlığı merkezi", d["2026-04-09"]["h"])
+        self.assertTrue(d["2025-02-21"]["ek_url"])
+        self.assertEqual(d["2025-02-21"]["hata"],0)
+        self.assertEqual(d["2026-04-09"]["hata"],0)
+
+
 if __name__ == '__main__':
     unittest.main()

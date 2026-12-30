@@ -442,6 +442,12 @@
     "sayi": "30657",
     "url": "https://www.resmigazete.gov.tr/eskiler/2019/01/20190116-10.htm",
     "ad": "Hasta Hakları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik"
+   },
+   {
+    "t": "2026-12-30",
+    "sayi": "33476",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-2.htm",
+    "ad": "Hasta Hakları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik"
    }
   ]
  },
@@ -5384,7 +5390,8 @@
   "deg": [
    {
     "t": "2013-07-19",
-    "sayi": "28712"
+    "sayi": "28712",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2013/07/20130719-5.htm"
    },
    {
     "t": "2015-03-11",
@@ -5400,12 +5407,20 @@
    },
    {
     "t": "2023-04-28",
-    "sayi": "32174"
+    "sayi": "32174",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2023/04/20230428-1.htm",
+    "ad": "Eğitim Aile Sağlığı Merkezleri Yönetmeliği m.11/3"
    },
    {
     "t": "2025-02-21",
     "sayi": "32820",
     "url": "https://www.resmigazete.gov.tr/eskiler/2025/02/20250221-1.htm",
+    "ad": "Aile Hekimliği Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik"
+   },
+   {
+    "t": "2026-04-09",
+    "sayi": "33219",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260409-6.htm",
     "ad": "Aile Hekimliği Uygulama Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik"
    }
   ]

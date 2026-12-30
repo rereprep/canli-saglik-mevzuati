@@ -2121,6 +2121,15 @@ def surumleri_yukle(b):
     duz = json.loads(duz_yol.read_text(encoding="utf-8")).get("maddeler", {}) if duz_yol.exists() else {}
     cikti = []
     for v in s["surumler"]:
+        # Elle kaynak karşılaştırmasıyla hazırlanmış tam sürüm: biçimini koru,
+        # otomatik düzeltmelerin eski tarihli metni yeniden bozmasına izin verme.
+        if v.get("elle"):
+            cikti.append({"t": v["t"], "sayi": v.get("sayi"), "url": v.get("url"),
+                          "ad": v.get("ad") or "", "ilk": v.get("tur") == "ilk",
+                          "eksik": not v.get("url"), "elle": True, "belirsiz": 0, "hata": len(v.get("basarisiz") or []),
+                          "not": v.get("not") or "", "ek_url": v.get("ek_url") or "",
+                          "h": md_html(v["md"])})
+            continue
         belge = so.Belge(v["md"])
         for k, kayitlar in duz.items():
             gecerli = [x for x in kayitlar if x["t"] <= v["t"]]
@@ -2147,7 +2156,8 @@ def surumleri_yukle(b):
                      'Değişiklik metinleri otomatik uygulandı ancak sonuç bugünkü resmî metinle doğrulanamadı; yanlış olabilir.</div>'
                      + h[yer:].replace('<p class="madde"', '<p class="madde z-belirsiz"', 1))
         cikti.append({"t": v["t"], "sayi": v.get("sayi"), "url": v.get("url"), "ad": v.get("ad") or "",
-                      "ilk": v.get("tur") == "ilk", "eksik": not v.get("url"), "belirsiz": len(belirsiz), "h": h})
+                      "ilk": v.get("tur") == "ilk", "eksik": not v.get("url"), "belirsiz": len(belirsiz),
+                      "hata": len(v.get("basarisiz") or []), "not": v.get("not") or "", "h": h})
     return cikti
 
 
