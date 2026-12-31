@@ -6,8 +6,9 @@ rg_tarih: "2021-06-02"
 rg_sayi: "31499 Mükerrer"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38657&MevzuatTur=7&MevzuatTertip=5"
-not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
+not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler. İlgili ithalat düzenlemesi: 31.12.2026/33477 (4. Mükerrer), 2027/16 sayılı Tebliğ, bu Yönetmeliğe uygunluğun ithalatta denetimini düzenler; 01.01.2027’de yürürlüğe girer, yönetmelik metni değişmedi."
 durum: "yürürlükte"
+ek_kaynaklar: ["https://rereprep.github.io/canli-saglik-mevzuati/mevzuat/teblig/rg-20261231-tibbi-cihazlarin-ithalat-denetimi-tebligi-2027-16.html"]
 ---
 
 ### TIBBİ CİHAZ YÖNETMELİĞİ

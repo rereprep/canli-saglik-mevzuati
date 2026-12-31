@@ -6,8 +6,9 @@ rg_tarih: "2023-10-13"
 rg_sayi: "32338 (Mükerrer)"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40365&MevzuatTur=7&MevzuatTertip=5"
-not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler."
+not: "Ek V: Sağlık ve sağlıkla ilgili yönetmelikler. İlgili ithalat kaynağı: 31.12.2026/33477 (3. Mükerrer), İthalat: 2027/4 sayılı Tebliğ, 01.01.2027 itibarıyla kapsamındaki yüksek yoğunluklu tatlandırıcıların ithalatında Tarım ve Orman Bakanlığı uygunluk yazısını arar; gıda katkı maddelerinin kullanım hükümleri değişmemiştir."
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-12.pdf"]
 ---
 
 ### TÜRK GIDA KODEKSİ GIDA KATKI MADDELERİ YÖNETMELİĞİ

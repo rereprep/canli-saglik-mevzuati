@@ -865,5 +865,24 @@
    "palyatif bakım"
   ],
   "ayri": true
+ },
+ {
+  "id": "shgm-gastroenteroloji-klinik-karar-destek-algoritmalari-1-2026",
+  "baslik": "Gastroenteroloji Klinik Karar Destek Algoritmaları-1",
+  "tur": "yazi",
+  "tarih": "2026-12-31",
+  "sayi": "1431",
+  "birim": "Sağlık Hizmetleri Genel Müdürlüğü",
+  "konu": "31.12.2026 tarihinde SHGM’de yayıma sunulan, Aralık 2026 tarihli 393 sayfalık klinik karar destek rehberi; gastroenterolojide tanı, tedavi ve izlem algoritmaları içerir. Klinik karar desteği sağlar; mevzuat değişikliği değildir. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "kaynak": "SHGM internet sitesi (shgm.saglik.gov.tr)",
+  "kaynak_url": "https://dosyamerkez.saglik.gov.tr/Eklenti/57222/0/gastroenteroloji-klinik-karar-destek-algoritmalari--1.pdf?_tag1=24ED3CE014845464DE8CCB04189EF2933321E31A",
+  "ek_kaynaklar": [
+   "https://shgm.saglik.gov.tr/TR-129591/gastroenteroloji-klinik-karar-destek-algoritmalari-1-yayimlandi.html"
+  ],
+  "durum": "yürürlükte",
+  "etiketler": [
+   "klinik rehber"
+  ],
+  "ayri": true
  }
 ]

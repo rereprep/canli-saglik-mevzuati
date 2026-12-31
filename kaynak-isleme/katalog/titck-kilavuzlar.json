@@ -463,17 +463,25 @@
  },
  {
   "id": "titck-kilavuz-2414-urun-tanitim-temsilcilerinin-sinavina-ve-yeterlilik-belgesi",
-  "baslik": "Ürün Tanıtım Temsilcilerinin Sınavına ve Yeterlilik Belgesi Başvurularına İlişkin Usul ve Esasların Uygulanmasına Dair Kılavuz",
+  "baslik": "Ürün Tanıtım Temsilcilerinin Eğitimine, Sınavına, Yeterlilik Belgesi Başvurularına ve Kimlik Kartlarına İlişkin Usul ve Esasların Uygulanmasına Dair Kılavuz",
   "tur": "yazi",
   "birim": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
-  "konu": "Ürün tanıtım temsilcilerinin yeterlilik sınavını ve yeterlilik belgesi başvurusunu açıklar. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Ürün tanıtım temsilcilerinin eğitimi, yeterlilik sınavı ve belgesi, ÜTT bilgi bankasına kayıt ve kimlik kartını düzenler. İlk yürürlük 16.11.2015, 1. revizyon 15.11.2022, 2. revizyon 31.12.2026. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
   "kaynak": "Türkiye İlaç ve Tıbbi Cihaz Kurumu (titck.gov.tr)",
-  "kaynak_url": "https://www.titck.gov.tr/mevzuat/2414",
+  "kaynak_url": "https://titck.gov.tr/storage/Archive/2026/announcement/AKKLVZ04RNTANITIMTEMSLCLERNNSINAVKILAVUZU_32f6dae1-4eb9-4e51-acaa-a2be5a9ea5db.pdf",
   "durum": "yürürlükte",
   "etiketler": [
    "kilavuz"
   ],
-  "ayri": true
+  "ayri": true,
+  "tarih": "2026-12-31",
+  "son_degisiklik": "2026-12-31",
+  "sayi": "AİK-KLVZ-04 (Rev. 02)",
+  "yururluk_tarihi": "2026-12-31",
+  "ek_kaynaklar": [
+   "https://www.titck.gov.tr/duyuru/aik-klvz-04-urun-tanitim-temsilcilerinin-egitimine-sinavina-yeterlilik-belgesi-basvurularina-ve-kimlik-kartlarina-iliskin-usul-ve-esaslarin-uygulanmasina-dair-kilavuz",
+   "https://www.titck.gov.tr/mevzuat/2414"
+  ]
  },
  {
   "id": "titck-kilavuz-2441-kozmetik-iyi-uretim-uygulamalari-gmp-kilavuzu",
@@ -1827,14 +1835,23 @@
   "baslik": "Beşeri Tıbbi Ürünlerin İsimlendirmesine Dair Kılavuz",
   "tur": "yazi",
   "birim": "Türkiye İlaç ve Tıbbi Cihaz Kurumu",
-  "konu": "İlaçlara verilecek isimlerde uyulacak kuralları ve standart farmasötik biçim adlarını gösterir. Sitede künyesi bulunur, tam metin için resmî kaynağa bakınız.",
+  "konu": "Beşeri tıbbi ürünlerin adlandırılması ve farmasötik dozaj formu standartları. İlk yayım 31.07.2026; 1. revizyon 31.12.2026, revize kılavuzun yürürlüğü 01.03.2027 (md.14/2). Sitede künyesi bulunur, tam metin ve Ek-1 için resmî kaynağa bakınız. Rev. 01’in yürürlüğünden önce 31.07.2026 tarihli ilk sürüm uygulanır; burada 31.12.2026 tarihinde yayımlanan yeni revizyonun künyesi gösterilmektedir.",
   "kaynak": "Türkiye İlaç ve Tıbbi Cihaz Kurumu (titck.gov.tr)",
-  "kaynak_url": "https://www.titck.gov.tr/mevzuat/3598",
+  "kaynak_url": "https://titck.gov.tr/storage/Archive/2026/announcement/BeeriTbbirnlerinsimlendirmesineDairKlavuz3_31772e1c-1217-4e27-a536-59aca4bc09b7.pdf",
   "durum": "yürürlükte",
   "etiketler": [
    "kilavuz"
   ],
-  "ayri": true
+  "ayri": true,
+  "tarih": "2026-12-31",
+  "son_degisiklik": "2026-12-31",
+  "sayi": "İRD-KLVZ-25 (Rev. 01)",
+  "yururluk_tarihi": "2027-03-01",
+  "ek_kaynaklar": [
+   "https://www.titck.gov.tr/duyuru/ilac-firmalarinin-dikkatine-8",
+   "https://titck.gov.tr/storage/Archive/2026/announcement/Ek1FarmastikDozajFormlarListesi.pdf_068975ad-2e2d-466e-9020-127bd994a608.pdf",
+   "https://www.titck.gov.tr/mevzuat/3598"
+  ]
  },
  {
   "id": "titck-kilavuz-3599-kozmetik-urunlerde-kullanilan-parfum-alerjenlerinin",

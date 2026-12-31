@@ -9275,9 +9275,9 @@
   "not": "Bedelsiz ilaç numunesi dağıtımı ile basın duyurularında uyulacak kuralları ve başvuruyu açıklar."
  },
  "titck-kilavuz-2414-urun-tanitim-temsilcilerinin-sinavina-ve-yeterlilik-belgesi": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "Ürün tanıtım temsilcilerinin yeterlilik sınavını ve yeterlilik belgesi başvurusunu açıklar."
+  "tur": "degisiklik",
+  "tarih": "2026-12-31",
+  "not": "AİK-KLVZ-04’ün 2. revizyonu 31.12.2026’da yürürlüğe girdi. Uzaktan yeterlilik eğitimi en az altı hafta; tamamlama süresine göre üç, iki veya bir sınav hakkı tanınır. Sınavda başarı sınırı 60 puan; karekodlu kimlik kartı, ÜTT bilgi bankası ve eğitim/sınav verenlerin yetkilendirilmesi düzenlenir. Önceki sınav hakları ve belgeler korunur."
  },
  "titck-kilavuz-2441-kozmetik-iyi-uretim-uygulamalari-gmp-kilavuzu": {
   "tur": "ozet",
@@ -9735,9 +9735,9 @@
   "not": "Tablet ve kapsül gibi katı ilaçlarda ruhsat başvurusundan önce seri büyüklüğünün nasıl belirleneceğini açıklar."
  },
  "titck-kilavuz-3598-beseri-tibbi-urunlerin-isimlendirmesine-dair-kilavuz": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "İlaçlara verilecek isimlerde uyulacak kuralları ve standart farmasötik biçim adlarını gösterir."
+  "tur": "degisiklik",
+  "tarih": "2026-12-31",
+  "not": "İRD-KLVZ-25’in 1. revizyonu 31.12.2026’da yayımlandı; md.14/2 uyarınca 01.03.2027’de yürürlüğe girer. Ticari isim tek kelimeden oluşmalı; gerekçeli istisnaları Komisyon değerlendirir. İsim değerlendirme formu kaldırıldı, başvuru ve Komisyon hükümleri yenilendi. Ek-1 farmasötik dozaj formları listesi bağlantılıdır."
  },
  "titck-kilavuz-3599-kozmetik-urunlerde-kullanilan-parfum-alerjenlerinin": {
   "tur": "ozet",
@@ -9998,5 +9998,35 @@
   "tur": "yeni",
   "tarih": "2026-12-21",
   "not": "Yönerge, sağlık tesislerinde uygulamalı eğitim kontenjanlarını, protokolleri ve gözlemciliği düzenliyor. Tıp fakültesi öğrencilerinin halk sağlığı ve aile hekimliği saha eğitimleri kapsamda; uzmanlık eğitimi kapsam dışında. İl sağlık müdürlüğü ile rektörlük saha eğitimi için protokol yapabilir. Gözlemcilik hasta rızasına bağlı; bir takvim yılında en çok 30 gün ve sağlık hizmetine katılım yok."
+ },
+ "rg-20261231-is-sagligi-ve-guvenligini-etkileyen-bazi-maddelerin-ithaline-iliskin-teblig-2027-13": {
+  "tur": "yeni",
+  "tarih": "2026-12-31",
+  "not": "İSG’yi etkileyen maddelerin ithalatında İSGÜM’ün düzenlediği kontrol belgesi aranır. Bedelsiz faturalandırılmış 10 kg veya daha az ağırlıktaki numuneler istisnadır. 2026/13 sayılı Tebliğ 1 Ocak 2027’de yürürlükten kalkar; önceki tebliğe atıflar yeni tebliğe yapılmış sayılır."
+ },
+ "rg-20261231-saglik-bakanliginin-ozel-iznine-tabi-maddelerin-ithalat-denetimi-tebligi-2027-4": {
+  "tur": "yeni",
+  "tarih": "2026-12-31",
+  "not": "İnsan sağlığı ve güvenliği yönünden özel izne tabi madde ve müstahzarların ithalat uygunluk denetimini düzenler. 01.01.2027’de yürürlüğe girer ve 2026/4 Tebliği kaldırılır; önceden sevk edilen veya gümrüğe sunulan ürünler için 45 günlük geçiş ve önceki kontrol belgelerinin geçerliliği korunur."
+ },
+ "rg-20261231-tibbi-cihazlarin-ithalat-denetimi-tebligi-2027-16": {
+  "tur": "yeni",
+  "tarih": "2026-12-31",
+  "not": "Tıbbi cihaz ve in vitro tanı cihazlarının ithalatta mevzuata uygunluğu TAREKS üzerinden risk esaslı denetlenir. İthalat izni güvenlik kanıtı değildir. 01.01.2027’de yürürlüğe girer, 2026/16 Tebliği kaldırılır. Geçiş kapsamındaki ürünlere 28.02.2027’ye kadar başvuru ve ithalatçı talebiyle eski hükümler uygulanabilir."
+ },
+ "rg-20261231-saglik-bakanliginca-denetlenen-bazi-urunlerin-ithalat-denetimi-tebligi-2027-20": {
+  "tur": "yeni",
+  "tarih": "2026-12-31",
+  "not": "Belirli ürünlerin insan sağlığı ve güvenliği yönünden ithalat denetimi ve kontrol belgesi esaslarını düzenler. Ücretsiz halk sağlığı hizmetleri için sağlanan bitmiş aşı, antidot ve serumlar HSGM’ye başvurabilir. 01.01.2027’de yürürlüğe girer, 2026/20 Tebliği kaldırılır. Önceki sevk ve kontrol belgeleri için geçiş hükümleri bulunur."
+ },
+ "sgk-basvuru-aidat-islem-ve-sozlesme-ucretlerine-iliskin-usul-ve-esaslar-2026": {
+  "tur": "yeni",
+  "tarih": "2026-12-31",
+  "not": "01.01.2027’de yürürlüğe giren Usul ve Esaslar ilaç ve tıbbi malzeme başvuru/işlem ücretlerini, yıllık aidatları, sözleşme ücretlerini ve ücret iadelerini düzenliyor. Tıbbi malzeme yıllık aidatları 20 Şubat’a kadar ödenir; eksiklik hâlinde MEDULA barkodları 1 Mart itibarıyla geçici pasife alınır. 08.12.2016/2016-457 sayılı önceki düzenleme 01.01.2027’de mülga olur."
+ },
+ "shgm-gastroenteroloji-klinik-karar-destek-algoritmalari-1-2026": {
+  "tur": "yeni",
+  "tarih": "2026-12-31",
+  "not": "Aralık 2026’da yayımlanan gastroenteroloji klinik karar destek algoritmaları tanı, tedavi ve izlemde karar desteği sağlar. Hekimin hastaya özgü değerlendirmesinin yerine geçmez. Sağlık Bakanlığı yayın numarası 1431; 393 sayfalık resmî rehber bağlantılıdır. Yeni bir mevzuat düzenlemesi değildir."
  }
 }

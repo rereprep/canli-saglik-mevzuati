@@ -10,8 +10,9 @@ konu: "İyonlaştırıcı Radyasyon ve Radyonüklit Kullanılarak Sunulan Sağl�
 etiketler: ["yonetmelik", "saglik mevzuati"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7077&MevzuatTur=21&MevzuatTertip=5"
-not: "Yürürlükten kaldırılan önceki düzenleme: İyonlaştırıcı Radyasyon ve Radyonüklit Kullanılarak Sunulan Sağlık Hizmetleri\nHakkında Yönetmelik | Önceki RG: RG: 26.04.2022 / 31821"
+not: "Yürürlükten kaldırılan önceki düzenleme: İyonlaştırıcı Radyasyon ve Radyonüklit Kullanılarak Sunulan Sağlık Hizmetleri\nHakkında Yönetmelik | Önceki RG: RG: 26.04.2022 / 31821 İlgili ithalat kaynağı: 31.12.2026/33477 (3. Mükerrer), İthalat: 2027/3 sayılı Tebliğ, 01.01.2027 itibarıyla kapsamındaki radyoaktif madde ve cihazlar için NDK izin veya uygunluk belgesine ilişkin gümrük işlemlerini düzenler; bu Yönetmeliğin metnini değiştirmez."
 durum: "yürürlükte"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-11.pdf"]
 ---
 
 ### İYONLAŞTIRICI RADYASYON VE RADYONÜKLİT KULLANILARAK SUNULAN SAĞLIK HİZMETLERİ HAKKINDA YÖNETMELİK

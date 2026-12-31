@@ -12,8 +12,9 @@ etiketler: ["genel saglik sigortasi", "sgk", "sosyal guvenlik", "finansman"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
 son_degisiklik: "2026-12-10"
-ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm", "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/KanunMetni/b29d6a9b-9f3e-46ea-9fba-ac5df00efbd7.htm"]
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm", "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y4/KanunMetni/b29d6a9b-9f3e-46ea-9fba-ac5df00efbd7.htm", "https://rereprep.github.io/canli-saglik-mevzuati/mevzuat/yonerge/sgk-basvuru-aidat-islem-ve-sozlesme-ucretlerine-iliskin-usul-ve-esaslar-2026.html"]
 durum: "yürürlükte"
+not: "İlgili uygulama düzenlemesi: 31.12.2026 tarihli SGK duyurusuyla yayımlanan başvuru, aidat, işlem ve sözleşme ücretlerine ilişkin Usul ve Esaslar 73/13. maddeye dayanır, 01.01.2027’de yürürlüğe girer. Kanun metni değişmedi."
 ---
 
 ### SOSYAL SİGORTALAR VE GENEL SAĞLIK

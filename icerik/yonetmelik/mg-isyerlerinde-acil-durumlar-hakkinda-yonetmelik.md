@@ -240,7 +240,7 @@ f) Aşağıdaki unsurları içeren işyerini veya işyerinin bölümlerini göst
 
 (2) **(Ek:RG-1/10/2021-31615)(1)** **(Değişik:RG-31/12/2026-33477)** 19/9/2013 tarihli ve 28770 sayılı Resmî Gazete’de yayımlanan Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği kapsamındaki işyerleri için tatbikat anılan Yönetmelik hükümlerine göre yapılır.
 
-(3) **(Ek:RG-31/12/2026-33477)** İkinci fıkra kapsamındaki işyerleri hariç olmak üzere, işyerlerinde gerçekleştirilecek tatbikatlarda aşağıdaki esaslar uygulanır:
+(3) **(Ek:RG-31/12/2026-33477)(2)** İkinci fıkra kapsamındaki işyerleri hariç olmak üzere, işyerlerinde gerçekleştirilecek tatbikatlarda aşağıdaki esaslar uygulanır:
 
 a) Yangın acil durumuna yönelik bir tatbikatın her yıl yapılması zorunludur.
 
@@ -343,6 +343,8 @@ kadar uygulanmaz.
 _______________
 
 (1) 1/10/2021 tarihli ve 31615 sayılı Resmî Gazete’de yayımlanan değişiklik ile Yönetmeliğe 13 üncü maddesinin birinci fıkrasından sonra gelmek üzere ikinci fıkra eklenmiş ve mevcut diğer fıkralar buna göre teselsül ettirilmiştir.
+
+(2) 31/12/2026 tarihli ve 33477 sayılı Resmî Gazete’de yayımlanan değişiklik ile Yönetmeliğe 13 üncü maddesinin ikinci fıkrasından sonra gelmek üzere üçüncü fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.
 
 #### EKLER
 
