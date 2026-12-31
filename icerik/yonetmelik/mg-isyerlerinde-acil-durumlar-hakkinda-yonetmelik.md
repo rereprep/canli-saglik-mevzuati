@@ -11,6 +11,7 @@ kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Çalışma ve Sosyal Güvenlik Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
 ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.18493-Ek.docx", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16-1.pdf"]
+not: "İlgili mevzuat: 5/1-i bendi Sağlık Bakanlığının 09.12.2025/33102 sayılı ayrı OED Yönetmeliğine atıf yapar. Geçici madde 4 yalnız 5/1-ı bendinin işyeri yükümlülüğünü kademelendirir; OED Yönetmeliği Ek-1’deki yerler ve süreler ayrıca değerlendirilmelidir."
 son_degisiklik: "2026-12-31"
 durum: "yürürlükte"
 ---
@@ -81,7 +82,7 @@ h) **(Ek:RG-31/12/2026-33477)** İşyerine özgü acil durumlar ve tedbirler do�
 
 ı) **(Ek:RG-31/12/2026-33477)** 100 ve üzeri çalışanı bulunan işyerlerinde, meydana gelen ani kalp durmalarında, acil sağlık görevlileri ulaşıncaya kadar olay yerinde erken ve etkin müdahale için taşınabilir otomatik şok cihazı (OED) bulundurur ve acil durum planlarına ekler. Ancak işyerlerinin patlayıcı ortam oluşabilecek yerleri ile yer altı maden işyerlerinin yer altı çalışma alanlarında OED bulundurulmaz ve kullanılmaz. Bu nitelikteki işyerlerinde OED, patlayıcı ortam oluşma ihtimali bulunmayan güvenli alanlarda bulundurulur.
 
-i) **(Ek:RG-31/12/2026-33477)** OED cihazlarına ilişkin, 9/12/2025 tarihli ve 33102 sayılı Resmî Gazete’de yayımlanan Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik hükümlerini uygular.
+i) **(Ek:RG-31/12/2026-33477)** OED cihazlarına ilişkin, 9/12/2025 tarihli ve 33102 sayılı Resmî Gazete’de yayımlanan [Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik](https://rereprep.github.io/canli-saglik-mevzuati/mevzuat/yonetmelik/shgm-tasinabilir-otomatik-sok-cihazi-hakkinda-yonetmelik.html) hükümlerini uygular.
 
 (2) Acil durumlarla ilgili özel görevlendirilen çalışanların sorumlulukları işverenlerin konuya ilişkin yükümlülüğünü ortadan kaldırmaz.
 

@@ -7,6 +7,8 @@ rg_tarih: "2025-12-09"
 rg_sayi: "33102"
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42840&MevzuatTur=7&MevzuatTertip=5"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2025/12/20251209-9-1.pdf", "https://acilafet.saglik.gov.tr/TR-117599/oed-rehberi-ve-oed-entegrasyon-ve-bilisimi-kilavuzu-yayinlanmistir.html", "https://dosyamerkez.saglik.gov.tr/Eklenti/54687/0/oed-rehberipdf.pdf"]
+not: "Uygulama notu: Ek-1 aynı kampüste aynı anda bulunan çalışan sayısına bağlı işyerleri yanında çalışan sayısından bağımsız yerleri de kapsar. 31.12.2026/33477 sayılı İşyerlerinde Acil Durumlar Yönetmeliği değişikliği ayrı bir işyeri yükümlülüğü getirir; iki düzenleme birlikte değerlendirilmelidir. Bakanlığın OED rehberi, üniversite kampüslerinde yerleşim planlamasında öğrenci yoğunluğunu da dikkate alır; bu, Ek-1’deki çalışan sayısı ölçütünün değiştiği anlamına gelmez."
 durum: "yürürlükte"
 ---
 
@@ -144,4 +146,24 @@ g) Koruyucu dolap üzerinde OED’nin kullanım talimatları görsel ve yazılı
 
 **MADDE 11 –** (1) Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür.
 
-**Eki için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42840%20EK.docx)**
+#### EK-1
+
+**TAŞINABİLİR OTOMATİK ŞOK CİHAZI (OED)’NIN BULUNDURULMASI GEREKLİ OLAN YERLER**
+
+| 2026 yılı sonuna kadar bulunması gereken yerler: | 2027 yılı sonuna kadar bulunması gereken yerler: | 2028 yılı sonuna kadar bulunması gereken yerler: |
+|---|---|---|
+| Havalimanlarında/havaalanlarında yolcuya hizmet veren alanlar ve yolcu taşımacılığı yapan uçaklar | 100 yatak üzeri konaklama işletme belgeli tesisler, 100 ve üzeri kapasiteli yükseköğrenim öğrenci yurtları | Benzin istasyonları |
+| Beden eğitimi ve spor çalışmalarının yapıldığı spor tesisleri, spor salonları ve stadyumlar (10.000 metrekare veya 10.000 koltuk üstü) | Aynı kampüste ve aynı anda 200 ve üzeri çalışan bulunduran iş yerleri (Kamu kurum ve kuruluşları dahil) | Aynı kampüste ve aynı anda 100 ve üzeri çalışan bulunduran iş yerleri (Kamu kurum ve kuruluşları dahil) |
+| 800 metrekare üzeri vücut geliştirme fitness salonları | Merkezi büyük ibadethaneler (10.000 metrekare ve üstü) |  |
+| Büyükşehir belediyeleri tarafından belirlenecek olan merkezi kent meydanları | Beden eğitimi ve spor çalışmalarının yapıldığı spor tesisleri, spor salonları ve stadyumlar (5.000 metrekare üstü alanlar veya 1.000 koltuk üstü stadyumlar) |  |
+| 5.000 metrekare üzeri satış alanı olan alışveriş merkezleri | Türkiye olimpik hazırlık merkezleri (TOHM) ve Sporcu eğitim merkezleri (SEM) |  |
+| İl merkezinde, 100.000 ve üzeri nüfuslu ilçelerde yer alan şehirler arası yolcu terminalleri |  |  |
+| Aynı kampüste ve aynı anda 500 ve üzeri çalışanı bulunduran iş yerleri (Kamu kurum ve kuruluşları dahil) |  |  |
+| 500 yatak üzeri konaklama işletme belgeli tesisler veya 500 ve üzeri yatak kapasitesine sahip yükseköğrenim öğrenci yurtları |  |  |
+| Yolcu taşıma amaçlı kullanılan raylı sistem istasyonları, garlar veya şehirler arası yolcu taşımacılığı yapan trenler |  |  |
+| Şehirler arası veya şehir içi yolcu taşımacılığı yapan, gemi cinsi tanımlarında yolcu gemisi başlığında yer alan 100 ve üzeri yolcu taşıyan deniz ulaşım araçları |  |  |
+| 1.000 kişi ve üzeri katılıma olanak tanıyan etkinliklerin (konferans, sempozyum, konser, açık alan spor müsabakaları, festival ve benzeri) düzenlendiği alanlar |  |  |
+
+*Ek-1 resmî kaynakları: [Resmî Gazete PDF](https://www.resmigazete.gov.tr/eskiler/2025/12/20251209-9-1.pdf), [Mevzuat Bilgi Sistemi Word eki](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.42840%20EK.docx).*
+
+*İlgili mevzuat ve uygulama kaynakları: [İşyerlerinde Acil Durumlar Hakkında Yönetmelik, md. 5/1-ı, i ve Geçici md. 4](https://rereprep.github.io/canli-saglik-mevzuati/mevzuat/yonetmelik/mg-isyerlerinde-acil-durumlar-hakkinda-yonetmelik.html); [ASHGM OED rehberi ve entegrasyon kılavuzu duyurusu](https://acilafet.saglik.gov.tr/TR-117599/oed-rehberi-ve-oed-entegrasyon-ve-bilisimi-kilavuzu-yayinlanmistir.html); [OED rehberi, üniversite kampüsleri için planlama notu, s. 7](https://dosyamerkez.saglik.gov.tr/Eklenti/54687/0/oed-rehberipdf.pdf#page=7). İşyerlerine ilişkin ayrı yönetmeliğin Ek-1’i acil durum planı örneğidir.*
