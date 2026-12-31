@@ -10,7 +10,8 @@ birim: "Türkiye Büyük Millet Meclisi"
 etiketler: ["ozluk haklari", "universite hastaneleri", "yuksekogretim", "kanun"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2547&MevzuatTur=1&MevzuatTertip=5"
-not: "Doğrudan sağlık mevzuatı değildir; üniversite hastanelerinde ve tıp fakültelerinde çalışan sağlık personelinin özlük hakları bu kanunla düzenlendiği için siteye eklenmiştir."
+not: "Doğrudan sağlık mevzuatı değildir; üniversite hastanelerinde ve tıp fakültelerinde çalışan sağlık personelinin özlük hakları bu kanunla düzenlendiği için siteye eklenmiştir. İlgili yargı kararı (31.12.2026/33477, 6. mükerrer): Danıştay Sekizinci Dairesi, 04.11.2026 tarihli E.2026/5216, K.2026/6448 sayılı kararında, 58. maddenin (f) fıkrası kapsamında yönetici payı alan üniversite ağız ve diş sağlığı hastanesi başhekiminin aynı maddenin (c) fıkrasına göre ayrıca mesai içi taban ödeme alamayacağı sonucuna varmıştır. Bölge İdare Mahkemesi kararı, hukuki sonuçları kalkmamak koşuluyla kanun yararına bozulmuştur. Karar, kanun veya yönetmelik hükmünü değiştirmemektedir."
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6-11.pdf"]
 durum: "yürürlükte"
 ---
 
