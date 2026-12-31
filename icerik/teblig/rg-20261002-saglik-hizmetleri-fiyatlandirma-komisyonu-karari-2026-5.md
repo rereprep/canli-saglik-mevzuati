@@ -2,6 +2,7 @@
 id: "rg-20261002-saglik-hizmetleri-fiyatlandirma-komisyonu-karari-2026-5"
 baslik: "Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı (2026/5)"
 tur: "teblig"
+ayri: true
 tarih: "2026-08-18"
 sayi: "2026/5"
 rg_tarih: "2026-10-02"

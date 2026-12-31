@@ -2231,7 +2231,9 @@ def birim_etiketle(belgeler):
 
 
 def sirala_anahtar(b):
-    return (b.get("son_degisiklik") or b.get("rg_tarih") or b.get("tarih") or "0000")
+    # Son düzenlemeler: kararın tarihi daha eski olsa da yeni RG yayımı görünmelidir.
+    return max(b.get("son_degisiklik") or "0000", b.get("rg_tarih") or "0000",
+               b.get("tarih") or "0000")
 
 
 RG_TURLERI = {"kanun", "khk", "cbk", "yonetmelik", "teblig", "tuzuk", "bkk", "ck"}

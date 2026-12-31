@@ -78,6 +78,15 @@ class GuncellemeTest(unittest.TestCase):
                 self.assertIn(ozet, site.yz_kutu(b))
                 self.assertNotIn(ozet, site.tablo([b], ''))
 
+    def test_ana_sayfa_gec_yayimlanan_karar(self):
+        b = {'id': 'shfk-yeni', 'baslik': 'SHFK Kararı', 'tur': 'teblig', 'tam_metin': True,
+             'tarih': '2026-12-04', 'rg_tarih': '2026-12-31', 'son_degisiklik': '2026-12-04'}
+        with patch.dict(site.YZ_NOT, {'shfk-yeni': {'tur': 'ozet', 'tarih': '2026-12-31', 'not': 'Yeni karar özeti'}}, clear=True):
+            self.assertEqual(site.sirala_anahtar(b), '2026-12-31')
+            self.assertIn('<td>31.12.2026</td>', site.tablo([b], '', son_tarih=True))
+            self.assertIn('Yeni karar özeti', site.ana_sayfa({'shfk-yeni': b}))
+            self.assertIn('<td>04.12.2026</td>', site.tablo([b], ''))
+
     def test_ana_sayfa_sadece_listelenen_degisikligin_notunu_gosterir(self):
         b = {'id': 'kanun', 'baslik': 'Kanun', 'tur': 'kanun', 'tam_metin': True,
              'tarih': '2006-05-31', 'rg_tarih': '2006-06-16', 'son_degisiklik': '2026-12-10'}

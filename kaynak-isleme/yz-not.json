@@ -5344,6 +5344,11 @@
   "tarih": "",
   "not": "MEDULA’daki majistral tarife fiyatları ve SGK’nın ödediği azami fiyatları yüzde 40 artırır. Zehirlenmelerde kullanılan belirli antidotların fiyatlarını günceller veya sisteme ekler ve tıbbi malzeme listesinde düzenleme öngörür."
  },
+ "rg-20261231-saglik-hizmetleri-fiyatlandirma-komisyonu-karari-2026-7": {
+  "tur": "ozet",
+  "tarih": "2026-12-31",
+  "not": "Yurt dışı ilaç fiyatları ve geri ödeme koşulları, ruhsatlı ilaçların geri ödeme süreçleri, damar kapama/ultrasonik cerrahi probları ve greft ödeme kuralları düzenlendi. EK-3/H, EK-3/I ve EK-3/M’deki ortak malzeme kodları 1 Ocak 2027’de yeni EK-3/HIM listesinde birleşiyor. Diğer kararların yürürlüğü 29. maddede ayrı ayrı belirlenmiştir."
+ },
  "rg-20261002-saglik-hizmetleri-fiyatlandirma-komisyonu-karari-2026-5": {
   "tur": "ozet",
   "tarih": "",
@@ -5881,8 +5886,8 @@
  },
  "k-sosyal-guvenlik-kurumu-saglik-uygulama-tebligi-sut": {
   "tur": "degisiklik",
-  "tarih": "2026-12-12",
-  "not": "SUT 1.4’teki basamaklandırma, 2.2’deki beş ödeme hükmü ve EK-2/A ile EK-2/A-1 değişiklikleri 1 Ocak 2027’de yürürlüğe girer. Değişiklik Tebliği’nin 3–22, 24–30 ve 32–34. maddeleri yayımdan 5 iş günü sonra yürürlüğe girdi. 31. maddedeki listeler kendi tarihlerine, kalan hükümler yayım tarihine tabidir. İlaç ve çocuklarda solunum cihazı raporu koşulları da değişti."
+  "tarih": "2026-12-31",
+  "not": "111 maddelik değişiklik sevk ve başvuru, katılım payı, diş tedavisi, hizmet sunucuları ile ilaç ve tıbbi malzeme geri ödeme koşullarını yeniden düzenliyor. Ana hükümler 1 Ocak 2027’de, 3.3.19 ilgası ve dört malzeme kodu 20 iş günü, bazı ek hükümleri 5 iş günü sonra yürürlükte. İlaç listelerinin kendi tarihleri var; 22 ek resmî PDF’ye bağlı."
  },
  "sbg-103620-sosyal-guvenlik-kurumu-sgk-terkin-edilecek-alacaklar-genelgesi-2012-33": {
   "tur": "ozet",
@@ -7790,9 +7795,9 @@
   "not": "Risklerin toplu korunma veya iş düzenlemesiyle önlenemediği durumlarda kullanılacak kişisel koruyucu donanımların seçimini, teminini ve kullanımını düzenler. 11.02.2004 tarihli yönetmeliği kaldırır."
  },
  "mg-isyerlerinde-acil-durumlar-hakkinda-yonetmelik": {
-  "tur": "ozet",
-  "tarih": "",
-  "not": "İşyerlerinde acil durum planı hazırlanmasını, tahliye, yangınla mücadele, ilk yardım ve tatbikatları düzenler. Görevlendirilecek ekipleri ve planın yenileneceği durumları belirler."
+  "tur": "degisiklik",
+  "tarih": "2026-12-31",
+  "not": "Otomatik şok cihazı (OED) zorunluluğu 500 ve üzeri çalışanı olan işyerlerinde 1.1.2027, 200–499’da 1.1.2028, 100–199’da 1.1.2029 başlıyor; patlayıcı ortam ve yer altı maden çalışma alanları istisna. Maden işyerlerinin özel hükümleri saklı; diğer işyerlerinde yıllık yangın tatbikatı ve her diğer acil durum için tehlike sınıfına göre 2/4/6 yılda bir tatbikat öngörüldü. Mevcut planlar bir yılda revize edilecek. Ek-1 yenilendi."
  },
  "mg-calisanlarin-patlayici-ortamlarin-tehlikelerinden-korunmasi-hakkinda-yonetmelik": {
   "tur": "ozet",

@@ -10,7 +10,8 @@ etiketler: ["is sagligi ve guvenligi"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 diger_kaynaklar: ["Elektronik Kamu Bilgi Yönetim Sistemi (KAYSİS), Çalışma ve Sosyal Güvenlik Bakanlığı mevzuat listesi"]
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5"
-ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.18493-Ek.docx"]
+ek_kaynaklar: ["https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.18493-Ek.docx", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16-1.pdf"]
+son_degisiklik: "2026-12-31"
 durum: "yürürlükte"
 ---
 
@@ -42,7 +43,11 @@ a) Acil durum: İşyerinin tamamında veya bir kısmında meydana gelebilecek ve
 
 b) Acil durum planı: İşyerlerinde meydana gelebilecek acil durumlarda yapılacak iş ve işlemler ile uygulamaya yönelik eylemlerin yer aldığı planı,
 
-c) Toplanma yeri: Acil durumların olumsuz sonuçlarından çalışanların etkilenmeyeceği mesafede veya korunakta belirlenmiş güvenli yeri,
+c) **(Değişik:RG-31/12/2026-33477)** Toplanma yeri: Acil durumların olumsuz sonuçlarından çalışanların etkilenmeyeceği mesafede, çalışan kapasitesine uygun ve görünür şekilde işaretlenmiş güvenli yeri,
+
+ç) **(Ek:RG-31/12/2026-33477)** Acil durum ekipmanı: İşyerlerindeki acil durumlar için kullanılan algılama, uyarı, müdahale, ilk yardım, tahliye, kurtarma, koruma, haberleşme ve benzeri ekipmanları,
+
+d) **(Ek:RG-31/12/2026-33477)** Taşınabilir otomatik şok cihazı (OED): Kalp ritmini analiz eden ve gerekli hâllerde otomatik olarak kalbe elektrik akımı verilmesini sağlayan taşınabilir cihazı,
 
 ifade eder.
 
@@ -71,6 +76,12 @@ f) Acil durumlarda enerji kaynaklarının ve tehlike yaratabilecek sistemlerin o
 g) **(Değişik:RG-1/10/2021-31615)** Varsa alt işveren ve geçici iş ilişkisi kurulan işverenin çalışanları, müşteri ve ziyaretçiler ile işyerinde toplantı, seminer, konferans ve eğitim gibi toplu halde gerçekleştirilen faaliyetler için bulunan katılımcılar ve diğer kişilerin acil durumlar, tahliye planı, kaçış yolları, toplanma yerleri ve acil durum ekipleri hakkında bilgilendirilmesini sağlar.
 
 ğ) **(Ek:RG-1/10/2021-31615)** Acil durumlarda kullanılacak kişisel koruyucu donanımların ve müdahale ekipmanlarının işyerinde belirlenmiş acil durumlara ve acil durum ekiplerinin görevlerine uygun olmasını sağlar.
+
+h) **(Ek:RG-31/12/2026-33477)** İşyerine özgü acil durumlar ve tedbirler doğrultusunda belirlenen acil durum ekipmanlarının her zaman kullanıma hazır bulundurulmasını, bu ekipmanların mevzuatın öngördüğü aralıklarla bakımının ve kontrolünün yapılmasını sağlar. Bu ekipmanlar, görünür ve kolay erişilir yerlere konulur ve önlerinde engel bulundurulmaz.
+
+ı) **(Ek:RG-31/12/2026-33477)** 100 ve üzeri çalışanı bulunan işyerlerinde, meydana gelen ani kalp durmalarında, acil sağlık görevlileri ulaşıncaya kadar olay yerinde erken ve etkin müdahale için taşınabilir otomatik şok cihazı (OED) bulundurur ve acil durum planlarına ekler. Ancak işyerlerinin patlayıcı ortam oluşabilecek yerleri ile yer altı maden işyerlerinin yer altı çalışma alanlarında OED bulundurulmaz ve kullanılmaz. Bu nitelikteki işyerlerinde OED, patlayıcı ortam oluşma ihtimali bulunmayan güvenli alanlarda bulundurulur.
+
+i) **(Ek:RG-31/12/2026-33477)** OED cihazlarına ilişkin, 9/12/2025 tarihli ve 33102 sayılı Resmî Gazete’de yayımlanan Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik hükümlerini uygular.
 
 (2) Acil durumlarla ilgili özel görevlendirilen çalışanların sorumlulukları işverenlerin konuya ilişkin yükümlülüğünü ortadan kaldırmaz.
 
@@ -110,9 +121,11 @@ c) Doğal afetlerin meydana gelme ihtimali.
 
 ç) Sabotaj ihtimali.
 
+(2) **(Ek:RG-31/12/2026-33477)** İşveren, belirlediği muhtemel acil durumları önceliklendirir ve bu acil durumlara yönelik çalışmaları yapar.
+
 #### Önleyici ve sınırlandırıcı tedbirler
 
-**MADDE 9 –** (1) İşveren, belirlediği mümkün ve muhtemel acil durumların oluşturabileceği zararları önlemek ve daha büyük etkilerini sınırlandırmak üzere gerekli tedbirleri alır.
+**MADDE 9 –** (1) **(Değişik:RG-31/12/2026-33477)** İşveren, belirlediği mümkün ve muhtemel acil durumların oluşturabileceği zararları önlemek ve daha büyük etkilerini sınırlandırmak üzere her bir acil durum için önleyici ve sınırlandırıcı tedbirleri belirler ve uygular.
 
 (2) Acil durumların olumsuz etkilerinden korunmak üzere tedbirler belirlenirken gerekli olduğu durumda ölçüm ve değerlendirmeler yapılır.
 
@@ -124,7 +137,7 @@ c) Doğal afetlerin meydana gelme ihtimali.
 
 (2) Tahliye sonrası, işyeri dâhilinde kalmış olabilecek çalışanların belirlenmesi için sayım da dâhil olmak üzere gerekli kontroller yapılır.
 
-(3) İşveren, işyerinde acil durumların meydana gelmesi halinde çalışanların bu durumun olumsuz etkilerinden korunması için bulundukları yerden güvenli bir yere gidebilmeleri amacıyla izlenebilecek uygun tahliye düzenlemelerini acil durum planında belirtir ve çalışanlara önceden gerekli talimatları verir.
+(3) İşveren, işyerinde acil durumların meydana gelmesi halinde çalışanların bu durumun olumsuz etkilerinden korunması için bulundukları yerden güvenli bir yere gidebilmeleri amacıyla izlenebilecek uygun tahliye düzenlemelerini acil durum planında belirtir ve çalışanlara önceden gerekli talimatları verir. **(Ek cümle:RG-31/12/2026-33477)** Acil durum müdahale ve tahliyesine ilişkin uyarı ve yönlendirmeler, 11/9/2013 tarihli ve 28762 sayılı Resmî Gazete’de yayımlanan Sağlık ve Güvenlik İşaretleri Yönetmeliği hükümlerine uygun olarak yerleştirilir.
 
 (4) **(Değişik:RG-1/10/2021-31615)** İşyerlerindeki; yaşlı, engelli, gebe çalışanlar ile kreşteki çocuklara tahliye esnasında refakat edilmesi için tedbirler alınır.
 
@@ -202,7 +215,7 @@ f) Aşağıdaki unsurları içeren işyerini veya işyerinin bölümlerini göst
 
 1) Yangın söndürme amaçlı kullanılacaklar da dâhil olmak üzere acil durum ekipmanlarının bulunduğu yerler.
 
-2) İlkyardım malzemelerinin bulunduğu yerler.
+2) **(Değişik:RG-31/12/2026-33477)** İlkyardım malzemeleri ile bulunması hâlinde taşınabilir otomatik şok cihazının (OED) bulunduğu yerler.
 
 3) Kaçış yolları, toplanma yerleri ve bulunması halinde uyarı sistemlerinin de yer aldığı **(Değişik ibare:RG-1/10/2021-31615)** kroki.
 
@@ -222,13 +235,21 @@ f) Aşağıdaki unsurları içeren işyerini veya işyerinin bölümlerini göst
 
 #### Tatbikat
 
-**MADDE 13 –** (1) **(Değişik:RG-1/10/2021-31615)** Hazırlanan acil durum planının uygulama adımlarının düzenli olarak takip edilebilmesi ve uygulanabilirliğinden emin olunması için işyerlerinde, ikinci fıkrada belirtilen süreleri aşmamak kaydıyla belirlenen periyotlarla tatbikat yapılır, denetlenir ve gözden geçirilerek gerekli düzeltici ve önleyici tedbirler alınır. Gerçekleştirilen tatbikatın tarihi, görülen eksiklikler ve bu eksiklikler doğrultusunda yapılacak düzenlemeleri içeren tatbikat formu hazırlanır. Tatbikat formu hazırlanırken kullanılabilecek örnek form Ek-2’de yer almaktadır.
+**MADDE 13 –** (1) **(Değişik:RG-1/10/2021-31615)** Hazırlanan acil durum planının uygulama adımlarının düzenli olarak takip edilebilmesi ve uygulanabilirliğinden emin olunması için işyerlerinde, **(Değişik ibare:RG-31/12/2026-33477)** bu maddede belirtilen süreleri aşmamak kaydıyla belirlenen periyotlarla tatbikat yapılır, denetlenir ve gözden geçirilerek gerekli düzeltici ve önleyici tedbirler alınır. Gerçekleştirilen tatbikatın tarihi, görülen eksiklikler ve bu eksiklikler doğrultusunda yapılacak düzenlemeleri içeren tatbikat formu hazırlanır. Tatbikat formu hazırlanırken kullanılabilecek örnek form Ek-2’de yer almaktadır.
 
-(2) **(Ek:RG-1/10/2021-31615)(1)** Tatbikat 19/9/2013 tarihli ve 28770 sayılı Resmî Gazete’de yayımlanan Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği kapsamındaki işyerleri için anılan Yönetmelik hükümlerine göre, diğer işyerleri için en geç yılda bir yapılır.
+(2) **(Ek:RG-1/10/2021-31615)(1)** **(Değişik:RG-31/12/2026-33477)** 19/9/2013 tarihli ve 28770 sayılı Resmî Gazete’de yayımlanan Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği kapsamındaki işyerleri için tatbikat anılan Yönetmelik hükümlerine göre yapılır.
 
-(3) Gerçekleştirilen tatbikat neticesinde varsa aksayan yönler ve kazanılan deneyimlere göre acil durum planları gözden geçirilerek gerekli düzeltmeler yapılır.
+(3) **(Ek:RG-31/12/2026-33477)** İkinci fıkra kapsamındaki işyerleri hariç olmak üzere, işyerlerinde gerçekleştirilecek tatbikatlarda aşağıdaki esaslar uygulanır:
 
-(4) Birden fazla işyerinin bulunduğu iş merkezleri, iş hanlarındaki işyerlerinde tatbikatlar yönetimin koordinasyonu ile yürütülür.
+a) Yangın acil durumuna yönelik bir tatbikatın her yıl yapılması zorunludur.
+
+b) Belirlenen diğer her bir acil duruma ilişkin, çok tehlikeli, tehlikeli ve az tehlikeli işyerlerinde sırasıyla en geç iki, dört ve altı yıl içerisinde en az bir kez ilave tatbikat gerçekleştirilir.
+
+c) Tatbikatlar, farklı zamanlarda ayrı ayrı yapılabileceği gibi, birden fazla acil durumun bir arada yönetildiği bütünleşik bir tatbikat olarak da gerçekleştirilebilir.
+
+(4) Gerçekleştirilen tatbikat neticesinde varsa aksayan yönler ve kazanılan deneyimlere göre acil durum planları gözden geçirilerek gerekli düzeltmeler yapılır.
+
+(5) Birden fazla işyerinin bulunduğu iş merkezleri, iş hanlarındaki işyerlerinde tatbikatlar yönetimin koordinasyonu ile yürütülür.
 
 #### Acil durum planının yenilenmesi
 
@@ -260,7 +281,7 @@ f) Aşağıdaki unsurları içeren işyerini veya işyerinin bölümlerini göst
 
 **MADDE 17 –** (1) Aynı çalışma alanını birden fazla işverenin paylaşması durumunda, yürütülen işler için diğer işverenlerin yürüttüğü işler de göz önünde bulundurularak acil durum planı işverenlerce ortaklaşa hazırlanır.
 
-(2) Birden fazla işyerinin bulunduğu iş merkezleri, iş hanları, sanayi bölgeleri veya sitelerinin işyerlerince hazırlanan acil durum planlarının koordinasyonu yönetim tarafından yürütülür.
+(2) Birden fazla işyerinin bulunduğu iş merkezleri, iş hanları, sanayi bölgeleri veya sitelerinin işyerlerince hazırlanan acil durum planlarının koordinasyonu yönetim tarafından yürütülür. **(Ek cümle:RG-31/12/2026-33477)** Yönetim, koordinasyon yükümlülüğü kapsamında, bir işyerinde meydana gelebilecek acil durumların yakındaki işyerlerini etkileme ihtimalini de dikkate alarak bu acil durumlara dair süreçlerin etkin şekilde yürütülmesini sağlar.
 
 #### Asıl işveren ve alt işveren ilişkisinin bulunduğu işyerlerinde acil durum planları
 
@@ -292,6 +313,24 @@ b) İşyerlerinde gerçekleştirilmiş olan tatbikatlar süresince geçerli say�
 
 (1) İşyerlerinde mevcut bulunan acil durum ekipleri, bu maddenin yayımı tarihinden itibaren altı ay boyunca görevlerini sürdürür ve mevcut dokümanlar geçerliliğini korur. Bu süre zarfında, bu Yönetmeliğin 11 inci maddesinde belirtilen ekiplere uygun olarak destek elemanlarının yeniden görevlendirilmesi ve dokümanların güncellenmesi sağlanır.
 
+#### Taşınabilir otomatik şok cihazı (OED) bulundurulması
+
+**GEÇİCİ MADDE 4 –** **(Ek:RG-31/12/2026-33477)** (1) Bu maddeyi ihdas eden Yönetmelikle 5 inci maddenin birinci fıkrasına eklenen (ı) bendi;
+
+a) 500 ve üzeri çalışanı bulunan işyerleri için 1/1/2027 tarihine,
+
+b) 200 ile 499 (dahil) arasında çalışanı bulunan işyerleri için 1/1/2028 tarihine,
+
+c) 100 ile 199 (dahil) arasında çalışanı bulunan işyerleri için 1/1/2029 tarihine,
+
+kadar uygulanmaz.
+
+#### Mevcut acil durum planları ve tatbikatlar
+
+**GEÇİCİ MADDE 5 –** **(Ek:RG-31/12/2026-33477)** (1) Bu maddenin yayımı tarihi öncesinde hazırlanmış olan acil durum planları, bir yıl içerisinde bu Yönetmeliğe göre gözden geçirilerek revize edilir.
+
+(2) Bu maddenin yayımı tarihinden önce işyerlerinde gerçekleştirilmiş olan tatbikatların geçerlilik süresi, mevcut periyotları tamamlanıncaya kadar devam eder.
+
 #### Yürürlük
 
 **MADDE 21 –** (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.
@@ -304,12 +343,16 @@ _______________
 
 (1) 1/10/2021 tarihli ve 31615 sayılı Resmî Gazete’de yayımlanan değişiklik ile Yönetmeliğe 13 üncü maddesinin birinci fıkrasından sonra gelmek üzere ikinci fıkra eklenmiş ve mevcut diğer fıkralar buna göre teselsül ettirilmiştir.
 
-Ekleri için [tıklayınız](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.18493-Ek.docx).
+#### EKLER
 
-|  | Yönetmeliğin Yayımlandığı Resmî Gazete’nin |
-| Tarihi | Sayısı |
-| 18/6/2013 | 28681 |
-| Yönetmelikte Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazetelerin |
-| Tarihi | Sayısı |
-| 1. | 1/10/2021 | 31615 |
-| 2. |  |  |
+Ek-1 **(Değişik:RG-31/12/2026-33477)** Acil durum planının hazırlanmasında kullanılabilecek örnek form: [Güncel ek – Resmî Gazete](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16-1.pdf).
+
+Ek-2 (Tatbikat formu) ve Ek-3 (Ekiplerin görevlendirilmesine ilişkin örnek tablo): [MBS ek dosyası](https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.18493-Ek.docx). Bu dosyadaki Ek-1 yerine yukarıdaki 31.12.2026 tarihli güncel Ek-1 esas alınır.
+
+## DEĞİŞİKLİK LİSTESİ
+
+| Resmî Gazete tarihi | Resmî Gazete sayısı | Değişen maddeler |
+|---|---|---|
+| 18.06.2013 | [28681](https://www.resmigazete.gov.tr/eskiler/2013/06/20130618-8.htm) | İlk yayım |
+| 01.10.2021 | [31615](https://www.resmigazete.gov.tr/eskiler/2021/10/20211001-20.htm) | 4, 5, 8, 10, 11, 12, 13, 14, 15, 19, Geçici 3, ekler |
+| 31.12.2026 | [33477](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16.htm) | 4, 5, 8, 9, 10, 12, 13, 17, Geçici 4 ve Geçici 5 (ek), Ek-1 |

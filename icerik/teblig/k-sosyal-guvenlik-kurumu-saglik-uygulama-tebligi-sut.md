@@ -11,12 +11,14 @@ etiketler: ["sut", "sgk", "geri odeme", "saglik finansmani"]
 kaynak: "Mevzuat Bilgi Sistemi (mevzuat.gov.tr), güncel metin"
 kaynak_url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=17229&MevzuatTur=9&MevzuatTertip=5"
 durum: "yürürlükte"
-son_degisiklik: "2026-12-12"
-ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf", "https://www.sgk.gov.tr/duyuru/detay/12122026-Tarihli-ve-33458-Sayili-Resm-Gazetede-Yayimlanan-Sosyal-Guvenlik-Kurumu-Saglik-Uygulama-Tebliginde-Degisiklik-Yapilmasina-Dair-Teblig-2026-12-15-09-29-45"]
-not: "12.12.2026 tarihli ve 33458 sayılı değişiklik metne işlendi. (161) işaretli hükümler 1/1/2027’de yürürlüğe girer, o tarihe kadar önceki hükümler uygulanır. Bu maddelerden 1.4’ün 31.12.2026’ya kadar geçerli metni de sayfada yer alır. Değişen eklerin indirilebilir dosyaları (EK-2/A ve EK-2/A-1 dâhil) ek kaynaklardaki SGK duyurusundadır."
+son_degisiklik: "2026-12-31"
+ek_kaynaklar: ["https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf", "https://www.sgk.gov.tr/duyuru/detay/12122026-Tarihli-ve-33458-Sayili-Resm-Gazetede-Yayimlanan-Sosyal-Guvenlik-Kurumu-Saglik-Uygulama-Tebliginde-Degisiklik-Yapilmasina-Dair-Teblig-2026-12-15-09-29-45", "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf"]
+not: "31.12.2026 tarihli ve 33477 sayılı değişiklik Tebliğinin 1–99 uncu maddelerindeki ana metin değişiklikleri işlendi. (162) işaretli hükümler 1/1/2027’de yürürlüğe girer; öncesinde eski metin uygulanır. 3.3.19 uncu maddenin ilgası (163), yayımı izleyen 20 iş günü sonunda gerçekleşir. 100–109 uncu maddelerdeki ek değişiklikleri ile 22 ek, resmî PDF üzerinden bağlantılıdır; yürürlük için md. 110 esas alınır. 12.12.2026 tarihli ve 33458 sayılı değişiklik metne işlendi. (161) işaretli hükümler 1/1/2027’de yürürlüğe girer, o tarihe kadar önceki hükümler uygulanır. Bu maddelerden 1.4’ün 31.12.2026’ya kadar geçerli metni de sayfada yer alır. Değişen eklerin indirilebilir dosyaları (EK-2/A ve EK-2/A-1 dâhil) ek kaynaklardaki SGK duyurusundadır."
 ---
 
 ### SOSYAL GÜVENLİK KURUMU SAĞLIK UYGULAMA TEBLİĞİ
+
+> **31.12.2026 / 33477 değişikliği — farklı yürürlük tarihleri.** Ana metin 31 Aralık değişikliği işlenmiş olarak gösterilmektedir. (162) işareti taşıyan yeni hükümler 1 Ocak 2027 tarihinden itibaren uygulanır; 31 Aralık 2026 günü eski hükümler geçerlidir. 3.3.19 numaralı maddenin ilgası (163) yayımı tarihinden 20 iş günü sonra yürürlüğe girer; eski hüküm bu süre için ayrıca gösterilmiştir. [Değişiklik Tebliği'nin resmî metni](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=1), [22 eki (PDF s. 20–424)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=20) ve [110 uncu yürürlük maddesi (PDF s. 19)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=19) esas alınır. Ek tablolar sitede tam metin olarak yeniden yayımlanmamış, resmî kaynağa bağlantı verilmiştir.
 
 ### BİRİNCİ BÖLÜM
 
@@ -236,61 +238,49 @@ not: "12.12.2026 tarihli ve 33458 sayılı değişiklik metne işlendi. (161) i�
 
 (1) Ayakta veya yatarak tanı ve tedavi hizmeti sunan sözleşmeli sağlık hizmeti sunucularına, sunmuş oldukları sağlık hizmeti bedellerinin ödenebilmesi için müracaat işlemlerinin aşağıda belirtilen usul ve esaslar doğrultusunda gerçekleştirilmiş olması gerekmektedir.
 
-**1.5.1 - Özel sevk kurallarına tabi olan kişilerin sağlık hizmeti sunucularına müracaat işlemleri**
+**1.5.1 - Özel sevk kurallarına tabi olan kişilerin sağlık hizmeti sunucularına müracaat işlemleri** **(Değişik:RG-31/12/2026-33477) (162)**
 
-(1) **(Değişik:RG-25/3/2017-30018) (81)** 5510 sayılı Kanunun 60 ıncı maddesinin birinci fıkrasının (c) bendinin **(Değişik ibare:RG-9/9/2017-30175) (92)** (1) ve (3) numaralı alt bentleri ile aynı maddenin onikinci, onüçüncü ve ondördüncü fıkraları gereği genel sağlık sigortası kapsamına alınan kişilerin, ayakta veya yatarak teşhis ve tedavi hizmeti veren sağlık hizmeti sunucularına müracaatlarında MEDULA sistemi üzerinden müstahaklık sorgulaması yapılır. Sorgulama sonucu Kurum bilgisi **(Değişik ibare:RG-9/9/2017-30175) (92)** 60/c-1 veya 60/c-3 dönen kişiler ile 60 ıncı maddenin onikinci, onüçüncü ve ondördüncü fıkralarında tanımlanan kişilerin müracaat kabul ve sevk işlemleri aşağıdaki şekilde yürütülecektir. Aşağıda belirtilen usul ve esaslara uygun olmayan müracaatlara ilişkin sağlık hizmeti bedelleri Kurumca karşılanmaz.
+(1) 5510 sayılı Kanunun 60 ıncı maddesinin birinci fıkrasının (c) bendinin (1) ve (3) numaralı alt bentleri ile aynı maddenin on ikinci, on üçüncü ve on dördüncü fıkraları gereği genel sağlık sigortası kapsamına alınan kişilerin, ayakta veya yatarak teşhis ve tedavi hizmeti veren sağlık hizmeti sunucularına müracaatlarında MEDULA sistemi üzerinden müstahaklık sorgulaması yapılır. Sorgulama sonucu Kurum bilgisi 60/c-1 veya 60/c-3 dönen kişiler ile 60 ıncı maddenin on ikinci, on üçüncü ve on dördüncü fıkralarında tanımlanan kişilerin müracaat kabul ve sevk işlemleri aşağıdaki şekilde yürütülecektir. Aşağıda belirtilen usul ve esaslara uygun olmayan müracaatlara ilişkin sağlık hizmeti bedelleri Kurumca karşılanmaz.
 
 (2) Sağlık hizmeti sunucuları tedavilerinin sağlanamaması halinde kişileri, aşağıdaki düzenlemelere göre söz konusu tedavi için doğrudan müracaat hakkı bulunduğu sağlık hizmeti sunucularına sevk de edebilirler.
 
-(3) **(Değişik:RG-18/1/2016-29597)** (45) Acil haller dışında sözleşmesiz özel sağlık hizmeti sunucularından alınan sağlık hizmeti bedelleri Kurumca ödenmez. Sözleşmesiz özel sağlık hizmeti sunucularından acil hallerde alınan sağlık hizmetlerinin bedellerinin ödenebilmesi için bu durumun Kurum inceleme birimlerince kabul edilmesi gerekmektedir.
+(3) Acil haller dışında sözleşmesiz özel sağlık hizmeti sunucularından alınan sağlık hizmeti bedelleri Kurumca ödenmez. Sözleşmesiz özel sağlık hizmeti sunucularından acil hallerde alınan sağlık hizmetlerinin bedellerinin ödenebilmesi için bu durumun Kurum inceleme birimlerince kabul edilmesi gerekmektedir.
 
-**1.5.1.A - Sağlık Bakanlığı sağlık hizmeti sunucularınca hasta kabul ve sevk işlemleri**
+**1.5.1.A- Sağlık Bakanlığı sağlık hizmeti sunucularınca hasta kabul ve sevk işlemleri**
 
-**1.5.1.A-1 - Hasta kabul işlemleri**
+**1.5.1.A-1- Hasta kabul işlemleri**
 
 (1) Doğrudan veya sevkli müracaatlar kabul edilir.
 
-**1.5.1.A-2 - Hasta sevk işlemleri**
+**1.5.1.A-2- Hasta sevk işlemleri**
 
 (1) Tedavinin sağlanamaması halinde;
 
-a) **Birinci basamak sağlık hizmeti sunucularınca;** sevkler aynı yerleşim yeri içindeki Sağlık Bakanlığı ikinci veya üçüncü basamak sağlık hizmeti sunucusuna yapılabilir.
+a) Birinci basamak sağlık hizmeti sunucularınca; sevkler aynı yerleşim yeri içindeki Sağlık Bakanlığı ikinci veya üçüncü basamak sağlık hizmeti sunucusuna yapılabilir.
 
-b) **İkinci basamak sağlık hizmeti sunucularınca ;**
+b) İkinci basamak sağlık hizmeti sunucularınca;
 
-1)Kişiler, aynı yerleşim yeri içindeki Sağlık Bakanlığı ikinci veya üçüncü basamak sağlık hizmeti sunucusuna sevk edilebilir.
+1) Kişiler, aynı yerleşim yeri içindeki Sağlık Bakanlığı ikinci veya üçüncü basamak sağlık hizmeti sunucusuna sevk edilebilir.
 
-2)Kişiler, aynı yerleşim yerinde Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucusu yoksa aynı yerleşim yerindeki diğer resmi sağlık hizmeti sunucularına veya yerleşim yeri dışındaki Sağlık Bakanlığı ikinci veya üçüncü basamak sağlık hizmeti sunucularına sevk edilebilir.
+2) Kişiler, aynı yerleşim yerinde Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucusu yoksa aynı yerleşim yerindeki diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucularına, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularına, Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularına veya yerleşim yeri dışındaki Sağlık Bakanlığı ikinci veya üçüncü basamak sağlık hizmeti sunucularına sevk edilebilir.
 
-3) Kişiler, resmi sağlık hizmeti sunucularında uygun yoğun bakım yatağının bulunmaması ve hasta naklinin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştirilmesi koşuluyla yoğun bakım tedavisi için özel sağlık hizmeti sunucularına da sevk edilebilir. Bu durumda, naklin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştiğini gösterir belge yeterli kabul edilecektir.
+c) Üçüncü basamak sağlık hizmeti sunucularınca;
 
-4)Kişiler, aynı il içindeki resmi sağlık hizmeti sunucularında tedavinin sağlanabileceği radyoterapi merkezi bulunmaması halinde radyoterapi tedavisi için aynı il içindeki özel sağlık hizmeti sunucularına sevk edilebilir.
+1) Kişiler, aynı yerleşim yeri içindeki veya dışındaki; Sağlık Bakanlığı ikinci veya üçüncü basamak sağlık hizmeti sunucularına veya diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucularına, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularına veya Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularına sevk edilebilir.
 
-5) Sağlık Bakanlığı dışındaki resmi sağlık hizmeti sunucularına kronik hemodiyaliz tedavisi programı için yapılacak sevkler, aynı yerleşim yerinde varsa bünyesinde hemodiyaliz merkezi bulunan Sağlık Bakanlığı sağlık hizmeti sunucularınca yoksa müracaat edilen sağlık hizmeti sunucusunca yapılacaktır. Sağlık Bakanlığı dışındaki resmi sağlık hizmeti sunucularına yapılan hemodiyaliz amaçlı sevkler 3 ay süre ile geçerli olup sürenin bitiminde sevk belgesinin yenilenmesi gerekmektedir.
+**1.5.1.B- Sağlık Bakanlığı dışındaki devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca hasta kabul ve sevk işlemleri**
 
-c) **Üçüncü basamak sağlık hizmeti sunucularınca;**
+**1.5.1.B-1- Hasta kabul işlemleri**
 
-1)Kişiler, aynı yerleşim yeri içindeki veya dışındaki; Sağlık Bakanlığı ikinci veya üçüncü basamak sağlık hizmeti sunucusuna veya diğer resmi sağlık hizmeti sunucularına sevk edilebilir.
+(1) Bu sağlık hizmeti sunucularınca aşağıda belirtilen müracaatlar kabul edilir.
 
-2)Kişiler, resmi sağlık hizmeti sunucularında uygun yoğun bakım yatağının bulunmaması ve hasta naklinin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştirilmesi koşuluyla yoğun bakım tedavisi için özel sağlık hizmeti sunucularına da sevk edilebilir. Bu durumda, naklin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştiğini gösterir belge yeterli kabul edilecektir.
+a) Sevkli müracaatlar
 
-3) Kişiler, aynı il içindeki resmi sağlık hizmeti sunucularında tedavinin sağlanabileceği radyoterapi merkezi bulunmaması halinde radyoterapi tedavisi için aynı il içindeki özel sağlık hizmeti sunucularına sevk edilebilir.
+1) Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucularınca SUT'un 1.5.1.A-2 ve 1.5.1.D maddelerine uygun olarak düzenlenen sevk belgesi ile müracaat eden hastalar.
 
-4) Sağlık Bakanlığı dışındaki resmi sağlık hizmeti sunucularına kronik hemodiyaliz tedavisi programı için yapılacak sevkler, aynı yerleşim yerinde varsa bünyesinde hemodiyaliz merkezi bulunan Sağlık Bakanlığı sağlık hizmeti sunucularınca yoksa müracaat edilen sağlık hizmeti sunucusunca yapılacaktır. Sağlık Bakanlığı dışındaki resmi sağlık hizmeti sunucularına yapılan hemodiyaliz amaçlı sevkler 3 ay süre ile geçerli olup sürenin bitiminde sevk belgesinin yenilenmesi gerekmektedir.
+2) Sağlık Bakanlığı dışındaki devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularınca ve Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca SUT'un 1.5.1.B-2 ve 1.5.1.D maddelerine uygun olarak düzenlenen sevk belgesi ile müracaat eden hastalar.
 
-**1.5.1.B - Sağlık Bakanlığı dışındaki üçüncü basamak resmi sağlık hizmeti sunucularınca hasta kabul ve sevk işlemleri (Değişik başlık:RG-25/8/2022-31934 Mükerrer) (94)**
-
-**1.5.1.B-1 - Hasta kabul işlemleri**
-
-(1) Sağlık Bakanlığı dışındaki üçüncü basamak **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmeti sunucularınca aşağıda belirtilen müracaatlar kabul edilir.
-
-a) **Sevkli müracaatlar**
-
-1) Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucularınca SUT’un 1.5.1.A-2 maddesine uygun olarak düzenlenen sevk belgesi ile müracaat eden hastalar.
-
-2) Sağlık Bakanlığı dışındaki üçüncü basamak **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmeti sunucularınca SUT’un 1.5.1.B-2 maddesine uygun olarak düzenlenen sevk belgesi ile müracaat eden hastalar.
-
-b) **Doğrudan müracaatlar**
+b) Doğrudan müracaatlar
 
 1) Organ, doku ve kök hücre nakline ilişkin; sağlık hizmetleri ve naklin yapıldığı sağlık hizmeti sunucusundaki kontroller ve devam tedavileri için yapılan müracaatlar.
 
@@ -300,49 +290,41 @@ b) **Doğrudan müracaatlar**
 
 4) Trafik kazası nedeniyle yapılan müracaatlar.
 
-5) Acil servis müracaatları (SUT’un 2.3 maddesi hükümleri doğrultusunda işlem yürütülür).
+5) Acil servis müracaatları, (SUT'un 2.3 maddesi hükümleri doğrultusunda işlem yürütülür.)
 
-6) Kurum ile götürü bedel üzerinden sağlık hizmeti alım sözleşmesi imzalanan Sağlık Bakanlığı dışındaki üçüncü basamak **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmeti sunucularına yapılan müracaatlar.
+6) Kurum ile götürü bedel üzerinden sağlık hizmeti alım sözleşmesi imzalanan Sağlık Bakanlığı dışındaki devlet üniversitelerine ait sağlık hizmeti sunucularına yapılan müracaatlar.
 
-c) **Diğer müracaatlar**
+c) Diğer müracaatlar
 
-1) SUT’un 1.5.1.B-1(1)a bendine göre müracaatları kabul edilen hastaların aynı sağlık hizmeti sunucusunda diğer branşlarda da muayene veya tedavisinin gerekli görülmesi durumunda (konsültasyon istemi hariç); branş hekimince aynı sevk belgesi üzerinde gönderilecek branşın belirtilmesi şartıyla ilgili branşa yapılan müracaatlar. Bu durumda Kurum bilgi işlem sistemine yeniden sevk beyanı (hastane içi sevk) girilecektir.
+1) SUT'un 1.5.1.B-1(1) fıkrasının (a) bendine göre müracaatları kabul edilen hastaların aynı sağlık hizmeti sunucusunda diğer branşlarda da muayene veya tedavisinin gerekli görülmesi durumunda (konsültasyon istemi hariç); branş hekimince aynı sevk belgesi üzerinde gönderilecek branşın belirtilmesi şartıyla ilgili branşa yapılan müracaatlar. Bu durumda Kurum bilgi işlem sistemine yeniden sevk beyanı (hastane içi sevk) girilecektir.
 
-2) SUT’un 1.5.1.B-1(1) fıkrasının a ve b bentlerine göre müracaatları kabul edilen hastalardan çağrı evrakı düzenlenmek suretiyle tedavi veya kontrol amaçlı çağrılanların müracaatları. (Bu durumda müracaatın çağrıya istinaden yapıldığına dair Kurum bilgi işlem sistemine beyan girilecektir.)
+2) SUT'un 1.5.1.B-1(1) fıkrasının (a) ve (b) bentlerine göre müracaatları kabul edilen hastalardan çağrı evrakı düzenlenmek suretiyle tedavi veya kontrol amaçlı çağrılanların müracaatları. (Bu durumda müracaatın çağrıya istinaden yapıldığına dair Kurum bilgi işlem sistemine beyan girilecektir.)
 
-3) SUT’un 1.5.1.B-1(1) fıkrasının a ve b bentlerine göre müracaatları kabul edilen hastalardan fizik tedavi ve rehabilitasyon tedavisi, hemodiyaliz tedavisi, radyoterapi ve kemoterapi gibi belli bir program dahilinde tedavi gören hastaların tedavi süresi içindeki, ilk sevk belgesine istinaden yapılan müteakip müracaatları. Hemodiyaliz amaçlı sevkler 3 ay süre ile geçerli olup sürenin bitiminde sevk belgesinin yenilenmesi gerekmektedir.
+3) SUT'un 1.5.1.B-1(1) fıkrasının (a) ve (b) bentlerine göre müracaatları kabul edilen hastalardan fizik tedavi ve rehabilitasyon tedavisi, hemodiyaliz tedavisi, radyoterapi ve kemoterapi gibi belli bir program dahilinde tedavi gören hastaların tedavi süresi içindeki, ilk sevk belgesine istinaden yapılan müteakip müracaatları. Hemodiyaliz amaçlı sevkler 3 ay süre ile geçerli olup sürenin bitiminde sevk belgesinin yenilenmesi gerekmektedir.
 
-**1.5.1.B-2 - Hasta sevk işlemleri**
+**1.5.1.B-2- Hasta sevk işlemleri**
 
 (1) Tedavinin sağlanamaması halinde;
 
-1) Kişiler, Sağlık Bakanlığı sağlık hizmeti sunucularına sevk edilebilir.
+a) Kişiler, Sağlık Bakanlığı sağlık hizmeti sunucularına sevk edilebilir.
 
-2) Kişiler, Sağlık Bakanlığı dışındaki üçüncü basamak **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmeti sunucularına sevk edilebilir.
+b) Kişiler, Sağlık Bakanlığı dışındaki devlet ve vakıf üniversitelerine ait sağlık hizmeti sunucuları ve Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularına sevk edilebilir.
 
-3) Kişiler, resmi sağlık hizmeti sunucularında uygun yoğun bakım yatağının bulunmaması ve hasta naklinin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştirilmesi koşuluyla yoğun bakım tedavisi için özel sağlık hizmeti sunucularına da sevk edilebilir. Bu durumda, naklin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştiğini gösterir belge yeterli kabul edilecektir.
-
-4) Kişiler, kronik hemodiyaliz tedavisi programı için aynı yerleşim yerinde varsa bünyesinde hemodiyaliz merkezi bulunan Sağlık Bakanlığı sağlık hizmeti sunucularına yoksa diğer resmi sağlık hizmeti sunucularına, yerleşim yeri içinde resmi sağlık hizmeti sunucularınca diyaliz tedavisinin yapılamaması halinde ise yerleşim yeri dışındaki Sağlık Bakanlığı sağlık hizmeti sunucularına sevk edilebilir. Sağlık Bakanlığı dışındaki resmi sağlık hizmeti sunucularına yapılan hemodiyaliz amaçlı sevkler 3 ay süre ile geçerlidir.
-
-5) Kişiler, aynı il içindeki resmi sağlık hizmeti sunucularında tedavinin sağlanabileceği radyoterapi merkezi bulunmaması halinde radyoterapi tedavisi için aynı il içindeki özel sağlık hizmeti sunucularına sevk edilebilir.
-
-**1.5.1.C - Sağlık Bakanlığı dışındaki ikinci basamak resmi sağlık hizmeti sunucularınca hasta kabul ve sevk işlemleri**
-
-**1.5.1.C-1 - Hasta kabul işlemleri**
+**1.5.1.C- Sağlık Bakanlığı dışındaki kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucularınca hasta kabul işlemleri**
 
 (1) Hasta kabul işlemleri yürütümünde aşağıdaki düzenlemelere uyulacaktır.
 
-a) **Kurum ile götürü bedel üzerinden sağlık hizmeti alım sözleşmesi imzalanan sağlık hizmeti sunucularınca (Değişik ibare:RG-4/2/2018-30322) (102) ve belediyelere ait sağlık hizmeti sunucularınca ;**
+a) Kurum ile götürü bedel üzerinden sağlık hizmeti alım sözleşmesi imzalanan sağlık hizmeti sunucularınca;
 
 1) Doğrudan veya sevkli müracaatlar kabul edilir.
 
-b) **Diğer resmi sağlık hizmeti sunucularınca;**
+b) Diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucularınca
 
-1) **Sevkli müracaatlar**
+1) Sevkli müracaatlar
 
-aa) SUT’un 1.5.1.A-2 ve 1.5.1.B-2 maddelerine uygun olarak düzenlenen sevk belgesi ile müracaat eden hastalar.
+aa) SUT'un 1.5.1.A-2 ve 1.5.1.D maddelerine uygun olarak düzenlenen sevk belgesi ile müracaat eden hastalar.
 
-2) **Doğrudan müracaatlar**
+2) Doğrudan müracaatlar
 
 aa) Organ, doku ve kök hücre nakline ilişkin; sağlık hizmetleri ve naklin yapıldığı sağlık hizmeti sunucusundaki kontroller ve devam tedavileri için yapılan müracaatlar.
 
@@ -352,45 +334,49 @@ cc) Hiperbarik oksijen tedavisi için yapılan müracaatlar.
 
 çç) Trafik kazası nedeniyle yapılan müracaatlar.
 
-dd) Acil servis müracaatları (SUT’un 2.3 maddesi hükümleri doğrultusunda işlem yürütülür.)
+dd) Acil servis müracaatları (SUT'un 2.3 maddesi hükümleri doğrultusunda işlem yürütülür.)
 
-**1.5.1.C-2 - Hasta sevk işlemleri**
-
-(1) Kişiler, resmi sağlık hizmeti sunucularında uygun yoğun bakım yatağının bulunmaması ve hasta naklinin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştirilmesi koşuluyla yoğun bakım tedavisi için özel sağlık hizmeti sunucularına da sevk edilebilir. Bu durumda, naklin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştiğini gösterir belge yeterli kabul edilecektir.
-
-**1.5.1.Ç - Özel sağlık hizmeti sunucularınca hasta kabul ve sevk işlemleri**
-
-**1.5.1.Ç-1 - Hasta kabul işlemleri**
+**1.5.1.Ç- Özel sağlık hizmeti sunucularınca ve diğer ikinci basamak sağlık hizmeti sunucularınca hasta kabul işlemleri**
 
 (1) Hasta kabul işlemleri yürütümünde aşağıdaki düzenlemelere uyulacaktır.
 
-a) **Sevkli müracaatlar**
+a) Sevkli müracaatlar
 
-1) Resmi sağlık hizmeti sunucularında uygun yoğun bakım yatağının bulunmaması ve hasta naklinin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştirilmesi koşuluyla yoğun bakım tedavisi için gönderilen hastalar. Bu durumda, naklin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştiğini gösterir belge yeterli kabul edilecektir.
+1) İkinci ve üçüncü basamak sağlık hizmeti sunucularına doğrudan veya sevkli başvuru koşulları kapsamında yapılan başvurularda uygun yoğun bakım yatağının bulunmaması ve hasta naklinin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştirilmesi koşuluyla yoğun bakım tedavisi için gönderilen hastalar. Bu durumda, naklin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştiğini gösterir belge yeterli kabul edilecektir.
 
-2) SUT’un 1.5.1.A-2 ve 1.5.1.B-2 maddelerine uygun olarak düzenlenen sevk belgesi ile radyoterapi tedavisi için sevk edilen hastalar.
+2) SUT'un 1.5.1.D maddesine uygun olarak düzenlenen sevk belgesi ile radyoterapi tedavisi için sevk edilen hastalar.
 
-b) **Doğrudan müracaatlar**
+b) Doğrudan müracaatlar
 
-1) **(Değişik:RG-18/1/2016-29597) (45)** Acil haller nedeniyle yapılan müracaatlar. Hasta müracaatının söz konusu durum nedeniyle yapıldığının Kurum inceleme birimlerince kabul edilmesi gerekmektedir.
+1) Acil haller nedeniyle yapılan müracaatlar. Hasta müracaatının söz konusu durum nedeniyle yapıldığının Kurum inceleme birimlerince kabul edilmesi gerekmektedir.
 
 2) Hiperbarik oksijen tedavisi için yapılan müracaatlar.
 
 3) Trafik kazası nedeniyle yapılan müracaatlar.
 
-**1.5.1.Ç-2 - Hasta sevk işlemleri**
+**1.5.1.D- İkinci ve üçüncü basamak sağlık hizmeti sunucularınca yoğun bakım, radyoterapi ve hemodiyaliz tedavileri için hasta sevk işlemleri**
 
-(1) Kişiler, resmi sağlık hizmeti sunucularında uygun yoğun bakım yatağının bulunmaması ve hasta naklinin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştirilmesi koşuluyla yoğun bakım tedavisi için özel sağlık hizmeti sunucularına da sevk edilebilir. Bu durumda, naklin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştiğini gösterir belge yeterli kabul edilecektir.
+(1) Tedavinin sağlanamaması halinde;
 
-**1.5.1.D - Diğer hükümler**
+a) Kişilerin, ikinci ve üçüncü basamak sağlık hizmeti sunucularına doğrudan veya sevkli başvuru koşulları kapsamında yapılan başvurularında uygun yoğun bakım yatağının bulunmaması ve hasta naklinin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştirilmesi koşuluyla yoğun bakım tedavisi için diğer ikinci ve üçüncü basamak sağlık hizmeti sunucularına da sevk edilebilir. Bu durumda, naklin 112 Komuta Kontrol Merkezi koordinasyonunda gerçekleştiğini gösterir belge yeterli kabul edilecektir.
 
-(1) Sağlık hizmeti sunucularınca sevkler, Kurum bilgi işlem sistemi üzerinden elektronik olarak düzenlenmesi sağlanıncaya kadar SUT eki “Hasta Sevk Formu” (EK-2/F) ile veya bu formda istenilen bilgilerin yer aldığı belge tanzim edilerek yapılacaktır. Düzenlenen sevkin bir örneği hastaya verilecektir. Sevk belgesinde sevk edilen branş ile birlikte sağlık hizmeti sunucusu adı mutlaka yer alacaktır. Kişiler sevk belgesi ile sevkin düzenlendiği tarih dahil 5 işgünü içinde sevk edildikleri sağlık hizmeti sunucusuna müracaat edeceklerdir.
+b) Kişiler, aynı il içindeki Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları, Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında, diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucularında tedavinin sağlanabileceği radyoterapi merkezi bulunmaması halinde bu sağlık hizmeti sunucularınca radyoterapi tedavisi için aynı il içindeki özel ikinci ve üçüncü basamak ve diğer ikinci basamak sağlık hizmeti sunucularına sevk edilebilir.
 
-(2) Sevkli müracaatı kabul eden sağlık hizmeti sunucusunca, SUT eki EK-2/F veya bu formda istenilen bilgilerin yer aldığı belgenin bir örneği fatura ekinde Kuruma gönderilecektir. Ayrıca SUT’un 1.5 maddesinde hasta müracaatının kabulüne ilişkin düzenleneceği belirtilen diğer belgelerin (112 Komuta Kontrol Merkezi koordinasyonunu gösterir belge, çağrı evrakı gibi) düzenlenme ve takip işlemlerinin Kurum bilgi işlem sistemi üzerinden yapılması sağlanıncaya kadar söz konusu belgelerin bir örneği fatura ekinde Kuruma gönderilecektir.
+c) Hemodiyaliz tedavileri;
+
+1) Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları tarafından; Sağlık Bakanlığı dışındaki diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucularına, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularına ve Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularına kronik hemodiyaliz tedavisi programı için yapılacak sevkler, aynı yerleşim yerinde varsa bünyesinde hemodiyaliz merkezi bulunan Sağlık Bakanlığı sağlık hizmeti sunucularınca yoksa müracaat edilen sağlık hizmeti sunucusunca yapılacaktır. Bu sağlık hizmeti sunucularına yapılan hemodiyaliz amaçlı sevkler 3 ay süre ile geçerli olup sürenin bitiminde sevk belgesinin yenilenmesi gerekmektedir.
+
+2) Devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları, Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları tarafından kişiler, kronik hemodiyaliz tedavisi programı için aynı yerleşim yerinde varsa bünyesinde hemodiyaliz merkezi bulunan Sağlık Bakanlığı sağlık hizmeti sunucularına yoksa diğer kamu kurumlarına ait ikinci basamak, devlet veya vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularına veya Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularına, yerleşim yeri içinde bu sağlık hizmeti sunucularınca diyaliz tedavisinin yapılamaması halinde ise yerleşim yeri dışındaki Sağlık Bakanlığı sağlık hizmeti sunucularına sevk edilebilir. Sağlık Bakanlığı dışındaki bu sağlık hizmeti sunucularına yapılan hemodiyaliz amaçlı sevkler 3 ay süre ile geçerlidir.
+
+**1.5.1.E- Diğer hükümler**
+
+(1) Sağlık hizmeti sunucularınca sevkler, Kurum bilgi işlem sistemi üzerinden elektronik olarak düzenlenmesi sağlanıncaya kadar SUT eki “Hasta Sevk Formu (EK-2/F)” ile veya bu formda istenilen bilgilerin yer aldığı belge tanzim edilerek yapılacaktır. Düzenlenen sevkin bir örneği hastaya verilecektir. Sevk belgesinde sevk edilen branş ile birlikte sağlık hizmeti sunucusu adı mutlaka yer alacaktır. Kişiler sevk belgesi ile sevkin düzenlendiği tarih dahil 5 iş günü içinde sevk edildikleri sağlık hizmeti sunucusuna müracaat edeceklerdir.
+
+(2) Sevkli müracaatı kabul eden sağlık hizmeti sunucusunca, SUT eki EK-2/F veya bu formda istenilen bilgilerin yer aldığı belgenin bir örneği fatura ekinde Kuruma gönderilecektir. Ayrıca SUT'un 1.5 maddesinde hasta müracaatının kabulüne ilişkin düzenleneceği belirtilen diğer belgelerin (112 Komuta Kontrol Merkezi koordinasyonunu gösterir belge, çağrı evrakı gibi) düzenlenme ve takip işlemlerinin Kurum bilgi işlem sistemi üzerinden yapılması sağlanıncaya kadar söz konusu belgelerin bir örneği fatura ekinde Kuruma gönderilecektir.
 
 (3) Sevklerin, Kurum bilgi işlem sistemi üzerinden elektronik olarak düzenlenmesi uygulamasına geçilmesi halinde yürütülecek işlemler Kurumca ayrıca duyurulur.
 
-(4) Kurum gerekli gördüğü hallerde, Sağlık Bakanlığı dışındaki resmi sağlık hizmeti sunucuları ile sağlık hizmetinin sunulduğu il, sağlık hizmetinin niteliği itibarıyla hayati öneme sahip olup olmaması, sağlık hizmeti ihtiyacının resmi sağlık hizmeti sunucularında karşılanıp karşılanmaması, hizmetin niteliği gibi hususları dikkate alarak özel sağlık hizmeti sunucularına müracaatlara ilişkin ayrıca usul ve esas belirlemeye yetkilidir.
+(4) Kurum gerekli gördüğü hallerde, Sağlık Bakanlığı dışındaki kamu kurumlarına ait sağlık hizmeti sunucuları ve devlet ve vakıf üniversitelerine ait sağlık hizmeti sunucuları ile sağlık hizmetinin sunulduğu il, sağlık hizmetinin niteliği itibarıyla hayati öneme sahip olup olmaması, sağlık hizmeti ihtiyacının bu sağlık hizmeti sunucularında karşılanıp karşılanmaması, hizmetin niteliği gibi hususları dikkate alarak özel sağlık hizmeti sunucularına ve diğer sağlık hizmeti sunucularına müracaatlara ilişkin ayrıca usul ve esas belirlemeye yetkilidir.
 
 **1.5.2 - Genel sağlık sigortası kapsamındaki diğer kişilerin sağlık hizmeti sunucularına müracaat işlemleri**
 
@@ -450,11 +436,11 @@ c) 5510 sayılı Kanuna göre genel sağlık sigortalısı veya bakmakla yüküm
 
 (3) Kişilerin müstahaklığının belirlenmesi konusunda, Kurum bilgi işlem sistemine eklenmemiş olmakla birlikte mevzuat düzenlemelerinde başka kontrollerin de yapılması belirtiliyorsa, bu konuda gerekli araştırma sağlık hizmeti sunucularınca yapılacaktır.
 
-(*) Acil hal; **(Değişik:RG-9/4/2020-31094)** ani gelişen hastalık, kaza, yaralanma ve benzeri durumlarda olayın meydana gelmesini takip eden ilk 24 saat içinde tıbbi müdahale gerektiren durumlar ile ivedilikle tıbbi müdahale yapılmadığı veya başka bir sağlık kuruluşuna nakli halinde hayatın ve/veya sağlık bütünlüğünün kaybedilme riskinin doğacağı kabul edilen **(Değişik ibare:RG-25/9/2024-32673) (114)** durumları kapsamaktadır. Bu nedenle sağlanan sağlık hizmetleri acil sağlık hizmeti olarak kabul edilir.
+(*) Acil hal; **(Değişik:RG-9/4/2020-31094)** ani gelişen hastalık, kaza, yaralanma ve benzeri durumlarda olayın meydana gelmesini takip eden ilk 24 saat içinde tıbbi müdahale gerektiren durumlar ile ivedilikle tıbbi müdahale yapılmadığı veya başka bir sağlık **(Değişik ibare:RG-31/12/2026-33477) (162)** hizmeti sunucusuna nakli halinde hayatın ve/veya sağlık bütünlüğünün kaybedilme riskinin doğacağı kabul edilen **(Değişik ibare:RG-25/9/2024-32673) (114)** durumları kapsamaktadır. Bu nedenle sağlanan sağlık hizmetleri acil sağlık hizmeti olarak kabul edilir.
 
 (**) Analık hali; gebeliğin başladığı tarihten itibaren doğumdan sonraki ilk sekiz haftalık, çoğul gebelik halinde ise ilk on haftalık süre 5510 sayılı Kanun bakımından analık hali olarak kabul edilir.
 
-(***) Tıbben başkasının bakımına muhtaç kişi; (Değişik ibare:RG-12/12/2024-32750) (118) “5378 sayılı Engelliler Hakkında Kanunun 5 inci maddesine dayanılarak çıkarılan Yönetmelikler” kapsamında, yetkilendirilmiş (Değişik ibare:RG-25/8/2016-29812) (67) engelli sağlık kurulu raporu vermeye yetkili sağlık kuruluşlarınca, ağır (Değişik ibare:RG-25/8/2016-29812) (67) engelli olduğu (Değişik ibare:RG-25/8/2016-29812) (67) “ Engelli Sağlık Kurulu Raporu” ile belgelendirilen kişiler, tıbben başkasının bakımına muhtaç kişiler olarak kabul edilir. Bu kişiler için düzenlenen faturaya (Değişik ibare:RG-25/8/2016-29812) (67) “ Engelli Sağlık Kurulu Raporu” eklenecektir.
+(***) Tıbben başkasının bakımına muhtaç kişi; (Değişik ibare:RG-12/12/2024-32750) (118) “5378 sayılı Engelliler Hakkında Kanunun 5 inci maddesine dayanılarak çıkarılan Yönetmelikler” kapsamında, yetkilendirilmiş (Değişik ibare:RG-25/8/2016-29812) (67) engelli sağlık kurulu raporu vermeye yetkili sağlık **(Değişik ibare:RG-31/12/2026-33477) (162)** hizmeti sunucularınca, ağır (Değişik ibare:RG-25/8/2016-29812) (67) engelli olduğu (Değişik ibare:RG-25/8/2016-29812) (67) “ Engelli Sağlık Kurulu Raporu” ile belgelendirilen kişiler, tıbben başkasının bakımına muhtaç kişiler olarak kabul edilir. Bu kişiler için düzenlenen faturaya (Değişik ibare:RG-25/8/2016-29812) (67) “ Engelli Sağlık Kurulu Raporu” eklenecektir.
 
 **1.7.1 - Yurt dışı sigortalı müracaatları**
 
@@ -500,31 +486,35 @@ kişilerden tahsil edilir.
 
 **1.8.1 - Ayakta tedavide hekim ve diş hekimi muayenesi katılım payı**
 
-(1) **(Değişik:RG-1/7/2026-33297)** Birinci basamak sağlık hizmeti sunucularında yapılan hekim ve diş hekimi muayenesinden katılım payı alınmayacaktır. Diğer sağlık hizmeti sunucularında yapılan hekim ve diş hekimi muayenesi nedeniyle uygulanacak katılım payı tutarları aşağıda belirtilmiştir:
+(1) **(Değişik:RG-31/12/2026-33477) (162)** Birinci basamak sağlık hizmeti sunucularında yapılan hekim ve diş hekimi muayenesinden katılım payı alınmayacaktır. Diğer sağlık hizmeti sunucularında yapılan hekim ve diş hekimi muayenesi nedeniyle uygulanacak katılım payı tutarları aşağıda belirtilmiştir:
 
-a) İkinci basamak resmi sağlık hizmeti sunucularında .………………………………………………………….......50 TL
+a) İkinci basamak Sağlık Bakanlığı ve diğer kamu kurumlarına ait sağlık hizmeti sunucularında 50 TL
 
-b) Sağlık Bakanlığına bağlı eğitim ve araştırma hastaneleri ile bu hastanelere bağlı semt polikliniklerinde …...…..90 TL
+b) Sağlık Bakanlığına bağlı eğitim ve araştırma hastaneleri ile bu hastanelere bağlı semt polikliniklerinde 90 TL
 
-c) Sağlık Bakanlığınca üçüncü basamak hastane olarak basamaklandırılan Sağlık Bakanlığına bağlı hastanelerde ………90 TL
+c) Sağlık Bakanlığınca üçüncü basamak hastane olarak basamaklandırılan Sağlık Bakanlığına bağlı hastanelerde 90 TL
 
-ç) Diş hekimliği fakülteleri bulunan Devlet üniversite hastaneleri ……………………………..……………………90 TL
+ç) Tıp fakülteleri bulunan devlet üniversiteleri ile ortak kullanım protokolü imzalayan Sağlık Bakanlığı hastaneleri 90 TL
 
-d) Tıp fakülteleri bulunan Devlet üniversiteleri sağlık uygulama ve araştırma merkezlerinde .………….……...…..90 TL
+d) Diş hekimliği fakülteleri bulunan devlet üniversite hastaneleri 90 TL
 
-e) Diş hekimliği fakülteleri bulunan vakıf üniversite hastaneleri ..……………..…………......................................100 TL
+e) Tıp fakülteleri bulunan devlet üniversitelerine ait sağlık uygulama ve araştırma merkezlerinde 90 TL
 
-f) Tıp fakülteleri bulunan vakıf üniversiteleri sağlık uygulama ve araştırma merkezlerinde ………..……..….…...100 TL
+f) Diş hekimliği fakülteleri bulunan vakıf üniversite hastaneleri 100 TL
 
-g) İkinci ve üçüncü basamak özel sağlık hizmeti sunucularında ……………………………………….…………..100 TL
+g) Tıp fakülteleri bulunan vakıf üniversitelerine ait sağlık uygulama ve araştırma merkezlerinde 100 TL
+
+ğ) İkinci ve üçüncü basamak özel sağlık hizmeti sunucularında 100 TL
+
+h) Sağlık Bakanlığınca ikinci ve üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında 100 TL
 
 Sağlık Bakanlığı tarafından sözleşme imzalanmış, görevlendirilmiş veya yetkilendirilmiş aile hekimlerinden, sağlık hizmeti sunucularına sevk edilerek yapılan hekim ve diş hekimi muayenesi nedeniyle uygulanacak katılım payı %50 oranında azaltılarak tahsil edilir.
 
-(2) İkinci ve üçüncü basamak resmi sağlık hizmeti sunucularında yapılan muayeneler için öngörülen katılım payı;
+(2) **(Değişik:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucularında, diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında, vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında yapılan muayeneler için öngörülen katılım payı;
 
 a) Kurumdan gelir ve aylık alanlar ile bakmakla yükümlü oldukları kişiler için gelir ve aylıklarından,
 
-b) **(Değişik:RG-18/3/2014-28945)** Diğer kişiler için eczanelerce kişilerden, Kurumumuzla Kuzey Kıbrıs Türk Cumhuriyeti’nde eczanelerle sözleşme yapılıncaya kadar Kurumumuzla **(Mülga ibare:RG-25/8/2022-31934 Mükerrer) (94)** sözleşmeli sağlık hizmeti sunucularınca kişilerden,
+b) Diğer kişiler için eczanelerce kişilerden, Kurumumuzla Kuzey Kıbrıs Türk Cumhuriyeti’nde eczanelerle sözleşme yapılıncaya kadar Kurumumuzla sözleşmeli sağlık hizmeti sunucularınca kişilerden,
 
 tahsil edilir.
 
@@ -538,19 +528,19 @@ tahsil edilir.
 
 (4) Sağlık hizmeti sunucularında yapılan muayene sonucunda oluşan ve eczanelerce kişilerden tahsil edileceği belirtilen ayakta tedavide hekim ve diş hekimi muayenesi katılım payları **(Ek ibare:RG-30/4/2016-29699)** , SUT’un 4.1.2 - Yatarak tedavilerde reçetelerin düzenlenmesi başlıklı maddesinde tanımlanan yatan hasta reçeteleri **(Ek ibare:RG-4/2/2018-30322) (102)** ile 5510 sayılı Kanunun 60 ıncı maddesinin on ikinci fıkrası kapsamında genel sağlık sigortalısı sayılanlara askerlik hizmeti süresince düzenlenen reçeteleri hariç olmak üzere, kişilerin reçete ile eczaneye ilk müracaatında kişilerden tahsil edilir.
 
-(5) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** SUT’un 1.7.1 maddesinde belirtilen durumlarda muayene katılım payı tahsil edilmesi gerekenler için; resmi sağlık hizmeti sunucuları, ikinci ve üçüncü basamak özel sağlık hizmeti sunucularındaki **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** muayenelerine ilişkin katılım payı sağlık hizmeti sunucularınca kişilerden tahsil edilir.
+(5) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** SUT’un 1.7.1 maddesinde belirtilen durumlarda muayene katılım payı tahsil edilmesi gerekenler için; **(Mülga ibare:RG-31/12/2026-33477) (162)** ikinci ve üçüncü basamak **(Mülga ibare:RG-31/12/2026-33477) (162)** sağlık hizmeti sunucularındaki **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** muayenelerine ilişkin katılım payı sağlık hizmeti sunucularınca kişilerden tahsil edilir.
 
-(6) Bu maddede yer alan genel hükümler saklı kalmak kaydıyla; birinci basamak sağlık kuruluşları muayeneleri, Kurumca belirlenen kronik hastalıklar **(Ek ibare:RG-21/3/2018-30367) (107)** , elektronik sevk formu ile sevk edilen hastalar ve acil haller hariç olmak üzere 10 gün içerisinde aynı uzmanlık dalında farklı sağlık hizmeti sunucusuna yapılan başvurularda bu maddede belirtilen ayakta tedavide hekim ve diş hekimi muayenesi katılım payı tutarları **(Değişik ibare:RG-1/7/2026-33297)** 30 (otuz) TL artırılarak tahsil edilir. Artırılan **(Değişik ibare:RG-1/7/2026-33297)** 30 (otuz) TL’lik tutar; Kurumdan gelir ve aylık alanlar ile bakmakla yükümlü oldukları kişiler için gelir ve aylıklarından, diğer kişiler için ise eczanelerce kişilerden tahsil edilir.
+(6) Bu maddede yer alan genel hükümler saklı kalmak kaydıyla; birinci basamak sağlık **(Değişik ibare:RG-31/12/2026-33477) (162)** hizmeti sunucuları muayeneleri, Kurumca belirlenen kronik hastalıklar **(Ek ibare:RG-21/3/2018-30367) (107)** , elektronik sevk formu ile sevk edilen hastalar ve acil haller hariç olmak üzere 10 gün içerisinde aynı uzmanlık dalında farklı sağlık hizmeti sunucusuna yapılan başvurularda bu maddede belirtilen ayakta tedavide hekim ve diş hekimi muayenesi katılım payı tutarları **(Değişik ibare:RG-1/7/2026-33297)** 30 (otuz) TL artırılarak tahsil edilir. Artırılan **(Değişik ibare:RG-1/7/2026-33297)** 30 (otuz) TL’lik tutar; Kurumdan gelir ve aylık alanlar ile bakmakla yükümlü oldukları kişiler için gelir ve aylıklarından, diğer kişiler için ise eczanelerce kişilerden tahsil edilir.
 
 **1.8.2 - Ayakta tedavide sağlanan ilaçlar için katılım payı**
 
 (1) Kurumca bedeli karşılanan ilaçlar için Kurumdan gelir ve aylık alanlar ile bakmakla yükümlü oldukları kişilerden %10, diğer kişilerden %20 oranında katılım payı alınır.
 
-(2) **(Değişik:RG-31/12/2025-33124) (144)** Ayrıca her bir reçete için;
+(2) **(Değişik:RG-31/12/2026-33477) (162)** Ayrıca her bir reçete için;
 
-a) 3 kutuya kadar (üç kutu dâhil) temin edilen ilaçlar için…………………….… 3,76 (üç virgül yetmiş altı) TL,
+a) 3 kutuya kadar (üç kutu dâhil) temin edilen ilaçlar için 4,81 (dört virgül seksen bir) TL
 
-b) 3 kutuya ilave temin edilen her bir kutu ilaç için……….………………….. 1,25 (bir virgül yirmi beş) TL,
+b) 3 kutuya ilave temin edilen her bir kutu ilaç için 1,60 (bir virgül altmış) TL
 
 olmak üzere katılım payı alınır.
 
@@ -602,7 +592,7 @@ tahsil edilir.
 
 (5) Kişilerce temin edilen ve katılım payı tahsil edilmesi gereken vücut dışı protez ve ortezler için katılım payı, Kurumca ödeme aşamasında kişilerden tahsil edilir.
 
-(6) Sağlık kurumlarınca temin edilen ve SUT hükümleri gereği katılım payı tahsil edilmesi gereken tıbbi malzemelerin katılım payı tıbbi malzemeyi temin eden sağlık kurumlarınca kişilerden tahsil edilir.
+(6) Sağlık **(Değişik ibare:RG-31/12/2026-33477) (162)** hizmeti sunucularınca temin edilen ve SUT hükümleri gereği katılım payı tahsil edilmesi gereken tıbbi malzemelerin katılım payı tıbbi malzemeyi temin eden sağlık **(Değişik ibare:RG-31/12/2026-33477) (162)** hizmeti sunucularınca kişilerden tahsil edilir.
 
 **1.8.4 - Yardımcı üreme yöntemi katılım payları**
 
@@ -666,9 +656,9 @@ b) Onüçüncü ve ondördüncü fıkraları kapsamında genel sağlık sigortal
 
 (1) **(Değişik:RG-18/3/2014-28945) (8)** İlave ücret alınması uygulamasında;
 
-a) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Kurumla sözleşmeli; vakıf üniversiteleri, ikinci ve üçüncü basamak özel sağlık hizmeti sunucuları **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** tarafından; Kurumca belirlenen oranı geçmemek kaydıyla kişilerden ilave ücret alınabilir.
+a) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Kurumla sözleşmeli; **(Değişik ibare:RG-31/12/2026-33477) (162)** vakıf üniversitelerine ait sağlık hizmeti sunucuları, vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları, ikinci ve üçüncü basamak özel sağlık hizmeti sunucuları **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** tarafından; Kurumca belirlenen oranı geçmemek kaydıyla kişilerden ilave ücret alınabilir.
 
-b) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Yükseköğretim kurumlarına ait sağlık hizmeti sunucularında (vakıf üniversiteleri **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** hariç) öğretim üyeleri tarafından mesai saatleri dışında bizzat verilen sağlık hizmetleri için bir defada asgari ücretin iki katını geçmemek üzere, Kurumca belirlenmiş sağlık hizmetleri bedelinin poliklinik muayenelerinde en fazla iki katı, diğer hizmetlerde en fazla bir katı kadar ilave ücret alınabilir. Sağlık Bakanlığı ve bağlı kuruluşlarına ait sağlık tesisleri ve üniversitelere ait ilgili birimlerin birlikte kullanımına ilişkin protokolü bulunan sağlık hizmeti sunucularında öğretim üyeleri tarafından ilave ücret alınamaz.
+b) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Yükseköğretim kurumlarına ait sağlık hizmeti sunucularında (**(Değişik ibare:RG-31/12/2026-33477) (162)** vakıf üniversitelerine ait sağlık hizmeti sunucuları, vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** hariç) öğretim üyeleri tarafından mesai saatleri dışında bizzat verilen sağlık hizmetleri için bir defada asgari ücretin iki katını geçmemek üzere, Kurumca belirlenmiş sağlık hizmetleri bedelinin poliklinik muayenelerinde en fazla iki katı, diğer hizmetlerde en fazla bir katı kadar ilave ücret alınabilir. Sağlık Bakanlığı ve bağlı kuruluşlarına ait sağlık tesisleri ve üniversitelere ait ilgili birimlerin birlikte kullanımına ilişkin protokolü bulunan sağlık hizmeti sunucularında öğretim üyeleri tarafından ilave ücret alınamaz.
 
 c) (a) ve (b) bentlerinde belirtilen sağlık hizmeti sunucularınca SUT ve eklerinde yer alan sağlık hizmetleri işlem bedellerinin tamamı üzerinden Kuruma fatura edilebilen tutarlar esas alınarak kişilerden ilave ücret alınabilir. Ancak SUT eki EK-2/B, EK-2/C, EK-2/Ç listelerinde yer alan işlemlerin bedellerine ilave olarak Kuruma ayrıca faturalandırılabilen **(Değişik ibare:RG-24/12/2014-29215) (27)** tıbbi malzeme, ilaçlar ve kan bileşenleri ile SUT eki EK-2/A Listesindeki tutarlara dahil olan işlemler için ayrıca ilave ücret alınamaz.
 
@@ -682,7 +672,7 @@ c) (a) ve (b) bentlerinde belirtilen sağlık hizmeti sunucularınca SUT ve ekle
 
 (6) **(Değişik:RG-4/2/2018-30322) (102)** Hastanın acil servislerde 24 saat içinde stabilizasyonu esastır. Hastanın acil servise başvurusundan itibaren 24 saat içinde stabilize edilerek ilgili kliniğe yatışı ya da başka bir sağlık hizmeti sunucusunun yataklı kliniğine sevk edilmesiyle acil hal sona erer. Acil servislerden kabul edilerek doğrudan uygulanan acil girişimsel işlemler ile 24 saat içinde acil gözlem ünitelerinde uygulanan tüm sağlık hizmetleri için ilave ücret alınamaz. Hastadan ilave ücret alınabilmesi için hastaya/hasta yakınına acil halin sona erdiğine ve müteakip işlemlerin ilave ücrete tabi olduğuna ilişkin “Acil Halin Sona Ermesine İlişkin Bilgilendirme Formu” (EK-1/D) kullanılarak, yazılı bilginin imza karşılığı verilmesi zorunludur.
 
-(7) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Kurumla sözleşmeli vakıf üniversiteleri, **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** ikinci ve üçüncü basamak özel sağlık hizmeti sunucuları, aynı başvuru numarası altında yatarak tedavilerde yapılan Kurumca karşılanan sağlık hizmeti bedellerinin toplamının 100 (yüz) TL’yi aşması halinde, bu hizmetleri ve varsa ilave ücret tutarını gösterir, SUT eki “Hastaya Sunulmuş Olan Hizmetleri ve İlave Ücreti Gösterir Belge (EK-1/B)” yi en geç hastanın taburcu olduğu tarihte hastaya vermek zorundadır. Söz konusu bilgiler aynı süreler içerisinde elektronik ortamda da verilebilir.
+(7) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Kurumla sözleşmeli **(Değişik ibare:RG-31/12/2026-33477) (162)** vakıf üniversitelerine ait sağlık hizmeti sunucuları, vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları, **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** ikinci ve üçüncü basamak özel sağlık hizmeti sunucuları, aynı başvuru numarası altında yatarak tedavilerde yapılan Kurumca karşılanan sağlık hizmeti bedellerinin toplamının 100 (yüz) TL’yi aşması halinde, bu hizmetleri ve varsa ilave ücret tutarını gösterir, SUT eki “Hastaya Sunulmuş Olan Hizmetleri ve İlave Ücreti Gösterir Belge (EK-1/B)” yi en geç hastanın taburcu olduğu tarihte hastaya vermek zorundadır. Söz konusu bilgiler aynı süreler içerisinde elektronik ortamda da verilebilir.
 
 **1.9.2 - İlave ücret alınmayacak kişiler (Değişik:RG-25/3/2017-30018) (81)**
 
@@ -702,7 +692,7 @@ e) 5510 sayılı Kanunun 60 ıncı maddesinin onüçüncü ve ondördüncü fık
 
 **1.9.3 - İlave ücret alınmayacak sağlık hizmetleri**
 
-(1) **(Değişik cümleler:RG-25/8/2022-31934 Mükerrer) (94)** Aşağıda belirtilen sağlık hizmetleri için hiçbir ilave ücret alınamaz. Ancak; Yükseköğretim kurumlarına ait sağlık hizmeti sunucularında (vakıf üniversiteleri **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** hariç) öğretim üyesi tarafından verilen 18 yaşını doldurmamış çocuklar hariç olmak üzere; SUT eki EK-2/B ve EK-2/C Listesindeki işitsel implant işlemleri için ilave ücret alınabilir. Ayrıca Yükseköğretim kurumlarına ait sağlık hizmeti sunucularında (vakıf üniversiteleri **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** hariç) öğretim üyesi tarafından verilen SUT’un 2.1.1 numaralı maddesi kapsamındaki sağlık hizmetleri ve kardiyovasküler cerrahi işlemler için de ilave ücret alınabilir.
+(1) **(Değişik cümleler:RG-25/8/2022-31934 Mükerrer) (94)** Aşağıda belirtilen sağlık hizmetleri için hiçbir ilave ücret alınamaz. Ancak; Yükseköğretim kurumlarına ait sağlık hizmeti sunucularında (**(Değişik ibare:RG-31/12/2026-33477) (162)** vakıf üniversitelerine ait sağlık hizmeti sunucuları, vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** hariç) öğretim üyesi tarafından verilen 18 yaşını doldurmamış çocuklar hariç olmak üzere; SUT eki EK-2/B ve EK-2/C Listesindeki işitsel implant işlemleri için ilave ücret alınabilir. Ayrıca Yükseköğretim kurumlarına ait sağlık hizmeti sunucularında (**(Değişik ibare:RG-31/12/2026-33477) (162)** vakıf üniversitelerine ait sağlık hizmeti sunucuları, vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** hariç) öğretim üyesi tarafından verilen SUT’un 2.1.1 numaralı maddesi kapsamındaki sağlık hizmetleri ve kardiyovasküler cerrahi işlemler için de ilave ücret alınabilir.
 
 a) Acil servislerde verilen ve SUT eki EK-2/B Listesinde yer alan 520.021 kod numaralı “Yeşil alan muayenesi” adı altında Kuruma fatura edilebilen sağlık hizmetleri hariç olmak üzere, acil haller nedeniyle sunulan sağlık hizmetleri,
 
@@ -812,13 +802,13 @@ f) Genel anestezi ve sedasyon ile gerçekleştirilen dişhekimliği uygulamalar�
 
 (4) **(Değişik:RG-25/8/2022-31934 Mükerrer ) (94)** Finansmanı sağlanan sağlık hizmetleri, Kurumla sağlık hizmeti sunucuları arasında sağlık hizmeti satın alımı sözleşmeleri yapılması suretiyle karşılanır. Sözleşmesiz sağlık hizmeti sunucularından ise acil hallerde alınan sağlık hizmetlerinin bedelleri Kurumca karşılanır.
 
-(5) (Değişik:RG-25/8/2022-31934 Mükerrer ) (94) Ancak, tıbbi malzeme tedarikçileri ve kaplıca tesisleri ile sözleşmeler yapılıncaya kadar bu sağlık hizmeti sunucularından kişilerce alınan sağlık hizmeti bedelleri SUT’ta belirtilen usul ve esaslar dâhilinde kişilere ödenmek suretiyle, Kurumla sözleşmesiz resmi veya özel sağlık hizmeti sunucularındaki diş üniteleri ile sözleşme yapılıncaya kadar ise bu sağlık hizmeti sunucularından kişilerce alınan sağlık hizmeti bedelleri Kurum mevzuatı (SUT’ta düzenleme yok ise diğer düzenlemeler) dahilinde kişilere ödenmesi suretiyle karşılanır. Ağız ve diş sağlığı hizmeti veren özel sağlık kuruluşlarınca düzenlenen reçete bedelleri Kurumca karşılanmaz.
+(5) (Değişik:RG-25/8/2022-31934 Mükerrer ) (94) Ancak, tıbbi malzeme tedarikçileri ve kaplıca tesisleri ile sözleşmeler yapılıncaya kadar bu sağlık hizmeti sunucularından kişilerce alınan sağlık hizmeti bedelleri SUT’ta belirtilen usul ve esaslar dâhilinde kişilere ödenmek suretiyle, Kurumla sözleşmesiz **(Mülga ibare:RG-31/12/2026-33477) (162)** sağlık hizmeti sunucularındaki diş üniteleri ile sözleşme yapılıncaya kadar ise bu sağlık hizmeti sunucularından kişilerce alınan sağlık hizmeti bedelleri Kurum mevzuatı (SUT’ta düzenleme yok ise diğer düzenlemeler) dahilinde kişilere ödenmesi suretiyle karşılanır. Ağız ve diş sağlığı hizmeti veren özel sağlık **(Değişik ibare:RG-31/12/2026-33477) (162)** hizmeti sunucularınca düzenlenen reçete bedelleri Kurumca karşılanmaz.
 
 (6) (Değişik:RG-25/8/2022-31934 Mükerrer ) (94) İşyeri sağlık ve güvenlik hizmeti sunulan birimler, özel poliklinikler “Evde Bakım Hizmetleri Sunumu Hakkında Yönetmelik” kapsamında hizmet veren merkez veya birimler tarafından verilen sağlık hizmetleri için Kurumdan herhangi bir ücret talep edilemez. İşyeri sağlık ve güvenlik hizmeti sunulan birimlerce sadece yetkili oldukları işyerlerinde; 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (a) ve (b) bentlerinde sayılan sigortalılara, bu işyerlerinin kamu kurumu niteliğinde olması halinde ise, bu sigortalılara ek olarak, 5510 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (c) bendinde sayılan sigortalılara da SUT ve eki listelerde yer alan usul ve esaslar dahilinde reçete edilmiş ilaç bedelleri Kurumca karşılanır. **(Değişik cümle:RG-8/4/2026-33218) (151)** “Evde Bakım Hizmetleri Sunumu Hakkında Yönetmelik” kapsamında hizmet veren kamu kurumlarına ait evde bakım merkezleri ile Kurumla sözleşmeli sağlık hizmeti sunucuları bünyesinde hizmet veren evde bakım birimleri tarafından SUT ve eki listelerde yer alan usul ve esaslar dahilinde düzenlenen reçete bedelleri Kurumca karşılanır.
 
-(7) **(Değişik:RG-25/8/2022-31934 Mükerrer ) (94)** Sağlık Bakanlığı dışındaki birinci basamak resmi sağlık kuruluşları ile kamu idareleri bünyesindeki kurum hekimlikleri tarafından verilen sağlık hizmetleri için Kurumdan herhangi bir ücret talep edilemez. Bu birimlerde görevli hekimler tarafından SUT ve eki listelerde yer alan usul ve esaslar dâhilinde reçete edilmiş ilaç ve tıbbi malzeme bedelleri Kurumca karşılanır.
+(7) **(Değişik:RG-25/8/2022-31934 Mükerrer ) (94)** Sağlık Bakanlığı dışındaki birinci basamak **(Değişik ibare:RG-31/12/2026-33477) (162)** üniversiteler bünyesindeki mediko-sosyal birimleri, Türk Silahlı Kuvvetlerinin birinci basamak sağlık üniteleri, belediyelere ait poliklinikleri ile kamu idareleri bünyesindeki kurum hekimlikleri tarafından verilen sağlık hizmetleri için Kurumdan herhangi bir ücret talep edilemez. Bu birimlerde görevli hekimler tarafından SUT ve eki listelerde yer alan usul ve esaslar dâhilinde reçete edilmiş ilaç ve tıbbi malzeme bedelleri Kurumca karşılanır.
 
-(8) **(Değişik:RG-25/8/2022-31934 Mükerrer ) (94)** Sözleşmeli sağlık hizmeti sunucuları, ayakta ve yatarak tedaviler ile ilgili olarak yapılması gerekli görülen tetkik ve/veya tahlilleri, bünyelerinde veya başka bir sağlık hizmeti sunucusundan hizmet alımı ile sağlamak zorundadırlar. Hizmet alımı yoluyla sağlanan Kuruma fatura edilebilir tetkik ve/veya tahlil bedelleri, sözleşmeli sağlık hizmeti sunucuları bünyesinde üretilen hizmetlerden ayrımı yapılmaksızın, hizmet alımı yapan sağlık hizmeti sunucusu tarafından Kuruma faturalandırılır ve SUT hükümleri doğrultusunda karşılanır. Sağlık hizmeti sunucularınca, hizmet alımına ilişkin bilgi ve belgeler istenildiğinde Kuruma ibraz edilecektir. Ayrıca sözleşmeli sağlık hizmeti sunucuları, infüzyon kemoterapi hazırlanması işlemlerini Kurum ile sözleşmeli başka bir sağlık hizmeti sunucusundan hizmet alımı yöntemi ile de sağlayabilirler. Ağız ve diş sağlığı hizmeti veren sözleşmeli resmi sağlık hizmeti sunucuları, genel anestezi altında yapılması gerekli görülen tetkik, tahlil ve tedavileri bünyelerinde veya başka bir resmi sağlık hizmeti sunucusundan hizmet alımı ile sağlayabilirler. Bu hizmetleri sözleşmeli resmi sağlık hizmeti sunucuları bünyesinde üretilen hizmetlerden ayrımı yapılmaksızın, hizmet alımı yapan sağlık hizmeti sunucusu tarafından Kuruma faturalandırılır ve SUT hükümleri doğrultusunda karşılanır. Sağlık hizmeti sunucularınca, hizmet alımına ilişkin sözleşmeleri Kuruma teslim edeceklerdir.
+(8) **(Değişik:RG-25/8/2022-31934 Mükerrer ) (94)** Sözleşmeli sağlık hizmeti sunucuları, ayakta ve yatarak tedaviler ile ilgili olarak yapılması gerekli görülen tetkik ve/veya tahlilleri, bünyelerinde veya başka bir sağlık hizmeti sunucusundan hizmet alımı ile sağlamak zorundadırlar. Hizmet alımı yoluyla sağlanan Kuruma fatura edilebilir tetkik ve/veya tahlil bedelleri, sözleşmeli sağlık hizmeti sunucuları bünyesinde üretilen hizmetlerden ayrımı yapılmaksızın, hizmet alımı yapan sağlık hizmeti sunucusu tarafından Kuruma faturalandırılır ve SUT hükümleri doğrultusunda karşılanır. Sağlık hizmeti sunucularınca, hizmet alımına ilişkin bilgi ve belgeler istenildiğinde Kuruma ibraz edilecektir. Ayrıca sözleşmeli sağlık hizmeti sunucuları, infüzyon kemoterapi hazırlanması işlemlerini Kurum ile sözleşmeli başka bir sağlık hizmeti sunucusundan hizmet alımı yöntemi ile de sağlayabilirler. **(Değişik cümleler:RG-31/12/2026-33477) (162)** Ağız ve diş sağlığı hizmeti veren sözleşmeli Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları, genel anestezi altında yapılması gerekli görülen tetkik, tahlil ve tedavileri bünyelerinde veya başka bir Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucusundan veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucusundan hizmet alımı ile sağlayabilirler. Bu hizmetler, hizmet alımı yapan sağlık hizmeti sunucusu tarafından bünyesinde üretilen hizmetlerden ayrım yapılmaksızın Kuruma faturalandırılır ve SUT hükümleri doğrultusunda karşılanır. Sağlık hizmeti sunucularınca, hizmet alımına ilişkin sözleşmeleri Kuruma teslim edeceklerdir.
 
 (9) **(Değişik:RG-25/8/2022-31934 Mükerrer ) (94)** Sözleşmeli sağlık hizmeti sunucularındaki tedaviler ile ilgili olarak kişilerce Kuruma ibraz edilen tetkik ve/veya tahlile ilişkin fatura bedelleri sevk/istem belgesine dayanılarak kişilere ödenir ve sevk/istem belgesini düzenleyen sözleşmeli sağlık hizmeti sunucusunun alacağından mahsup edilir. Sağlık Bakanlığına bağlı sağlık hizmeti sunucuları için Bakanlığa yapılan global bütçe ödemesinden mahsup edilir.
 
@@ -1064,7 +1054,7 @@ d) E Grubu tanıya dayalı işlemlerde; 3 gün
 
 **2.3 - Acil sağlık hizmetleri (Değişik:RG-25/8/2022-31934 Mükerrer) (94)**
 
-(1) Acil hal; ani gelişen hastalık, kaza, yaralanma ve benzeri durumlarda olayın meydana gelmesini takip eden ilk 24 saat içinde tıbbi müdahale gerektiren durumlar ile ivedilikle tıbbi müdahale yapılmadığı veya başka bir sağlık kuruluşuna nakli halinde hayatın ve/veya sağlık bütünlüğünün kaybedilme riskinin doğacağı kabul edilen **(Değişik ibare:RG-25/9/2024-32673) (114)** durumları kapsamaktadır. Bu nedenle sağlanan sağlık hizmetleri acil sağlık hizmeti olarak kabul edilir. Acil sağlık hizmeti vermekle yükümlü sağlık hizmeti sunucuları acil servis hizmetlerini Sağlık Bakanlığı düzenlemeleri ile konuya ilişkin Başbakanlık tarafından yayımlanan Başbakanlık genelgeleri ve Kurum mevzuatı doğrultusunda yürüteceklerdir. Acil servise müracaat eden ve muayeneleri sonucunda acil olmadığı tespit edilen kişilerin tedavi giderleri, SUT eki EK-2/B Listesinde 520.021 kodlu “Yeşil alan muayenesi” adı altında yer alan işlem bedeli üzerinden Kurumca karşılanır. Muayene sonucunda acil olduğu tespit edilenler için ise SUT’un 2.2.1.B-2 maddesinin birinci ve ikinci fıkralarındaki ilgili hükümler uygulanır. Ancak sağlık hizmeti sunucularınca acil servislerde verilen ve Kuruma acil sağlık hizmeti olarak faturalandırılan hizmetlerin Kurumun inceleme birimlerince yeşil alan muayenesi olarak değerlendirilmesi halinde verilen sağlık hizmetlerinin bedelleri karşılanmaz.
+(1) Acil hal; ani gelişen hastalık, kaza, yaralanma ve benzeri durumlarda olayın meydana gelmesini takip eden ilk 24 saat içinde tıbbi müdahale gerektiren durumlar ile ivedilikle tıbbi müdahale yapılmadığı veya başka bir sağlık **(Değişik ibare:RG-31/12/2026-33477) (162)** hizmeti sunucusuna nakli halinde hayatın ve/veya sağlık bütünlüğünün kaybedilme riskinin doğacağı kabul edilen **(Değişik ibare:RG-25/9/2024-32673) (114)** durumları kapsamaktadır. Bu nedenle sağlanan sağlık hizmetleri acil sağlık hizmeti olarak kabul edilir. Acil sağlık hizmeti vermekle yükümlü sağlık hizmeti sunucuları acil servis hizmetlerini Sağlık Bakanlığı düzenlemeleri ile konuya ilişkin Başbakanlık tarafından yayımlanan Başbakanlık genelgeleri ve Kurum mevzuatı doğrultusunda yürüteceklerdir. Acil servise müracaat eden ve muayeneleri sonucunda acil olmadığı tespit edilen kişilerin tedavi giderleri, SUT eki EK-2/B Listesinde 520.021 kodlu “Yeşil alan muayenesi” adı altında yer alan işlem bedeli üzerinden Kurumca karşılanır. Muayene sonucunda acil olduğu tespit edilenler için ise SUT’un 2.2.1.B-2 maddesinin birinci ve ikinci fıkralarındaki ilgili hükümler uygulanır. Ancak sağlık hizmeti sunucularınca acil servislerde verilen ve Kuruma acil sağlık hizmeti olarak faturalandırılan hizmetlerin Kurumun inceleme birimlerince yeşil alan muayenesi olarak değerlendirilmesi halinde verilen sağlık hizmetlerinin bedelleri karşılanmaz.
 
 (2) Sözleşmeli ve sözleşmesiz sağlık hizmeti sunucuları acil servislerde acil haller nedeniyle sunulan sağlık hizmetleri için kişilerden veya Kurumdan herhangi bir ilave ücret talep edemez .
 
@@ -1122,49 +1112,43 @@ c) Sınıf I, II, III ve ortognatik cerrahide uygulanan sabit ortodontik tedavil
 
 ç) Yarık dudak- damak veya yarık damak şekillendirme ve ortodontik tedavileri SUT eki EK-2/Ç Listesindeki “7.1 Tanıya dayalı ortodontik tedavi işlemleri” bölümünde yer alan “P407342 Yarık Dudak-Damak” veya “Yarık Damak Doğum Sonrası Şekillendirme Tedavisi”, “P407343 Yarık Dudak-Damak” veya “Yarık Damak Karışık Dişlenme Dönemi Ortodontik Tedavisi”, “P407344 Yarık Dudak-Damak” veya “Yarık Damak Daimi Dişlenme Dönemi Ortodontik Tedavi” işlem kodları üzerinden, yarık dudak-damak veya yarık damak doğum sonrası şekillendirme tedavisi 60 ay öncesi, yarık dudak-damak veya yarık damak karışık dişlenme dönemi ortodontik tedavisi 6-12 yaş arası, yarık dudak-damak veya yarık damak daimi dişlenme dönemi ortodontik tedavi 12 yaş sonrasında üniversitelerin diş hekimliği fakültelerinde operasyon öncesi ve sonrası fotoğraf ile belgelenmesi halinde, ortodonti uzmanı/doktoralı hekimleri tarafından yapıldığında Kurumca karşılanır.
 
-**2.4.1.A - Kurum ile sözleşmeli resmi sağlık hizmeti sunucularında yapılacak diş tedavileri (Değişik:RG-25/8/2022-31934 Mükerrer) (94)**
+2.4.1.A-Diş tedavileri usul ve esasları
 
-(1) Kurum ile sözleşmeli resmi sağlık hizmeti sunucularında yapılan diş tedavi bedellerinin ödenmesinde SUT eki EK-2/Ç Listesi uygulanacaktır. Protez tedavilerinde ayrıca döküm ve işçilik ücreti ödenmez. Protez ücretlerine her türlü malzeme, döküm ve işçilik ücretleri dâhil olduğundan sağlık hizmeti sunucularınca temin edilmesi zorunlu olup hastalar tarafından temin edilmesi halinde fatura tutarı hastaya ödenerek sağlık kurum veya kuruluşunun alacağından mahsup edilir. Bu listede yer alan 401051, 401060, 401070, 401080, 401090, 401100, 401110, 401120, 401130, 401135, 401150, 401170 işlem kodları hariç olmak üzere üniversitelerin diş hekimliği fakülteleri tarafından SUT eki EK-2/Ç Listesindeki puanlara %50 oranında ilave edilerek faturalandırılır.
+(1) Kurum ile sözleşmeli Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucularında ve devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında yapılan diş tedavi bedellerinin ödenmesinde SUT eki EK-2/Ç listesi uygulanacaktır. Protez tedavilerinde ayrıca döküm ve işçilik ücreti ödenmez. Protez ücretlerine her türlü malzeme, döküm ve işçilik ücretleri dâhil olduğundan sağlık hizmeti sunucularınca temin edilmesi zorunlu olup hastalar tarafından temin edilmesi halinde fatura tutarı hastaya ödenerek sağlık kurum veya kuruluşunun alacağından mahsup edilir. Bu listede yer alan 401051, 401060, 401070, 401080, 401090, 401100, 401110, 401120, 401130, 401135, 401150, 401170 işlem kodları hariç olmak üzere üniversitelerin diş hekimliği fakülteleri tarafından SUT eki EK-2/Ç listesindeki puanlara %50 oranında ilave edilerek faturalandırılır.
 
-(2) **(Ek:RG-21/4/2024-32524) (104)** Kurum ile sözleşmeli resmi sağlık hizmeti sunucularında %40 ve üzeri engelli kişiler ile hafif düzeyde ve üstü özel gereksinimi var olan çocuk hastalarda genel anestezi veya sedo analjezi altında verilen diş tedavileri SUT eki EK-2/Ç Listesinde belirlenen işlem puanı bedellerinin iki katı olarak faturalandırılır. 5378 sayılı Engelliler Hakkında Kanunun 5 inci maddesine dayanılarak çıkarılan Yönetmelikler hükümlerine uygun olarak düzenlenmiş raporun bir örneği faturaya eklenir.
+(2) Kurum ile sözleşmeli Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucularında ve devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında %40 ve üzeri engelli kişiler ile hafif düzeyde ve üstü özel gereksinimi var olan çocuk hastalarda genel anestezi veya sedo-analjezi altında verilen diş tedavileri SUT eki EK-2/Ç listesinde belirlenen işlem puanı bedellerinin iki katı olarak faturalandırılır. 5378 sayılı Engelliler Hakkında Kanunun 5 inci maddesine dayanılarak çıkarılan Yönetmelikler hükümlerine uygun olarak düzenlenmiş raporun bir örneği faturaya eklenir.
 
-(3) **(Ek:RG-21/4/2024-32524) (104)** Üniversitelerin diş hekimliği fakülteleri tarafından %40 ve üzeri engelli kişiler ile hafif düzeyde ve üstü özel gereksinimi var olan çocuk hastalarda genel anestezi veya sedo analjezi altında verilen diş tedavilerinde bu maddenin birinci fıkrasında belirtilen %50 ilave oran ayrıca uygulanmaz.
+(3) Üniversitelerin diş hekimliği fakülteleri tarafından %40 ve üzeri engelli kişiler ile hafif düzeyde ve üstü özel gereksinimi var olan çocuk hastalarda genel anestezi veya sedo-analjezi altında verilen diş tedavilerinde bu maddenin birinci fıkrasında belirtilen %50 ilave oran ayrıca uygulanmaz.
 
-**2.4.1.B - Kurum ile sözleşmeli olmayan resmi sağlık hizmeti sunucularında yapılacak diş tedavileri (Değişik başlık:RG-25/8/2022-31934 Mükerrer) (94)**
+(4) 5510 sayılı Kanunun 60/c-1 veya 60/c-3 bentlerinde sayılan kişiler ile 5510 sayılı Kanunun 60 ıncı maddesinin on ikinci, on üçüncü ve on dördüncü fıkraları kapsamında genel sağlık sigortalısı sayılan kişilerin Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları ve devlet ve vakıf üniversitelerine ait sağlık hizmeti sunucuları dışındaki sağlık hizmeti sunucuları diş ünitelerindeki ağız ve diş sağlığı hizmetleri Kurum tarafından karşılanmaz. Ortodontik diş tedavileri ile %40 ve üzerinde engelli kişiler hariç olmak üzere kapsamdaki kişilerin Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları ve devlet ve vakıf üniversitelerine ait sağlık hizmeti sunucuları dışındaki diğer sağlık hizmeti sunucularındaki diş ünitelerinde yapılan ağız ve diş sağlığına ilişkin tedavileri Kurumca ödenmez.
 
-(1) 5510 sayılı Kanunun **(Değişik ibare:RG-9/9/2017-30175) (92)** 60/c-1 veya 60/c-3 bentlerinde sayılan kişiler **(Ek ibare:RG-25/3/2017-30018) (81)** ile 5510 sayılı Kanunun 60 ıncı maddesinin onikinci, onüçüncü ve ondördüncü fıkraları kapsamında genel sağlık sigortalısı sayılan kişiler hariç olmak üzere Kurumumuz kapsamındaki diğer kişilerin özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucuları diş ünitelerindeki ağız ve diş sağlığı hizmetleri aşağıdaki şekilde yapılacaktır.
+(5) %40 ve üzerinde engelli kişiler veya hafif düzeyde ve üstü özel gereksinimi var olan çocuklar; Sağlık Bakanlığına bağlı Ağız ve Diş Sağlığı Merkezleri (ADSM), ağız ve diş sağlığı hastaneleri, ağız ve diş sağlığı eğitim ve araştırma hastaneleri veya üniversitelerin diş hekimliği fakültelerince muayene yapan hekim tarafından sağlık raporu düzenlenmesi halinde Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları ve devlet ve vakıf üniversitelerine ait sağlık hizmeti sunucuları dışındaki diğer sağlık hizmeti sunucularının diş ünitelerine başvurabilirler. Bu sağlık hizmeti sunucularında verilen diş tedavilerinin ödenebilmesi için, engellilik veya özel gereksinim durumu belgelendirilmelidir. Sağlık raporunda, yapılacak ağız ve diş sağlığına ilişkin tedaviler açıkça belirtilmelidir. Engellilik veya özel gereksinim durumu nedeni ile ağız ve diş muayeneleri yapılamayan hastalarda bu durum sağlık raporunda belirtilmelidir. Sağlık raporunun düzenlendiği tarihten itibaren 10 iş günü (raporun alındığı gün dahil) içinde tedaviye başlanması gerekmektedir.
 
-**2.4.1.B-1 Diş tedavileri uygulama esasları**
+a) Başta zihinsel engelli olmak üzere iletişim kurulamayan veya algılama güçlüğü yaşanan engelli kişilerin diş tedavileri, sınırlı uyuşturma altında gerçekleştirilemiyorsa ve genel anestezi veya sedo-analjezi altında müdahale gerekmesi durumunda genel anestezi veya sedo-analjezi bedelinin ödenebilmesi için; tedavinin anesteziyoloji ve reanimasyon uzman hekiminin sorumluluğunda genel anestezi altında cerrahi müdahale uygulanabilen, asgari tıbbi malzeme ve ilaçların bulunduğu genel anestezi ile müdahale birimi olan ADSM, tıp merkezleri ve hastanelerin ameliyathane ve genel anestezi ünitelerinde yapıldığının belgelendirilmesi gerekmektedir.
 
-(1) **(Değişik:RG-8/9/2021-31592 Mükerrer) (146)** Ortodontik diş tedavileri ile %40 ve üzerinde engelli kişiler hariç olmak üzere kapsamdaki kişilerin özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucularındaki diş ünitelerinde yapılan ağız ve diş sağlığına ilişkin tedavileri Kurumca ödenmez.
+b) 5378 sayılı Engelliler Hakkında Kanunun 5 inci maddesine dayanılarak çıkarılan Yönetmelikler hükümlerine uygun olarak düzenlenmiş raporun bir örneği faturaya eklenir.
 
-(2) **(Değişik:RG-21/3/2018-30367) (103)** %40 ve üzerinde engelli kişilerin **(Ek ibare:RG-21/4/2024-32524) (104)** veya hafif düzeyde ve üstü özel gereksinimi var olan çocukların özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucularındaki diş ünitelerinde yapılan diş tedavilerinin ödenebilmesi için, engellilik **(Ek ibare:RG-21/4/2024-32524) (104)** veya özel gereksinim durumu belgelendirilmelidir. Bu hastalar; Sağlık Bakanlığına bağlı ağız ve diş sağlığı merkezleri (ADSM), ağız ve diş sağlığı hastaneleri, ağız ve diş sağlığı eğitim ve araştırma hastaneleri veya üniversitelerin diş hekimliği fakültelerince muayene yapan hekim tarafından sağlık raporu düzenlenmesi halinde, özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucularındaki diş ünitelerine başvurabilirler. Sağlık raporunda, yapılacak ağız ve diş sağlığına ilişkin tedaviler açıkça belirtilmelidir. Engellilik **(Ek ibare:RG-21/4/2024-32524) (104)** veya özel gereksinim durumu nedeni ile ağız ve diş muayeneleri yapılamayan hastalarda bu durum sağlık raporunda belirtilmelidir. Sağlık raporunun düzenlendiği tarihten itibaren 10 iş günü (raporun alındığı gün dahil) içinde tedaviye başlanması gerekmektedir.
+c) Bu sağlık hizmeti sunucularına başvurulması halinde, %40 ve üzeri engelli kişilere veya hafif düzeyde ve üstü özel gereksinimi var olan çocuk hastalara verilen ağız ve diş sağlığı hizmetlerinin ücretleri SUT eki EK-2/Ç listesinde yer alması şartıyla, SUT eki EK-2/Ç listesinde yer alan işlem bedelleri üzerinden ödenir.
 
-(3) **(Değişik:RG-1/10/2014-29136) )** Başta zihinsel **(Değişik ibare:RG-25/8/2016-29812) (67)** engelli olmak üzere iletişim kurulamayan veya algılama güçlüğü yaşanan **(Değişik ibare:RG-25/8/2016-29812) (67)** engelli kişilerin diş tedavileri, sınırlı uyuşturma altında gerçekleştirilemiyorsa ve genel anestezi veya sedo-analjezi altında müdahale gerekmesi durumunda genel anestezi veya sedo-analjezi bedelinin ödenebilmesi için; tedavinin anesteziyoloji ve reanimasyon uzman hekiminin sorumluluğunda genel anestezi altında cerrahi müdahale uygulanabilen, asgari tıbbi malzeme ve ilaçların bulunduğu genel anestezi ile müdahale birimi olan **(Değişik ibare:RG-5/8/2015-29436)** ADSM, tıp merkezleri ve hastanelerin ameliyathane ve genel anestezi ünitelerinde yapıldığının belgelendirilmesi gerekmektedir.
+ç) Bu sağlık hizmeti sunucularına başvurulması halinde diş ünitelerinde %40 ve üzeri engelli kişilere veya hafif düzeyde ve üstü özel gereksinimi var olan çocuk hastalara verilen ağız ve diş sağlığı hizmetleri kapsamında uygulanan protez tedavileri için malzeme dahil, döküm ve işçilik ücreti ödenmez.
 
-(4) **(Değişik:RG-21/4/2024-32524) (104)** 5378 sayılı Engelliler Hakkında Kanunun 5 inci maddesine dayanılarak çıkarılan Yönetmelikler hükümlerine uygun olarak düzenlenmiş raporun bir örneği faturaya eklenir.
+(6) Ortodontik tedavi gereksinimi olan hastalar; Sağlık Bakanlığına bağlı Ağız ve Diş Sağlığı Merkezleri (ADSM), ağız ve diş sağlığı hastaneleri, ağız ve diş sağlığı eğitim ve araştırma hastaneleri veya üniversitelerin diş hekimliği fakültelerince üç diş hekimi tarafından sağlık kurulu raporu düzenlenmesi halinde, Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları ve devlet ve vakıf üniversitelerine ait sağlık hizmeti sunucuları dışındaki diğer sağlık hizmeti sunucularındaki diş ünitelerine başvurabilirler. Sağlık kurulu raporunda yapılan tedavinin estetik amaçlı olmadığı ve maloklüzyon tipi açıkça belirtilir. Sağlık kurulu raporunun düzenlendiği tarihten itibaren 6 ay içinde tedaviye başlanılması gerekmektedir.
 
-(5) **(Değişik:RG-1/10/2014-29136)** Ortodontik tedavi gereksinimi olan hastalar; Sağlık Bakanlığına bağlı ağız ve diş sağlığı merkezleri (ADSM), ağız ve diş sağlığı hastaneleri, ağız ve diş sağlığı eğitim ve araştırma hastaneleri veya üniversitelerin diş hekimliği fakültelerince üç diş hekimi tarafından sağlık kurulu raporu düzenlenmesi halinde, özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucularındaki diş ünitelerine başvurabilirler. Sağlık kurulu raporunda yapılan tedavinin estetik amaçlı olmadığı ve maloklüzyon tipi açıkça belirtilir. Sağlık kurulu raporunun düzenlendiği tarihten itibaren 6 ay içinde tedaviye başlanılması gerekmektedir.
+a) Bu sağlık hizmeti sunucularınca yapılan diş tedavileri sonrasında, SUT eki EK-2/Ç-2 listesinde yer alan “Diş Tedavileri Kontrol Formu” ve/veya ortodontik tedavilerde SUT eki EK-2/Ç-3 listesinde yer alan “Tanıya Dayalı Ortodontik Tedavi Kontrol Formu”nda yer alan tedavinin yapıldığına dair bölümün diş ünitesi bulunan sözleşmeli Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucusunda görevli diş hekimi tarafından onaylanması gerekmektedir.
 
-(6) Özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucularınca yapılan diş tedavileri sonrasında, SUT eki EK-2/Ç-2 Listesinde yer alan “Diş Tedavileri Kontrol Formu” ve/veya ortodontik tedavilerde SUT eki EK-2/Ç-3 Listesinde yer alan “Tanıya Dayalı Ortodontik Tedavi Kontrol Formu”nda yer alan tedavinin yapıldığına dair bölümün diş ünitesi bulunan **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** sözleşmeli resmi sağlık hizmeti sunucusunda görevli diş hekimi tarafından onaylanması gerekmektedir.
+b) Bu sağlık hizmeti sunucuları diş ünitelerinde uygulanan ortodontik tedavi bedelleri SUT'un 2.4.1(4) fıkrasına göre ödenir.
 
-**2.4.1.B-2- Diş tedavileri ödeme işlemleri**
+c) Ortodontik tedavi uygulanan kişilere ait faturaların ödemeleri SUT eki EK-2/Ç-3 listesinde yer alan formlar üzerinden her bir aşama tamamlandığında bedelleri ödenir.
 
-(1) **(Değişik:RG-8/9/2021-31592 Mükerrer) (146)** Özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucularından, %40 ve üzeri engelli **(Ek ibare:RG-21/4/2024-32524) (104)** kişilere veya hafif düzeyde ve üstü özel gereksinimi var olan çocuk hastalara verilen ağız ve diş sağlığı hizmetlerinin ücretleri SUT eki EK-2/Ç listesinde yer alması şartıyla, SUT eki EK-2/Ç listesinde yer alan işlem bedelleri üzerinden ödenir.
+ç) SUT eki EK-2/Ç listesinde (*) işaretli olan tedaviler ile aynı listenin “7.1 Tanıya dayalı ortodontik tedavi işlemleri” başlıklı bölümünde yer alan tedavilere ait giderlerin karşılanabilmesi için, tedavinin konularında uzman veya doktoralı diş hekimleri tarafından yapıldığının belgelendirilmesi gerekmektedir.
 
-(2) Özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucuları diş ünitelerinde uygulanan ortodontik tedavi bedelleri SUT’un 2.4.1(4) fıkrasına göre ödenir.
+(7) Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları ve devlet ve vakıf üniversitelerine ait sağlık hizmeti sunucuları dışındaki diğer sağlık hizmeti sunucuları diş ünitelerindeki ağız ve diş sağlığı hizmetlerinde;
 
-(3) Ödemelerde; SUT ve eki EK-2/Ç Listesindeki süre ve adet ile ilgili hükümlere uyulur.
+a) Hastalar, başvurdukları Kurum ile sözleşmeli ağız ve diş sağlığı hizmeti verilen sağlık hizmeti sunucularınca ağız ve diş sağlığı tedavileri için düzenlenen sağlık kurulu raporunda ve/veya ortodontik tedaviler için düzenlenen sağlık kurulu raporunda imzası bulunan hekimin kendisinin, birinci derece yakınının veya bunların ortaklarının özel muayenehanelerince/özel sağlık hizmeti sunucularınca tedavi edilemezler. Bu şekilde, sağlık kurulu raporlarında onayı bulunan ve tedaviyi sağlayan hekimin aynı olduğu veya eşi veya ortakları tarafından yapıldığı belirlenen tedavilere ait giderler ödenmez.
 
-(4) Özel sağlık hizmeti sunucuları ile Kurumla sözleşmesi olmayan resmi sağlık hizmeti sunucuları diş ünitelerinde %40 ve üzeri **(Değişik ibare:RG-25/8/2016-29812) (67)** engelli **(Ek ibare:RG-21/4/2024-32524) (104)** kişilere veya hafif düzeyde ve üstü özel gereksinimi var olan çocuk hastalara verilen ağız ve diş sağlığı hizmetleri kapsamında uygulanan protez tedavileri için malzeme dahil döküm ve işçilik ücreti ödenmez.
+b) Ödemelerde; SUT ve eki EK-2/Ç listesindeki süre ve adet ile ilgili hükümlere uyulur.
 
-(5) **(Değişik:RG-11/1/2020-31005)(125)** Ortodontik tedavi uygulanan kişilere ait faturaların ödemeleri SUT eki EK-2/Ç-3 Listesinde yer alan formlar üzerinden her bir aşama tamamlandığında bedelleri ödenir.
-
-**2.4.1.B-3- Diğer hükümler**
-
-(1) Hastalar, başvurdukları Kurum ile sözleşmeli ağız ve diş sağlığı hizmeti verilen sağlık hizmeti sunucularınca ağız ve diş sağlığı tedavileri için düzenlenen sağlık kurulu raporunda ve/veya ortodontik tedaviler için düzenlenen sağlık kurulu raporunda imzası bulunan hekimin kendisinin, birinci derece yakınının veya bunların ortaklarının özel muayenehanelerince/özel sağlık hizmeti sunucularınca tedavi edilemezler. Bu şekilde, sağlık kurulu raporlarında onayı bulunan ve tedaviyi sağlayan hekimin aynı olduğu veya eşi veya ortakları tarafından yapıldığı belirlenen tedavilere ait giderler ödenmez.
-
-(2) SUT eki EK-2/Ç Listesinde (*) işaretli olan tedaviler ile aynı listenin “7.1 Tanıya dayalı ortodontik tedavi işlemleri” başlıklı bölümünde yer alan tedavilere ait giderlerin karşılanabilmesi için, tedavinin konularında uzman veya doktoralı diş hekimleri tarafından yapıldığının belgelendirilmesi gerekmektedir.
+**2.4.1.B - (Mülga:RG-31/12/2026-33477) (162)**
 
 **2.4.2 - Organ, doku ve kök hücre nakli tedavileri**
 
@@ -1252,7 +1236,7 @@ olgularında yapılan mezenkimal kök hücre nakli tedavi bedeli, söz konusu du
 
 **2.4.4.B - Hiperbarik oksijen tedavisi**
 
-(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Hiperbarik oksijen tedavisi bedelleri, bünyesinde hiperbarik oksijen tedavi merkezi bulunan Kurumla sözleşmeli resmi sağlık hizmeti sunucusunda veya “Hiperbarik Oksijen Tedavisi Uygulanan Özel Sağlık Kuruluşları Hakkında Yönetmelik” kapsamında faaliyet sürdüren Kurumla sözleşmeli özel ikinci ve üçüncü basamak sağlık hizmeti sunucularında yapılması halinde Kurumca karşılanır.
+(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Hiperbarik oksijen tedavisi bedelleri, bünyesinde hiperbarik oksijen tedavi merkezi bulunan Kurumla sözleşmeli **(Değişik ibare:RG-31/12/2026-33477) (162)** sağlık hizmeti sunucularında veya “Hiperbarik Oksijen Tedavisi Uygulanan Özel Sağlık Kuruluşları Hakkında Yönetmelik” kapsamında faaliyet sürdüren Kurumla sözleşmeli özel ikinci ve üçüncü basamak sağlık hizmeti sunucularında yapılması halinde Kurumca karşılanır.
 
 (2) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Acil durumlar hariç olmak üzere HBO tedavisi için, ikinci veya üçüncü basamak sağlık hizmeti sunucuları tarafından sağlık kurulu raporu düzenlenecektir. Sağlık kurulu raporunda; tanı ile uygulanması istenilen seans sayısı yer alacaktır.
 
@@ -1336,7 +1320,7 @@ nedeniyle uygulanması halinde bedelleri Kurumca karşılanır.
 
 **2.4.4.D-1 - Hemodiyaliz tedavileri**
 
-(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Kronik böbrek yetmezliği tanısı konulan ve diyaliz tedavisi alması gerektiği erişkin/çocuk nefroloji uzman hekimi tarafından düzenlenecek uzman hekim raporu ile belgelendirilen diyaliz hastaları, bu tedavilerini, SUT’ta belirlenen usul ve esaslara uyulmak suretiyle sözleşmeli resmi sağlık hizmeti sunucularında veya “Diyaliz Merkezleri Hakkında Yönetmelik” hükümlerine uygun olarak açılan Kurumla sözleşmeli özel diyaliz merkezlerinde yaptırabilirler. Hemodiyaliz raporları, hastanın bulunduğu ilde nefroloji uzmanı bulunmaması durumunda **(Değişik ibare:RG-16/3/2023-32134 Mükerrer) (95)** iç hastalıkları uzman hekimi veya çocuk sağlığı ve hastalıkları uzman hekimi tarafından da düzenlenebilir. Daha önce düzenlenen ve düzenlendiği tarih itibariyle uygulamada olan SUT’a uygun sağlık raporları geçerlidir. Akut böbrek yetmezliği tanısıyla yapılan diyaliz işlemlerinde hekim raporu aranmaz.
+(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Kronik böbrek yetmezliği tanısı konulan ve diyaliz tedavisi alması gerektiği erişkin/çocuk nefroloji uzman hekimi tarafından düzenlenecek uzman hekim raporu ile belgelendirilen diyaliz hastaları, bu tedavilerini, SUT’ta belirlenen usul ve esaslara uyulmak suretiyle **(Değişik ibare:RG-31/12/2026-33477) (162)** “Diyaliz Merkezleri Hakkında Yönetmelik” kapsamında sözleşmeli sağlık hizmeti sunucularında veya Yönetmelik hükümlerine uygun olarak açılan Kurumla sözleşmeli özel diyaliz merkezlerinde yaptırabilirler. Hemodiyaliz raporları, hastanın bulunduğu ilde nefroloji uzmanı bulunmaması durumunda **(Değişik ibare:RG-16/3/2023-32134 Mükerrer) (95)** iç hastalıkları uzman hekimi veya çocuk sağlığı ve hastalıkları uzman hekimi tarafından da düzenlenebilir. Daha önce düzenlenen ve düzenlendiği tarih itibariyle uygulamada olan SUT’a uygun sağlık raporları geçerlidir. Akut böbrek yetmezliği tanısıyla yapılan diyaliz işlemlerinde hekim raporu aranmaz.
 
 (2) Hemodiyaliz tedavileri, “Diyaliz Merkezleri Hakkında Yönetmelik” ve Sağlık Bakanlığının konu ile ilgili mevzuat hükümlerine uygun olarak yürütülecektir.
 
@@ -1386,7 +1370,7 @@ nedeniyle uygulanması halinde bedelleri Kurumca karşılanır.
 
 (2) Yatan hastalarda bu şartlar aranmaz.
 
-(3) SAPD tedavisi görmekte olan hastanın ek hemodiyaliz tedavisi görmesi gerektiği takdirde, hemodiyaliz tedavisi resmi sağlık **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hizmeti sunucusu bünyesindeki hemodiyaliz merkezlerinde sağlanacaktır.
+(3) SAPD tedavisi görmekte olan hastanın ek hemodiyaliz tedavisi görmesi gerektiği takdirde, hemodiyaliz tedavisi **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları veya vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları bünyesindeki hemodiyaliz merkezlerinde sağlanacaktır.
 
 **2.4.4.D-2-2 - Aletli periton diyalizi (APD)**
 
@@ -1394,7 +1378,7 @@ nedeniyle uygulanması halinde bedelleri Kurumca karşılanır.
 
 (2) APD cihaz bedelleri ve cihaza ait bakım, onarım ve yedek parçalarının bedelleri Kurumca karşılanmaz.
 
-(3) APD tedavisi görmekte olan hastanın ek hemodiyaliz tedavisi görmesi gerektiği takdirde, hemodiyaliz tedavisi resmi sağlık **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hizmeti sunucusu bünyesindeki hemodiyaliz merkezlerinde sağlanacaktır.
+(3) APD tedavisi görmekte olan hastanın ek hemodiyaliz tedavisi görmesi gerektiği takdirde, hemodiyaliz tedavisi **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları veya vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları bünyesindeki hemodiyaliz merkezlerinde sağlanacaktır.
 
 **2.4.4.E - İnvaziv kardiyolojik tetkik ve girişimler**
 
@@ -1416,7 +1400,7 @@ a) **(Değişik:RG-29/6/2026-33295) (156)** 30 seansa kadar (30 uncu seans dahil
 
 b) SUT eki “Fizik Tedavi ve Rehabilitasyon Tanı Listesi” nde (EK-2/D-2) **(Ek ibare:RG-30/4/2016-29699)** G80 ve (*) işaretli (bölge kontrolüne tabi olmayan) tanılarda 30 seans sonrası devam edilecek tedaviler için;
 
-1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** 31-60 seansa kadar (60 ıncı seans dahil) olan fizik tedavi ve rehabilitasyon uygulamaları için en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) sağlık hizmeti sunucusu sağlık kurulunca (ayakta tedavilerde resmi sağlık kurulunca **(Ek ibare:RG-16/3/2023-32134 Mükerrer) (95)** veya üçüncü basamak özel sağlık hizmeti sunucuları sağlık kurullarınca ),
+1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** 31-60 seansa kadar (60 ıncı seans dahil) olan fizik tedavi ve rehabilitasyon uygulamaları için en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) sağlık hizmeti sunucusu sağlık kurulunca (ayakta tedavilerde **(Değişik ibare:RG-31/12/2026-33477) (162)** üçüncü basamak sağlık hizmeti sunucuları, Sağlık Bakanlığı ikinci basamak sağlık hizmeti sunucuları veya diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları sağlık kurullarınca ),
 
 2) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** 60 seans üzeri olan fizik tedavi ve rehabilitasyon uygulamaları için en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) üçüncü basamak sağlık hizmeti sunucuları **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurullarınca,
 
@@ -1432,7 +1416,7 @@ sağlık raporu düzenlenmesi gerekmektedir.
 
 (2) Ayakta veya yatarak fizik tedavi ve rehabilitasyon uygulamaları yapılacak hastalarda, hastanın tedaviye girdiği kurumun fiziksel tıp ve rehabilitasyon uzman hekimi tarafından belirlenecek tedavi ayrıntıları (elektroterapi uygulamaları, egzersiz çeşitleri, masaj, manipülasyon uygulamaları, ortez-protez uygulamaları ve eğitimi, konuşma terapisi uygulamaları, iş-uğraşı terapisi uygulamaları vb. gibi tedavi uygulamaları; bu tedavilerin süreleri, dozları ve sayıları, uygulanan vücut bölgeleri gibi), hazırlanacak tedavi çizelgesine yazılarak fizik tedavi ve rehabilitasyon hekimince kaşelenip imzalanacaktır.
 
-(3) **(Değişik:RG-30/4/2016-29699)** 3713 sayılı Kanuna göre aylık bağlanmış maluller, 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanununun 56 ncı maddesi veya 2330 sayılı Kanunun 2 nci maddesinin birinci fıkrasının (e) ve (f) bentlerinde sayılanlardan 3713 sayılı Kanun kapsamına giren olaylar sebebiyle aylık bağlananlar ile 3713 sayılı Kanun kapsamına girmese dahi başkasının yardımı ve desteği olmaksızın yaşamak için gereken hareketleri yapamayacak derecede malul olan vazife ve harp malulü hastaların **(Değişik ibare:RG-9/9/2017-30175)** 3713 sayılı Kanun kapsamına girmese dahi atış, tatbikat veya diğer ateşli silah yaralanmaları nedeniyle malul olan vazife ve harp malullerine , 3713 sayılı Kanunun 21 inci maddesinde sayılan olaylara maruz kalmaları nedeniyle yaralanan kişilerin de tedavileri sonuçlanıncaya veya maluliyetleri kesinleşinceye kadar geçen süre içerisinde yapılan fizik tedavi ve rehabilitasyon uygulamaları Kurumca karşılanır. **(Değişik ikinci cümle:RG-25/8/2022-31934 Mükerrer) (94)** Bu kişilere SUT eki EK-2/D-2 Listesinde yer alan tüm tanılarda bölge kontrolü olmaksızın, 30 seansa kadar (30 uncu seans dahil) olan fizik tedavi ve rehabilitasyon uygulamaları için fiziksel tıp ve rehabilitasyon uzman hekimince, 31-60 seansa kadar (60 ıncı seans dahil) olan fizik tedavi ve rehabilitasyon uygulamaları için en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) sağlık hizmeti sunucusu sağlık kurulunca (ayakta tedavilerde resmi sağlık kurulunca) düzenlenen rapora istinaden, 60 seanstan daha fazla fizik tedavi ve rehabilitasyon uygulamaları gereken durumlarda ise Sağlık Bakanlığı’na bağlı sağlık hizmeti sunucularında, üçüncü basamak sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** görevli en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) sağlık hizmeti sunucusu sağlık kurulunca 30’ar seanslık rapor düzenlenmesi koşulu ile tüm sağlık hizmeti sunucularında uygulanması halinde Kurumca karşılanır.
+(3) **(Değişik:RG-30/4/2016-29699)** 3713 sayılı Kanuna göre aylık bağlanmış maluller, 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanununun 56 ncı maddesi veya 2330 sayılı Kanunun 2 nci maddesinin birinci fıkrasının (e) ve (f) bentlerinde sayılanlardan 3713 sayılı Kanun kapsamına giren olaylar sebebiyle aylık bağlananlar ile 3713 sayılı Kanun kapsamına girmese dahi başkasının yardımı ve desteği olmaksızın yaşamak için gereken hareketleri yapamayacak derecede malul olan vazife ve harp malulü hastaların **(Değişik ibare:RG-9/9/2017-30175)** 3713 sayılı Kanun kapsamına girmese dahi atış, tatbikat veya diğer ateşli silah yaralanmaları nedeniyle malul olan vazife ve harp malullerine , 3713 sayılı Kanunun 21 inci maddesinde sayılan olaylara maruz kalmaları nedeniyle yaralanan kişilerin de tedavileri sonuçlanıncaya veya maluliyetleri kesinleşinceye kadar geçen süre içerisinde yapılan fizik tedavi ve rehabilitasyon uygulamaları Kurumca karşılanır. **(Değişik ikinci cümle:RG-25/8/2022-31934 Mükerrer) (94)** Bu kişilere SUT eki EK-2/D-2 Listesinde yer alan tüm tanılarda bölge kontrolü olmaksızın, 30 seansa kadar (30 uncu seans dahil) olan fizik tedavi ve rehabilitasyon uygulamaları için fiziksel tıp ve rehabilitasyon uzman hekimince, 31-60 seansa kadar (60 ıncı seans dahil) olan fizik tedavi ve rehabilitasyon uygulamaları için en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) sağlık hizmeti sunucusu sağlık kurulunca **(Değişik ibare:RG-31/12/2026-33477) (162)** (ayakta tedavilerde üçüncü basamak sağlık hizmeti sunucuları, Sağlık Bakanlığı ikinci basamak sağlık hizmeti sunucuları, diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, Sağlık Bakanlığınca ikinci basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları sağlık kurullarınca) düzenlenen rapora istinaden, 60 seanstan daha fazla fizik tedavi ve rehabilitasyon uygulamaları gereken durumlarda ise Sağlık Bakanlığı sağlık hizmeti sunucularında, üçüncü basamak sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** görevli en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) sağlık hizmeti sunucusu sağlık kurulunca 30’ar seanslık rapor düzenlenmesi koşulu ile tüm sağlık hizmeti sunucularında uygulanması halinde Kurumca karşılanır.
 
 (4) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Ayaktan fizik tedavi ve rehabilitasyon uygulamalarında bir hastaya günde en fazla bir seans, yatarak fizik tedavi ve rehabilitasyon uygulamalarında ise SUT eki EK-2/D-2 Listesinde G80 ve (*) işaretli tanılarda bir hastaya günde en fazla bir seans, diğer tanılarda aynı bölge için bir seans olmak üzere en fazla iki bölge fizik tedavi ve rehabilitasyon işlemi bedeli Kurumca karşılanır. Bir hastaya aynı gün yatarak tedavilerde, G80 ve (*) işaretli tanılar ve diğer tanılarda fizik tedavi ve rehabilitasyon işlemi birlikte faturalandırılamaz.
 
@@ -1450,11 +1434,11 @@ sağlık raporu düzenlenmesi gerekmektedir.
 
 (11) **(Değişik:RG-24/12/2014-29215) (27)** SUT eki EK-2/D-2 Listesinde G80 kodu ile yer alan tanılarda;
 
-a) **(Değişik cümle:RG-7/10/2016-29850) (72)** 2.4.4.F.1 maddesinde belirtilen raporlara istinaden tedavinin başladığı ilk rapor tarihi baz alınmak suretiyle devam eden yıllarda da her yıl için en fazla 90 seans fizik tedavi ve rehabilitasyon uygulamaları Kurumca karşılanır. Ancak, 16 yaşından büyük olan hastalarda 31-60 seans ve 61-90 seansa kadar olan fizik tedavi ve rehabilitasyon uygulamaları resmi sağlık hizmeti sunucusunca uygulanması halinde Kurumca karşılanır, ancak 61 seans sonrası tedavilerin Sağlık Bakanlığı’na bağlı sağlık hizmeti sunucularınca verilmesi halinde; en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) Sağlık Bakanlığı sağlık hizmeti sunucularınca sağlık kurulu raporu düzenlenmesi kaydıyla verilen tedaviler Kurumca karşılanır.
+a) **(Değişik cümle:RG-7/10/2016-29850) (72)** 2.4.4.F.1 maddesinde belirtilen raporlara istinaden tedavinin başladığı ilk rapor tarihi baz alınmak suretiyle devam eden yıllarda da her yıl için en fazla 90 seans fizik tedavi ve rehabilitasyon uygulamaları Kurumca karşılanır. Ancak, 16 yaşından büyük olan hastalarda 31-60 seans ve 61-90 seansa kadar olan fizik tedavi ve rehabilitasyon uygulamaları **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucularınca, diğer kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucularınca, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularınca veya vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca uygulanması halinde Kurumca karşılanır, ancak 61 seans sonrası tedavilerin Sağlık Bakanlığı’na bağlı sağlık hizmeti sunucularınca verilmesi halinde; en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) Sağlık Bakanlığı sağlık hizmeti sunucularınca sağlık kurulu raporu düzenlenmesi kaydıyla verilen tedaviler Kurumca karşılanır.
 
-b) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Ayrıca G80 kodu ile yer alan tanılarda mobilitenin korunmasının sağlanması ya da gerçekleştirilmesi amacıyla cerrahi girişim veya botulismus toksini uygulandığı takdirde fizik tedavi ve rehabilitasyon uygulamaları için en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) üçüncü basamak sağlık hizmeti sunucusu **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurullarınca düzenlenen rapora istinaden **(Ek ibare:RG-16/3/2023-32134 Mükerrer) (95)** Kurumla sözleşmeli resmi /özel sağlık hizmeti sunucularında her yıl en fazla iki kez olmak üzere ilave 30 seans fizik tedavi ve rehabilitasyon uygulamaları Kurumca karşılanır.
+b) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Ayrıca G80 kodu ile yer alan tanılarda mobilitenin korunmasının sağlanması ya da gerçekleştirilmesi amacıyla cerrahi girişim veya botulismus toksini uygulandığı takdirde fizik tedavi ve rehabilitasyon uygulamaları için en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır) üçüncü basamak sağlık hizmeti sunucusu **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurullarınca düzenlenen rapora istinaden **(Ek ibare:RG-16/3/2023-32134 Mükerrer) (95)** Kurumla sözleşmeli **(Mülga ibare:RG-31/12/2026-33477) (162)** sağlık hizmeti sunucularında her yıl en fazla iki kez olmak üzere ilave 30 seans fizik tedavi ve rehabilitasyon uygulamaları Kurumca karşılanır.
 
-(12) **(Ek:RG-21/4/2024-32524) (107) (Değişik:RG-5/8/2024-32623 Mükerrer) (109)** 5510 sayılı Kanunun 75 inci maddesinde yer alan afetler nedeniyle yaralanmaları sonrası “doğal afet” provizyonu ile, SUT eki EK-2/D-2 Listesindeki ampütasyon, kırık, periferik sinir, lumbosakral pleksus ve tendon yaralanmasına ilişkin tanılarda fizik tedavi ve rehabilitasyon tedavisi alan kişilerin, 30 seans sonrası tedaviye devam etmesi gerektiğini belirten en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (Sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır.) üçüncü basamak resmi sağlık hizmeti sunucusu sağlık kurulu raporuna istinaden Kurumla sözleşmeli sağlık hizmeti sunucularında bir defaya mahsus ilave 30 seansa kadar (30 uncu seans dahil) fizik tedavi ve rehabilitasyon uygulaması Kurumca karşılanır.
+(12) **(Ek:RG-21/4/2024-32524) (107) (Değişik:RG-5/8/2024-32623 Mükerrer) (109)** 5510 sayılı Kanunun 75 inci maddesinde yer alan afetler nedeniyle yaralanmaları sonrası “doğal afet” provizyonu ile, SUT eki EK-2/D-2 Listesindeki ampütasyon, kırık, periferik sinir, lumbosakral pleksus ve tendon yaralanmasına ilişkin tanılarda fizik tedavi ve rehabilitasyon tedavisi alan kişilerin, 30 seans sonrası tedaviye devam etmesi gerektiğini belirten en az bir fiziksel tıp ve rehabilitasyon uzman hekiminin yer aldığı (Sağlık hizmeti sunucusunda yeterli sayıda fiziksel tıp ve rehabilitasyon uzman hekimi bulunması durumunda sağlık kurulu bu hekimler tarafından oluşturulacaktır.) **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları sağlık kurulu raporuna istinaden Kurumla sözleşmeli sağlık hizmeti sunucularında bir defaya mahsus ilave 30 seansa kadar (30 uncu seans dahil) fizik tedavi ve rehabilitasyon uygulaması Kurumca karşılanır.
 
 **2.4.4.F-3 - Kurumla sözleşmeli özel sağlık hizmeti sunucularında fizik tedavi ve rehabilitasyon uygulamaları (Değişik:RG-17/10/2025-33050) (138)**
 
@@ -1482,7 +1466,7 @@ d) Ayaktan fizik tedavi ve rehabilitasyon uygulamalarında, Kurumumuzla sözleş
 
 **2.4.4.F-5 - Robotik rehabilitasyon sistemi uygulamaları**
 
-(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Robotik rehabilitasyon sistemi uygulaması için gereken sağlık kurulu raporu, üçüncü basamak sağlık kurumlarında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** fiziksel tıp ve rehabilitasyon uzman hekiminin katıldığı sağlık kurulu tarafından düzenlenecektir.
+(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Robotik rehabilitasyon sistemi uygulaması için gereken sağlık kurulu raporu, üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477) (162)** hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** fiziksel tıp ve rehabilitasyon uzman hekiminin katıldığı sağlık kurulu tarafından düzenlenecektir.
 
 (2) Robotik rehabilitasyon sistemi uygulaması SUT eki EK-2/D-2 Listesinde yer alan (**) işaretli ICD-10 kodlarındaki tanılarda uygulanması halinde bedelleri Kurumca karşılanır.
 
@@ -1494,7 +1478,7 @@ d) Ayaktan fizik tedavi ve rehabilitasyon uygulamalarında, Kurumumuzla sözleş
 
 **2.4.4.F-6 - Spor hekimliği ile tıbbi ekoloji ve hidroklimatoloji uygulamaları (Yeniden düzenleme:RG-9/9/2017-30175) (95)**
 
-(1) Resmi sağlık **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hizmeti sunucularında görevli; spor hekimlerince sunulan spor hekimliği uygulamalarının bedelinin Kurumca karşılanabilmesi için bu hekimler tarafından, tıbbi ekoloji ve hidroklimatoloji uzman hekimlerince sunulan tıbbi ekoloji ve hidroklimatoloji uygulamalarının Kurumca bedelinin karşılanabilmesi için bu uzman hekimler tarafından sağlık raporu düzenlenmesi gereklidir. Düzenlenecek raporda uygulanacak tedavi ve tedavi süresi belirtilecektir.
+(1) **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucularında, diğer kamu kurumlarına ait ikinci basamak hastane, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında, Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hizmeti sunucularında görevli; spor hekimlerince sunulan spor hekimliği uygulamalarının bedelinin Kurumca karşılanabilmesi için bu hekimler tarafından, tıbbi ekoloji ve hidroklimatoloji uzman hekimlerince sunulan tıbbi ekoloji ve hidroklimatoloji uygulamalarının Kurumca bedelinin karşılanabilmesi için bu uzman hekimler tarafından sağlık raporu düzenlenmesi gereklidir. Düzenlenecek raporda uygulanacak tedavi ve tedavi süresi belirtilecektir.
 
 (2) Bir hasta için son bir yıl içinde en fazla; aynı bölgeden toplam 30 seans, iki farklı vücut bölgesinden toplam 60 seans fizik tedavi ve rehabilitasyon uygulamalarına ait bedeller Kurumca karşılanır. Aynı bölge için bir yıl içinde en fazla iki sağlık raporu düzenlenebilir. Bölge, seans ve sağlık raporu sayılarının kontrollerinde 2.4.4.F-2(5) fıkrasında belirtilen bölge, seans ve sağlık raporu sayıları da hesaba katılır.
 
@@ -1506,13 +1490,13 @@ d) Ayaktan fizik tedavi ve rehabilitasyon uygulamalarında, Kurumumuzla sözleş
 
 (1) SUT eki EK-2/B Listesinde “9.B. Sitogenetik Tetkikler” başlığında yer alan işlem kodları (“9.B.1. Moleküler Sitogenetik Tetkikler” alt başlığı altında yer alan tetkikler hariç);
 
-a) **(Değişik:RG-16/3/2023-32134 Mükerrer) (95)** Sözleşmeli üçüncü basamak resmi sağlık hizmeti sunucuları tarafından faturalandırılır. Sözleşmeli üçüncü basamak resmi sağlık hizmeti sunucuları tarafından, herhangi bir sebeple yapılamayan tetkikler başka bir ruhsatlı Genetik Hastalıklar Değerlendirme Merkezinden (GHDM) hizmet alımı yöntemi ile sağlanarak faturalandırılabilir.
+a) **(Değişik:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları tarafından faturalandırılır. Bu sağlık hizmeti sunucuları tarafından, herhangi bir sebeple yapılamayan tetkikler başka bir ruhsatlı Genetik Hastalıklar Değerlendirme Merkezinden (GHDM) hizmet alımı yöntemi ile sağlanarak faturalandırılabilir.
 
 b) **(Değişik:RG-16/3/2023-32134 Mükerrer) (95)** Bünyelerinde Sağlık Bakanlığı tarafından ruhsatlı GHDM bulunan ikinci basamak sağlık hizmeti sunucuları ile üçüncü basamak özel sağlık hizmeti sunucularında yapılması halinde faturalandırılır. Ancak; preimplantasyon genetik tetkikler, prenatal genetik tetkikler, hematolojik maligniteler, organ ve doku nakli merkezi bulunan sağlık hizmeti sunucularında transplantasyon yapılacak alıcı ve verici adayları için başka bir ruhsatlı GHDM’den hizmet alımı yöntemi ile sağlanarak faturalandırılabilir.
 
 (2) SUT eki EK-2/B Listesinde “9.B.1. Moleküler Sitogenetik Tetkikler” alt başlığında yer alan işlem kodları;
 
-a) **(Değişik:RG-16/3/2023-32134 Mükerrer) (95)** Sözleşmeli üçüncü basamak resmi sağlık hizmeti sunucuları tarafından faturalandırılır. Sözleşmeli üçüncü basamak resmi sağlık hizmeti sunucuları tarafından, herhangi bir sebeple yapılamayan tetkikler hizmet alımı yöntemi ile sağlanarak faturalandırılabilir.
+a) **(Değişik:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları tarafından faturalandırılır. Bu sağlık hizmeti sunucuları tarafından, herhangi bir sebeple yapılamayan tetkikler hizmet alımı yöntemi ile sağlanarak faturalandırılabilir.
 
 b) **(Değişik:RG-16/3/2023-32134 Mükerrer) (95)** Bünyelerinde Sağlık Bakanlığı tarafından ruhsatlı GHDM bulunan ikinci basamak sağlık hizmeti sunucuları ile üçüncü basamak özel sağlık hizmeti sunucuları tarafından yapılması halinde faturalandırılır.
 
@@ -1522,13 +1506,13 @@ b) **(Değişik:RG-16/3/2023-32134 Mükerrer) (95)** Bünyelerinde Sağlık Baka
 
 (1) SUT eki EK-2/B Listesinde “9.C. Moleküler Genetik Tetkikler” başlığında yer alan işlem kodları (“9.C.1. Onkolojik Moleküler Tetkikler” alt başlığında yer alan işlem kodları hariç);
 
-a) **(Değişik:RG-16/3/2023-32134 Mükerrer) (95)** Sözleşmeli üçüncü basamak resmi sağlık hizmeti sunucuları tarafından faturalandırılır. Sözleşmeli üçüncü basamak resmi sağlık hizmeti sunucuları tarafından, herhangi bir sebeple yapılamayan tetkikler başka bir ruhsatlı GHDM’ den hizmet alımı yöntemi ile sağlanarak faturalandırılabilir.
+a) **(Değişik:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları tarafından faturalandırılır. Bu sağlık hizmeti sunucuları tarafından, herhangi bir sebeple yapılamayan tetkikler başka bir ruhsatlı GHDM’ den hizmet alımı yöntemi ile sağlanarak faturalandırılabilir.
 
 b) **(Değişik:RG-16/3/2023-32134 Mükerrer) (95)** Bünyelerinde Sağlık Bakanlığı tarafından ruhsatlı GHDM bulunan ikinci basamak sağlık hizmeti sunucuları ile üçüncü basamak özel sağlık hizmeti sunucularında yapılması halinde faturalandırılır. Ancak; preimplantasyon genetik tetkikler, prenatal genetik tetkikler, hematolojik maligniteler, organ ve doku nakli merkezi bulunan sağlık hizmeti sunucularında transplantasyon yapılacak alıcı ve verici adayları için başka bir ruhsatlı GHDM’den hizmet alımı yöntemi ile sağlanarak faturalandırılır.
 
 (2) SUT eki EK-2/B Listesinde “9.C.1. Onkolojik Moleküler Tetkikler” alt başlığında yer alan işlem kodları;
 
-a) **(Değişik:RG-16/3/2023-32134 Mükerrer) (95)** Sözleşmeli üçüncü basamak resmi sağlık hizmeti sunucuları tarafından faturalandırılır. Sözleşmeli üçüncü basamak resmi sağlık hizmeti sunucuları tarafından, herhangi bir sebeple yapılamayan tetkikler hizmet alımı yöntemi ile sağlanarak faturalandırılabilir.
+a) **(Değişik:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları tarafından faturalandırılır. Bu sağlık hizmeti sunucuları tarafından, herhangi bir sebeple yapılamayan tetkikler hizmet alımı yöntemi ile sağlanarak faturalandırılabilir.
 
 b) **(Değişik:RG-16/3/2023-32134 Mükerrer) (95)** Bünyelerinde Sağlık Bakanlığı tarafından ruhsatlı GHDM bulunan ikinci basamak sağlık hizmeti sunucuları ile üçüncü basamak özel sağlık hizmeti sunucularında yapılması halinde faturalandırılır.
 
@@ -1575,7 +1559,7 @@ Düşük Risk: 0-3 puan Orta Risk: 4-6 puan Yüksek risk: 7 ve üzeri puan
 
 **2.4.4.H - Yoğun bakım tedavisi**
 
-(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Resmi ve özel sağlık hizmeti sunucuları bünyesinde kurulu bulunan yoğun bakım ünitelerinin standartları, yoğun bakım ünitelerinin tanımı, hasta özellikleri, personel durumu, yatak sayısı, tıbbi cihaz ve donanım ile yoğun bakım ünitelerinin taşıması gereken diğer özellikleri vb. hususlarda Sağlık Bakanlığı düzenlemelerine uyulacaktır. Sağlık Bakanlığı tarafından herhangi bir nedenle seviyelendirilmemiş yoğun bakım yataklarında verilen tedaviler birinci basamak yoğun bakım fiyatından faturalandırılır. Tescil edilmemiş yoğun bakım yataklarında verilen tedaviler ise faturalandırılamaz.
+(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık hizmeti sunucuları bünyesinde kurulu bulunan yoğun bakım ünitelerinin standartları, yoğun bakım ünitelerinin tanımı, hasta özellikleri, personel durumu, yatak sayısı, tıbbi cihaz ve donanım ile yoğun bakım ünitelerinin taşıması gereken diğer özellikleri vb. hususlarda Sağlık Bakanlığı düzenlemelerine uyulacaktır. Sağlık Bakanlığı tarafından herhangi bir nedenle seviyelendirilmemiş yoğun bakım yataklarında verilen tedaviler birinci basamak yoğun bakım fiyatından faturalandırılır. Tescil edilmemiş yoğun bakım yataklarında verilen tedaviler ise faturalandırılamaz.
 
 (2) Yoğun bakım tedavileri SUT eki EK-2/C Listesinde yer alan puanlar üzerinden faturalandırılır. **(Mülga cümle:RG-21/4/2015-29333) 34 (…)** Yoğun bakım tedavisi sürmekte iken; EK-2/C Listesinde yer alan A, B, C grubu işlemin uygulanması durumunda işlemin yapıldığı gün, tanıya dayalı yoğun bakım puanı faturalandırılabilir. Bu durumda yapılan işlemin SUT eki EK-2/B Listesinde yer alan işlem puanı ile tanıya dayalı işlemlerde ayrıca faturalandırılabilecek tıbbi malzeme bedelleri faturalandırılabilir. D ve E grubu işlemler yoğun bakım bedellerine dâhil olup ayrıca faturalandırılamaz.
 
@@ -1691,7 +1675,7 @@ belirtilmiş olması gereklidir.
 
 **2.4.4.İ-2 - Kök hücre vericisi kardeş doğmasına yönelik IVF tedavisi**
 
-(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Hasta çocuk sahibi olup, tedavisinin başka tıbbî bir yöntemle mümkün olmaması ve tıbben zorunlu görülmesi halinde bu çocuğun tedavisi amaçlı Preimplantasyon Genetik Tanı (PGT) yapılarak uygun kök hücre vericisi kardeş doğmasına yönelik olarak bünyesinde kemik iliği transplantasyon merkezi bulunan Sağlık Bakanlığına bağlı **(Değişik ibare:RG-21/4/2024-32524) (104)** üçüncü basamak hastaneler, Tıp Fakülteleri Bulunan Devlet Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri, Tıp Fakülteleri Bulunan Vakıf Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri sağlık kurulları tarafından hasta çocuk adına düzenlenen bu durumların belirtildiği genetik uzmanının yer aldığı sağlık kurulu raporuna dayanılarak yapılan IVF tedavilerine ilişkin giderler, SUT’un 2.4.4.İ-1 maddesinde yer alan hükümler uygulanmaksızın Kurumca karşılanır. Bu durum ve SUT’ un 2.4.4.İ-3 maddesinde belirtilen durumlar dışında preimplantasyon genetik tanı ve bu işlem ile birlikte yapılan IVF bedelleri Kurumca karşılanmaz.
+(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Hasta çocuk sahibi olup, tedavisinin başka tıbbî bir yöntemle mümkün olmaması ve tıbben zorunlu görülmesi halinde bu çocuğun tedavisi amaçlı Preimplantasyon Genetik Tanı (PGT) yapılarak uygun kök hücre vericisi kardeş doğmasına yönelik olarak bünyesinde kemik iliği transplantasyon merkezi bulunan **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı üçüncü basamak hastaneleri, tıp fakülteleri bulunan devlet üniversitelerine ait sağlık uygulama ve araştırma merkezleri, tıp fakülteleri bulunan vakıf üniversitelerine ait sağlık uygulama ve araştırma merkezleri, Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları sağlık kurulları tarafından hasta çocuk adına düzenlenen bu durumların belirtildiği genetik uzmanının yer aldığı sağlık kurulu raporuna dayanılarak yapılan IVF tedavilerine ilişkin giderler, SUT’un 2.4.4.İ-1 maddesinde yer alan hükümler uygulanmaksızın Kurumca karşılanır. Bu durum ve SUT’ un 2.4.4.İ-3 maddesinde belirtilen durumlar dışında preimplantasyon genetik tanı ve bu işlem ile birlikte yapılan IVF bedelleri Kurumca karşılanmaz.
 
 (2) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Aileler, söz konusu sağlık kurulu raporuna istinaden Kurumla sözleşmeli üremeye yardımcı tedavi merkezlerinden (tüp bebek merkezi) birine başvurabilirler.
 
@@ -1703,9 +1687,9 @@ belirtilmiş olması gereklidir.
 
 **Sağlam çocuk doğmasına yönelik Preimplantasyon Genetik Tanı (PGT) ve IVF tedavisi**
 
-(1) Mevcut evliliğinde sağlam çocuk sahibi olan çiftler hariç olmak üzere; SUT eki “Preimplantasyon Genetik Tanı (PGT) ile Invitro Fertilizasyon (IVF) Yapılacak Kalıtsal Hastalıklar Listesi (EK-2/K)” nde yer alan kalıtsal bir hastalığı olan veya bu hastalık için taşıyıcı olduğu belgelenen evli çiftin PGT yapılarak sağlam çocuk doğmasına yönelik sözleşmeli **(Mülga ibare:RG-25/8/2022-31934 Mükerrer) (94)** üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen sağlık kurulu raporuna dayanılarak yapılan IVF tedavilerine ilişkin giderler SUT’un 2.4.4.İ-1 maddesinin birinci fıkrasının (b), (c) ve (ç) bentlerinde belirtilen şartların birlikte gerçekleşmesi halinde en fazla üç deneme (siklus) ile sınırlı olmak üzere Kurumca karşılanır.
+(1) Mevcut evliliğinde sağlam çocuk sahibi olan çiftler hariç olmak üzere; SUT eki “Preimplantasyon Genetik Tanı (PGT) ile Invitro Fertilizasyon (IVF) Yapılacak Kalıtsal Hastalıklar Listesi (EK-2/K)” nde yer alan kalıtsal bir hastalığı olan veya bu hastalık için taşıyıcı olduğu belgelenen evli çiftin PGT yapılarak sağlam çocuk doğmasına yönelik sözleşmeli **(Mülga ibare:RG-25/8/2022-31934 Mükerrer) (94)** **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen sağlık kurulu raporuna dayanılarak yapılan IVF tedavilerine ilişkin giderler SUT’un 2.4.4.İ-1 maddesinin birinci fıkrasının (b), (c) ve (ç) bentlerinde belirtilen şartların birlikte gerçekleşmesi halinde en fazla üç deneme (siklus) ile sınırlı olmak üzere Kurumca karşılanır.
 
-(2) PGT ile birlikte uygulanacak IVF tedavisi için gerekli sağlık kurulu raporu; sözleşmeli **(Mülga ibare:RG-25/8/2022-31934 Mükerrer) (94)** üçüncü basamak resmi sağlık hizmeti sunucularında SUT eki EK-2/K listesinde belirtilen branş hekimlerinin yer aldığı sağlık kurulu tarafından düzenlenecektir. Sağlık kurulu, sağlık hizmeti sunucusunda görevli hekimlerden oluşur.
+(2) PGT ile birlikte uygulanacak IVF tedavisi için gerekli sağlık kurulu raporu; sözleşmeli **(Mülga ibare:RG-25/8/2022-31934 Mükerrer) (94)** **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında SUT eki EK-2/K listesinde belirtilen branş hekimlerinin yer aldığı sağlık kurulu tarafından düzenlenecektir. Sağlık kurulu, sağlık hizmeti sunucusunda görevli hekimlerden oluşur.
 
 (3) Sağlık kurulu raporu ile belirlenen ilaç dozları için SUT’ un 4.2.42.D maddesinde yer alan hükümler geçerlidir.
 
@@ -1727,7 +1711,7 @@ belirtilmiş olması gereklidir.
 
 **2.4.4.J - Kaplıca tedavileri**
 
-(1) Kaplıca tedavileri için, resmi sağlık **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hizmeti sunucularınca en az bir fiziksel tıp ve rehabilitasyon veya tıbbi ekoloji ve hidroklimatoloji uzman hekiminin yer aldığı sağlık kurulları tarafından sağlık kurulu raporu düzenlenecektir. Sağlık raporunda tanı, önerilen tedavi, seans ve gün sayısı bilgilerinin yer alması zorunludur.
+(1) Kaplıca tedavileri için, **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucularınca, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucularınca, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularınca veya vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hizmeti sunucularınca en az bir fiziksel tıp ve rehabilitasyon veya tıbbi ekoloji ve hidroklimatoloji uzman hekiminin yer aldığı sağlık kurulları tarafından sağlık kurulu raporu düzenlenecektir. Sağlık raporunda tanı, önerilen tedavi, seans ve gün sayısı bilgilerinin yer alması zorunludur.
 
 (2) Sağlık kurulu raporunun düzenlendiği tarihten itibaren 6 ay içerisinde tedaviye başlanamaması halinde yeniden sağlık kurulu raporu düzenlenmesi gerekmektedir.
 
@@ -1741,7 +1725,7 @@ belirtilmiş olması gereklidir.
 
 **Palyatif Bakım Tedavisi**
 
-(1) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Palyatif bakım tedavisi, Sağlık Bakanlığınca palyatif bakım verme konusunda tescil edilmiş olan Sağlık Bakanlığına bağlı yataklı sağlık tesislerince ve Tıp Fakülteleri Bulunan Devlet Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri, Tıp Fakülteleri Bulunan Vakıf Üniversiteleri Sağlık Uygulama ve Araştırma Merkezleri tarafından faturalandırılır.
+(1) **(Değişik:RG-31/12/2026-33477) (162)** Palyatif bakım tedavisi, Sağlık Bakanlığınca palyatif bakım verme konusunda tescil edilmiş olan Sağlık Bakanlığı yataklı sağlık tesislerince, tıp fakülteleri bulunan devlet üniversitelerine ait sağlık uygulama ve araştırma merkezleri, tıp fakülteleri bulunan vakıf üniversitelerine ait sağlık uygulama ve araştırma merkezleri ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları tarafından faturalandırılır.
 
 (2) Palyatif bakım tedavisi yalnızca palyatif bakım yatağında yatan hastalara verilen hizmettir.
 
@@ -1789,7 +1773,7 @@ bedeli Kurumca karşılanır.
 
 **2.4.4.N – (Ek:RG-8/6/2017- 30090) (89) Epidermolizis Bülloza**
 
-(1) **(Değişik birinci cümle:RG-25/8/2022-31934 Mükerrer) (94)** Epidermolizis bülloza tanılı hastalara yara bakım hizmetlerinin ödenebilmesi için üçüncü basamak **(Ek ibare:RG-16/3/2023-32134 Mükerrer) (95)** resmi sağlık hizmeti sunucuları **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** tarafından, deri ve zührevi hastalıkları uzman hekimi, plastik, rekonstrüktif ve estetik cerrahi uzman hekimi ile genel cerrahi veya çocuk cerrahisi uzman hekimlerinin yer aldığı sağlık kurulu raporu düzenlenmesi gerekmektedir. Sağlık kurulu raporu 1 (bir) yıl geçerlidir. Bu hastaların tedavisi, yatan hastalar için Sağlık Bakanlığı’na bağlı sağlık hizmeti sunucuları ve üniversite hastaneleri tarafından sağlanacaktır. Epidermolizis bülloza hastalarının ayakta tedavisi ise sadece Evde Sağlık Hizmeti Birimlerince faturalandırılabilir. Epidermolizis bülloza tanılı hastaların yatarak veya ayakta tedavileri kapsamındaki yara bakım hizmetleri SUT EK-2/B Listesinde yer alan “530533” kodlu “Epidermolizis bülloza hastalığında yara bakım hizmetleri” işlemi üzerinden faturalandırılır. Bu grup hastalara yara bakım hizmetlerinde kullanılan malzemeler işlem puanına dahil olup sağlık hizmeti sunucularınca ayrıca faturalandırılmaz ve şahıs ödemesi kapsamında da herhangi bir ödeme yapılmaz. Ancak bu kapsamda tedavi gören hastalara kullanılan malzemelerin sağlık hizmeti sunucuları tarafından temin edilmeyerek hastaya reçete karşılığı dışarıdan temin ettirilmesi durumunda fatura tutarı ilgili hastaya ödenerek sağlık hizmeti sunucusuna yapılacak ödemeden düşülür.
+(1) **(Değişik cümle:RG-31/12/2026-33477) (162)** Epidermolizis bülloza tanılı hastalara yara bakım hizmetlerinin ödenebilmesi için Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları tarafından, deri ve zührevi hastalıkları uzman hekimi, plastik, rekonstrüktif ve estetik cerrahi uzman hekimi ile genel cerrahi veya çocuk cerrahisi uzman hekimlerinin yer aldığı sağlık kurulu raporu düzenlenmesi gerekmektedir. Sağlık kurulu raporu 1 (bir) yıl geçerlidir. **(Değişik cümle:RG-31/12/2026-33477) (162)** Bu hastaların tedavisi, yatan hastalar için Sağlık Bakanlığı sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları veya vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları tarafından sağlanacaktır. Epidermolizis bülloza hastalarının ayakta tedavisi ise sadece Evde Sağlık Hizmeti Birimlerince faturalandırılabilir. Epidermolizis bülloza tanılı hastaların yatarak veya ayakta tedavileri kapsamındaki yara bakım hizmetleri SUT EK-2/B Listesinde yer alan “530533” kodlu “Epidermolizis bülloza hastalığında yara bakım hizmetleri” işlemi üzerinden faturalandırılır. Bu grup hastalara yara bakım hizmetlerinde kullanılan malzemeler işlem puanına dahil olup sağlık hizmeti sunucularınca ayrıca faturalandırılmaz ve şahıs ödemesi kapsamında da herhangi bir ödeme yapılmaz. Ancak bu kapsamda tedavi gören hastalara kullanılan malzemelerin sağlık hizmeti sunucuları tarafından temin edilmeyerek hastaya reçete karşılığı dışarıdan temin ettirilmesi durumunda fatura tutarı ilgili hastaya ödenerek sağlık hizmeti sunucusuna yapılacak ödemeden düşülür.
 
 **2.4.4.O – (Ek:RG-4/2/2018-30322) (102) (Değişik:RG-29/6/2026-33295) (154) Obezite Cerrahisi**
 
@@ -1829,7 +1813,7 @@ d) Obezite cerrahisini yapacak genel cerrahi uzman hekimlerinin Sağlık Bakanl�
 
 **2.4.4.P-2- Prostat adenokarsinom tedavilerinde Actinyum-225 PSMA bileşiklerinin kullanım kriterleri (Ek:RG-29/6/2026-33295) (155)**
 
-(1) Sadece üçüncü basamak resmi sağlık hizmeti sunucuları tarafından yapılması halinde faturalandırılır. En az bir nükleer tıp ve tıbbi onkoloji uzman hekimi olmak şartıyla; nükleer tıp, tıbbi onkoloji uzman hekiminin yer aldığı üç imzalı, tıbbi gerekçenin belirtildiği sağlık kurulu raporu bulunmalıdır.
+(1) Sadece **(Değişik ibare:RG-31/12/2026-33477) (162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları tarafından yapılması halinde faturalandırılır. En az bir nükleer tıp ve tıbbi onkoloji uzman hekimi olmak şartıyla; nükleer tıp, tıbbi onkoloji uzman hekiminin yer aldığı üç imzalı, tıbbi gerekçenin belirtildiği sağlık kurulu raporu bulunmalıdır.
 
 (2) Sağlık kurulu raporunda progrese, kastrasyona dirençli metastatik prostat kanseri tanısının bulunması gerekir.
 
@@ -1897,7 +1881,7 @@ sağlanan sağlık hizmetleri bedelleri, yurt içinde sözleşmeli sağlık hizm
 
 a) Doku ve organ nakli için Kurumun resmi internet sitesinde yayımlanan “Yurt Dışında Doku ve Organ Nakli Amacıyla Sağlık Kurulu Raporu Vermeye Yetkili Resmi Sağlık Kurumları Listesi” nde yer alan hastanelerin sağlık kurullarınca,
 
-b) Diğer tedaviler için ise üçüncü basamak resmi sağlık kurumlarının sağlık kurullarınca,
+b) Diğer tedaviler için ise **(Değişik ibare:RG-31/12/2026-33477)(162)** tıp fakülteleri bulunan devlet üniversiteleri veya Sağlık Bakanlığına bağlı eğitim ve araştırma hastanelerinin sağlık kurullarınca,
 
 SUT eki “Yurt Dışına Tedaviye Gönderileceklere İlişkin Sağlık Kurulu Raporu (EK-2/E-1)” formatına uygun olarak düzenlenecek ve raporda altı ayı geçmemek kaydı ile tedavi süresi belirtilecek, yurt dışı sağlık merkezi belirlenirken ülkemiz ile sağlık alanında sosyal güvenlik sözleşmesi bulunan ülkelere öncelik verilecektir. **(Değişik cümle:RG-29/8/2026-33355) (157)** Sözleşmeli olmayan bir ülkeye hasta sevk edilmesi halinde bu durum gerekçeleriyle birlikte, sağlık kurulu raporunda belirtilecektir.
 
@@ -2005,9 +1989,9 @@ gerekmektedir.
 
 a) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** İkinci veya üçüncü basamak sağlık hizmeti sunucusu bulunmayan ilçelerde birinci basamak sağlık hizmeti sunucusu tarafından yapılan sevklere ilişkin yol gideri, en yakın ikinci basamak sağlık hizmeti sunucusunun bulunduğu yerleşim yeri,
 
-b) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** İkinci basamak sağlık hizmeti sunucularınca yapılan sevklere ilişkin yol gideri, tedavinin yapılabildiği en yakın üçüncü basamak resmi sağlık hizmeti sunucusunun bulunduğu yerleşim yeri mesafesini aşmamak kaydıyla sevk edilen yerleşim yeri,
+b) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** İkinci basamak sağlık hizmeti sunucularınca yapılan sevklere ilişkin yol gideri, tedavinin yapılabildiği en yakın **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucusunun veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucusunun bulunduğu yerleşim yeri mesafesini aşmamak kaydıyla sevk edilen yerleşim yeri,
 
-c) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** Üçüncü basamak resmi sağlık hizmeti sunucularınca yapılan sevklere ilişkin yol gideri sevk edilen yerleşim yeri,
+c) **(Değişik:RG-25/8/2022-31934 Mükerrer) (94)** **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularınca, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularınca ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca yapılan sevklere ilişkin yol gideri sevk edilen yerleşim yeri,
 
 mesafesi esas alınarak karşılanır.
 
@@ -2023,7 +2007,7 @@ c) Uzuv replantasyonu **(Ek ibare:RG-21/3/2018-30367) (106)** veya kontrolü ,
 
 d) Meslek hastalıkları hastanesine meslek hastalığı tedavisi ve/veya kontrolü ,
 
-nedenleri ile sevk edilen kişilerin tedavinin yapılabildiği en yakın üçüncü basamak **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmeti sunucusunun bulunduğu yerleşim yeri mesafesi aranmaksızın sevk edildikleri yer üzerinden hesaplanan yol gideri Kurumca karşılanır.
+nedenleri ile sevk edilen kişilerin tedavinin yapılabildiği en yakın **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucusunun veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucusunun bulunduğu yerleşim yeri mesafesi aranmaksızın sevk edildikleri yer üzerinden hesaplanan yol gideri Kurumca karşılanır.
 
 (3) Kurum tarafından, sürekli iş göremezlik veya malullük durumlarının tespiti ve/veya kontrolü ile 5510 sayılı Kanunun 94 üncü maddesi gereğince gerekli görülen kişilerin kontrol muayeneleri için yerleşim yeri dışına yapılan sevklerine ilişkin yol, gündelik ve refakatçi giderleri Kurumca karşılanır. Ayrıca, Kurumca yapılan sevklerde sevkin kişilere tebliğ edildiği gün dahil 10 işgünü içinde sağlık hizmeti sunucularına müracaat edilmiş olması gerekmektedir.
 
@@ -2039,7 +2023,7 @@ nedenleri ile sevk edilen kişilerin tedavinin yapılabildiği en yakın üçün
 
 a) Sevk belgesini düzenleyen sağlık hizmeti sunucusu hekimi tarafından sevk belgesinde genel sağlık sigortalısı ve hasta bilgileri ile birlikte, sevk edildiği tanı/tedavi branşının, sevk gerekçesinin (gerekli teşhis/tedavi cihazlarının veya ilgili branş uzman hekiminin bulunmaması vb. tıbbi nedenlerinin), sevk edileceği şehir ve/veya sağlık hizmeti sunucusunun adının, hasta sevk vasıtasının (mutat taşıt dışı araç öngörülmüş ise), sevk eden hekim tarafından refakatçi öngörülmüş ise refakatin tıbben gerekli olduğunun gerekçesi ile birlikte (18 yaş altındaki çocuklar için aranmaz),
 
-b) Sevk ile müracaat edilen sağlık hizmeti sunucusu hekimi tarafından sevk belgesinde sağlık kurum/kuruluşuna başvuru tarihinin, sağlık kurum/kuruluşundan ayrılış tarihinin, ayakta ve/veya yatarak tedavi başlangıç ve bitiş tarihinin, tedavi tarihlerinde istirahat raporu verilmiş ise rapor başlangıç bitiş tarihinin, refakatçisi olması durumunda refakatli olarak gelindiğinin/kalındığının,
+b) Sevk ile müracaat edilen sağlık hizmeti sunucusu hekimi tarafından sevk belgesinde sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucusuna başvuru tarihinin, sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucusundan ayrılış tarihinin, ayakta ve/veya yatarak tedavi başlangıç ve bitiş tarihinin, tedavi tarihlerinde istirahat raporu verilmiş ise rapor başlangıç bitiş tarihinin, refakatçisi olması durumunda refakatli olarak gelindiğinin/kalındığının,
 
 belirtilmesi gereklidir.
 
@@ -2055,11 +2039,11 @@ belirtilmesi gereklidir.
 
 a) SUT’un 1.7(2) fıkrasının b ve c bentlerinde tanımlanan ve MEDULA hastane sisteminden provizyon alınamamasına rağmen sağlık hizmeti sunulması durumunda düzenlenen sevkler,
 
-b) Birinci basamak resmi sağlık hizmeti sunucuları ve Türk Silahlı Kuvvetlerinin birinci, **(Mülga ibare:RG-7/10/2016-29850) (72)** (...) basamak sağlık hizmet sunucuları tarafından düzenlenen sevkler,
+b) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı birinci basamak sağlık hizmeti sunucuları, kurum tabiplikleri, üniversiteler bünyesindeki mediko-sosyal birimler, belediyelere ait poliklinikler ve Türk Silahlı Kuvvetlerinin birinci, **(Mülga ibare:RG-7/10/2016-29850) (72)** (...) basamak sağlık hizmet sunucuları tarafından düzenlenen sevkler,
 
 manuel olarak düzenlenebilecektir.
 
-(7) Elektronik sevk ile sevk edilen hastanın müracaat ettiği sağlık hizmeti sunucusunda MEDULA alt yapısı bulunmaması ( **(Mülga ibare:RG-7/10/2016-29850) (72)** (...) birinci basamak sağlık kuruluşları, diyaliz merkezleri, kaplıca tesisleri vb.) nedeniyle elektronik olarak kabul işlemi yapılamaması halinde ilgili hekim tarafından elektronik sevk belgesi üzerine, sağlık kurum/kuruluşuna başvuru tarihinin, sağlık kurum/kuruluşundan ayrılış tarihinin, ayakta ve/veya yatarak tedavi başlangıç ve bitiş tarihinin, tedavi tarihlerinde istirahat raporu verilmiş ise rapor başlangıç bitiş tarihinin, refakatçisi olması durumunda refakatli olarak gelindiğinin/kalındığının belirtilerek ıslak imza ile onaylanması gerekir.
+(7) Elektronik sevk ile sevk edilen hastanın müracaat ettiği sağlık hizmeti sunucusunda MEDULA alt yapısı bulunmaması ( **(Mülga ibare:RG-7/10/2016-29850) (72)** (...) birinci basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucuları, diyaliz merkezleri, kaplıca tesisleri vb.) nedeniyle elektronik olarak kabul işlemi yapılamaması halinde ilgili hekim tarafından elektronik sevk belgesi üzerine, sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucusuna başvuru tarihinin, sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucusundan ayrılış tarihinin, ayakta ve/veya yatarak tedavi başlangıç ve bitiş tarihinin, tedavi tarihlerinde istirahat raporu verilmiş ise rapor başlangıç bitiş tarihinin, refakatçisi olması durumunda refakatli olarak gelindiğinin/kalındığının belirtilerek ıslak imza ile onaylanması gerekir.
 
 **2.6.1.B-1 - Mutat taşıt ile yapılan nakile ilişkin sevkler**
 
@@ -2201,7 +2185,7 @@ d) Kontrol çağrılarına istinaden mutat taşıt dışı vasıta ile yapılan 
 
 (2) Ödeme işlemleri ilk sevk belgesine istinaden, diğer müracaatlara ilişkin tedavi gördüğü tarihleri belirtir müracaat edilen sağlık hizmeti sunucusunca düzenlenecek belge doğrultusunda yürütülür.
 
-(3) Yerleşim yerinde ikinci veya üçüncü basamak sağlık hizmeti sunucusu bulunmaması halinde birinci basamak sağlık kuruluşunca düzenlenen sevk belgesi kabul edilecek olup sözleşmeli herhangi bir sağlık hizmeti sunucusu bulunmaması durumunda ise yerleşim yerinin belirlenmesi halinde tedavi için düzenlenen geçerli sağlık raporu, sevk belgesi olarak kabul edilir.
+(3) Yerleşim yerinde ikinci veya üçüncü basamak sağlık hizmeti sunucusu bulunmaması halinde birinci basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucusunca düzenlenen sevk belgesi kabul edilecek olup sözleşmeli herhangi bir sağlık hizmeti sunucusu bulunmaması durumunda ise yerleşim yerinin belirlenmesi halinde tedavi için düzenlenen geçerli sağlık raporu, sevk belgesi olarak kabul edilir.
 
 **2.6.8 - Cenaze nakil işlemleri**
 
@@ -2241,11 +2225,11 @@ d) Kontrol çağrılarına istinaden mutat taşıt dışı vasıta ile yapılan 
 
 (1) Ortez, protez, tıbbî araç ve gereç, kişi kullanımına mahsus tıbbî cihaz, tıbbî sarf, basit sıhhi sarf ve iyileştirici nitelikteki tıbbî sarf malzemeleri tıbbi malzeme kapsamında değerlendirilir.
 
-(2) Kurumca bedeli karşılanan tıbbi malzemelerin, Türkiye İlaç ve Tıbbi Cihaz Ulusal Bilgi Bankası (TİTUBB)/ Ürün Takip Sistemi (ÜTS) kayıt/bildirim işlemi tamamlanmış olmalıdır. TİTUBB/ÜTS kayıt/bildirim işlemi tamamlanmamış tıbbi malzemelerin bedelleri Kurumca karşılanmaz. Ancak, Sağlık Bakanlığının tıbbi cihazlar ile ilgili mevzuatı kapsamında yer almayan tıbbi malzeme bedellerinin Kurumca karşılanmasında ve SUT’ta belirtilen istisnalardan TİTUBB/ÜTS kayıt/bildirim işleminin tamamlanmış olması şartı aranmaz. TİTUBB/ÜTS’ye kayıtlı olan bir malzemenin ayrıca üretici ve/veya distribütör firmalarının da TİTUBB/ÜTS’de tanımlanmış olması gerekmekte olup resmi kurumlar/resmi sağlık hizmeti sunucularından bu şart aranmaz. Bir malzemenin TİTUBB/ÜTS kayıt/bildirim işleminin tamamlanmış olması o malzemenin Kurumca bedelinin karşılanması için tek başına yeterli değildir.
+(2) Kurumca bedeli karşılanan tıbbi malzemelerin, Türkiye İlaç ve Tıbbi Cihaz Ulusal Bilgi Bankası (TİTUBB)/ Ürün Takip Sistemi (ÜTS) kayıt/bildirim işlemi tamamlanmış olmalıdır. TİTUBB/ÜTS kayıt/bildirim işlemi tamamlanmamış tıbbi malzemelerin bedelleri Kurumca karşılanmaz. Ancak, Sağlık Bakanlığının tıbbi cihazlar ile ilgili mevzuatı kapsamında yer almayan tıbbi malzeme bedellerinin Kurumca karşılanmasında ve SUT’ta belirtilen istisnalardan TİTUBB/ÜTS kayıt/bildirim işleminin tamamlanmış olması şartı aranmaz. TİTUBB/ÜTS’ye kayıtlı olan bir malzemenin ayrıca üretici ve/veya distribütör firmalarının da TİTUBB/ÜTS’de tanımlanmış olması gerekmekte olup **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığına bağlı sağlık hizmeti sunucuları ile tıp fakülteleri bulunan devlet ve vakıf üniversitelerine ait sağlık uygulama ve araştırma merkezlerinden bu şart aranmaz. Bir malzemenin TİTUBB/ÜTS kayıt/bildirim işleminin tamamlanmış olması o malzemenin Kurumca bedelinin karşılanması için tek başına yeterli değildir.
 
 (3) Kurumla sözleşmeli sağlık hizmeti sunucularınca temin edilerek hastalara kullanılan tıbbi malzemelerin TİTUBB/ÜTS kayıt/bildiriminde tanımlı barkod numara bilgisi, hasta güvenliği açısından, hasta işlem dosyasında muhafaza edilir ve Kurumca gerekli görüldüğü durumlarda ibrazı zorunludur. Ancak, SUT eki EK-3/A Listesinde yer alan bedeli 100 (yüz) TL’nin altındaki tıbbi sarf malzemelerin yatarak tedavi gören hastalarda kullanılması halinde (inceleme, soruşturma, denetim gibi haller hariç) barkod numara belgesinin ibrazı zorunlu değildir.
 
-(4) Kurumla sözleşmeli 4734 sayılı Kamu İhale Kanununa tabi resmi sağlık hizmeti sunucuları, temin ettikleri tıbbi malzemeler için 4734 sayılı Kanunun 19 uncu, 20 nci, 21 inci ve 22 nci maddelerinde belirtilen ihale usulleri ve doğrudan temin alımları da dâhil olmak üzere yaptıkları alımların; ihale kayıt numarasını (İKN) (doğrudan temin alımlarında ihale kayıt numarası girilmez), TİTUBB/ÜTS kayıt numarasını, KDV hariç alış fiyatını, adedini, tarihini, hastane kodunu, firma bilgisini ve kayıt için istenen diğer tüm bilgileri “İhale/Doğrudan Temin Sonuç Bilgileri Ekranı” na eksiksiz ve düzenli olarak girmek zorundadır.
+(4) Kurumla sözleşmeli 4734 sayılı Kamu İhale Kanununa tabi **(Mülga ibare:RG-31/12/2026-33477)(162)** sağlık hizmeti sunucuları, temin ettikleri tıbbi malzemeler için 4734 sayılı Kanunun 19 uncu, 20 nci, 21 inci ve 22 nci maddelerinde belirtilen ihale usulleri ve doğrudan temin alımları da dâhil olmak üzere yaptıkları alımların; ihale kayıt numarasını (İKN) (doğrudan temin alımlarında ihale kayıt numarası girilmez), TİTUBB/ÜTS kayıt numarasını, KDV hariç alış fiyatını, adedini, tarihini, hastane kodunu, firma bilgisini ve kayıt için istenen diğer tüm bilgileri “İhale/Doğrudan Temin Sonuç Bilgileri Ekranı” na eksiksiz ve düzenli olarak girmek zorundadır.
 
 (5) Kurumla sözleşmeli sağlık hizmeti sunucularında yatarak tedavilerde kullanılan tıbbi malzemeler sağlık hizmeti sunucusu tarafından temin edilmek zorundadır. Bu malzemelerin reçete karşılığı hastaya aldırılması durumunda, fatura tutarı hastaya ödenerek ilgili sağlık hizmeti sunucusunun alacağından mahsup edilir.
 
@@ -2259,7 +2243,7 @@ d) Kontrol çağrılarına istinaden mutat taşıt dışı vasıta ile yapılan 
 
 (10) SUT eki EK-3 listelerinde yer alan tıbbi malzeme fiyatları, KDV hariç fiyatlardır. İlgili kanunlarda tanımlanan KDV istisna ve muafiyetler ile SUT’ta belirtilen istisnalar ve yurt dışında faaliyet gösteren Kurumla sözleşmeli sağlık hizmeti sunucuları hariç olmak üzere KDV ilave edilerek ödenir. Ancak, 3065 sayılı Katma Değer Vergisi Kanununun 17 nci maddesinin birinci fıkrasında sayılan kurum ve kuruluşlara ayrıca KDV ödenmez.
 
-(11) Kurum SUT eki EK-3 listelerinde yer alan tıbbi malzemelerin bedellerinin karşılanabilmesi için kalite ve ürün güvenliğine ait belgeleri istemeye yetkilidir. Bu yetkisini ilgili resmi/özel kurum veya kuruluşlara yaptırmak suretiyle de yerine getirebilir.
+(11) Kurum SUT eki EK-3 listelerinde yer alan tıbbi malzemelerin bedellerinin karşılanabilmesi için kalite ve ürün güvenliğine ait belgeleri istemeye yetkilidir. Bu yetkisini ilgili **(Mülga ibare:RG-31/12/2026-33477)(162)** kurum veya kuruluşlara yaptırmak suretiyle de yerine getirebilir.
 
 (12) Yurt dışında faaliyet gösteren Kurumla sözleşmeli sağlık hizmeti sunucularında kullanılan tıbbi malzemeler için işletme gideri, hazine kesintisi, Sosyal Hizmetler ve Çocuk Esirgeme Kurumu kesintisi bedelleri Kurumca karşılanmaz.
 
@@ -2295,7 +2279,7 @@ listelerinde SUT kodları, alan tanımları ve fiyatları ile tanımlanmıştır
 
 a) “Ismarlama Protez ve Ortez Merkezleri ile İşitme Cihazı Merkezleri Hakkında Yönetmelik” kapsamında Sağlık Bakanlığı tarafından ruhsatlandırılmış protez ve ortez merkezleri ile işitme cihazı merkezlerinden temin edilmesi halinde bedelleri Kurumca karşılanır.
 
-b) Bu tıbbi malzemeler için fatura eki belgelere, SUT’un 5.3.2 maddesinde belirtilen belgelere ilave olarak, Sağlık Bakanlığı tarafından verilmiş ruhsatnamenin ve sorumlu müdür belgesinin “aslı gibidir” onaylı örneği eklenir. Ancak, resmi kurumlar/resmi sağlık hizmeti sunucuları bünyesindeki ısmarlama protez ve ortez merkezlerinden bu belgeler istenmez.
+b) Bu tıbbi malzemeler için fatura eki belgelere, SUT’un 5.3.2 maddesinde belirtilen belgelere ilave olarak, Sağlık Bakanlığı tarafından verilmiş ruhsatnamenin ve sorumlu müdür belgesinin “aslı gibidir” onaylı örneği eklenir. Ancak, **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığına bağlı sağlık hizmeti sunucuları ile tıp fakülteleri bulunan devlet ve vakıf üniversitelerine ait sağlık uygulama ve araştırma merkezleri bünyesindeki ısmarlama protez ve ortez merkezlerinden bu belgeler istenmez.
 
 c) SUT eki EK-3/C-3 listesinin “Lenfödem Bası Giysileri (Ismarlama)” ve “Yanık Bası Giysileri (Ismarlama)” başlıkları altında tanımlanmış tıbbi malzemeler, “Ismarlama Protez ve Ortez Merkezleri ile İşitme Cihazı Merkezleri Hakkında Yönetmelik” kapsamında olmadığından sözleşme hükümleri doğrultusunda karşılanır.
 
@@ -2329,7 +2313,7 @@ a) Büyüme ve gelişme çağındaki çocuklara kullanılması gerekli görülen
 
 b) SUT eki EK-3/C-2 ve EK-3/C-3 listelerinde yer alan miatlı tıbbi malzemelerin kullanım süresi dolmadan kullanıcının kasıt ve kusuru olmaksızın arızalandığının veya kullanılamaz hale geldiğinin sağlık raporu ile belgelendirilmesi ve Kurumca onarımının sağlanamaması hâlinde; garanti süresi içerisinde satışı yapan firma tarafından, garanti süresi dışında ise Kurum tarafından süresinden önce yenilenebilir.
 
-c) SUT eki EK-3/C-2 Listesinde yer alan protez/ortezlerin bakım ve onarımının mümkün olmadığı durumlarda protez/ortezin miat süresinden önceki yenilenme talepleri, protez/ortezi oluşturan ara ürünlerin hangilerinin bakım ve onarımının mümkün olmadığının ayrıntılı olarak belirtildiği, bünyesinde protez/ortez ünitesi bulunduran resmi kurumlar/resmi sağlık hizmeti sunucuları tarafından düzenlenmiş sağlık raporu ile belgelenmesi koşuluyla, ilgili parçaların bakım/onarım masraflarının toplam bedelinin protez/ortez bedelinin %75’ini aşması halinde süresinden önce SUT hükümleri doğrultusunda Kurum tarafından karşılanacaktır.
+c) SUT eki EK-3/C-2 Listesinde yer alan protez/ortezlerin bakım ve onarımının mümkün olmadığı durumlarda protez/ortezin miat süresinden önceki yenilenme talepleri, protez/ortezi oluşturan ara ürünlerin hangilerinin bakım ve onarımının mümkün olmadığının ayrıntılı olarak belirtildiği, bünyesinde protez/ortez ünitesi bulunduran **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığına bağlı sağlık hizmeti sunucuları ile tıp fakülteleri bulunan devlet üniversitelerine ait sağlık uygulama ve araştırma merkezleri tarafından düzenlenmiş sağlık raporu ile belgelenmesi koşuluyla, ilgili parçaların bakım/onarım masraflarının toplam bedelinin protez/ortez bedelinin %75’ini aşması halinde süresinden önce SUT hükümleri doğrultusunda Kurum tarafından karşılanacaktır.
 
 ç) SUT eki EK-3/C-2 Listesinde yer alan protez/ortezlerin miat süresi içerisinde, protez/ortezi oluşturan ara ürünlerden herhangi birisinin yenilerek mevcut protez/ortezin kullanılabileceğinin sağlık raporu ile belgelendirilmesi halinde, bakım onarımı gereken parçaların bedelleri, SUT hükümleri doğrultusunda Kurum tarafından karşılanacaktır.
 
@@ -2439,7 +2423,7 @@ r) Göğüs Hastalıkları ve Göğüs Cerrahisi Branşlarına Ait Tıbbi Malzem
 
 s) Anesteziyoloji, Reanimasyon ve Ağrı Tedavisi Branşına Ait Tıbbi Malzemeler (EK-3/T).
 
-(2) Kurum tarafından SUT eki listelerde yer almayan tıbbi malzemeler için sözleşme yapılarak bedeli karşılanan tıbbi malzemeler hariç olmak üzere birinci fıkrada tanımlı SUT eki listelerde yer almayan tıbbi malzeme bedelleri Kurumca karşılanmaz. Ancak, 4734 sayılı Kanununa tabi olan resmi sağlık hizmeti sunucularında alım tarihi ve/veya 4734 sayılı Kanun kapsamında kesinleşen ihale karar tarihi 1/10/2014 tarihinden önce olmak kaydıyla, SUT eki EK-3/A listesi kapsamında değerlendirilecek ürünler için 1/7/2015 tarihine kadar bu şart aranmaz.
+(2) Kurum tarafından SUT eki listelerde yer almayan tıbbi malzemeler için sözleşme yapılarak bedeli karşılanan tıbbi malzemeler hariç olmak üzere birinci fıkrada tanımlı SUT eki listelerde yer almayan tıbbi malzeme bedelleri Kurumca karşılanmaz. Ancak, 4734 sayılı Kanununa tabi olan **(Mülga ibare:RG-31/12/2026-33477)(162)** sağlık hizmeti sunucularında alım tarihi ve/veya 4734 sayılı Kanun kapsamında kesinleşen ihale karar tarihi 1/10/2014 tarihinden önce olmak kaydıyla, SUT eki EK-3/A listesi kapsamında değerlendirilecek ürünler için 1/7/2015 tarihine kadar bu şart aranmaz.
 
 (3) SUT eki branş listelerinde, birden fazla branşta kullanılan tıbbi sarf malzemeleri (steril eldiven, sütur, sonda vb.) yer almamakta olup, söz konusu malzemelerin kullanıldığı branştan fatura edilmesi halinde SUT hükümleri doğrultusunda bedelleri Kurumca karşılanır.
 
@@ -2449,7 +2433,7 @@ s) Anesteziyoloji, Reanimasyon ve Ağrı Tedavisi Branşına Ait Tıbbi Malzemel
 
 (6) SUT eki listelerde yer alan tıbbi malzeme alan tanımlarına ait konsey kararı/sağlık kurulu raporu/heyet raporu/epikrizde 2 (iki) uzman hekim imzası acil haller için aranmaz. Hastanın acil olduğuna dair detaylı bilgi epikriz raporunda belirtilmelidir.
 
-(7) SUT ve eki listelerde yer alan veya yer almayan malzemeler, serbest kodsuz olarak MEDULA-Hastane sistemine girilemez, girilmesi durumunda hiçbir koşulda bedelleri Kurumca karşılanmaz. Ancak, 4734 sayılı Kanununa tabi olan resmi sağlık hizmeti sunucularında alım tarihi ve/veya 4734 sayılı Kanun kapsamında kesinleşen ihale karar tarihi 1/10/2014 tarihinden önce olmak kaydıyla, SUT eki EK-3/A listesi kapsamında değerlendirilecek ürünler için 1/7/2015 tarihine kadar bu şart aranmaz. Ismarlama tıbbi cihaz kapsamında bulunan tümör rezeksiyon protezi şeklindeki nihai ürünlerin bedellerinin karşılanmasında ise MEDULA-Hastane sistemi üzerinden faturalandırma şartı aranmayacak olup manuel faturalandırılması halinde bedelleri Kurumca karşılanır.
+(7) SUT ve eki listelerde yer alan veya yer almayan malzemeler, serbest kodsuz olarak MEDULA-Hastane sistemine girilemez, girilmesi durumunda hiçbir koşulda bedelleri Kurumca karşılanmaz. Ancak, 4734 sayılı Kanununa tabi olan **(Mülga ibare:RG-31/12/2026-33477)(162)** sağlık hizmeti sunucularında alım tarihi ve/veya 4734 sayılı Kanun kapsamında kesinleşen ihale karar tarihi 1/10/2014 tarihinden önce olmak kaydıyla, SUT eki EK-3/A listesi kapsamında değerlendirilecek ürünler için 1/7/2015 tarihine kadar bu şart aranmaz. Ismarlama tıbbi cihaz kapsamında bulunan tümör rezeksiyon protezi şeklindeki nihai ürünlerin bedellerinin karşılanmasında ise MEDULA-Hastane sistemi üzerinden faturalandırma şartı aranmayacak olup manuel faturalandırılması halinde bedelleri Kurumca karşılanır.
 
 (8) Sağlık hizmeti sunucularında demirbaş olarak kullanılan malzemeler ile bunlara ait tamir ve bakım-onarım masrafları ile yedek parça, aksesuar ve tekrar kullanılabilir sarf malzeme bedelleri Kurumca karşılanmaz. Ancak, sağlık hizmeti sunucularında demirbaş olarak kullanılan malzemelerin hasta kullanımına mahsus tek kullanımlık tıbbi sarf malzeme bedelleri Kurumca karşılanır.
 
@@ -2505,7 +2489,7 @@ o) SUT eki EK-3/F-2 listesinde yer alan “Artroskopi ve Eklem Cerrahisi Malzeme
 
 **3.2.1 - Yatarak tedavilerde tıbbi malzeme bedellerinin ödenmesi**
 
-**3.2.1.A - Kamu İhale Kanununa tabi olan resmi sağlık hizmeti sunucularında;**
+**3.2.1.A - Kamu İhale Kanununa tabi olan sağlık hizmeti sunucularında; (Mülga ibare:RG-31/12/2026-33477)(162)**
 
 (1) **(Değişik ibare:RG-24/5/2025-32909) (129)** SUT ve eki listelerde yer alan tıbbi malzemelerin temin edilmesi halinde, bu listelerdeki birim fiyatlar, sağlık hizmeti sunucuları tarafından hangi fiyatlara temin edildiğine bakılmaksızın geri ödemede esas alınacak olan fiyatlardır. Bu fiyatlara Kurum bilgi işlem sistemi tarafından %12 işletme gideri ilave edilir. Kurum tarafından SUT eki listelerde yer almayan tıbbi malzemeler için sözleşme yapılarak bedeli karşılanan tıbbi malzemelerin geri ödemede esas alınacak fiyatları ise sözleşmede belirtilen fiyatlar olup; sözleşmede yer alan bu fiyatları aşmamak üzere Kuruma fatura edilir.
 
@@ -2513,7 +2497,7 @@ o) SUT eki EK-3/F-2 listesinde yer alan “Artroskopi ve Eklem Cerrahisi Malzeme
 
 (3) Bu madde kapsamındaki sağlık hizmeti sunucularından Kurumca belirlenecek olanların tıbbi malzeme ihtiyaçlarını karşılamak üzere Kurum tıbbi malzeme satış merkezleriyle sözleşme yapabilir. Tıbbi malzeme satış merkezleri Kurumun belirlediği tıbbi malzeme alan tanımları için SUT fiyatları üzerinden Kurumun belirlediği oranda iskonto yapar. Kurum her bir tıbbi malzeme alan tanımı için ayrı ayrı iskonto oranı belirleyebilir. Herhangi bir tıbbi malzeme alan tanımı için tıbbi malzeme satış merkezlerine ödenecek olan tutar, aynı tıbbi malzeme alan tanımının SUT’ta belirlenen fiyatlarının Kuruma maliyetini geçemez.
 
-**3.2.1.B - Kamu İhale Kanununa tabi olmayan resmi sağlık hizmeti sunucularında;**
+**3.2.1.B - Vakıf üniversiteleri veya bu üniversiteler ile iş birliği protokolü bulunan sağlık hizmeti sunucularında; (Değişik başlık:RG-31/12/2026-33477)(162)**
 
 (1) **(Değişik ibare:RG-24/5/2025-32909) (129)** SUT ve eki listelerde yer alan tıbbi malzemelerin temin edilmesi halinde, bu listelerdeki birim fiyatlar, sağlık hizmeti sunucuları tarafından hangi fiyatlara temin edildiğine bakılmaksızın geri ödemede esas alınacak olan fiyatlardır. Bu fiyatlara Kurum bilgi işlem sistemi tarafından %12 işletme gideri ilave edilir. Kurum bilgi işlem sistemi tarafından KDV, Hazine kesintisi, Sosyal Hizmetler ve Çocuk Esirgeme Kurumu kesintisi ilave edilmeksizin Kurumca bedelleri karşılanır.
 
@@ -2545,7 +2529,7 @@ o) SUT eki EK-3/F-2 listesinde yer alan “Artroskopi ve Eklem Cerrahisi Malzeme
 
 a) Yatarak tedavide; takip ve tedaviyi yapan uzman hekim ile genel cerrahi, geriatri, ortopedi ve travmatoloji **(Ek ibare:RG-17/1/2026-33140) (146)** , enfeksiyon hastalıkları ve klinik mikrobiyoloji ve plastik, rekonstrüktif ve estetik cerrahi uzman hekimlerinden en az birinin yer aldığı sağlık kurullarınca düzenlenecektir.
 
-b) Ayakta tedavide; resmi sağlık hizmeti sunucularında genel cerrahi, ortopedi ve travmatoloji, plastik, rekonstrüktif ve estetik cerrahi, geriatri **(Ek ibare:RG-17/1/2026-33140) (146)** , enfeksiyon hastalıkları ve klinik mikrobiyoloji uzman hekimlerinden en az birinin yer aldığı sağlık kurullarınca düzenlenecektir.
+b) Ayakta tedavide; **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında genel cerrahi, ortopedi ve travmatoloji, plastik, rekonstrüktif ve estetik cerrahi, geriatri **(Ek ibare:RG-17/1/2026-33140) (146)** , enfeksiyon hastalıkları ve klinik mikrobiyoloji uzman hekimlerinden en az birinin yer aldığı sağlık kurullarınca düzenlenecektir.
 
 (3) Yara bakım ürünlerinin kullanımına dair düzenlenecek sağlık kurulu raporlarında hasta kimlik bilgilerinin dışında;
 
@@ -2575,9 +2559,9 @@ yer alması zorunludur.
 
 (9) Aşağıdaki deri taklitleri (yedekleri) sadece yanık tedavisinde kullanılması halinde ödenir.
 
-a) Dermis iskeleti: Dermis iskeleti (yeni dermis oluşumu için iskelet görevi gören ve içine hücre göçüne izin veren sentetik/ hayvan kaynaklı yapılar) görevi görebilen, tek veya çok katmanlı, fakat sadece dermisin tam kat hasar gördüğü üçüncü derece yanık bölgelerinin tedavisinde kullanılabilen deri taklitlerinin (yedekleri) bedeli yüz, boyun, el, ayak, perine, eklem, sadece kız çocuklarında ve kadınlarda meme alanlarını içeren yanıklarda veya %40’ı (0-12 yaş için %20) geçen üçüncü derece yanıklarda yanık merkezi ve/veya üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurulu raporu ile kullanımı halinde Kurumca karşılanır.
+a) Dermis iskeleti: Dermis iskeleti (yeni dermis oluşumu için iskelet görevi gören ve içine hücre göçüne izin veren sentetik/ hayvan kaynaklı yapılar) görevi görebilen, tek veya çok katmanlı, fakat sadece dermisin tam kat hasar gördüğü üçüncü derece yanık bölgelerinin tedavisinde kullanılabilen deri taklitlerinin (yedekleri) bedeli yüz, boyun, el, ayak, perine, eklem, sadece kız çocuklarında ve kadınlarda meme alanlarını içeren yanıklarda veya %40’ı (0-12 yaş için %20) geçen üçüncü derece yanıklarda yanık merkezi ve/veya **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurulu raporu ile kullanımı halinde Kurumca karşılanır.
 
-b) Deri benzerleri: Dermis iskeleti görevi göremeyen, bununla birlikte en az derin ikinci derece yanıkların tedavisinde, sahip oldukları fiziksel veya moleküler özellikler sayesinde epidermisin ve kısmen dermisin özelliklerini taklit ederek yarayı enfeksiyon, kontaminasyon gibi dış etkenlerden koruyan sentetik/hayvan kaynaklı, emilebilen veya yaradan kendiliğinden ayrılabilen deri taklitlerinin (yedekleri) bedeli yüz, boyun, el, ayak, perine, eklem, sadece kız çocuklarında ve kadınlarda meme alanlarını içeren yanıklarda veya %40’ı (0-12 yaş için %20) geçen derin ikinci derece ve/veya üçüncü derece yanıklarda yanık ünite/merkez ve/veya üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurulu raporu ile kullanımı halinde Kurumca karşılanır.
+b) Deri benzerleri: Dermis iskeleti görevi göremeyen, bununla birlikte en az derin ikinci derece yanıkların tedavisinde, sahip oldukları fiziksel veya moleküler özellikler sayesinde epidermisin ve kısmen dermisin özelliklerini taklit ederek yarayı enfeksiyon, kontaminasyon gibi dış etkenlerden koruyan sentetik/hayvan kaynaklı, emilebilen veya yaradan kendiliğinden ayrılabilen deri taklitlerinin (yedekleri) bedeli yüz, boyun, el, ayak, perine, eklem, sadece kız çocuklarında ve kadınlarda meme alanlarını içeren yanıklarda veya %40’ı (0-12 yaş için %20) geçen derin ikinci derece ve/veya üçüncü derece yanıklarda yanık ünite/merkez ve/veya **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurulu raporu ile kullanımı halinde Kurumca karşılanır.
 
 (10) Yanık hastalarının ayakta tedavilerinde, SUT ve eki listelerde yer alan yara bakımı ile ilgili hükümler geçerlidir.
 
@@ -2629,7 +2613,7 @@ d) **(Değişik:RG-8/3/2025-32835) (124)** Kan şekeri ölçüm çubukları ve k
 
 **3.3.3.B - Teleskopik gözlük**
 
-(1) Konjenital nedenlere, kalıtsal hastalıklara, yaralanmalara, şeker hastalığına, glokoma, katarakta ve yaşlanmaya bağlı göz bozukluğu olan ve iyi gören gözde düzeltilmiş uzak görme keskinliği 3/10 ve altında olan hastalarda üçüncü basamak resmi sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenen ve en az bir göz sağlığı ve hastalıkları uzmanının yer aldığı sağlık kurulu raporuna/e-rapora dayanılarak bedelleri Kurumca karşılanır.
+(1) Konjenital nedenlere, kalıtsal hastalıklara, yaralanmalara, şeker hastalığına, glokoma, katarakta ve yaşlanmaya bağlı göz bozukluğu olan ve iyi gören gözde düzeltilmiş uzak görme keskinliği 3/10 ve altında olan hastalarda **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenen ve en az bir göz sağlığı ve hastalıkları uzmanının yer aldığı sağlık kurulu raporuna/e-rapora dayanılarak bedelleri Kurumca karşılanır.
 
 (2) Sağlık kurulu raporunda/e-raporda zeminde yatan göz hastalığı ve bu hastalığa bağlı olarak “görme işlevlerindeki bozulma”, “uzak”, “yakın”, “uzak-yakın” ifadesi olması, büyütme gücü (x, diyoptri olarak), fiks foküs veya fokusable (foküslenebilme) olma durumu ve niteliği (prizmatik, galileon veya keplerin) belirtilmelidir.
 
@@ -2647,7 +2631,7 @@ b) Travma ve iatrojenik nedenlerle tek gözde veya iki gözde göz lens bağlar�
 
 c) Keratokonusu olan göze gözlük uygulanmış ve gözlükle görme keskinlikleri 10/10’a kadar (tama) artmayan olgularda,
 
-ve bu durumlarının üçüncü basamak resmi sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenen en az bir göz sağlığı ve hastalıkları uzman hekiminin yer aldığı sağlık kurulu raporunda/e-raporda, teşhis, hastaya uygun görülen lensin çapı (BC), derinliği (DİA), diyoptri değeri (POW) ile lensin niteliğinin (sert, yumuşak, gaz geçirgenliği vb.) belirtilmesi ve Kurumla sözleşmeli optisyenlik müesseselerinden temin edilmesi şartıyla SUT eki EK-3/D Listesinde yer alan bedeller üzerinden Kurumca karşılanır.
+ve bu durumlarının **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenen en az bir göz sağlığı ve hastalıkları uzman hekiminin yer aldığı sağlık kurulu raporunda/e-raporda, teşhis, hastaya uygun görülen lensin çapı (BC), derinliği (DİA), diyoptri değeri (POW) ile lensin niteliğinin (sert, yumuşak, gaz geçirgenliği vb.) belirtilmesi ve Kurumla sözleşmeli optisyenlik müesseselerinden temin edilmesi şartıyla SUT eki EK-3/D Listesinde yer alan bedeller üzerinden Kurumca karşılanır.
 
 (2) Kontakt lenslerin miat süresi 2 (iki) yıldır.
 
@@ -2669,13 +2653,13 @@ ve bu durumlarının üçüncü basamak resmi sağlık hizmeti sunucularınca **
 
 a) Sağlık hizmeti sunucularına müracaatlar sırasında Kurum bilgi işlem sistemi tarafından sigortalının prim ödeme gün sayısı veya prim borcu bulunması nedeniyle hasta takip numarası/provizyon verilmemesi halinde; sağlık hizmeti sunucularınca kişinin müracaatının SUT’un 1.7 Provizyon İşlemleri başlıklı maddesinin ikinci fıkrasının (b) bendinde tanımlanan 18 (on sekiz) yaş altı çocuklar, iş kazası ile meslek hastalığı, afet ve savaş ile grev ve lokavt halleri kapsamında veya SUT’un 1.7 Provizyon İşlemleri başlıklı maddesinin ikinci fıkrasının (c) bendinde tanımlanan durumlarda olduğunun belirtildiği hallerde düzenlenen reçeteler.
 
-b) Resmi sağlık hizmeti sunucularından; kamu idareleri bünyesindeki Kurum tabipliklerinde, belediyelere ait polikliniklerde, aile hekimlikleri dışındaki birinci basamak resmi sağlık hizmeti sunucularında, üniversiteler bünyesindeki mediko-sosyal birimlerde düzenlenen reçeteler (resmi sağlık hizmeti sunucularının MEDULA-Hastane sistemini kullanmaya başlamaları veya teknik alt yapılarını oluşturmaları halinde e-reçete uygulamasına geçmeleri zorunludur.).
+b) **(Değişik:RG-31/12/2026-33477)(162)** Sağlık hizmeti sunucularından; kamu idareleri bünyesindeki Kurum tabipliklerinde, belediyelere ait polikliniklerde, aile hekimlikleri dışındaki birinci basamak kamu sağlık hizmeti sunucularında, üniversiteler bünyesindeki mediko-sosyal birimlerde düzenlenen reçeteler (Sağlık hizmeti sunucularının MEDULA-Hastane sistemini kullanmaya başlamaları veya teknik altyapılarını oluşturmaları halinde e-reçete uygulamasına geçmeleri zorunludur.).
 
 (4) MEDULA sisteminin ve/veya sağlık hizmeti sunucusuna ait sistemin çalışmaması nedeniyle e-reçetenin düzenlenememesi halinde manuel olarak düzenlenen reçete üzerinde e-reçete olarak düzenlenememesine ilişkin “Sistemlerin çalışmaması nedeniyle e-reçete düzenlenememiştir” ibaresi kaşe ya da el yazısı şeklinde belirtilmeli ve bu ibare reçeteyi düzenleyen hekim tarafından onaylanmalıdır. (Yukarıda tanımlanmış olan istisnai hallerde düzenlenen manuel reçetelerde bu ibare aranmayacaktır.)
 
 **3.3.3.D - Prizmatik cam (Ek:RG-16/3/2023-32134 Mükerrer) (95)**
 
-(1) Kalıcı çift görme bozukluğu nedeniyle (çift görme şikayetinin 6 (altı) ay ve üzerinde devam etmesi halinde) başvuran paralitik ve restriktrif şaşılık hastalarında bu durumun üçüncü basamak resmi sağlık hizmeti sunucularınca düzenlenen üç göz sağlığı ve hastalıkları uzmanının yer aldığı sağlık kurulu raporunda/e-raporda belirtilmesi halinde bedeli Kurumca karşılanır.
+(1) Kalıcı çift görme bozukluğu nedeniyle (çift görme şikayetinin 6 (altı) ay ve üzerinde devam etmesi halinde) başvuran paralitik ve restriktrif şaşılık hastalarında bu durumun **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca düzenlenen üç göz sağlığı ve hastalıkları uzmanının yer aldığı sağlık kurulu raporunda/e-raporda belirtilmesi halinde bedeli Kurumca karşılanır.
 
 (2) Prizmatik camlar sağlık kurulu raporuyla/e-raporla 3 (üç) yılda bir yenilenir. Ancak, prizmatik cam derecesinin değişimi halinde yılda bir yenilenebilir.
 
@@ -2735,7 +2719,7 @@ b) Sentetik greft kullanılan posterior spinal stabilizasyon uygulamalarında Se
 
 **3.3.4.B - Tendon allogreftleri**
 
-(1) Eğitim verme yetkisi bulunan üçüncü basamak resmi sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95) ,**
+(1) Eğitim verme yetkisi bulunan **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95) ,**
 
 a) Rekonstrüksiyon revizyon ameliyatlarında en fazla 1 (bir) adet kullanıldığında bedelleri Kurumca karşılanır.
 
@@ -2871,7 +2855,7 @@ Hastanın çocuk olması halinde ise sağlık kurulu raporunda anestezi ve reani
 
 **3.3.6.B - Evde uzun süreli veya taşınabilir komponenti olan oksijen tedavisi cihazları**
 
-(1) **(Değişik:RG-21/4/2024-32524) (104)** Kronik solunum yetmezliği tedavisinde uygulanacak oksijen sistemlerinin verilmesine yönelik sağlık kurulu raporları, göğüs hastalıkları, nöroloji, anestezi ve reanimasyon ile yoğun bakım sorumlu uzman tabiplerinden; hastanın çocuk olması halinde ise çocuk göğüs hastalıkları veya çocuk nöroloji uzmanlarından birinin yer aldığı sağlık kurullarınca düzenlenecektir. Ancak, çocuk göğüs hastalıkları veya çocuk nöroloji uzmanı bulunmayan sağlık hizmeti sunucularında, sağlık kurulu raporunun üçüncü basamak resmi sağlık hizmeti sunucularınca düzenlenmiş olması şartıyla, kronik solunum yetmezliği tedavisinde uygulanacak oksijen sistemlerinin verilmesine yönelik sağlık kurulu raporları, çocuk sağlığı ve hastalıkları uzman hekiminin bulunduğu sağlık kurullarınca da düzenlenecek ve bu hekimlerce reçete edilecektir.
+(1) **(Değişik:RG-21/4/2024-32524) (104)** Kronik solunum yetmezliği tedavisinde uygulanacak oksijen sistemlerinin verilmesine yönelik sağlık kurulu raporları, göğüs hastalıkları, nöroloji, anestezi ve reanimasyon ile yoğun bakım sorumlu uzman tabiplerinden; hastanın çocuk olması halinde ise çocuk göğüs hastalıkları veya çocuk nöroloji uzmanlarından birinin yer aldığı sağlık kurullarınca düzenlenecektir. Ancak, çocuk göğüs hastalıkları veya çocuk nöroloji uzmanı bulunmayan sağlık hizmeti sunucularında, sağlık kurulu raporunun **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca düzenlenmiş olması şartıyla, kronik solunum yetmezliği tedavisinde uygulanacak oksijen sistemlerinin verilmesine yönelik sağlık kurulu raporları, çocuk sağlığı ve hastalıkları uzman hekiminin bulunduğu sağlık kurullarınca da düzenlenecek ve bu hekimlerce reçete edilecektir.
 
 (2) Sağlık kurulu raporunda; tanı, hastanın kullanacağı oksijen cihazının türü ve gerekçesi, oksijen akım hızı, günlük kaç saat kullanılacağı ve birlikte kullanılacak aksesuarlar yer alacaktır.
 
@@ -2905,17 +2889,17 @@ c) Taşınabilir komponenti olan oksijen tedavi cihazları.
 
 **3.3.7.A - Çocuklar için standing table**
 
-(1) Üçüncü basamak resmi sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** fizik tedavi ve rehabilitasyon kliniklerinde yatırılarak uygulama ve eğitiminin yapılması sonucunda; ortopedi ve travmatoloji veya fiziksel tıp ve rehabilitasyon veya nöroloji uzman hekimlerinden herhangi üç uzman hekimin (aynı branştan üçünün veya farklı branştan birer kişinin veya bir branştan 2 (iki), diğer branştan 1 (bir) olmak üzere toplam 3 (üç) uzman hekimin) yer aldığı üçüncü basamak resmi sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenecek sağlık kurulu raporunda;
+(1) **(Değişik:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca fizik tedavi ve rehabilitasyon kliniklerinde yatırılarak uygulama ve eğitiminin yapılması sonucunda; ortopedi ve travmatoloji veya fiziksel tıp ve rehabilitasyon veya nöroloji uzman hekimlerinden herhangi üç uzman hekimin (aynı branştan üçünün veya farklı branştan birer kişinin veya bir branştan 2 (iki), diğer branştan 1 (bir) olmak üzere toplam 3 (üç) uzman hekimin) yer aldığı Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca düzenlenecek sağlık kurulu raporunda;
 
 a) Bilinci açık olan,
 
 b) Kısmen baş kontrolü olan,
 
-c) Herhangi bir nedene bağlı tetrapleji veya parapleji klinik tablosu olan veya diğer nörolojk defisitlere bağlı olarak ayakta durmanın tedaviye katkı sağlayacağının belirtilmesi ve 2-18 yaş arası hastalara bu hekimlerce reçete edilmesi halinde Kurumca bedeli karşılanır.
+c) Herhangi bir nedene bağlı tetrapleji veya parapleji klinik tablosu olan veya diğer nörolojik defisitlere bağlı olarak ayakta durmanın tedaviye katkı sağlayacağının belirtilmesi ve 2-18 yaş arası hastalara bu hekimlerce reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 **3.3.7.B - Erişkinler için stand up wheelchair**
 
-(1) Üçüncü basamak resmi sağlık hizmeti sunucularının **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** fizik tedavi ve rehabilitasyon kliniklerinde yatırılarak uygulama ve eğitiminin yapılması sonucunda; ortopedi ve travmatoloji veya fiziksel tıp ve rehabilitasyon veya nöroloji uzman hekimlerinden herhangi 3 (üç) uzman hekimin (aynı branştan üçünün veya farklı branştan birer kişinin veya bir branştan 2 (iki), diğer branştan 1 (bir) olmak üzere toplam 3 (üç) uzman hekimin) yer aldığı üçüncü basamak resmi sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenecek sağlık kurulu raporunda;
+(1) **(Değişik:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularının fizik tedavi ve rehabilitasyon kliniklerinde yatırılarak uygulama ve eğitiminin yapılması sonucunda; ortopedi ve travmatoloji veya fiziksel tıp ve rehabilitasyon veya nöroloji uzman hekimlerinden herhangi 3 (üç) uzman hekimin (aynı branştan üçünün veya farklı branştan birer kişinin veya bir branştan 2 (iki), diğer branştan 1 (bir) olmak üzere toplam 3 (üç) uzman hekimin) yer aldığı Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca düzenlenecek sağlık kurulu raporunda;
 
 a) Bilinci açık ve kognitif fonksiyonları yerinde olan,
 
@@ -2923,7 +2907,7 @@ b) Üst ekstremite motor fonksiyonları yerinde olan,
 
 c) Progresif hastalığı olmayan,
 
-ç) Herhangi bir nedene bağlı yerleşmiş parapleji klinik tablosu olduğunun belirtilmesi ve bu hekimlerce reçete edilmesi halinde aktif çalışan ve/veya öğrenci olan hastalarda Kurumca bedeli karşılanır.
+ç) Herhangi bir nedene bağlı yerleşmiş parapleji klinik tablosu olduğunun belirtilmesi ve bu hekimlerce reçete edilmesi halinde aktif çalışan ve/veya öğrenci olan hastalarda bedeli Kurumca karşılanır.
 
 (2) Bu hastalarda, ayrıca tekerlekli sandalye ve ayakta dik konumlandırma cihaz bedeli Kurumca karşılanmaz.
 
@@ -2931,7 +2915,7 @@ c) Progresif hastalığı olmayan,
 
 **3.3.8 - Ortopedi ve travmatoloji branşı ile ilgili ameliyatlarda kullanılan bazı tıbbi malzemelerin ödemeye esas teşkil edecek usul ve esasları**
 
-(1) Aşağıda sayılan tıbbi malzemelerin bedelleri üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik) uygulanması halinde bedeli Kurumca karşılanacaktır.
+(1) Aşağıda sayılan tıbbi malzemelerin bedelleri **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik) uygulanması halinde bedeli Kurumca karşılanacaktır.
 
 a) Taze donmuş (fresh frozen) allogreft,
 
@@ -2967,7 +2951,7 @@ m) Uzatma yapabilen intramedüler çiviler motorlu/manyetik,
 
 n) Yüzey yenileme implantları.
 
-(2) Aşağıda sayılan tıbbi malzemelerin bedelleri üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik) uygulanması ve Sağlık Bakanlığı “Ortopedi Bilimsel Danışma Kurulu” ndan her bir hasta için kullanılmasına onay alınması şartıyla bedeli Kurumca karşılanacaktır.
+(2) Aşağıda sayılan tıbbi malzemelerin bedelleri **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik) uygulanması ve Sağlık Bakanlığı “Ortopedi Bilimsel Danışma Kurulu” ndan her bir hasta için kullanılmasına onay alınması şartıyla bedeli Kurumca karşılanacaktır.
 
 a) Kişiye özel tasarımlı üretilen protezler,
 
@@ -2983,7 +2967,7 @@ c) Manyetik/Mekanik olarak uzatılabilen tümör rezeksiyon protezleri,
 
 (1) Sakral sinir stimülatörlerinin anal inkontinansta kullanımı:
 
-a) **(Değişik:RG-21/4/2024-32524) (104)** Eğitim kliniği olan üçüncü basamak resmi sağlık hizmeti sunucularında genel cerrahi, gastroenteroloji, nöroloji ve psikiyatri kliniklerince oluşturulacak konsey kararınca ve bu 4 (dört) branştan hekimin birlikte bulunduğu sağlık kurulu raporuna istinaden Kurumca bedeli karşılanır.
+a) **(Değişik:RG-21/4/2024-32524) (104)** Eğitim kliniği olan **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında genel cerrahi, gastroenteroloji, nöroloji ve psikiyatri kliniklerince oluşturulacak konsey kararınca ve bu 4 (dört) branştan hekimin birlikte bulunduğu sağlık kurulu raporuna istinaden Kurumca bedeli karşılanır.
 
 b) Genel endikasyonlar;
 
@@ -3005,7 +2989,7 @@ d) Konjenital anal rektal malformasyonlar, rektal prolapsus varlığı, inflamat
 
 (2) **(Ek:RG-21/4/2024-32524) (104)** Sakral sinir stimülatörlerinin üriner inkontinansta kullanımı:
 
-a) Eğitim kliniği olan üçüncü basamak resmi sağlık hizmeti sunucularında üroloji, nöroloji ve psikiyatri kliniklerince oluşturulacak konsey kararınca ve bu 3 (üç) branştan hekimin birlikte bulunduğu sağlık kurulu raporuna istinaden Kurumca bedeli karşılanır.
+a) Eğitim kliniği olan **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında üroloji, nöroloji ve psikiyatri kliniklerince oluşturulacak konsey kararınca ve bu 3 (üç) branştan hekimin birlikte bulunduğu sağlık kurulu raporuna istinaden Kurumca bedeli karşılanır.
 
 b) Genel Endikasyonlar;
 
@@ -3047,19 +3031,19 @@ b) Ürodinamik olarak
 
 **3.3.12 - Kulak kepçesi protezi**
 
-(1) Üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurulu raporuna istinaden kulak, burun ve boğaz veya plastik, rekonstrüktif ve estetik cerrahi hekimlerince uygulanması halinde bedeli Kurumca karşılanır.
+(1) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurulu raporuna istinaden kulak, burun ve boğaz veya plastik, rekonstrüktif ve estetik cerrahi hekimlerince uygulanması halinde bedeli Kurumca karşılanır.
 
-(2) Üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** ilgili dal uzmanlarınca düzenlenecek sağlık kurulu raporuna istinaden kulak, burun ve boğaz veya plastik, rekonstrüktif ve estetik cerrahi hekimlerince gerekli durumlarda yenilenmesi halinde bedeli Kurumca karşılanır.
+(2) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** ilgili dal uzmanlarınca düzenlenecek sağlık kurulu raporuna istinaden kulak, burun ve boğaz veya plastik, rekonstrüktif ve estetik cerrahi hekimlerince gerekli durumlarda yenilenmesi halinde bedeli Kurumca karşılanır.
 
 **3.3.13 - Kıkırdak hücre kültürleri**
 
-(1) SUT eki “EK-2/B Hizmet Başı İşlem Puan Listesi” için 612731 veya 612975 SUT kodları, “EK-2/C Tanıya Dayalı İşlem Puan Listesi” için P612731 veya P612975 SUT kodları ile birlikte uygulanması ve üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik), Sağlık Bakanlığı “Ortopedi Bilimsel Danışma Kurulu” ndan her bir hasta için kullanılmasına onay alınması şartıyla bedelleri Kurumca karşılanacaktır.
+(1) SUT eki “EK-2/B Hizmet Başı İşlem Puan Listesi” için 612731 veya 612975 SUT kodları, “EK-2/C Tanıya Dayalı İşlem Puan Listesi” için P612731 veya P612975 SUT kodları ile birlikte uygulanması ve **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik), Sağlık Bakanlığı “Ortopedi Bilimsel Danışma Kurulu” ndan her bir hasta için kullanılmasına onay alınması şartıyla bedelleri Kurumca karşılanacaktır.
 
 **3.3.14 - Çift yüzlü yama (mesh)**
 
 (1) Karın içine veya göğüs duvarına bakan yüzeyi organlara yapışmayacak özellikte materyalden, karın duvarına karşılık gelen yüzeyi ise başlıca polipropilen olmak üzere emilmeyen ve doku ile entegrasyon sağlayan materyalden yapılmış olan protezler dahil, çift yüzlü yama (mesh) olarak kabul edilir.
 
-(2) Çift yüzlü yamalar (meshler) özellikli vakalarda ameliyat öncesinde hastanın karın duvarı defektinin görüntüsünün (fotoğraf veya bilgisayarlı tomografi gibi bir görüntüleme aracı kullanılarak) epikrize eklenmesi, kullanılacak meshin boyutu ve defektin boyutunun epikrizde ilişkilendirilmesi ile üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** genel cerrahi, göğüs cerrahisi veya plastik ve rekonstrüktif cerrahi kliniklerince düzenlenecek sağlık kurulu raporu ile bedeli Kurumca karşılanır.
+(2) Çift yüzlü yamalar (meshler) özellikli vakalarda ameliyat öncesinde hastanın karın duvarı defektinin görüntüsünün (fotoğraf veya bilgisayarlı tomografi gibi bir görüntüleme aracı kullanılarak) epikrize eklenmesi, kullanılacak meshin boyutu ve defektin boyutunun epikrizde ilişkilendirilmesi ile **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** genel cerrahi, göğüs cerrahisi veya plastik ve rekonstrüktif cerrahi kliniklerince düzenlenecek sağlık kurulu raporu ile bedeli Kurumca karşılanır.
 
 (3) Çift yüzlü yama (mesh);
 
@@ -3073,7 +3057,7 @@ c) Hiatus ve diyafragma hernilerinin açık ve laparoskopik onarımlarında kull
 
 **3.3.15 - Trakeobronşiyal stentler**
 
-(1) **(Değişik:RG-12/12/2024-32750) (118)** Üçüncü basamak resmi sağlık hizmeti sunucularında göğüs hastalıkları ve/veya göğüs cerrahisi uzmanlarınca düzenlenecek sağlık kurulu raporuna istinaden bedeli Kurumca karşılanır.
+(1) **(Değişik:RG-12/12/2024-32750) (118)** **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında göğüs hastalıkları ve/veya göğüs cerrahisi uzmanlarınca düzenlenecek sağlık kurulu raporuna istinaden bedeli Kurumca karşılanır.
 
 (2) Trakeobronşiyal stentler;
 
@@ -3121,11 +3105,13 @@ durumlarında kullanılması halinde bedeli Kurumca karşılanır.
 
 **3.3.19 - Damar kapama ve kesme probu ve ultrasonik cerrahi problar**
 
+**(Mülga:RG-31/12/2026-33477)(163)** *Bu madde, 31/12/2026 tarihli değişiklik Tebliğinin 38 inci ve 110 uncu maddesinin (b) bendi uyarınca yayımı tarihinden 20 iş günü sonra yürürlükten kalkar. O tarihe kadar önceki metin aşağıdadır.*
+
 (1) Üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** kullanılması halinde bedelleri Kurumca karşılanır.
 
 **3.3.20 - Burun protezi**
 
-(1) Total burun defektlerinin rekonstrüksiyonu veya epitezin yenilenmesine gerek duyulduğu hallerde üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurulu raporuna istinaden bedeli Kurumca karşılanır.
+(1) Total burun defektlerinin rekonstrüksiyonu veya epitezin yenilenmesine gerek duyulduğu hallerde **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** sağlık kurulu raporuna istinaden bedeli Kurumca karşılanır.
 
 **3.3.21 - Dura yapıştırıcı**
 
@@ -3133,23 +3119,23 @@ durumlarında kullanılması halinde bedeli Kurumca karşılanır.
 
 **3.3.22 - Sentetik menisküs implantları**
 
-(1) Üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** uygulanması şartıyla, 45 (kırk beş) yaş altında, subtotal menisektomi sonrası en az 1 (bir) yıl geçmesine rağmen konvansiyonel tedavi yöntemleri ile ağrısı azalmayan vakalarda bedelleri Kurumca karşılanır.
+(1) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** uygulanması şartıyla, 45 (kırk beş) yaş altında, subtotal menisektomi sonrası en az 1 (bir) yıl geçmesine rağmen konvansiyonel tedavi yöntemleri ile ağrısı azalmayan vakalarda bedelleri Kurumca karşılanır.
 
 **3.3.23 - Menisküs tamiri ürünleri**
 
-(1) 55 yaş altı vaka grubunda, eğitim verme yetkisi bulunan üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** 3 (üç) ortopedi ve travmatoloji uzmanı tarafından sağlık kurulu raporu düzenlenmesi şartıyla, “Nitinol/Tek Barlı/Çok İmplantlı” malzemeler en fazla 1 (bir) adet, “Çift Barlı” malzemeler en fazla 2 (iki) adet olmak üzere; Kıkırdak tamir teknikleri ile onarılabilir derecede kıkırdak lezyonu olan veya kıkırdak lezyonu olmadığı halde dejeneratif olmayan Zon-1 ve Zon-2 menisküs yırtığı olan vakalarda bedelleri Kurumca karşılanır.
+(1) 55 yaş altı vaka grubunda, eğitim verme yetkisi bulunan **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** 3 (üç) ortopedi ve travmatoloji uzmanı tarafından sağlık kurulu raporu düzenlenmesi şartıyla, “Nitinol/Tek Barlı/Çok İmplantlı” malzemeler en fazla 1 (bir) adet, “Çift Barlı” malzemeler en fazla 2 (iki) adet olmak üzere; Kıkırdak tamir teknikleri ile onarılabilir derecede kıkırdak lezyonu olan veya kıkırdak lezyonu olmadığı halde dejeneratif olmayan Zon-1 ve Zon-2 menisküs yırtığı olan vakalarda bedelleri Kurumca karşılanır.
 
 **3.3.24 - Sinüs tarsi vidası**
 
-(1) Esnek, ağrılı, 8-14 yaş (8 ve 14 dahil) vaka grubunda eğitim verme yetkisi bulunan üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** kullanılması halinde bedelleri Kurumca karşılanır.
+(1) Esnek, ağrılı, 8-14 yaş (8 ve 14 dahil) vaka grubunda eğitim verme yetkisi bulunan **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** kullanılması halinde bedelleri Kurumca karşılanır.
 
 **3.3.25 - Absorbe olabilir omuz balon spacer**
 
-(1) Üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** uygulanması şartıyla, tamir edilemeyen tam kat Rotator cuff yırtıklarında kullanıldığının sağlık kurulu raporu ile belgelendirilmesi halinde ve cerrahi olarak yerleştirilen başka bir tıbbi malzeme kullanılmaması kaydıyla, işlem başına en fazla 1 (bir) adet kullanılması halinde bedeli Kurumca karşılanır.
+(1) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** uygulanması şartıyla, tamir edilemeyen tam kat Rotator cuff yırtıklarında kullanıldığının sağlık kurulu raporu ile belgelendirilmesi halinde ve cerrahi olarak yerleştirilen başka bir tıbbi malzeme kullanılmaması kaydıyla, işlem başına en fazla 1 (bir) adet kullanılması halinde bedeli Kurumca karşılanır.
 
 **3.3.26 - Tümör protezleri**
 
-(1) EK-3/F-3 “Ortopedi ve Travmatoloji Branşı Tümör ve Rezeksiyon Alan Grubuna Ait Tıbbi Malzemeler Listesi” nde bulunan protezlerin, aşağıda yer alan geri ödeme kural ve/veya kriterlerine uygun olmak üzere, eğitim verme yetkisi bulunan üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** kullanılması halinde bedelleri Kurumca karşılanır.
+(1) EK-3/F-3 “Ortopedi ve Travmatoloji Branşı Tümör ve Rezeksiyon Alan Grubuna Ait Tıbbi Malzemeler Listesi” nde bulunan protezlerin, aşağıda yer alan geri ödeme kural ve/veya kriterlerine uygun olmak üzere, eğitim verme yetkisi bulunan **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** kullanılması halinde bedelleri Kurumca karşılanır.
 
 a) Saddle protezlerin aşağıdaki kriterlerin en az birinin varlığı halinde bedelleri Kurumca karşılanır:
 
@@ -3283,11 +3269,11 @@ d) Ligasyon, koter, sütür uygulanamayan veya bu uygulamalarla durdurulamayan e
 
 **3.3.28 - Hücresiz kıkırdak matriksleri**
 
-(1) SUT eki “EK-2/B Hizmet Başı İşlem Puan Listesi” için 612732 veya 612976 SUT kodları, “EK-2/C Tanıya Dayalı İşlem Puan Listesi” için P612732 veya P612976 SUT kodları ile birlikte uygulanması ve üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik) işlem başına en fazla 1 (bir) adet kullanılması halinde bedeli Kurumca karşılanır.
+(1) SUT eki “EK-2/B Hizmet Başı İşlem Puan Listesi” için 612732 veya 612976 SUT kodları, “EK-2/C Tanıya Dayalı İşlem Puan Listesi” için P612732 veya P612976 SUT kodları ile birlikte uygulanması ve **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik) işlem başına en fazla 1 (bir) adet kullanılması halinde bedeli Kurumca karşılanır.
 
 **3.3.29 - Hücresiz menisküs implantları:**
 
-(1) Üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik) işlem başına en fazla 1 (bir) adet kullanıldığında bedeli Kurumca karşılanır.
+(1) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** (eğitim verme yetkisi olan klinik) işlem başına en fazla 1 (bir) adet kullanıldığında bedeli Kurumca karşılanır.
 
 **3.3.30 - Bağ/tendon güçlendirici implantlar:**
 
@@ -3329,15 +3315,15 @@ istenecektir. Belirtilen odyolojik testlerin tamamının sağlık kurulu raporun
 
 (5) İşitme cihazı bedelinin Kurumca karşılanabilmesi için;
 
-a) 0-18 yaş çocuklarda; işitme cihazı temini için sağlık kurulu raporlarının, en az 1 (bir) kulak burun boğaz hastalıkları uzman hekiminin yer aldığı, üçüncü basamak resmi sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenmesi gerekmektedir.
+a) 0-18 yaş çocuklarda; işitme cihazı temini için sağlık kurulu raporlarının, en az 1 (bir) kulak burun boğaz hastalıkları uzman hekiminin yer aldığı, **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenmesi gerekmektedir.
 
-b) 18 (on sekiz) yaş üzeri hastalarda işitme cihazı temini için sağlık kurulu raporlarının en az 1 (bir) kulak burun boğaz hastalıkları uzman hekiminin yer aldığı, resmi sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenmesi gerekmektedir.
+b) 18 (on sekiz) yaş üzeri hastalarda işitme cihazı temini için sağlık kurulu raporlarının en az 1 (bir) kulak burun boğaz hastalıkları uzman hekiminin yer aldığı, **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularınca **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenmesi gerekmektedir.
 
 c) Sağlık kurulu raporlarında kalıcı işitme kaybı olduğu ve bu fıkranın (ç) bendinde belirtilen odyolojik kriterleri sağladığının belirtilmesi gerekmektedir.
 
 ç) İşitme eşikleri saf ses odyometri testi veya davranım odyometri testi ile belirlenmiş ise ilgili kulakta 500-1000-2000-4000 Hz frekanslarında hava yolu saf ses ortalamasının 26 dB ve üzerinde, ABR ile belirlenmiş ise Tonal ve Klik ABR’de elde edilen eşiklerin 30 dB ve üzerinde olması gerekmektedir.
 
-(6) Resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** görevli kulak burun boğaz hastalıkları uzman hekimi raporuna istinaden; 13 (on üç) yaş altı hastalarda 6 (altı) ayda 1 (bir) defa, 13 (on üç) yaş üzeri hastalarda ise yılda 1 (bir) defa işitme cihazı kulak kalıbı bedelleri Kurumca karşılanır. Ancak, işitme cihazlarının ilk kez alınması aşamasında kulak kalıbı bedelleri Kurumca karşılanmaz.
+(6) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** görevli kulak burun boğaz hastalıkları uzman hekimi raporuna istinaden; 13 (on üç) yaş altı hastalarda 6 (altı) ayda 1 (bir) defa, 13 (on üç) yaş üzeri hastalarda ise yılda 1 (bir) defa işitme cihazı kulak kalıbı bedelleri Kurumca karşılanır. Ancak, işitme cihazlarının ilk kez alınması aşamasında kulak kalıbı bedelleri Kurumca karşılanmaz.
 
 (7) 18 yaş altı çocuklar için belirlenmiş olan işitme cihazı tutarı; 0-4 yaş için %80, 5-12 yaş için %60 ve 13-18 yaş için %50 oranında artırılarak Kurumca bedeli karşılanır.
 
@@ -3395,7 +3381,7 @@ b) Elektroakustik implant uygulamasının Kurumca bedelinin ödenmesi için son 
 
 **3.3.33.C - Kemiğe monte işitme cihazı ve aksesuarları**
 
-(1) 5 (beş) yaş ve üzerinde, bilateral işitme kaybı olan ve her 2 (iki) kulakta da konvansiyonel işitme cihazlarından fayda görmediği veya tıbbi gerekçesiyle kullanılamadığının belirtildiği aynı resmi sağlık hizmeti sunucusunda çalışan 3 (üç) kulak burun boğaz hastalıkları uzman hekiminin yer aldığı ve ekinde aynı resmi sağlık hizmeti sunucusunda görevli 1 (bir) odyolog tarafından yapılan odyolojik değerlendirme sonuç belgesi bulunan sağlık kurulu raporu ile aşağıdaki kriterlere uyan hastalarda veya Sağlık Bakanlığı İşitsel İmplantlar Bilimsel Danışma Komisyonu tarafından kemiğe monte işitme cihazı yerleştirilmesi uygun görülen kişilerde uygulanması halinde Kurumca bedeli karşılanır.
+(1) 5 (beş) yaş ve üzerinde, bilateral işitme kaybı olan ve her 2 (iki) kulakta da konvansiyonel işitme cihazlarından fayda görmediği veya tıbbi gerekçesiyle kullanılamadığının belirtildiği aynı **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucusunda çalışan 3 (üç) kulak burun boğaz hastalıkları uzman hekiminin yer aldığı ve ekinde aynı **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucusunda görevli 1 (bir) odyolog tarafından yapılan odyolojik değerlendirme sonuç belgesi bulunan sağlık kurulu raporu ile aşağıdaki kriterlere uyan hastalarda veya Sağlık Bakanlığı İşitsel İmplantlar Bilimsel Danışma Komisyonu tarafından kemiğe monte işitme cihazı yerleştirilmesi uygun görülen kişilerde uygulanması halinde Kurumca bedeli karşılanır.
 
 (2) Kemik yolu işitme eşiği 500, 1000, 2000 ve 4000 Hz’ de 60 dB’i aşmayan, iletim veya mikst tip işitme kaybı olan ve konuşmayı ayırt etme skoru %60 ve üzerinde olan hastalarda aşağıdaki kriterlerden mevcut olanlarının saptandığının sağlık kurulu raporu ile belgelendirilmesi halinde ve aşağıda belirtilen kriterlerden en az birine uyması kaydıyla;
 
@@ -3417,7 +3403,7 @@ e) Bir kulakta total işitme kaybı olup diğer kulakta iletim tipi veya mikst t
 
 **3.3.33.Ç - Orta kulak implantı**
 
-(1) Bilateral işitme kaybı olan ve her iki kulakta da konvansiyonel işitme cihazlarından fayda görmediği aynı resmi sağlık hizmeti sunucusunda çalışan 3 (üç) kulak burun boğaz hastalıkları uzman hekiminin yer aldığı ve ekinde aynı resmi sağlık hizmeti sunucusunda görevli 1 (bir) odyolog tarafından yapılan odyolojik değerlendirme sonuç belgesi bulunan sağlık kurulu raporu ile saptanan ve aşağıdaki kriterlere uyan hastalarda veya Sağlık Bakanlığı İşitsel İmplantlar Bilimsel Danışma Komisyonu tarafından orta kulak implantı yerleştirilmesi uygun görülen kişilerde uygulanması halinde Kurumca bedeli karşılanır. Kurumca bedelinin karşılanması için son 2 (iki) yıl işitme eşiklerinin stabil olduğu sağlık kurulu raporunda belirtilmelidir.
+(1) Bilateral işitme kaybı olan ve her iki kulakta da konvansiyonel işitme cihazlarından fayda görmediği aynı **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucusunda çalışan 3 (üç) kulak burun boğaz hastalıkları uzman hekiminin yer aldığı ve ekinde aynı **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucusunda görevli 1 (bir) odyolog tarafından yapılan odyolojik değerlendirme sonuç belgesi bulunan sağlık kurulu raporu ile saptanan ve aşağıdaki kriterlere uyan hastalarda veya Sağlık Bakanlığı İşitsel İmplantlar Bilimsel Danışma Komisyonu tarafından orta kulak implantı yerleştirilmesi uygun görülen kişilerde uygulanması halinde Kurumca bedeli karşılanır. Kurumca bedelinin karşılanması için son 2 (iki) yıl işitme eşiklerinin stabil olduğu sağlık kurulu raporunda belirtilmelidir.
 
 a) Sensörinöral işitme kayıpları:
 
@@ -3441,7 +3427,7 @@ c) Bilateral işitme kaybı olup, konvansiyonel işitme cihazı ile düzeltilebi
 
 **3.3.33.D – Beyin sapı implantı**
 
-(1) Rapor ekinde aynı resmi sağlık hizmeti sunucusunda çalışan 1 (bir) odyolog ve 1 (bir) psikolog veya 1 (bir) dil konuşma terapisti değerlendirme sonucu bulunan aynı resmi sağlık hizmeti sunucusunda çalışan 3 (üç) kulak burun boğaz hastalıkları uzman hekimi tarafından düzenlenen sağlık kurulu raporu ile tek taraflı uygulanması halinde Kurumca bedeli karşılanır.
+(1) Rapor ekinde aynı **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucusunda çalışan 1 (bir) odyolog ve 1 (bir) psikolog veya 1 (bir) dil konuşma terapisti değerlendirme sonucu bulunan aynı **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucusunda çalışan 3 (üç) kulak burun boğaz hastalıkları uzman hekimi tarafından düzenlenen sağlık kurulu raporu ile tek taraflı uygulanması halinde Kurumca bedeli karşılanır.
 
 (2) Bilateral çok ileri derecede sensörinöral işitme kaybı olan hastalarda Kurumca bedeli karşılanır.
 
@@ -3459,7 +3445,7 @@ Kurumca bedeli karşılanır.
 
 **3.3.34 - Hasta alt bezi/külotlu hasta alt bezi**
 
-(1) Hasta alt bezi/külotlu hasta alt bezi kullanması gerekli görülen hastalar için (çocuklar için en az 2 (iki) yaşını tamamlamış olmak kaydı ile) ikinci veya üçüncü basamak resmi sağlık hizmeti **(Değişik ibare:RG-16/3/2023-32134 Mükerrer) (95)** sunucularınca düzenlenecek (en fazla 2 (iki) yıl süreli) uzman hekim raporunda;
+(1) Hasta alt bezi/külotlu hasta alt bezi kullanması gerekli görülen hastalar için (çocuklar için en az 2 (iki) yaşını tamamlamış olmak kaydı ile) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ikinci ve üçüncü basamak sağlık hizmeti sunucuları, kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci veya üçüncü basamak hastane olarak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti **(Değişik ibare:RG-16/3/2023-32134 Mükerrer) (95)** sunucularınca düzenlenecek (en fazla 2 (iki) yıl süreli) uzman hekim raporunda;
 
 a) Mesane veya rektum kontrolü olmadığının veya,
 
@@ -3515,13 +3501,11 @@ ve idrar/gaita inkontinansına neden olan primer tanının belirtilmesi kaydı i
 
 **4.1.2 - (Değişik:RG-5/8/2015-29436) 38 Yatarak tedavilerde reçetelerin düzenlenmesi**
 
-(1) Yatarak tedavilerde (yatan hasta ve günübirlik tedavi) kullanılacak ilaçların Kurumla sözleşmeli/protokollü sağlık kurum ve kuruluşları tarafından temini zorunludur. (Sağlık Bakanlığı tarafından hastanede kullanılmasına izin verilen yurtdışı ilaçların dışında kalan yurtdışı ilaçlar hariç)
+(1) **(Değişik:RG-31/12/2026-33477)(162)** Yatarak tedavilerde (yatan hasta ve günübirlik tedavi) kullanılacak ilaçların Kurumla sözleşmeli/protokollü sağlık hizmeti sunucuları tarafından temini zorunludur. (Sağlık Bakanlığı tarafından hastanede kullanılmasına izin verilen yurt dışı ilaçların dışında kalan yurt dışı ilaçlar hariç)
 
-(2) Yatarak tedavilerde Kurumla sözleşmeli/protokollü sağlık kurum ve kuruluşları tarafından temin edilemeyen ilaçlar için düzenlenecek **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** manuel reçetelerde **(Mülga ibare:RG-4/9/2019-30878 Mükerrer) (123)** (…) Yatan/ Günübirlik Hasta” ibaresi ve başhekimlik onayının bulunması zorunludur. Ancak yurtdışı ilaçlar için düzenlenecek reçetelerde söz konusu ibarenin ve başhekimlik onayının bulunması zorunlu değildir.
+(2) **(Değişik:RG-31/12/2026-33477)(162)** Yatarak tedavilerde Kurumla sözleşmeli/protokollü sağlık hizmeti sunucuları tarafından temin edilemeyen ilaçlar için düzenlenecek manuel reçetelerde “Yatan/ Günübirlik Hasta” ibaresi ve başhekimlik onayının bulunması zorunludur. Ancak yurt dışı ilaçlar için düzenlenecek reçetelerde söz konusu ibarenin ve başhekimlik onayının bulunması zorunlu değildir.
 
-(3) Kurumla sözleşmeli/protokollü sağlık kurum ve kuruluşları tarafından temin edilemeyip sözleşmeli eczaneler tarafından karşılanan reçetelerde yer alan ilaç bedelleri, SUT hükümleri doğrultusunda 5 günlük dozu (ancak, sağlık kurum ve kuruluşlarında uzun süre yatarak tedavi gören tüberküloz hastalarına, kullanım dozu belgelenmek kaydıyla l aylık miktarda tüberküloz ilaçları **(Ek ibare:RG-9/9/2017-30175) (96)** , kür protokolü uygulanan ilaçlarda ise 1 küre yetecek miktarda kemoterapi ilaçları reçete edilebilir) (Yurtdışı İlaçlar ve ara ödemede olan ilaçlar hariç) aşmamak kaydıyla sözleşmeli eczaneye ödenir, ilgili sağlık kurum ve kuruluşlarının alacağından mahsup edilir ve mahsup edilen tutarlar iade edilmez. **(Ek cümleler:RG-18/1/2016-29597) (46)** Ancak Hastanelerce Temini Zorunlu Kemoterapi İlaçları Listesi (EK-4/H)’nde tanımlı ilaç/ilaçların yatarak tedavilerde, Kurumla protokollü üçüncü basamak resmi sağlık kurumu ( **(Değişik ibare:RG-3/3/2020-31057 Mükerrer) (127)** “Sosyal Güvenlik Kurumu ile Sağlık Bakanlığı Arasında Götürü Bedel Üzerinden Sağlık Hizmeti Alım Sözleşmesi ve Usul Esasları” kapsamında bulunan sağlık hizmeti sunucuları hariç olmak üzere ) tarafından temin edilemediğinin başhekimlik onayı ile belgelendirilmesi halinde mahsup edilen tutar, 15/6/2015 tarihli ve 2015/7752 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Beşeri Tıbbi Ürünlerin Fiyatlandırılmasına Dair Kararın ilgili maddesinde yer alan eczacı kârı düşülerek ilgili sağlık kurumuna iade edilir.
-
-Tedavinin devam ettiği durumlarda “doz” bitiminde yeniden reçete yazılması mümkündür.
+(3) **(Değişik:RG-31/12/2026-33477)(162)** Kurumla sözleşmeli/protokollü sağlık hizmeti sunucuları tarafından temin edilemeyip sözleşmeli eczaneler tarafından karşılanan reçetelerde yer alan ilaç bedelleri, SUT hükümleri doğrultusunda 5 günlük dozu (Ancak, sağlık hizmeti sunucularında uzun süre yatarak tedavi gören tüberküloz hastalarına, kullanım dozu belgelenmek kaydıyla 1 aylık miktarda tüberküloz ilaçları, kür protokolü uygulanan ilaçlarda ise 1 küre yetecek miktarda kemoterapi ilaçları reçete edilebilir.) (yurt dışı ilaçlar ve ara ödemede olan ilaçlar hariç) aşmamak kaydıyla sözleşmeli eczaneye ödenir, ilgili sağlık hizmeti sunucularının alacağından mahsup edilir ve mahsup edilen tutarlar iade edilmez. Ancak “Hastanelerce Temini Zorunlu Kemoterapi İlaçları Listesi (EK-4/H)”nde tanımlı ilaç/ilaçların yatarak tedavilerde, Kurumla protokollü devlet üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları (“Sosyal Güvenlik Kurumu ile Sağlık Bakanlığı Arasında Götürü Bedel Üzerinden Sağlık Hizmeti Alım Sözleşmesi ve Usul Esasları” kapsamında bulunan sağlık hizmeti sunucuları hariç olmak üzere) tarafından temin edilemediğinin başhekimlik onayı ile belgelendirilmesi halinde mahsup edilen tutar, Beşeri Tıbbi Ürünlerin Fiyatlandırılmasına Dair Kararın ilgili maddesinde yer alan eczacı kârı düşülerek ilgili sağlık hizmeti sunucusuna iade edilir. Tedavinin devam ettiği durumlarda “doz” bitiminde yeniden reçete yazılması mümkündür.
 
 (4) Taburcu olan hastalara reçetelendirilecek ilaçlar, ayakta tedavi kapsamında değerlendirilir.
 
@@ -3541,7 +3525,7 @@ Tedavinin devam ettiği durumlarda “doz” bitiminde yeniden reçete yazılmas
 
 (6) **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** Yalnızca Kurumca iade edilmiş reçete/raporlar için geçerli olmak kaydıyla; hasta kimlik bilgileri veya ilaç adına ilişkin yazım hataları ile SUT hükümlerine göre eksikliği (ilacın kullanım dozu, teşhis, etken madde, kullanım süresi, ilgili hekim onayı veya tedavi şeması, ICD-10 kodu) bulunan sağlık raporları, aslına sadık kalmak kaydıyla; uzman hekim raporlarında raporun çıktığı hastanede raporu düzenleyen hekim tarafından (bu hekimin bulunmaması halinde aynı branştan hekim), sağlık kurulu raporlarında ise raporda yer alan hekimlerden biri tarafından gerekli düzeltmelerin yapılması, raporlar elektronik ortamda düzenlenmiş ise; bu düzeltmelerin başhekimlik tarafından elektronik ortamda onaylanması koşuluyla, düzeltmeye esas reçete tarihinden itibaren süresinin sonuna kadar geçerlidir. **(Mülga ibare:RG-25/8/2022-31934 Mükerrer) (94)**
 
-(7) Sağlık raporlarına dayanılarak reçete edilen ilaçlar için, hastalardan ve raporu düzenleyen sağlık kurum ve kuruluşlarından, SUT ve eki listelerde belirtilen özel durumlar haricinde ek bilgi ve belge talep edilmeyecektir.
+(7) **(Değişik:RG-31/12/2026-33477)(162)** Sağlık raporlarına dayanılarak reçete edilen ilaçlar için, hastalardan ve raporu düzenleyen sağlık hizmeti sunucularından, SUT ve eki listelerde belirtilen özel durumlar haricinde ek bilgi ve belge talep edilmeyecektir.
 
 (8) Kullanımı sağlık raporuna bağlı veya katılım payından muaf ilaç/ilaçlar için düzenlenecek reçetelere ait rapor elektronik ortamda düzenlenmemiş ise aslı gibidir onayı yapılmış rapor fotokopisi, fatura ekinde Kuruma gönderilecektir. Aslı gibidir onayı raporu düzenleyen sağlık kurumu veya reçeteyi düzenleyen hekim veya reçeteyi karşılayan eczacı tarafından yapılacaktır. Raporlar elektronik ortamda düzenlenmiş ise rapor fotokopisi Kuruma gönderilmeyecektir.
 
@@ -3591,7 +3575,7 @@ c) **(Değişik:RG-29/8/2026-33355) (157)** Aynı farmasötik form ve aynı etki
 
 (1) E-reçete uygulamasında, e-reçetelerin Kurum tarafından belirlenen yöntem ve standartlarla (elektronik imza, şifre) imzalanması şarttır.
 
-(2) Sağlık kurum/kuruluşları tarafından düzenlenecek reçeteler SGK Hekim Şifresi ile düzenlenecektir. Kurumca belirlenecek istisnalar haricinde manuel reçetelerin bedelleri karşılanmayacaktır. Kurum tarafından gerekli düzenlemelerin yapılması sonrasında ise reçeteler Kurum tarafından belirlenecek tarihten itibaren elektronik imza ile imzalanacaktır. Eczaneler tarafından manuel giriş yapılan reçetelerin bedelleri karşılanmayacaktır.
+(2) **(Değişik:RG-31/12/2026-33477)(162)** Sağlık hizmeti sunucuları tarafından düzenlenecek reçeteler SGK Hekim Şifresi ile düzenlenecektir. Kurumca belirlenecek istisnalar haricinde manuel reçetelerin bedelleri karşılanmayacaktır. Kurum tarafından gerekli düzenlemelerin yapılması sonrasında ise reçeteler Kurum tarafından belirlenecek tarihten itibaren elektronik imza ile imzalanacaktır. Eczaneler tarafından manuel giriş yapılan reçetelerin bedelleri karşılanmayacaktır.
 
 (3) Kurum tarafından gerekli düzenlenmeler tamamlanıncaya kadar manuel olarak düzenlenmeye devam edilecek olan reçeteler;
 
@@ -3609,7 +3593,7 @@ e) Aile hekimleri tarafından “gezici sağlık hizmeti” kapsamında düzenle
 
 f) Evde sağlık hizmeti kapsamında düzenlenen reçeteler,
 
-g) Resmi ve özel sağlık kuruluşlarından; kamu idareleri bünyesindeki kurum hekimliklerinde, işyeri hekimliklerinde, belediyelere ait polikliniklerde, huzur evlerinde, aile hekimlikleri dışındaki birinci basamak resmi sağlık hizmeti sunucularında, üniversitelerin mediko-sosyal birimlerinde, Türk Silahlı Kuvvetlerinin birinci **(Mülga ibare:RG-7/10/2016-29850) (72) (...)** basamak sağlık hizmet sunucularında düzenlenen reçeteler (resmi ve özel sağlık kuruluşlarının MEDULA hastane sistemini kullanmaya başlamaları veya teknik alt yapılarını oluşturmaları halinde e-reçete uygulamasına geçmeleri zorunludur.).
+g) **(Değişik:RG-31/12/2026-33477)(162)** Sağlık hizmeti sunucularından; kamu idareleri bünyesindeki kurum hekimliklerinde, işyeri hekimliklerinde, belediyelere ait polikliniklerde, huzurevlerinde, aile hekimlikleri dışındaki birinci basamak sağlık hizmeti sunucularında, üniversitelerin mediko-sosyal birimlerinde, Türk Silahlı Kuvvetlerinin birinci basamak sağlık hizmeti sunucularında düzenlenen reçeteler (Sağlık hizmeti sunucularının MEDULA hastane sistemini kullanmaya başlamaları veya teknik alt yapılarını oluşturmaları halinde e-reçete uygulamasına geçmeleri zorunludur.).
 
 ğ) **(Ek:RG-25/8/2016-29812) (67)** “Evde Bakım Hizmetleri Sunumu Hakkında Yönetmelik” kapsamında hizmet veren merkez veya birimlerce düzenlenen reçeteler.
 
@@ -3641,7 +3625,7 @@ g) Resmi ve özel sağlık kuruluşlarından; kamu idareleri bünyesindeki kurum
 
 **4.1.7 - (Değişik başlık:RG-5/8/2015-29436) 39 Sadece yatarak tedavilerde kullanımı halinde bedelleri ödenecek ilaçlar (EK-4/G)**
 
-(1) **(Değişik:RG-5/8/2015-29436) 39** SUT eki “Sadece Yatarak Tedavilerde Kullanımı Halinde Bedelleri Ödenecek İlaçlar Listesi” nde (EK-4/G) yer alan ilaçlar (anestezikler dâhil), sadece sağlık kurum ve kuruluşlarında yatarak tedavilerde kullanılır.
+(1) **(Değişik:RG-31/12/2026-33477)(162)** SUT eki “Sadece Yatarak Tedavilerde Kullanımı Halinde Bedelleri Ödenecek İlaçlar Listesi (EK-4/G)” nde yer alan ilaçlar (anestezikler dâhil), sadece sağlık hizmeti sunucularında yatarak tedavilerde kullanılır.
 
 (2) SUT eki EK-4/G Listesinde yer alan ilaçların reçete edilmesinde, SUT’un 4.1.2 maddesindeki esas ve usullere uyulur. SUT’ta bulunan özel hükümler saklı kalmak kaydıyla, ayakta tedavilerde reçete edilmesi halinde bu ilaçların bedeli ödenmez.
 
@@ -3721,13 +3705,13 @@ a) **(Ek:RG-21/4/2022-31816)(89)** **(Değişik:RG-23/5/2026-33262)(153)** İnfl
 
 a) **(Ek:RG-21/4/2022-31816) (89) (Değişik:RG-23/5/2026-33262 )(153)** İnfliksimab, sertolizumab ve golimumab etkin maddeli ilaçlara, yukarıda belirtilen koşullarda ve sürelerde diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış hastalarda, bu durumun sağlık kurulu raporunda belirtilmesi koşulu ile başlanır. İlacın etkinliği, ilaca başlandıktan 3 ay sonra değerlendirilir. Yeterli cevap alınamamış olması halinde (psöriyatik artrit yanıt kriterlerine (PSARC) göre yanıt alınamaması) tedavi sonlandırılır. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum 6 ay süreli yeni düzenlenecek sağlık kurulu raporunda belirtilir. Bu hastaların ayrıca dirençli gastrointestinal tutulumunun veya Beden Kitle İndeksinin 35 ve üzerinde olduğunun raporda belirtilmesi halinde infliksimab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olma kriteri aranmayacaktır. Gebelik varlığının raporda belirtilmesi halinde sertolizumab kullanımı için daha önceden diğer anti-TNF ilaçlardan en az birini kullanmış ve cevap alınamamış olması kriteri aranmayacaktır. Bu düzenlemenin yürürlük tarihi öncesi ilaca başlamış hastaların yukarıdaki devam şartlarını sağlaması durumunda bedelleri Kurumca karşılanır.
 
-(6) Anti-TNF ilaçlar, tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak, bu uzman hekimlerden biri veya iç hastalıkları veya çocuk sağlığı ve hastalıkları uzman hekimleri tarafından reçete edilebilir. **(Mülga cümleler:RG-2/11/2024-32710) (115)**
+(6) Anti-TNF ilaçlar, tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak, bu uzman hekimlerden biri veya iç hastalıkları veya çocuk sağlığı ve hastalıkları uzman hekimleri tarafından reçete edilebilir. **(Mülga cümleler:RG-2/11/2024-32710) (115)**
 
-(7) Bu ilaçların intravenöz formları, fiziksel tıp ve rehabilitasyon, iç hastalıkları veya çocuk sağlığı ve hastalıkları uzman hekiminin bulunduğu sağlık kurumunda uygulanır. Subkütan formlarının ilk dozları fiziksel tıp ve rehabilitasyon, iç hastalıkları veya çocuk sağlığı ve hastalıkları uzman hekiminin bulunduğu sağlık kurum/kuruluşlarında hekim gözetiminde yapılır. Uygun enjeksiyon tekniği konusunda hastaya veya hasta yakınına eğitim verildikten sonra ilgili uzman hekim uygun gördüğü ve sağlık kurulu raporunda “Mahallinde tedavisi sürdürülebilir” ibaresine yer verdiği taktirde hastane dışında uygulanmak üzere **(Değişik ibare:RG-16/3/2023-32134 Mükerrer) (95)** 12 (on iki) haftalık dozlar halinde reçete edilebilir.
+(7) **(Değişik:RG-31/12/2026-33477)(162)** Bu ilaçların intravenöz formları, fiziksel tıp ve rehabilitasyon, iç hastalıkları veya çocuk sağlığı ve hastalıkları uzman hekiminin bulunduğu sağlık hizmeti sunucusunda uygulanır. Subkütan formlarının ilk dozları fiziksel tıp ve rehabilitasyon, iç hastalıkları veya çocuk sağlığı ve hastalıkları uzman hekiminin bulunduğu sağlık hizmeti sunucularında hekim gözetiminde yapılır. Uygun enjeksiyon tekniği konusunda hastaya veya hasta yakınına eğitim verildikten sonra ilgili uzman hekim uygun gördüğü ve sağlık kurulu raporunda “Mahallinde tedavisi sürdürülebilir” ibaresine yer verdiği takdirde hastane dışında uygulanmak üzere 12 (on iki) haftalık dozlar halinde reçete edilebilir.
 
 (8) Anti-TNF ilaçlar diğer antiromatizmal ilaçlar ile kombine olarak da kullanılabilir.
 
-(9) **(Değişik ibare:RG-25/7/2014-29071) (16)** Psoriyazis vulgaris /plak tip psoriyazis /plak psoriyaziste anti-TNF ilaçlar; **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı, diğer hastalık modifiye edici ilaçlara dirençli olduğunu, kullanılacak ilacın günlük doz ve süresini belirten 6 ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilebilir.
+(9) **(Değişik ibare:RG-25/7/2014-29071) (16)** Psoriyazis vulgaris /plak tip psoriyazis /plak psoriyaziste anti-TNF ilaçlar; **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı, diğer hastalık modifiye edici ilaçlara dirençli olduğunu, kullanılacak ilacın günlük doz ve süresini belirten 6 ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilebilir.
 
 (10) **(Değişik:RG-28/12/2018-30639 Mükerrer) (110)** Crohn hastalığı;
 
@@ -3739,11 +3723,11 @@ b) Çocuklarda; fistülize, şiddetli veya aktif luminal Crohn hastalığında a
 
 (12) **(Ek:RG-28/12/2018-30639 Mükerrer) (110)** Üveit hastalığı;
 
-a) Yetişkinlerde, kortikosteroidlere yetersiz yanıt vermiş, kortikosteroid kullanımının azaltılması gereken veya kortikosteroid tedavisine uygun olmayan non-enfeksiyöz orta, arka veya panüveitte 3 ay süreli sağlık kurulu raporuna dayanılarak adalimumab tedavisine başlanabilir. İlacın etkinliği, ilaca başlandıktan 3 ay sonra değerlendirilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durumun belirtildiği 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir. Sağlık kurulu raporlarının üçüncü basamak sağlık kurumlarında ve üç göz hastalıkları uzman hekimi tarafından düzenlenmesi ve göz hastalıkları uzman hekimince reçete edilmesi halinde bedelleri Kurumca karşılanır.
+a) Yetişkinlerde, kortikosteroidlere yetersiz yanıt vermiş, kortikosteroid kullanımının azaltılması gereken veya kortikosteroid tedavisine uygun olmayan non-enfeksiyöz orta, arka veya panüveitte 3 ay süreli sağlık kurulu raporuna dayanılarak adalimumab tedavisine başlanabilir. İlacın etkinliği, ilaca başlandıktan 3 ay sonra değerlendirilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durumun belirtildiği 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir. Sağlık kurulu raporlarının üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında ve üç göz hastalıkları uzman hekimi tarafından düzenlenmesi ve göz hastalıkları uzman hekimince reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
-b) 2 yaşından itibaren çocuklarda, konvansiyonel tedavilere yetersiz yanıt vermiş, konvansiyonel tedavilere uygun olmayan/tolere edemeyen non-enfeksiyöz kronik anterior üveitte 3 ay süreli sağlık kurulu raporuna dayanılarak adalimumab tedavisine başlanabilir. İlacın etkinliği, ilaca başlandıktan 3 ay sonra değerlendirilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durumun belirtildiği 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir. Sağlık kurulu raporlarının üçüncü basamak sağlık kurumlarında ve üç göz hastalıkları uzman hekimi tarafından düzenlenmesi ve göz hastalıkları uzman hekimince reçete edilmesi halinde bedelleri Kurumca karşılanır.
+b) 2 yaşından itibaren çocuklarda, konvansiyonel tedavilere yetersiz yanıt vermiş, konvansiyonel tedavilere uygun olmayan/tolere edemeyen non-enfeksiyöz kronik anterior üveitte 3 ay süreli sağlık kurulu raporuna dayanılarak adalimumab tedavisine başlanabilir. İlacın etkinliği, ilaca başlandıktan 3 ay sonra değerlendirilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durumun belirtildiği 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir. Sağlık kurulu raporlarının üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında ve üç göz hastalıkları uzman hekimi tarafından düzenlenmesi ve göz hastalıkları uzman hekimince reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
-(13) **(Ek:RG-28/12/2018-30639 Mükerrer) (110)** Orta veya şiddetli aktif Hidradenitis Suppurativa (HS) hastalığı olan yetişkinlerde 6 hafta süreyle sistemik antibiyotik tedavisine yeterli yanıt alınamaması durumunda en fazla 3 ay süreli sağlık kurulu raporuna dayanılarak adalimumab tedavisine başlanır. İlaca başlandıktan 3 ay sonra, başlangıca göre apse ve inflamatuvar nodüllerde en az %50 azalma ve apse sayılarında artış olmaması ve akıntılı fistüllerin sayısında artış olmaması durumunda en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir. Devam eden raporlarda başlangıç ve devam kriterleri aranmaz. Tedaviye 1 yıl ve daha uzun süre ara veren hastalarda yeniden başlangıç kriterleri aranır. Sağlık kurulu raporlarının üçüncü basamak sağlık kurumlarında ve üç dermatoloji uzman hekimi tarafından düzenlenmesi ve dermatoloji uzman hekimince reçete edilmesi halinde bedelleri Kurumca karşılanır.
+(13) **(Ek:RG-28/12/2018-30639 Mükerrer) (110)** Orta veya şiddetli aktif Hidradenitis Suppurativa (HS) hastalığı olan yetişkinlerde 6 hafta süreyle sistemik antibiyotik tedavisine yeterli yanıt alınamaması durumunda en fazla 3 ay süreli sağlık kurulu raporuna dayanılarak adalimumab tedavisine başlanır. İlaca başlandıktan 3 ay sonra, başlangıca göre apse ve inflamatuvar nodüllerde en az %50 azalma ve apse sayılarında artış olmaması ve akıntılı fistüllerin sayısında artış olmaması durumunda en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir. Devam eden raporlarda başlangıç ve devam kriterleri aranmaz. Tedaviye 1 yıl ve daha uzun süre ara veren hastalarda yeniden başlangıç kriterleri aranır. Sağlık kurulu raporlarının üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında ve üç dermatoloji uzman hekimi tarafından düzenlenmesi ve dermatoloji uzman hekimince reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 **4.2.1.C-2 – Rituksimab (Başlığı ile Birlikte Değişik:RG-25/7/2014-29071) (16)**
 
@@ -3755,9 +3739,9 @@ b) Sağlık kurulu raporları 6 aylık olarak düzenlenir. İlk raporun süresi 
 
 c) Sağlık kurulu raporları aşağıdaki şekilde düzenlenir:
 
-1) Romatoloji uzman hekiminin bulunduğu sağlık kurum/kuruluşlarında, en az bir romatoloji uzman hekiminin bulunduğu sağlık kurulu raporu.
+1) Romatoloji uzman hekiminin bulunduğu **(Değişik ibare:RG-31/12/2026-33477)(162)** sağlık hizmeti sunucularında, en az bir romatoloji uzman hekiminin bulunduğu sağlık kurulu raporu.
 
-2) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında ise en az bir romatoloji veya klinik immunoloji uzmanı veya fiziksel tıp ve rehabilitasyon uzman hekiminin bulunduğu sağlık kurulu raporu.
+2) **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında ise en az bir romatoloji veya klinik immunoloji uzmanı veya fiziksel tıp ve rehabilitasyon uzman hekiminin bulunduğu sağlık kurulu raporu.
 
 (2) Siklofosfamide dirençli veya siklofosfamid tedavisi verilemeyen ciddi, aktif granulamatoz polianjitis (GPA/ Wegener granülomatozu) ve mikroskobik polianjitis (MPA) hastalarının tedavisinde glukokortikoidlerle kombine olarak;
 
@@ -3775,13 +3759,13 @@ c) Yanıt alınan hastalarda, tedavinin devamında, 500 mg IV idame infüzyonu 1
 
 ç) Nüks gelişmesi durumunda hastalara 16 haftadan daha erken olmamak kaydıyla 1000 mg rituximab daha verilebilir.
 
-d) İlacın üçüncü basamak sağlık kurumlarında, dermatoloji uzman hekiminin yer aldığı 6 ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporlarda hastanın PDAİ skorunun ve yanıt değerlendirmesi sonucu yeni lezyon çıkışının olmadığının ve mevcut lezyonlarda küçülme olduğunun belirtilmesi gerekmektedir.
+d) İlacın üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında, dermatoloji uzman hekiminin yer aldığı 6 ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporlarda hastanın PDAİ skorunun ve yanıt değerlendirmesi sonucu yeni lezyon çıkışının olmadığının ve mevcut lezyonlarda küçülme olduğunun belirtilmesi gerekmektedir.
 
 **4.2.1.C-3 -Abatasept**
 
 (1) Romatoid artritli erişkin hastalarda;
 
-a) **(Değişik:RG-18/6/2016-29746) (52)** Aktif romatoid artriti bulunan, **(Mülga ibare:RG-29/8/2026-33355) (157)** en az bir anti TNF tedavisine rağmen hastalığı kontrol edilemeyen (DAS 28 SKORU >5.1 olan) erişkin hastalarda methotrexat ile birlikte, tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimler tarafından reçetelenir.
+a) **(Değişik:RG-18/6/2016-29746) (52)** Aktif romatoid artriti bulunan, **(Mülga ibare:RG-29/8/2026-33355) (157)** en az bir anti TNF tedavisine rağmen hastalığı kontrol edilemeyen (DAS 28 SKORU >5.1 olan) erişkin hastalarda methotrexat ile birlikte, tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimler tarafından reçetelenir.
 
 b) **(Değişik:RG-18/2/2017-29983) (80)** İlk 3 aylık abatasept kullanımı sonunda ACR pediatrik 30 cevabına ulaşmış hastalar için bu durumun yeni düzenlenecek 3 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile tedaviye devam edilir. Bu raporun süresi sonunda hastanın ACR pediatrik cevap kriterinin 50 ve üzerinde olması halinde bu durumun 6 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile hastaların tedavisine devam edilebilir. Tedavinin devamında 6 ayda bir ACR pediatrik cevap kriterine bakılır, başlangıç ve ACR cevap kriterleri her sağlık kurulu raporunda belirtilir. Tedaviye rağmen ACR pediatrik cevap kriteri 50’ye ulaşmayan hastalarda abatasept tedavisine devam edilmez.
 
@@ -3793,7 +3777,7 @@ d) **(Ek:RG-29/8/2026-33355) (157)** Bu bendi ihdas eden Tebliğ ile (a) bendind
 
 (2) Juvenil romatoid artritli (poliartiküler-idiyopatik) hastalarda;
 
-a) 3 aylık anti-TNF tedavisine rağmen ACR pediatrik 30 cevap kriterine ulaşamayan çocuk hastalarda methotrexat ile kombinasyon halinde, yalnızca **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında içinde en az bir çocuk romatoloji uzmanının bulunduğu **(Değişik ibare:RG-18/2/2017-29983) (80)** 3 (üç) ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimler veya çocuk sağlığı ve hastalıkları uzman hekimleri tarafından reçete edilir.
+a) 3 aylık anti-TNF tedavisine rağmen ACR pediatrik 30 cevap kriterine ulaşamayan çocuk hastalarda methotrexat ile kombinasyon halinde, yalnızca **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında içinde en az bir çocuk romatoloji uzmanının bulunduğu **(Değişik ibare:RG-18/2/2017-29983) (80)** 3 (üç) ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimler veya çocuk sağlığı ve hastalıkları uzman hekimleri tarafından reçete edilir.
 
 b) İlk 3 aylık abatasept kullanımı sonunda ACR pediatrik 30 cevabına ulaşmış hastalar için bu durum raporunda belirtilmek koşuluyla tedavi devam ettirilir. Bu raporun süresi sonunda hastanın ACR pediatrik cevap kriterinin 50 ve üzerinde olması halinde bu durumun ve 3 üncü aydaki ACR pediatrik cevap kriterinin yeni düzenlenecek 6 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile hastaların tedavisine devam edilebilir. Tedavinin devamında 6 ayda bir ACR pediatrik cevap kriterine bakılır, başlangıç ve ACR cevap kriterleri her sağlık kurulu raporunda belirtilir. Tedaviye rağmen ACR pediatrik cevap kriteri 50’ye ulaşmayan hastalarda abatasept tedavisine devam edilmez.
 
@@ -3801,7 +3785,7 @@ b) İlk 3 aylık abatasept kullanımı sonunda ACR pediatrik 30 cevabına ulaşm
 
 (1) Sistemik tedaviye yanıt vermeyen, kontrendike olan veya bu tedaviyi tolere edemeyen yetişkinlerde orta ile şiddetli plak tip psoriyazis tedavisinde;
 
-a) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı, 1 yıl süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilebilir.
+a) **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı, 1 yıl süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilebilir.
 
 b) Raporda, başlangıç psoriyazis Alan Şiddet İndeksi (PASI) değeri ve tedavi şeması belirtilir.
 
@@ -3825,7 +3809,7 @@ b) Bu durumların belirtildiği romatoloji **(Ek ibare:RG-16/3/2023-32134 Müker
 
 (1) Romatoid artritli erişkin hastalarda;
 
-a) **(Değişik:RG-18/6/2016-29746) (52)** Aktif romatoid artriti bulunan, **(Mülga ibare:RG-29/8/2026-33355) (157)** en az bir anti TNF tedavisine rağmen hastalığı kontrol edilemeyen (DAS 28 SKORU >5.1 olan) erişkin hastalarda **(Mülga ibare:RG-14/7/2016-29770) (56)** (...), tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimler tarafından reçetelenir.
+a) **(Değişik:RG-18/6/2016-29746) (52)** Aktif romatoid artriti bulunan, **(Mülga ibare:RG-29/8/2026-33355) (157)** en az bir anti TNF tedavisine rağmen hastalığı kontrol edilemeyen (DAS 28 SKORU >5.1 olan) erişkin hastalarda **(Mülga ibare:RG-14/7/2016-29770) (56)** (...), tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimler tarafından reçetelenir.
 
 b) İlaca başlandıktan 3 ay sonra yapılan değerlendirmede DAS 28 skorunda 0,6 puandan fazla düşme olması halinde, bu durumun yeni düzenlenecek 3 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile 3 ay daha tedaviye devam edilir.
 
@@ -3839,7 +3823,7 @@ d) **(Ek:RG-29/8/2026-33355) (157)** Bu bendi ihdas eden Tebliğ ile (a) bendind
 
 a) **(Değişik:RG-5/8/2015-29436) 39** NSAİ ve/veya methotrexat veya anti-TNF ile 3 aylık tedavi sonunda ACR pediatrik 30 yanıtı alınamamış ise bu durumun belirtildiği 3 ay süreli sağlık kurulu raporuna dayanılarak ilaca başlanabilir. İlaca başlandıktan 3 ay sonra yapılan değerlendirmede ACR pediatrik 30 yanıtının alınması halinde, bu durumun yeni düzenlenecek 3 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile tedaviye devam edilir. Bu raporun süresi sonunda hastanın ACR pediatrik cevap kriteri 50 ve üzerinde olması halinde bu durumun yeni düzenlenecek 6 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile hastaların tedavisine devam edilebilir. Tedavinin devamında ACR pediatrik cevap kriterine 6 ayda bir bakılır, başlangıç ve ACR pediatrik cevap kriteri her sağlık kurulu raporunda belirtilir. **(Mülga cümle:RG-18/6/2016-29746) (52)** (...)
 
-b) **(Değişik:RG-5/8/2015-29436) 39** Sağlık kurulu raporları; yalnızca **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında en az bir çocuk romatoloji uzmanı yer alacak şekilde düzenlenir ve bu rapora dayanılarak çocuk romatoloji veya çocuk sağlığı ve hastalıkları uzman hekimleri tarafından reçete edilir.
+b) **(Değişik:RG-5/8/2015-29436) 39** Sağlık kurulu raporları; yalnızca **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında en az bir çocuk romatoloji uzmanı yer alacak şekilde düzenlenir ve bu rapora dayanılarak çocuk romatoloji veya çocuk sağlığı ve hastalıkları uzman hekimleri tarafından reçete edilir.
 
 (3) **(Ek:RG-18/6/2016-29746) (52)** Sistemik juvenil idiyopatik artriti (SJİA) bulunan 2 yaş ve üzeri çocuklarda;
 
@@ -3867,7 +3851,7 @@ b) Artrit bulgularının ön planda olduğu tip;
 
 5) Tedaviye rağmen ACR pediatrik yanıt kriteri 50’ye ulaşmayan hastalarda tedaviye devam edilmez.
 
-c) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında bu durumların belirtildiği çocuk romatoloji uzmanının yer aldığı en fazla 3 ay süreli sağlık kurulu raporuna dayanılarak çocuk romatoloji uzman hekimlerince reçete edilir.
+c) **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında bu durumların belirtildiği çocuk romatoloji uzmanının yer aldığı en fazla 3 ay süreli sağlık kurulu raporuna dayanılarak çocuk romatoloji uzman hekimlerince reçete edilir.
 
 (4) **(Ek:RG-28/12/2018-30639 Mükerrer) (110) (Değişik:RG-25/11/2025-33088) (140)** Tosilizumabın Dev Hücreli Arteriti (DHA) hastalığında kullanımı;
 
@@ -3883,7 +3867,7 @@ b) Yüksek doz kortikosteroid kullanımının kontrendike olduğu durumlarda.
 
 (1) Romatoid artritli erişkin hastalarda; en az bir Anti-TNF ajanı en az 3 ay süreyle kullanmış olmasına rağmen hastalık aktivitesinin kontrol altına alınamadığı (Hastalık Aktivite Skoru (DAS) 28> 5,1) hallerde veya en az bir anti-TNF ajanına intolerans olması durumunda 3 ay süreli sağlık kurulu raporuna dayanılarak ilaca başlanır. İlaca başlandıktan 3 ay sonra yapılan değerlendirmede DAS 28 skorunda 0,6 puandan fazla düşme olması halinde, bu durumun yeni düzenlenecek 3 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile 3 ay daha tedaviye devam edilir. Bu raporun süresi sonunda DAS 28 skorunda toplam 1,2 puandan fazla düşme olması halinde bu durumun yeni düzenlenecek 6 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile hastaların tedavisine devam edilebilir. Tedavinin devamında DAS 28 kriterine 6 ayda bir bakılır, başlangıç ve yeni DAS 28 skorları her sağlık kurulu raporunda belirtilir. Tedaviye rağmen hastanın DAS 28 skorunda, başlangıç DAS 28 skoruna göre, 1,2 puandan fazla düşme olmaması halinde tedavi sonlandırılır.
 
-(2) Romatoid artritli erişkin hastalarda; Tofacitinib, upadasitinib ve barisitinib tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak, bu uzman hekimlerden biri veya iç hastalıkları uzman hekimleri tarafından reçete edilebilir.
+(2) Romatoid artritli erişkin hastalarda; Tofacitinib, upadasitinib ve barisitinib tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak, bu uzman hekimlerden biri veya iç hastalıkları uzman hekimleri tarafından reçete edilebilir.
 
 (3) Tofacitinib ve upadasitinibin psöriatik artritli erişkin hastalarda kullanımı;
 
@@ -3899,13 +3883,13 @@ a) Aksiyel tutulumlu ankilozan spondilitli hastalarda; bir veya daha fazla anti-
 
 b) Periferik eklem tutulumlu ankilozan spondilitli hastalarda; bir veya daha fazla anti-TNF ajanı kullanımına yetersiz cevap olması veya intolerans olması durumunda; bu durumun 3 ay süreli sağlık kurulu raporunda belirtilmesi koşuluyla tofacitinib veya upadasitinib tedavisine başlanır. İlacın etkinliği, ilaca başlandıktan 12 hafta sonra değerlendirilir. Yeterli cevap alınamamışsa (BASDAİ’de 2 birimden daha az düzelme olması), ilaca devam edilmesi durumunda ilaç bedeli ödenmez. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum 6 ay süreli yeni düzenlenecek sağlık kurulu raporunda belirtilir.
 
-c) Tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı sağlık kurulu raporuna dayanılarak bu uzman hekimlerce veya iç hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
+c) Tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı sağlık kurulu raporuna dayanılarak bu uzman hekimlerce veya iç hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 (5) Upadasitinibin radyografik olmayan aksiyal spondiloartritli (nr-axSpA) erişkin hastalarda kullanımı;
 
 a) Bir veya daha fazla anti-TNF ajanı kullanımına yetersiz cevap olması veya intolerans olması durumunda; bu durumun 3 ay süreli sağlık kurulu raporunda belirtilmesi koşulu ile upadasitinib tedavisine başlanır. İlacın etkinliği, ilaca başlandıktan 12 hafta sonra değerlendirilir. Yeterli cevap alınamamışsa (BASDAİ’de 2 birimden daha az düzelme olması), ilaca devam edilmesi durumunda ilaç bedeli ödenmez. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum 6 ay süreli yeni düzenlenecek sağlık kurulu raporunda belirtilir.
 
-b) Tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı sağlık kurulu raporuna dayanılarak bu uzman hekimlerce veya iç hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
+b) Tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı sağlık kurulu raporuna dayanılarak bu uzman hekimlerce veya iç hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 (6) **(Ek:RG-9/5/2024-32541 Mükerrer) (106)** Upadasitinibin crohn hastalığında kullanımı;
 
@@ -3931,7 +3915,7 @@ c) Yukarıdaki kriterlerin hiçbirinin sağlanamaması durumu tedavide yanıtsı
 
 ç) Tedavi süresince tolere edilemeyen bir yan etki ya da tedaviye yanıtsızlık gelişmesi durumunda, mevcut tedavi sonlandırılarak başka bir JAK inhibitörüne ara verilmeden geçilebilir ve 12 haftalık tedavi değerlendirme süresi yeniden başlar.
 
-d) **(Değişik:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında, deri ve zührevi hastalıkları, immünoloji, immünoloji ve alerji uzman hekimlerinden herhangi üçünün yer aldığı 4 ay süreli sağlık kurulu raporuna dayanılarak deri ve zührevi hastalıkları, immünoloji, immünoloji ve alerji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Upadasitinib, abrositinib, barisitinib ve dupilumab birlikte kullanılamaz.
+d) **(Değişik:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında, deri ve zührevi hastalıkları, immünoloji, immünoloji ve alerji uzman hekimlerinden herhangi üçünün yer aldığı 4 ay süreli sağlık kurulu raporuna dayanılarak deri ve zührevi hastalıkları, immünoloji, immünoloji ve alerji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Upadasitinib, abrositinib, barisitinib ve dupilumab birlikte kullanılamaz.
 
 (9) **(Ek:RG-2/11/2024-32710) (115)** Tofacitinibin ülseratif kolit hastalığında kullanımı;
 
@@ -3975,7 +3959,7 @@ b) Artrit bulgularının ön planda olduğu tip;
 
 2) Tedavinin devamında ACR pediatrik yanıt kriterine 3 ayda bir bakılır, başlangıç ve ACR pediatrik yanıt kriteri her sağlık kurulu raporunda belirtilir, **(Ek ibare:RG-12/12/2024-32750) (118)** anakinra veya tosilizumab ile ACR pediatrik 50 yanıtı, kanakinumab ile ACR pediatrik 70 yanıtı elde edilemeyen hastalarda tedavi sonlandırılır.
 
-c) **(Değişik ibare:RG-26/4/2025-32882) (127)** Üçüncü basamak resmi sağlık hizmeti sunucularında bu durumların belirtildiği çocuk romatoloji uzmanının yer aldığı en fazla 3 ay süreli sağlık kurulu raporuna dayanılarak çocuk romatoloji uzman hekimlerince reçete edilir.
+c) **(Değişik ibare:RG-26/4/2025-32882) (127)** **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında bu durumların belirtildiği çocuk romatoloji uzmanının yer aldığı en fazla 3 ay süreli sağlık kurulu raporuna dayanılarak çocuk romatoloji uzman hekimlerince reçete edilir.
 
 ç) **(Mülga:RG-9/5/2024-32541 Mükerrer) (106)**
 
@@ -3991,7 +3975,7 @@ a) Amiloidozu olmayan FMF hastalarında,
 
 4) **(Değişik:RG-25/3/2025-32852)** (125) Ara vermeden 6 ay süreyle düzenli olarak 4 haftada bir 150 mg kanakinumab kullanılmasına rağmen son 3 ay içerisinde akut faz reaktanları yüksekliği ile kanıtlanmış en az üç atak (18 yaş altında iki atak) geçirmiş (atak dönemlerine ait en az 15 gün arayla ölçülmüş CRP değerinin normal üst sınır değerinin 2 katı ve üstü yüksekliğini gösterir tetkiklerin sonuç ve tarihini içerir bilgilerin raporda belirtilmesi şartıyla) yeterli yanıt alınamayan hastalarda bu durumun raporda belirtilmesi halinde 4 haftada bir 300 mg kanakinumab tedavisine geçilebilir.
 
-5) Anakinra ve kanakinumab etkin maddeli ilaçlar resmi üçüncü basamak sağlık hizmeti sunucularında en az bir romatoloji uzman hekiminin yer aldığı sağlık kurulu raporuna istinaden romatoloji uzman hekimlerince reçete edilir.
+5) Anakinra ve kanakinumab etkin maddeli ilaçlar **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında en az bir romatoloji uzman hekiminin yer aldığı sağlık kurulu raporuna istinaden romatoloji uzman hekimlerince reçete edilir.
 
 b) Amiloidozu olan FMF hastalığı tedavisinde; tanıda herhangi bir dokuda biyopsi ile AA tipi amiloid varlığı kanıtlanmış FMF hastalarında anakinra ile tedaviye başlanabilir. 3 aylık tedaviye rağmen romatoloji ve/veya nefroloji uzman hekimi tarafından gerekçesi raporda belirtilmesi koşuluyla tedaviye yanıt alınamayan veya bu süre içerisinde anakinra tedavisine devam etmeyi önleyecek şiddette ciddi yan etki gelişen hastalarda (ilgili branş hekimleri tarafından ilacı kullanamayacağına dair doğrulanmış ve belgelenmiş konsültasyon notunun tarih ve branşının eklenmesi) kanakinumab tedavisine geçilebilir. En fazla bir yıl süreli en az bir romatoloji ve/veya nefroloji uzman hekiminin yer aldığı resmi sağlık kurulu raporuna dayanılarak üçüncü basamak sağlık hizmeti sunucularında romatoloji ve/veya nefroloji uzman hekimlerince reçete edilmelidir. Yanıt alınan hastalarda aynı dozda ya da doz aralığı açılarak, romatoloji ve/veya nefroloji uzmanlarının 1 yıl süreli raporu ile tedaviye devam edilebilir.
 
@@ -4003,7 +3987,7 @@ a) Genetik olarak kanıtlanmış patojenik mutasyon ile tanı almış TRAPS (Tü
 
 b) Anakinra ile 3 aylık tedavi sonrasında veya anakinra tedavisine yanıtsız veya anakinraya yan etki gelişen hastalarda (ilacı kullanamayacağına dair ciddi yan etki geliştiğinin ilgili branş hekimleri tarafından doğrulanmış ve belgelenmiş konsültasyon notunun tarih ve branşının eklenerek) kanakinumab tedavisine başlanır. Kanakinumab tedavisinden yanıt alınan hastalarda aynı dozda veya dozu azaltılarak veya doz aralığı açılarak tedaviye devam edilebilir.
 
-c) En fazla 1 yıl süreli en az bir romatoloji uzman hekiminin yer aldığı üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen sağlık kurulu raporuna dayanılarak üçüncü basamak resmi sağlık hizmeti sunucularında romatoloji uzman hekimlerince reçete edilir.
+c) En fazla 1 yıl süreli en az bir romatoloji uzman hekiminin yer aldığı **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen sağlık kurulu raporuna dayanılarak **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında romatoloji uzman hekimlerince reçete edilir.
 
 ç) Tedavide yukarıdaki koşulların sağlandığı durumlarda her iki ilaç için de ayrıca Sağlık Bakanlığı endikasyon dışı onay belgesinin alınması halinde bedelleri Kurumca ödenir.
 
@@ -4017,7 +4001,7 @@ c) En fazla 1 yıl süreli en az bir romatoloji uzman hekiminin yer aldığı ü
 
 4) Kanakinumab tedavisinde 6 ay sonunda yapılacak yanıt değerlendirmesine göre yanıt alınamayan hastalarda tedavi kesilir.
 
-5) Üçüncü basamak sağlık kurumlarında bu durumların belirtildiği romatoloji uzman hekiminin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak romatoloji uzman hekimlerince reçete edilir.
+5) Üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında bu durumların belirtildiği romatoloji uzman hekiminin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak romatoloji uzman hekimlerince reçete edilir.
 
 (5) **(Ek:RG-12/12/2024-32750) (118)** Erişkin Başlangıçlı Still Hastalığında (AOSD) anakinra kullanım ilkeleri;
 
@@ -4027,11 +4011,11 @@ c) En fazla 1 yıl süreli en az bir romatoloji uzman hekiminin yer aldığı ü
 
 3) Anakinra monoterapi olarak veya diğer anti-inflamatuvar ilaçlar ve Konvansiyonel ve Sentetik Hastalık Modifiye Edici Antiromatizmal İlaçlar (DMARD’lar) ile kombinasyon halinde verilebilir. Biyolojik DMARD’lar ve JAK inhibitörleri ile kombine kullanılması halinde Kurumca bedeli karşılanmaz.
 
-4) Üçüncü basamak resmi sağlık hizmeti sunucularında erişkin romatoloji uzmanının yer aldığı en fazla 1 yıl süreli sağlık kurulu raporuna dayanılarak romatoloji uzman hekimlerince reçete edilir.
+4) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında erişkin romatoloji uzmanının yer aldığı en fazla 1 yıl süreli sağlık kurulu raporuna dayanılarak romatoloji uzman hekimlerince reçete edilir.
 
 **4.2.1.C-8 – (Ek:RG-8/6/2017- 30090) (88) (Değişik:RG-9/9/2017-30175) Vedolizumab**
 
-(1) Fistülize, şiddetli veya aktif luminal Crohn hastalığında; en az bir anti TNF tedavisine rağmen hastalığı kontrol edilemeyen hastalarda, ilacın başlangıç tedavileri sonrasında idame dozunun sekiz haftada bir 300 mg olması koşuluyla, ilacın kullanım dozu ve kullanım süresini belirten 4 ay süreli sağlık kurulu raporuna dayanılarak tedaviye başlanır. Tedavinin 4 üncü ayında tedaviye cevap alınamaması (hastalığa yanıt kriteri: Crohn Hastalık Aktivite İndeksi’ nde 70 puanlık düşüşün olmaması) durumunda tedavi kesilir. Crohn Hastalık Aktivite İndeksi’ nde 70 puan üzerinde düşüş olması halinde, ilacın dozu ve süresinin belirtildiği 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir. Sağlık kurulu raporunda, gastroenteroloji, genel cerrahi uzman hekimlerinden en az biri yer almalıdır. Sağlık kurulu raporlarına dayanılarak, bu hekimler ile iç hastalıkları uzman hekimlerince reçete edilir ve sağlık kurum/kuruluşlarında klinik koşullarda uygulanır.
+(1) Fistülize, şiddetli veya aktif luminal Crohn hastalığında; en az bir anti TNF tedavisine rağmen hastalığı kontrol edilemeyen hastalarda, ilacın başlangıç tedavileri sonrasında idame dozunun sekiz haftada bir 300 mg olması koşuluyla, ilacın kullanım dozu ve kullanım süresini belirten 4 ay süreli sağlık kurulu raporuna dayanılarak tedaviye başlanır. Tedavinin 4 üncü ayında tedaviye cevap alınamaması (hastalığa yanıt kriteri: Crohn Hastalık Aktivite İndeksi’ nde 70 puanlık düşüşün olmaması) durumunda tedavi kesilir. Crohn Hastalık Aktivite İndeksi’ nde 70 puan üzerinde düşüş olması halinde, ilacın dozu ve süresinin belirtildiği 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir. Sağlık kurulu raporunda, gastroenteroloji, genel cerrahi uzman hekimlerinden en az biri yer almalıdır. Sağlık kurulu raporlarına dayanılarak, bu hekimler ile iç hastalıkları uzman hekimlerince reçete edilir ve sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında klinik koşullarda uygulanır.
 
 (2) Ülseratif kolit hastalığında; **(Ek ibare:RG-2/11/2024-32710) (115)** sistemik kortikosteroidler ve 6-MP veya AZA ile uygun dozlarda ve en az 8 haftalık sürede yapılan konvansiyonel tedaviye yetersiz yanıt veren veya tolere edemeyen veya bu terapiler için tıbbi kontrendikasyonu olan veya en az bir anti TNF tedavisine rağmen hastalığı kontrol edilemeyen hastalarda, şiddetli aktif ülseratif kolit bulgularının devam etmesi halinde, ilacın başlangıç tedavileri sonrasında idame dozunun sekiz haftada bir 300 mg olması koşuluyla, üçüncü basamak sağlık **(Değişik ibare:RG-2/11/2024-32710) (115)** hizmeti sunucularında bu durumun belirtildiği 4 ay süreli en az biri gastroenteroloji veya genel cerrahi uzmanı hekimi olmak üzere sağlık kurulu raporuna istinaden tedaviye başlanır. Yanıt alınması halinde bu durumun belirtildiği yine bu hekimlerce düzenlenecek 6 ay süreli sağlık kurulu raporuyla tedaviye devam edilir. Sağlık kurulu raporuna dayanılarak, bu uzman hekimler ve iç hastalıkları uzman hekimlerince reçete düzenlenmesi halinde bedelleri Kurumca karşılanır.
 
@@ -4051,7 +4035,7 @@ bulgularından en az birinin olduğu hastalarda bu durumların sağlık kurulu r
 
 b) 16 haftalık ilaç kullanım süresi sonunda BASDAİ’de en az 2 birim düzelme olduğunun yeni düzenlenecek reçete/raporda belirtilmesi halinde tedaviye devam edilir. BASDAİ’de 2 birimden daha az düzelme olması tedaviye yanıtsızlık olarak değerlendirilerek ilaç kullanımı sonlandırılır.
 
-c) Tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı 6’şar ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimlerce veya iç hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir. Tedaviye 6 ay ve daha uzun süre ara veren hastalarda başlangıç kriterleri yeniden aranır.
+c) Tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı 6’şar ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimlerce veya iç hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir. Tedaviye 6 ay ve daha uzun süre ara veren hastalarda başlangıç kriterleri yeniden aranır.
 
 (2) Orta veya şiddetli plak psöriazisli erişkin hastalarda;
 
@@ -4059,7 +4043,7 @@ a) Siklosporin, methotreksat veya PUVA gibi geleneksel sistemik tedavilere yanı
 
 b) 16 haftalık ilaç kullanım süresi sonunda başlangıç PASI değerine göre en az %75 iyileşme olduğunun yeni düzenlenecek reçete/raporda belirtilmesi halinde tedaviye devam edilir. Başlangıç PASI değerine göre %75 iyileşme sağlanamaması tedaviye yanıtsızlık olarak değerlendirilerek ilaç kullanımı sonlandırılır.
 
-c) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
+c) **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
 
 (3) Aktif psöriatik artritli erişkin hastalarda;
 
@@ -4085,7 +4069,7 @@ a) Siklosporin, methotreksat veya PUVA gibi geleneksel sistemik tedavilere yanı
 
 b) 16 haftalık ilaç kullanım süresi sonunda başlangıç PASI değerine göre en az %75 iyileşme olduğunun yeni düzenlenecek raporda belirtilmesi halinde tedaviye devam edilir. Başlangıç PASI değerine göre %75 iyileşme sağlanamaması tedaviye yanıtsızlık olarak değerlendirilerek ilaç kullanımı sonlandırılır.
 
-c) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı başlangıçta 4 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
+c) **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı başlangıçta 4 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
 
 (2) **(Ek:RG-26/10/2021-31640) (148)** Aktif psöriatik artritli erişkin hastalarda;
 
@@ -4103,7 +4087,7 @@ a) Siklosporin, metotreksat veya fototerapi gibi geleneksel sistemik tedavilere 
 
 b) 16 haftalık ilaç kullanım süresi sonunda başlangıç PASI değerine göre en az %75 iyileşme olduğunun yeni düzenlenecek raporda belirtilmesi halinde tedaviye devam edilir. Başlangıç PASI değerine göre %75 iyileşme sağlanamaması tedaviye yanıtsızlık olarak değerlendirilerek ilaç kullanımı sonlandırılır.
 
-c) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı başlangıçta 4 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
+c) **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı başlangıçta 4 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
 
 **4.2.1.C-12- (Ek:RG-26/10/2021-31640) (148) Risankizumab**
 
@@ -4113,7 +4097,7 @@ a) Siklosporin, metotreksat veya fototerapi gibi geleneksel sistemik tedavilere 
 
 b) 16 haftalık ilaç kullanım süresi sonunda başlangıç PASI değerine göre en az %75 iyileşme olduğunun yeni düzenlenecek raporda belirtilmesi halinde tedaviye devam edilir. Başlangıç PASI değerine göre %75 iyileşme sağlanamaması tedaviye yanıtsızlık olarak değerlendirilerek ilaç kullanımı sonlandırılır.
 
-c) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı başlangıçta 4 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
+c) **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı başlangıçta 4 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
 
 (2) **(Ek:RG-12/12/2026-33458)(160)** Orta ilâ şiddetli aktif Crohn hastalığında 360 mg ve 600 mg formları;
 
@@ -4121,19 +4105,19 @@ a) En az bir biyolojik ajanı 3 ay süreyle kullanmış olmasına rağmen hastal
 
 b) Tedavinin 3 üncü ayında tedaviye cevap alınamaması (Crohn Hastalık Aktivite İndeksi’nde başlangıca göre en az 70 puanlık düşüşün olmaması) durumunda tedavi kesilir. Crohn Hastalık Aktivite İndeksi’nde başlangıca göre en az 70 puan ve üzerinde düşüş olması halinde, bu durum ile ilacın kullanılacak dozu ve süresinin belirtildiği 6 ay süreli sağlık kurulu raporuna dayanılarak tedaviye devam edilebilir.
 
-c) Üçüncü basamak resmi sağlık hizmeti sunucularında en az bir gastroenteroloji uzman hekiminin yer aldığı başlangıçta 3 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak gastroenteroloji, iç hastalıkları veya genel cerrahi uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
+c) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında en az bir gastroenteroloji uzman hekiminin yer aldığı başlangıçta 3 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak gastroenteroloji, iç hastalıkları veya genel cerrahi uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
 
 (3) **(Ek:RG-12/12/2026-33458)(160)** Orta ilâ şiddetli aktif ülseratif kolit hastalığında 180 mg, 360 mg ve 600 mg formları;
 
 a) En az bir biyolojik ajanı 3 ay süreyle kullanmış olmasına rağmen hastalık aktivitesi kontrol altına alınamayan erişkin hastalarda, bu durumun belirtildiği 3 ay süreli sağlık kurulu raporuna dayanılarak tedaviye başlanır. Yanıt alınması halinde bu durumun belirtildiği 6 ay süreli sağlık kurulu raporuyla tedaviye devam edilir.
 
-b) Üçüncü basamak resmi sağlık hizmeti sunucularında en az bir gastroenteroloji uzman hekiminin yer aldığı başlangıçta 3 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak gastroenteroloji, iç hastalıkları veya genel cerrahi uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Tedaviye cevap alınmış ve ilaca devam edilecek hastalarda bu durum her yeni düzenlenecek raporda belirtilmelidir.
+b) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında en az bir gastroenteroloji uzman hekiminin yer aldığı başlangıçta 3 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak gastroenteroloji, iç hastalıkları veya genel cerrahi uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Tedaviye cevap alınmış ve ilaca devam edilecek hastalarda bu durum her yeni düzenlenecek raporda belirtilmelidir.
 
 **4.2.1.C-13 - Apremilast (Ek:RG-19/10/2023-32344) (100)**
 
-(1) Psöriyatik artritli hastalarda; en az 3 farklı hastalık modifiye edici antiromatizmal ilacı uygun dozunda en az üçer ay olmak üzere kullanmış olmasına rağmen hastalık aktivitesinin kontrol altına alınamadığı (bir ay arayla yapılmış iki ayrı muayenede en az üç hassas eklem ve en az üç şiş eklem olması) durumlarda, bu durumun sağlık kurulu raporunda belirtilmesi koşuluyla ilaca başlanır. İlacın etkinliği, ilaca başlandıktan 16 hafta sonra değerlendirilir. Yeterli cevap alınamamışsa (psöriyatik artrit yanıt kriterlerine (PSARC) göre yanıt alınamaması) ilaca devam edilmesi durumunda Kurumca bedeli ödenmez. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum 6 ay süreli yeni düzenlenecek sağlık kurulu raporunda belirtilir. Apremilast, tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak, bu uzman hekimlerden biri veya iç hastalıkları uzman hekimleri tarafından reçete edilebilir.
+(1) Psöriyatik artritli hastalarda; en az 3 farklı hastalık modifiye edici antiromatizmal ilacı uygun dozunda en az üçer ay olmak üzere kullanmış olmasına rağmen hastalık aktivitesinin kontrol altına alınamadığı (bir ay arayla yapılmış iki ayrı muayenede en az üç hassas eklem ve en az üç şiş eklem olması) durumlarda, bu durumun sağlık kurulu raporunda belirtilmesi koşuluyla ilaca başlanır. İlacın etkinliği, ilaca başlandıktan 16 hafta sonra değerlendirilir. Yeterli cevap alınamamışsa (psöriyatik artrit yanıt kriterlerine (PSARC) göre yanıt alınamaması) ilaca devam edilmesi durumunda Kurumca bedeli ödenmez. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum 6 ay süreli yeni düzenlenecek sağlık kurulu raporunda belirtilir. Apremilast, tüm romatoloji uzman hekimleri veya **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında klinik immunoloji veya fiziksel tıp ve rehabilitasyon uzman hekimlerinden birinin yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak, bu uzman hekimlerden biri veya iç hastalıkları uzman hekimleri tarafından reçete edilebilir.
 
-(2) Apremilast; siklosporin, metotreksat veya psoralen ve ultraviyole-A ışığı (PUVA) dahil olmak üzere diğer sistemik tedavilere yanıt vermeyen orta ve şiddetli kronik plak tipi psöriazisi olan yetişkin hastaların tedavisinde, **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı, kullanılacak ilacın günlük doz ve süresini belirten 6 ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde Kurumca bedelleri karşılanır.
+(2) Apremilast; siklosporin, metotreksat veya psoralen ve ultraviyole-A ışığı (PUVA) dahil olmak üzere diğer sistemik tedavilere yanıt vermeyen orta ve şiddetli kronik plak tipi psöriazisi olan yetişkin hastaların tedavisinde, **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı, kullanılacak ilacın günlük doz ve süresini belirten 6 ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde Kurumca bedelleri karşılanır.
 
 (3) Sağlık kurulu raporları en fazla 6’şar ay süreli olarak düzenlenir. Tedaviye uzun süre ara veren (6 ay ve daha uzun süre) hastalarda yeniden başlangıç kriterleri aranır.
 
@@ -4145,7 +4129,7 @@ a) Siklosporin, metotreksat veya fototerapi gibi geleneksel sistemik tedavilere 
 
 b) 16 haftalık ilaç kullanım süresi sonunda başlangıç PASI değerine göre en az %75 iyileşme olduğunun yeni düzenlenecek raporda belirtilmesi halinde tedaviye devam edilir. Başlangıç PASI değerine göre %75 iyileşme sağlanamaması tedaviye yanıtsızlık olarak değerlendirilerek ilaç kullanımı sonlandırılır.
 
-c) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı başlangıçta 4 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
+c) **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında dermatoloji uzman hekiminin yer aldığı başlangıçta 4 ay süreli, sonrasında 6’şar ay süreli sağlık kurulu raporuna dayanılarak dermatoloji uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Raporda PASI değeri belirtilir. Tedaviye cevap alınmış ve ilaca devam edilecek ise bu durum her yeni düzenlenecek raporda belirtilmelidir.
 
 **4.2.2 - Antidepresanlar ve antipsikotiklerin kullanım ilkeleri**
 
@@ -4197,15 +4181,15 @@ c) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağl
 
 (1) Botulismus toksini yalnızca;
 
-a) Göz adalesi fonksiyon felçleri bozuklukları, blefarospazm, hemifasiyal spazm, servikal distoni (spazmodik tortikollis), EMG esnasında uygulanacak fokal distoni, erişkinlerde inme sonrası gözlenen fokal spastisite endikasyonlarında; sadece organik nedenleri ekarte edilmiş ve tıbbi tedaviye cevap vermeyen olgularda, bu durumu belirten ve kullanılacak ilacın dozuyla kullanım süresini içeren **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında uygulamayı yapacak göz sağlığı ve hastalıkları veya nöroloji veya fiziksel tıp ve rehabilitasyon uzmanının herhangi üçünün yer aldığı 6 ay süreli sağlık kurulu raporuna dayanılarak; bu uzman hekimler tarafından reçete edilir.
+a) Göz adalesi fonksiyon felçleri bozuklukları, blefarospazm, hemifasiyal spazm, servikal distoni (spazmodik tortikollis), EMG esnasında uygulanacak fokal distoni, erişkinlerde inme sonrası gözlenen fokal spastisite endikasyonlarında; sadece organik nedenleri ekarte edilmiş ve tıbbi tedaviye cevap vermeyen olgularda, bu durumu belirten ve kullanılacak ilacın dozuyla kullanım süresini içeren **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında uygulamayı yapacak göz sağlığı ve hastalıkları veya nöroloji veya fiziksel tıp ve rehabilitasyon uzmanının herhangi üçünün yer aldığı 6 ay süreli sağlık kurulu raporuna dayanılarak; bu uzman hekimler tarafından reçete edilir.
 
-b) Pediatrik serebral palsi endikasyonunda; **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucuları ile fizik tedavi ve rehabilitasyon dal hastanelerinde; ortopedi, fiziksel tıp ve rehabilitasyon, çocuk nörolojisi veya çocuk sağlığı ve hastalıkları uzman hekimlerinin yer aldığı sağlık kurulu raporuna dayanılarak belirtilen uzman hekimlerden biri tarafından reçete edilmesi halinde bedeli ödenir. **(Değişik ibare:RG-9/5/2024-32541 Mükerrer) (106)** 18 yaşa kadar; sistemik hastalığı, kemiksel deformite, kanama diyatezi, fikst kontraktür olmayan hastalarda en fazla iki adaleye uygulanır.
+b) Pediatrik serebral palsi endikasyonunda; **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları ile fizik tedavi ve rehabilitasyon dal hastanelerinde; ortopedi, fiziksel tıp ve rehabilitasyon, çocuk nörolojisi veya çocuk sağlığı ve hastalıkları uzman hekimlerinin yer aldığı sağlık kurulu raporuna dayanılarak belirtilen uzman hekimlerden biri tarafından reçete edilmesi halinde bedeli ödenir. **(Değişik ibare:RG-9/5/2024-32541 Mükerrer) (106)** 18 yaşa kadar; sistemik hastalığı, kemiksel deformite, kanama diyatezi, fikst kontraktür olmayan hastalarda en fazla iki adaleye uygulanır.
 
-c) **(Ek:RG-30/8/2014-29104) (21)** Kronik dönemde (spinal şok sonrası dönem) subservikal omurilik hasarı veya multıple skleroza bağlı nörojenik detrusor aşırı aktivitesi olan hastalardan, en az 2 farklı antikolinerjik/antimuskarinik tedaviyi 3 ay süre ile kullanmasına rağmen tedaviye yanıt alınamayan ya da bu tedavileri tolere edemeyen hastalarda, bu durumu belirten ve kullanılacak ilacın dozuyla, kullanım süresini içeren **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında en az bir üroloji uzman hekiminin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak kullanılır. 3 ay süreli raporlar bir uygulama için olup, reçeteler üroloji uzman hekimleri tarafından düzenlenir. Tedavi 3 aydan önce tekrarlanmaz. Tedavinin tekrarı durumunda, gerekliliğinin belirtildiği sağlık kurulu raporuna dayanılarak kullanılır.
+c) **(Ek:RG-30/8/2014-29104) (21)** Kronik dönemde (spinal şok sonrası dönem) subservikal omurilik hasarı veya multıple skleroza bağlı nörojenik detrusor aşırı aktivitesi olan hastalardan, en az 2 farklı antikolinerjik/antimuskarinik tedaviyi 3 ay süre ile kullanmasına rağmen tedaviye yanıt alınamayan ya da bu tedavileri tolere edemeyen hastalarda, bu durumu belirten ve kullanılacak ilacın dozuyla, kullanım süresini içeren **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında en az bir üroloji uzman hekiminin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak kullanılır. 3 ay süreli raporlar bir uygulama için olup, reçeteler üroloji uzman hekimleri tarafından düzenlenir. Tedavi 3 aydan önce tekrarlanmaz. Tedavinin tekrarı durumunda, gerekliliğinin belirtildiği sağlık kurulu raporuna dayanılarak kullanılır.
 
-d) **(Ek:RG-30/8/2014-29104) (21)** Sıkışma tipi üriner inkontinans, sıkışma ve sık idrar semptomları olan aşırı aktif mesane endikasyonunda, en az 2 farklı antikolinerjik/antimuskarinik tedaviyi 3 ay süre ile kullanıp tedaviye yanıt vermeyen ya da bu tedavileri tolere edemeyen hastalarda, bu durumu belirten ve kullanılacak ilacın dozuyla, kullanım süresini içeren **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında en az bir üroloji uzman hekiminin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak kullanılır. 3 ay süreli raporlar bir uygulama için olup, reçeteler üroloji veya kadın hastalıkları ve doğum uzman hekimleri tarafından düzenlenir. Tedavi 3 aydan önce tekrarlanmaz. Tedavinin tekrarı durumunda, gerekliliğinin belirtildiği sağlık kurulu raporuna dayanılarak kullanılır.
+d) **(Ek:RG-30/8/2014-29104) (21)** Sıkışma tipi üriner inkontinans, sıkışma ve sık idrar semptomları olan aşırı aktif mesane endikasyonunda, en az 2 farklı antikolinerjik/antimuskarinik tedaviyi 3 ay süre ile kullanıp tedaviye yanıt vermeyen ya da bu tedavileri tolere edemeyen hastalarda, bu durumu belirten ve kullanılacak ilacın dozuyla, kullanım süresini içeren **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında en az bir üroloji uzman hekiminin yer aldığı 3 ay süreli sağlık kurulu raporuna dayanılarak kullanılır. 3 ay süreli raporlar bir uygulama için olup, reçeteler üroloji veya kadın hastalıkları ve doğum uzman hekimleri tarafından düzenlenir. Tedavi 3 aydan önce tekrarlanmaz. Tedavinin tekrarı durumunda, gerekliliğinin belirtildiği sağlık kurulu raporuna dayanılarak kullanılır.
 
-e) **(Ek:RG-26/4/2025-32882) (128)** Bir yıl süre ile topikal tedavi alan ve bu tedaviye dirençli olan, inatçı şiddetli aksiller primer hiperhidroz tedavisinde erişkin hastalarda botulinum toksini kullanımı için altta yatabilecek metabolik ve endokrin bir bozukluğu olmadığının belirtildiği, üçüncü basamak resmi sağlık hizmeti sunucularında endokrinoloji ve metabolizma, göğüs cerrahisi ve dermatoloji uzman hekimlerinin birlikte yer aldığı en fazla bir yıl süreli sağlık kurulu raporu ile en fazla 6 ayda bir uygulanması halinde bedelleri Kurumca karşılanır. Reçeteler endokrinoloji ve metabolizma, göğüs cerrahisi ve dermatoloji uzman hekimleri tarafından düzenlenir. Tedavi süresi en fazla 2 yıldır. Tek seansta her bir koltuk altı için botox 50 üniteyi; dysport ise 100 üniteyi aşmamak üzere yapılabilir.
+e) **(Ek:RG-26/4/2025-32882) (128)** Bir yıl süre ile topikal tedavi alan ve bu tedaviye dirençli olan, inatçı şiddetli aksiller primer hiperhidroz tedavisinde erişkin hastalarda botulinum toksini kullanımı için altta yatabilecek metabolik ve endokrin bir bozukluğu olmadığının belirtildiği, **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında endokrinoloji ve metabolizma, göğüs cerrahisi ve dermatoloji uzman hekimlerinin birlikte yer aldığı en fazla bir yıl süreli sağlık kurulu raporu ile en fazla 6 ayda bir uygulanması halinde bedelleri Kurumca karşılanır. Reçeteler endokrinoloji ve metabolizma, göğüs cerrahisi ve dermatoloji uzman hekimleri tarafından düzenlenir. Tedavi süresi en fazla 2 yıldır. Tek seansta her bir koltuk altı için botox 50 üniteyi; dysport ise 100 üniteyi aşmamak üzere yapılabilir.
 
 (2) ( **Değişik:RG-30/8/2014-29104) (21)** Yukarıda a ve b bentlerinde sıralanan endikasyonlar için tedaviden yarar görüp tekrarı düşünülen hastalarda 6 aylık periyotlarda her defasında yeni bir sağlık kurulu raporu düzenlenerek en fazla iki uygulama ve tek seansta botoks için toplam 300 üniteyi, dysport için 1.000 üniteyi aşmamak üzere yapılabilir.
 
@@ -4635,7 +4619,7 @@ kriterlerinden en az birinin varlığında hastaya eliglustat başlanır.
 
 (1) Hasta adına, **(Ek ibare:RG-9/9/2017-30175) (96)** çocuk endokrinolojisi ve metabolizma hastalıkları veya çocuk metabolizma veya endokrinoloji ve metabolizma hastalıkları veya gastroenteroloji uzman hekimlerinden en az birinin yer aldığı sağlık kurulu raporu düzenlenir. Raporda; teşhis, başlangıç ve devam kriteri/kriterleri ile ilgili tüm bilgiler yer alır. Rapor süresi 6 aydır. Bu rapora dayanılarak yine bu hekimlerce, bu hekimlerin bulunmadığı yerlerde ise çocuk sağlığı ve hastalıkları veya iç hastalıkları uzman hekimlerince reçete düzenlenir.
 
-(2) Hastanın takip ve tedavi edildiği sağlık kurumlarında, hastalar adına dosyalar açılacak ve tüm bilgiler bu dosyada muhafaza edilecektir.
+(2) Hastanın takip ve tedavi edildiği sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında, hastalar adına dosyalar açılacak ve tüm bilgiler bu dosyada muhafaza edilecektir.
 
 **4.2.10.B - Fabry Hastalığı tedavi esasları**
 
@@ -4751,9 +4735,9 @@ hastalarda tedaviye devam edilir.
 
 **4.2.10.C-3- Rapor ve reçeteleme koşulları (Değişik:RG-25/9/2024-32673) (114)**
 
-(1) Çocuk ve erişkin hastalar için; en az birisi çocuk metabolizma, çocuk endokrinolojisi ve metabolizma hastalıkları olmak üzere çocuk metabolizma, çocuk endokrinolojisi ve metabolizma, endokrinoloji ve metabolizma hastalıkları uzman hekimlerinin yer aldığı üçüncü basamak resmi sağlık hizmeti sunucularında 1 yıl süreli sağlık kurulu raporu düzenlenir. Raporda; teşhis, başlangıç ve devam kriter/kriterleri ile ilgili tüm bilgiler yer alır. Bu rapora dayanılarak çocuk metabolizma, çocuk endokrinolojisi ve metabolizma veya endokrinoloji ve metabolizma hastalıkları uzman hekimlerince, bu hekimlerin bulunmadığı yerlerde ise çocuk sağlığı ve hastalıkları veya iç hastalıkları uzman hekimlerince reçete düzenlenir.
+(1) Çocuk ve erişkin hastalar için; en az birisi çocuk metabolizma, çocuk endokrinolojisi ve metabolizma hastalıkları olmak üzere çocuk metabolizma, çocuk endokrinolojisi ve metabolizma, endokrinoloji ve metabolizma hastalıkları uzman hekimlerinin yer aldığı **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında 1 yıl süreli sağlık kurulu raporu düzenlenir. Raporda; teşhis, başlangıç ve devam kriter/kriterleri ile ilgili tüm bilgiler yer alır. Bu rapora dayanılarak çocuk metabolizma, çocuk endokrinolojisi ve metabolizma veya endokrinoloji ve metabolizma hastalıkları uzman hekimlerince, bu hekimlerin bulunmadığı yerlerde ise çocuk sağlığı ve hastalıkları veya iç hastalıkları uzman hekimlerince reçete düzenlenir.
 
-(2) Hastanın takip ve tedavi edildiği sağlık kurumlarında, hastalar adına dosyalar açılacak ve tüm bilgiler bu dosyada muhafaza edilecektir.
+(2) Hastanın takip ve tedavi edildiği sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında, hastalar adına dosyalar açılacak ve tüm bilgiler bu dosyada muhafaza edilecektir.
 
 **4.2.10.Ç - Pompe Hastalığı tedavi esasları**
 
@@ -4769,7 +4753,7 @@ hastalarda tedaviye devam edilir.
 
 (1) Hasta adına, gastroenteroloji, çocuk metabolizma **(Ek ibare:RG-9/9/2017-30175) (96)** , çocuk endokrinolojisi ve metabolizma hastalıkları veya nöroloji uzman hekimlerinden en az birinin yer aldığı sağlık kurulu raporu düzenlenir. Raporda; teşhis, başlangıç ve devam kriter/kriterleri ile ilgili tüm bilgiler yer alır. Rapor süresi 1 yıldır. Bu rapora dayanılarak yine bu hekimlerce, bu hekimlerin bulunmadığı yerlerde ise çocuk sağlığı ve hastalıkları veya iç hastalıkları uzman hekimlerince reçete düzenlenir.
 
-(2) Hastanın takip ve tedavi edildiği sağlık kurumlarında, hastalar adına dosyalar açılacak ve tüm bilgiler bu dosyada muhafaza edilecektir.
+(2) Hastanın takip ve tedavi edildiği sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında, hastalar adına dosyalar açılacak ve tüm bilgiler bu dosyada muhafaza edilecektir.
 
 **4.2.10.D - Niemann-Pick Tip C Hastalığı tedavi esasları**
 
@@ -4785,9 +4769,39 @@ hastalarda tedaviye devam edilir.
 
 (1) Hasta adına, gastroenteroloji, çocuk metabolizma **(Ek ibare:RG-9/9/2017-30175) (96)** , çocuk endokrinolojisi ve metabolizma hastalıkları veya nöroloji uzman hekimlerinden en az birinin yer aldığı sağlık kurulu raporu düzenlenir. Raporda; teşhis, başlangıç ve devam kriter/kriterleri ile ilgili tüm bilgiler yer alır. Rapor süresi 6 aydır. Bu rapora dayanılarak yine bu hekimlerce, bu hekimlerin bulunmadığı yerlerde ise çocuk sağlığı ve hastalıkları veya iç hastalıkları uzman hekimlerince reçete düzenlenir.
 
-(2) Hastanın takip ve tedavi edildiği sağlık kurumlarında, hastalar adına dosyalar açılacak ve tüm bilgiler bu dosyada muhafaza edilecektir.
+(2) Hastanın takip ve tedavi edildiği sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında, hastalar adına dosyalar açılacak ve tüm bilgiler bu dosyada muhafaza edilecektir.
 
-**4.2.10.E - Diğer lizozomal depo hastalıklarının tedavi esasları (Değişik:RG-1/6/2022-31853) (91) (Mülga:RG-25/9/2024-32673) (114)**
+**4.2.10.E- Asit sfingomiyelinaz eksikliği (ASMD) hastalığında Olipudaz alfa tedavisi başlama ve sonlandırma kriterleri** **(Değişik:RG-31/12/2026-33477)(162)**
+
+(1) Periferik kan lökositleri, fibroblastları veya lenfositlerinden herhangi birinde asit sfingomiyelinaz enzim eksikliğini ve Sfingomiyelin fosfodiesteraz 1 (SMPD1) geninde hastalığa neden olan mutasyonu gösteren moleküler genetik analiz ile doğrulanmış ASMD tip A/B ve tip B hastalarında kullanılır. ASMD tip A hastaları veya ciddi başka bir nedenle ağır ilerleyici nörolojik tutulumu bulunan hastalarda kullanılmaz.
+
+(2) Olipudaz alfa tedavisine;
+
+a) Dalak hacminin herhangi bir görüntüleme yöntemi ile en az 5 kat artmış olduğunun tespit edilmesi veya hastanın splenektomi geçirmiş olması,
+
+b) Karaciğer hacminin herhangi bir görüntüleme yöntemi ile en az 1,5 kat artmış olduğunun tespit edilmesi,
+
+c) Hastanın yaş ve cinsiyetine göre karbonmonoksit difüzyon kapasitesi (DLCO) < %80 ve/veya Forced Vital Kapasitesi (FVC) < %70 ve/veya akciğer biyopsisi ve/veya yüksek çözünürlüklü toraks bilgisayarlı tomografi (HRCT) ile interstisyel akciğer hastalığı tanısı konmuş olması (ASMD hastalığının ilerlemesi sonucu akciğer nakli geçiren hastaların, akciğer naklinin belgelendirilmesi sağlandığı takdirde interstisyel akciğer hastalığı kriterini karşıladığı kabul edilir),
+
+ç) Hastanın yaş ve cinsiyetine göre karaciğer enzimlerinin normalin üst sınırının iki katından fazla olması ve hipersplenizm bulgularının olması (anemi, trombositopeni, nötropeni varlığı) ve lipid profilinde HDL düşüklüğünün saptanması,
+
+kriterlerinden herhangi birinin varlığı ve bu durumun raporda belirtilmesi halinde başlanabilir.
+
+(3) Tedavi başlangıcından itibaren 52 haftalık tedavinin sonunda;
+
+a) Dalak veya karaciğer hacminde en az %30 azalmanın herhangi bir görüntüleme yöntemi ile tespit edilmesi,
+
+b) Karbonmonoksit difüzyon kapasitesi (DLCO) ve/veya Forced Vital Kapasitesi (FVC) en az %30 artış olması,
+
+c) Akciğer biyopsisi ve/veya yüksek çözünürlüklü toraks bilgisayarlı tomografi (HRCT) ile interstisyel akciğer hastalığı bulgularında azalma olması,
+
+ç) Karaciğer ve kemik iliği fonksiyonlarında tedavi başlangıcına göre düzelme olması,
+
+kriterlerinden herhangi birinin sağlanması ve raporda belirtilmesi halinde tedaviye devam edilebilir. Tedaviye 6 ay veya daha uzun süreyle ara verilmesi durumunda olipudaz alfa tedavisine tekrar başlamak için başlangıç kriterleri aranır. 6 aydan kısa süreyle tedaviye ara verilmesi durumunda başlangıç kriterleri aranmaksızın tedaviye devam edilebilir.
+
+**4.2.10.E-1 - Rapor ve reçeteleme koşulları** **(Değişik:RG-31/12/2026-33477)(162)**
+
+(1) Çocuk ve erişkin hastalar için; çocuk metabolizma, çocuk veya erişkin endokrinolojisi ve metabolizma hastalıkları uzman hekimlerinden herhangi üçünün yer aldığı Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında 6 ay süreli sağlık kurulu raporu düzenlenir. Raporda; teşhis, başlangıç ve devam kriter/kriterleri ile ilgili tüm bilgiler yer alır. Bu rapora dayanılarak çocuk metabolizma, çocuk endokrinolojisi ve metabolizma veya endokrinoloji ve metabolizma hastalıkları uzman hekimlerince, bu hekimlerin bulunmadığı yerlerde ise çocuk sağlığı ve hastalıkları veya iç hastalıkları uzman hekimlerince birer aylık sürelerde reçete edilmesi halinde Kurumca bedeli karşılanır.
 
 **4.2.11 - Glokom ilaçları**
 
@@ -5001,7 +5015,7 @@ b) Oral antiviral tedavi, HBsAg negatif hastalarda Anti-HBs pozitifleştikten so
 
 (4) Çocuk hastalarda “4.2.13.3.2.B- Çocuk hastalarda Kronik Hepatit C tedavisi” maddesinde tanımlı durumlarda genotip tayini yapılır.
 
-(5) Tedavide kullanılan ilaçlar, **(Ek ibare:RG-5/8/2024-32623 Mükerrer) (110)** ikinci ve üçüncü basamak sağlık kurumlarında gastroenteroloji veya enfeksiyon hastalıkları uzman hekimlerinden biri tarafından düzenlenen uzman hekim raporuna dayanılarak, bu uzman hekimler ile çocuk sağlığı ve hastalıkları uzman hekimi **(Ek ibare:RG-5/8/2024-32623 Mükerrer) (110)** veya iç hastalıkları uzman hekimi tarafından reçete edilir.
+(5) Tedavide kullanılan ilaçlar, **(Ek ibare:RG-5/8/2024-32623 Mükerrer) (110)** ikinci ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında gastroenteroloji veya enfeksiyon hastalıkları uzman hekimlerinden biri tarafından düzenlenen uzman hekim raporuna dayanılarak, bu uzman hekimler ile çocuk sağlığı ve hastalıkları uzman hekimi **(Ek ibare:RG-5/8/2024-32623 Mükerrer) (110)** veya iç hastalıkları uzman hekimi tarafından reçete edilir.
 
 (6) Düzenlenecek uzman hekim raporunda; HCV RNA pozitifliği, hastanın nonsirotik veya sirotik olma durumu, hastanın siroz olduğu belirtiliyorsa siroz varlığını, Child-Pugh B veya Child-Pugh C karaciğer sirozu var ise bu durumu kanıtlayıcı bilgi/belgeler, dekompanse siroz hastalarında veya genotip tayini yapılması gerekli görülen çocuk hastalarda genotipi gösterir bilgi/belgeler, hastanın daha önce hepatit C tedavisi alıp almadığı, eğer daha önce hepatit C tedavisi almış ise tedavisinde NS5A inhibitörü olan ilaç kullanıp kullanmadığını da belirterek hangi tedaviyi almış olduğu ve hasta için planlanan tedavi şeması belirtilecektir.
 
@@ -5075,9 +5089,9 @@ Genotip 1 nonsirotik ya da kompanse sirozu olan daha önceden NS5A inhibitörü 
 
 **4.2.14.C - Özel düzenleme yapılan ilaçlar;**
 
-(1) **(Mülga ibare:RG-21/3/2018-30367)** (...) Fotemustin, **(Mülga ibare:RG-10/5/2018-30417 Mükerrer) (110)** (...) interleukin-2, octreotid, lanreotid, **(Mülga ibare:RG-30/8/2014-29104) (21) ; (…)** streptozosin; tıbbi onkoloji uzman hekiminin yer aldığı sağlık kurulu raporu ile bu hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık kurumlarında tüm uzman hekimlerce reçete edilir.
+(1) **(Mülga ibare:RG-21/3/2018-30367)** (...) Fotemustin, **(Mülga ibare:RG-10/5/2018-30417 Mükerrer) (110)** (...) interleukin-2, octreotid, lanreotid, **(Mülga ibare:RG-30/8/2014-29104) (21) ; (…)** streptozosin; tıbbi onkoloji uzman hekiminin yer aldığı sağlık kurulu raporu ile bu hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında tüm uzman hekimlerce reçete edilir.
 
-(2) **(Değişik:RG-26/9/2013-28777) (6)** Tioguanin, tiotepa, bortezomib, talidomid, kladribin, anagrelid, idarubisin, pentostatin, **(Mülga ibare:RG-19/10/2023-32344) (100)** fludarabin, tretinoin, klofarabine, bendamustin; tıbbi onkoloji veya hematoloji uzman hekimlerinden en az birinin yer aldığı sağlık kurulu raporuna dayanılarak bu hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık kurumlarında tüm uzman hekimlerce reçete edilir.
+(2) **(Değişik:RG-26/9/2013-28777) (6)** Tioguanin, tiotepa, bortezomib, talidomid, kladribin, anagrelid, idarubisin, pentostatin, **(Mülga ibare:RG-19/10/2023-32344) (100)** fludarabin, tretinoin, klofarabine, bendamustin; tıbbi onkoloji veya hematoloji uzman hekimlerinden en az birinin yer aldığı sağlık kurulu raporuna dayanılarak bu hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında tüm uzman hekimlerce reçete edilir.
 
 (3) Bu fıkrada belirtilen ilaç grupları için bu maddede ilaca yönelik özel rapor süresi düzenlemesi yapılmamış ise en fazla bir yıl süreli sağlık kurulu raporlarında, tedavi protokolü ve teşhise esas teşkil eden radyoloji, patoloji veya sitoloji raporunun merkezi, tarihi ve numarası veya teşhise esas teşkil eden bilgiler, evre veya risk grubu, varsa daha önce uygulanan kanser tedavi planı bulunmalıdır.
 
@@ -5111,7 +5125,7 @@ e) **İmiquimod;** Yüzeysel bazal hücreli karsinom tedavisinde, tıbbi onkoloj
 
 f) **(Değişik:RG-4/5/2013-28637) (3) Rituksimab;**
 
-1) Tıbbi onkoloji veya hematoloji uzman hekimlerinin bulunduğu hastanelerde bu uzman hekimlerden en az birinin yer aldığı, bu uzman hekimlerden hiçbirinin bulunmadığı üçüncü basamak sağlık kurumlarında ise hastalıkla ilgili branşlardaki uzman hekimlerce düzenlenmiş, sağlık kurulu raporuna istinaden; yalnızca bu uzman hekimler tarafından reçete edildiğinde bedeli ödenir.
+1) Tıbbi onkoloji veya hematoloji uzman hekimlerinin bulunduğu hastanelerde bu uzman hekimlerden en az birinin yer aldığı, bu uzman hekimlerden hiçbirinin bulunmadığı üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında ise hastalıkla ilgili branşlardaki uzman hekimlerce düzenlenmiş, sağlık kurulu raporuna istinaden; yalnızca bu uzman hekimler tarafından reçete edildiğinde bedeli ödenir.
 
 2) Nükseden veya kemorezistan CD20 pozitif foliküler lenfoma, diffüz büyük B hücreli lenfoma, mantle hücreli lenfoma teşhisi konmuş hastaların tedavisinde, daha önce tedavi edilmemiş evre III veya evre IV CD20 pozitif foliküler lenfomalı hastalarda kombinasyon kemoterapisine ek olarak, CD20 pozitif diffüz büyük B hücreli lenfomada CHOP kemoterapi şemasına ek olarak kullanılabilir. CD20 pozitif diffüz büyük B hücreli lenfoma, foliküler lenfoma ve mantle hücreli lenfomada maksimum 8 küre kadar kullanılabilir.
 
@@ -5135,7 +5149,7 @@ c. İndüksiyon tedavisine yanıt veren folliküler lenfomalı hastalarda idame 
 
 d. Tıbbi onkoloji veya hematoloji uzman hekimlerinden en az birinin yer aldığı sağlık kurulu raporuna istinaden yalnızca bu uzman hekimler tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
-g) **Temozolomid;** Radyoterapi ile birlikte ve/veya tek başına kullanımında tıbbi onkoloji veya radyasyon onkolojisi uzman hekimlerinden en az birinin yer aldığı tedavi protokolünü gösterir sağlık kurulu raporuna dayanılarak bu uzman hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık kurumlarındaki tüm uzman hekimlerce reçete edilebilir.
+g) **Temozolomid;** Radyoterapi ile birlikte ve/veya tek başına kullanımında tıbbi onkoloji veya radyasyon onkolojisi uzman hekimlerinden en az birinin yer aldığı tedavi protokolünü gösterir sağlık kurulu raporuna dayanılarak bu uzman hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularındaki tüm uzman hekimlerce reçete edilebilir.
 
 ğ) **Floxuridin;** Sadece kolon kanserinin karaciğere çoklu metastazlarında ilacın onaylı prospektüs bilgileri dikkate alınarak, intraarterial yolla en fazla 6 kür olarak tıbbi onkoloji, genel cerrahi ve gastroenteroloji uzmanlarından en az birinin bulunduğu tedavi protokolünü de gösterir sağlık kurulu raporu ile yatarak tedavide kullanılmak üzere tıbbi onkoloji uzmanları, genel cerrahi uzmanları ve gastroenteroloji uzmanları tarafından reçete edilir.
 
@@ -5231,7 +5245,7 @@ i) **Sunitinib;**
 
 4) **(Ek:RG-4/5/2013-28637) (3)** Sunitinib ve everolimus pankreatik nöroendokrin tümör tedavisinde ardışık ya da kombine olarak kullanılamaz. **(Ek cümle:RG-9/5/2024-32541 Mükerrer) (106)** Sunitinib ve everolimus etkin maddeli ilaçlar arasında sadece tolere edilemeyen majör yan etki (Grade 3-4 seviyesinde) olması ve bu durumun Sağlık Bakanlığı endikasyon dışı ilaç kullanım onayında belirtilmesi halinde ilaç değişimi ardışık kullanım olarak değerlendirilmez.
 
-j) **Lapatinib;** Daha önce antrasiklin, taksan ve trastuzumab ile tedavi görmüş ve halen progresyon gösteren, c-erb B2 immünhistokimya testi sonucu 3 (+) veya FISH (+) olan metastatik meme kanserli hastalarının tedavisinde kapesitabin ile kombine olarak kullanılır. Lapatinib + kapesitabin progresyona kadar geçen sürede, hastanın tedaviden fayda görmesi ve bu durumun reçete üzerinde hekim tarafından belirtilmesi halinde ödenir. Lapatinib + kapesitabin kullanılıyor iken progresyon gelişen hastalarda tedavinin sonraki basamaklarında lapatinib ödenmez. Tıbbi onkoloji uzman hekiminin yer aldığı sağlık kurulu raporu ile bu uzman hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık kurumlarındaki tüm uzman hekimlerce reçete edilir.
+j) **Lapatinib;** Daha önce antrasiklin, taksan ve trastuzumab ile tedavi görmüş ve halen progresyon gösteren, c-erb B2 immünhistokimya testi sonucu 3 (+) veya FISH (+) olan metastatik meme kanserli hastalarının tedavisinde kapesitabin ile kombine olarak kullanılır. Lapatinib + kapesitabin progresyona kadar geçen sürede, hastanın tedaviden fayda görmesi ve bu durumun reçete üzerinde hekim tarafından belirtilmesi halinde ödenir. Lapatinib + kapesitabin kullanılıyor iken progresyon gelişen hastalarda tedavinin sonraki basamaklarında lapatinib ödenmez. Tıbbi onkoloji uzman hekiminin yer aldığı sağlık kurulu raporu ile bu uzman hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularındaki tüm uzman hekimlerce reçete edilir.
 
 k) **Temsirolimus; (Mülga ibare:RG-11/8/2021-31565 Mükerrer) (145)** metastatik renal hücreli karsinomların tedavisinde, aşağıdaki 6 kriterden en az üç tanesinin bulunduğu kötü prognoz grubu kabul edilen hastalarda; bu durumu belirtir en az iki tıbbi onkoloji uzmanının yer aldığı tedavi protokolünü gösterir en fazla 6 ay süreli sağlık kurulu raporuna dayanılarak tıbbi onkoloji uzman hekimlerince reçete edilir. Temsirolimus, sunitinib, sorafenib ve pazopanib metastatik renal hücreli karsinomlu hastalarda ardışık ya da kombine olarak kullanılamaz. **(Ek cümle:RG-9/5/2024-32541 Mükerrer) (106)** Temsirolimus, sunitinib, sorafenib ve pazopanib etkin maddeli ilaçlar arasında sadece tolere edilemeyen majör yan etki (Grade 3-4 seviyesinde) olması ve bu durumun Sağlık Bakanlığı endikasyon dışı ilaç kullanım onayında belirtilmesi halinde ilaç değişimi ardışık kullanım olarak değerlendirilmez. **(Ek cümle:RG-11/8/2021-31565 Mükerrer) (145)** Kabozantinib tedavisi sonrasında progresyon gelişen hastaların tedavisinde temsirolimus kullanılması halinde bedelleri Kurumca karşılanmaz.
 
@@ -5299,7 +5313,7 @@ o) **(Değişik:RG-9/9/2017-30175) (96) Erlotinib;** epidermal büyüme faktör�
 
 ö) **Raltitreksed;**
 
-1) Kolorektal kanser hastalarına tıbbi onkoloji uzman hekiminin yer aldığı sağlık kurulu raporu ile bu hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık kurumlarında tüm uzman hekimlerce reçete edilir.
+1) Kolorektal kanser hastalarına tıbbi onkoloji uzman hekiminin yer aldığı sağlık kurulu raporu ile bu hekimlerce veya bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında tüm uzman hekimlerce reçete edilir.
 
 2) Malign plevral mezotelyomada; üç uzman hekim tarafından düzenlenen ve tedavi protokolünü gösterir sağlık kurulu raporuna dayanılarak uzman hekimlerce reçete edilir.
 
@@ -5459,7 +5473,7 @@ b) Bu grup hastalarda lipid düşürücü ilaç kullanılması gerektiğinde, bu
 
 a) Diğer terapilerden sonra refrakter veya kalıcı hastalığı olan veya diğer tedavileri tolere edemeyen Evre IA veya Evre IB veya **(Ek ibare:RG-25/3/2025-32852)** (125) Evre IIA kutanöz T-hücreli lenfoma hastalarının kutanöz lezyonlarının topikal tedavisinde kullanılması halinde bedelleri Kurumca karşılanır. **(Mülga cümle:RG-25/8/2022-31934 Mükerrer) (94)**
 
-b) Üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenen en az 3 dermatoloji uzmanının yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna istinaden üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** dermatoloji uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır. Rapor süresinin sonunda tedavinin devamı için yapılan değerlendirmede iyileşme olduğunun görülmesi ve bu durumun düzenlenecek raporlarda belirtilmesi halinde tedaviye devam edilir.
+b) **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** düzenlenen en az 3 dermatoloji uzmanının yer aldığı en fazla 6 ay süreli sağlık kurulu raporuna istinaden **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** dermatoloji uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır. Rapor süresinin sonunda tedavinin devamı için yapılan değerlendirmede iyileşme olduğunun görülmesi ve bu durumun düzenlenecek raporlarda belirtilmesi halinde tedaviye devam edilir.
 
 **bb) Krizotinib; (Değişik:RG-10/5/2018-30417 Mükerrer) (110)**
 
@@ -5521,7 +5535,7 @@ c. Dalak boyutlarında ultrasonografi ile küçülme saptanmaması veya
 
 5) Polisitemi Vera (PV) tanılı hastaların 32 haftalık tedavisinin sonunda, dalak büyüklüğünde minimum %35 küçülme ve tam kan sayımının normalize olması (lökosit, hemoglobin/HCT, trombosit sayılarının referans değerler arasında olması) halinde tedaviye devam edilebilir.
 
-6) **(Değişik ibare:RG-25/3/2025-32852)** (125) Üçüncü basamak resmi sağlık hizmeti sunucularında bu durumların belirtildiği en az bir hematoloji uzmanının bulunduğu 3 ay süreli sağlık kurulu raporuna dayanılarak hematoloji uzman hekimlerince reçete edilir.
+6) **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında bu durumların belirtildiği en az bir hematoloji uzmanının bulunduğu 3 ay süreli sağlık kurulu raporuna dayanılarak hematoloji uzman hekimlerince reçete edilir.
 
 **dd) Regorafenib; (Ek:RG-18/6/2016-29746) (52)**
 
@@ -5639,7 +5653,7 @@ c) Daha önce adjuvant amaçlı kemoterapi almamış olan metastatik kolon veya 
 
 3) Serviks kanseri tedavisinde; lokal tedavilere uygun olmayan rekürren/persistan veya metastatik serviks kanseri olan erişkin hastaların birinci basamak tedavisinde paklitaksel ve cisplatin veya paklitaksel ve topotekan ile kombine olarak progresyona kadar kullanılması halinde bedeli Kurumca karşılanır. Daha önce radyo duyarlaştırıcı haricinde sistemik kemoterapi tedavisi almış ve progresyon göstermiş hastalarda kullanılması halinde bedeli Kurumca karşılanmaz.
 
-4) Tıbbi onkoloji uzman hekiminin yer aldığı sağlık kurulu raporu ile bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık kurumlarında tüm uzman hekimlerce reçete edilir.
+4) Tıbbi onkoloji uzman hekiminin yer aldığı sağlık kurulu raporu ile bu sağlık kurulu raporuna dayanılarak ikinci ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında tüm uzman hekimlerce reçete edilir.
 
 **oo) (Ek:RG-21/3/2018-30367) (106) Pleriksafor;**
 
@@ -5699,7 +5713,7 @@ b) Sadece G-CSF ile yeterli düzeyde kök hücre mobilizasyonu sağlanamayacağ�
 
 **uu) (Ek:RG-10/5/2018-30417 Mükerrer) (111) (Değişik:RG-16/6/2020-31157) (135) Ekulizumab yalnızca;**
 
-1) Atipik Hemolitik Üremik Sendrom (aHÜS) tedavisinde aşağıdaki (a), (b) ve (c) alt bentlerinde yer alan kriterleri birlikte sağlayan hastalarda tedaviye başlanılması ve üçüncü basamak sağlık kurumlarında en az bir nefroloji **(Ek ibare:RG-17/10/2025-33050) (137)** veya hematoloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 6 ay süreli sağlık kurulu raporuna istinaden nefroloji uzman hekimleri tarafından birer aylık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
+1) Atipik Hemolitik Üremik Sendrom (aHÜS) tedavisinde aşağıdaki (a), (b) ve (c) alt bentlerinde yer alan kriterleri birlikte sağlayan hastalarda tedaviye başlanılması ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında en az bir nefroloji **(Ek ibare:RG-17/10/2025-33050) (137)** veya hematoloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 6 ay süreli sağlık kurulu raporuna istinaden nefroloji uzman hekimleri tarafından birer aylık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 a) Plazma değişimi veya plazma infüzyonu öncesi ölçülmüş ADAMTS-13 aktivitesi ≥%5 olan (Plazma değişimi veya plazma infüzyonu uygulanmışsa bu işlemden 14 gün sonra trombosit sayısının>30.000/mm³ ve serum kreatinin düzeyinin >150 µmol/L olması durumunda ADAMTS-13 aktivitesi ≥%5 olarak kabul edilir.) ve tanı öncesi son 14 gün içinde kanlı diyare var ise E.Coli STEC (-) olan ve dissemine intravasküler koagülopati laboratuvar bulguları taşımayan Trombotik Mikroanjiyopati (TMA)’de,
 
@@ -5707,7 +5721,7 @@ b) Yaygın damar içi pıhtılaşma sendromu, ilaç etkisi, immün vb. nedenlerl
 
 c) Böbrek fonksiyon bozukluğu (serum kreatinin düzeyinin referans üst sınırından >%20 olması veya eGFR düzeyinin <60 ml/dk olması veya biyopsi ile gösterilmiş böbrek hasarı olması) veya nörolojik tutulum (epileptik atak/konfüzyon/parezi/pleji/koma vb.) veya kalp-damar sistemi tutulumu (miyokard enfarktüsü/pulmoner embolizm/diğer vasküler trombozlar) veya gastrointestinal tutulum (diyare/bulantı/kusma/karın ağrısı vb.) veya pulmoner tutulum (dispne/pulmoner hemoraji/pulmoner ödem vb.) veya göz tutulumunun (ağrı ve bulanık görüntü/retinal damar oklüzyonu/retinal hemoraji vb.) eşlik ettiği Trombotik Mikroanjiyopati (TMA)’de.
 
-2) Paroksismal Noktürnal Hemoglobinüri (PNH) tedavisinde aşağıdaki kriterlerden en az birini karşılayan hastalarda tedaviye başlanılması ve üçüncü basamak sağlık kurumlarında en az bir hematoloji uzman hekiminin yer aldığı en fazla 6 ay süreli aşağıdaki durumların belirtildiği sağlık kurulu raporuna istinaden hematoloji uzman hekimleri tarafından birer aylık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
+2) Paroksismal Noktürnal Hemoglobinüri (PNH) tedavisinde aşağıdaki kriterlerden en az birini karşılayan hastalarda tedaviye başlanılması ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında en az bir hematoloji uzman hekiminin yer aldığı en fazla 6 ay süreli aşağıdaki durumların belirtildiği sağlık kurulu raporuna istinaden hematoloji uzman hekimleri tarafından birer aylık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 a) Kemik iliği normoselüler veya hiperselüler iken granülosit klonunun akım sitometrik olarak (FLAER testi) %1’in üzerinde olduğu gösterilen ve LDH seviyesinin normalin 1,5 kat üstünde olduğu kronik hemoliz ve buna eşlik eden PNH bulgusu olan olgularda,
 
@@ -5723,7 +5737,7 @@ e) Tromboembolik olay, renal yetersizlik, pulmoner hipertansiyon vb. kanıtlanm�
 
 f) Kemik iliği normoselüler/hiperselüler iken granülosit klonunun akım sitometrik olarak %1’in üzerinde olduğu gösterilen gebelerde; gebelik döneminde ve post-partum dönemde en az üç ay süresince.
 
-3) **(Değişik:RG-5/8/2024-32623 Mükerrer) (110)** Jeneralize Miyastenia Gravis tedavisinde; aşağıda yer alan kriterleri birlikte sağlayan hastalarda tedaviye başlanılması ve üçüncü basamak sağlık kurumlarında 3 nöroloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 3 ay süreli sağlık kurulu raporuna istinaden nöroloji uzman hekimleri tarafından birer aylık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
+3) **(Değişik:RG-5/8/2024-32623 Mükerrer) (110)** Jeneralize Miyastenia Gravis tedavisinde; aşağıda yer alan kriterleri birlikte sağlayan hastalarda tedaviye başlanılması ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında 3 nöroloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 3 ay süreli sağlık kurulu raporuna istinaden nöroloji uzman hekimleri tarafından birer aylık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 a) Asetilkolin Reseptör (AChR) antikorları serolojik olarak pozitif,
 
@@ -5743,7 +5757,7 @@ c) Myasthenia Gravis Activities of Daily Living (MG-ADL) toplam skoru ≥ 6 olan
 
 8) **(Mülga:RG-11/8/2021-31565 Mükerrer) (144)**
 
-9) **(Ek:RG-11/8/2021-31565 Mükerrer) (144)** Yüksek hastalık aktivitesi gösteren, relapslarla seyreden Nöromiyelitis Optika Spektrum Bozukluğu (NMOSB) tedavisinde; aşağıda yer alan kriterleri birlikte sağlayan hastalarda tedaviye başlanılması ve üçüncü basamak sağlık kurumlarında 3 nöroloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 6 ay süreli sağlık kurulu raporuna istinaden nöroloji uzman hekimleri tarafından birer aylık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
+9) **(Ek:RG-11/8/2021-31565 Mükerrer) (144)** Yüksek hastalık aktivitesi gösteren, relapslarla seyreden Nöromiyelitis Optika Spektrum Bozukluğu (NMOSB) tedavisinde; aşağıda yer alan kriterleri birlikte sağlayan hastalarda tedaviye başlanılması ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında 3 nöroloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 6 ay süreli sağlık kurulu raporuna istinaden nöroloji uzman hekimleri tarafından birer aylık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 a) Aquaporin 4 (AQP4) antikoru pozitif,
 
@@ -5889,7 +5903,7 @@ b) Adjuvan aromataz inhibitörü tedavisi devam ederken (en az 12 ay almış olm
 
 **eee) (Ek:RG-9/5/2020-31122) (131) Midostaurin;**
 
-1) Üçüncü basamak sağlık kurumlarında düzenlenen en az bir hematoloji veya tıbbi onkoloji uzmanının yer aldığı en fazla 3 ay süreli sağlık kurulu raporuna istinaden hematoloji veya tıbbi onkoloji uzman hekimleri tarafından reçete edilmesi halinde aşağıda yer alan kriterler çerçevesinde bedelleri Kurumca karşılanır.
+1) Üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında düzenlenen en az bir hematoloji veya tıbbi onkoloji uzmanının yer aldığı en fazla 3 ay süreli sağlık kurulu raporuna istinaden hematoloji veya tıbbi onkoloji uzman hekimleri tarafından reçete edilmesi halinde aşağıda yer alan kriterler çerçevesinde bedelleri Kurumca karşılanır.
 
 a) FLT-3 mutasyonu pozitif akut miyeloblastik lösemi tanısı konulmuş olan ve yoğun kemoterapiye (standart doz 3+7 remisyon indüksiyonu ve yüksek doz ARA-C ile konsolidasyon tedavisi) uygun hastalarda remisyon indüksiyon tedavisi ve konsolidasyon tedavisi ile kombine olarak kullanılması halinde bedelleri Kurumca karşılanır.
 
@@ -5943,7 +5957,7 @@ c) İlk tanıdan itibaren rezistans gösteren ya da progresyon gösteren hastala
 
 yukarıdaki kriterlerden herhangi birinin bulunması durumunda kullanılması halinde,
 
-2) Üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen en az bir çocuk onkoloji veya çocuk hematoloji onkoloji uzmanının yer aldığı 6 ay süreli sağlık kurulu raporuna istinaden sadece çocuk hematoloji onkoloji ve/veya çocuk onkoloji uzman hekimi tarafından reçete edilmesi halinde,
+2) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen en az bir çocuk onkoloji veya çocuk hematoloji onkoloji uzmanının yer aldığı 6 ay süreli sağlık kurulu raporuna istinaden sadece çocuk hematoloji onkoloji ve/veya çocuk onkoloji uzman hekimi tarafından reçete edilmesi halinde,
 
 bedelleri Kurumca karşılanır.
 
@@ -5981,7 +5995,7 @@ d) HLA doku grubu uyumlu vericisi olanlarda.
 
 **kkk) Asparaginaseerwiniachrysanthemi kullanım ilkeleri (Ek:RG-25/8/2022-31934 Mükerrer) (94)**
 
-1) Çocuk ve erişkin Akut Lenfoblastik Lösemi (ALL) veya Non-HodginLenfoma tanısı konulan hastalarda L-asparaginase ve Pegaspargase kullanımına bağlı ciddi alerjik veya anafilaktik reaksiyon geliştiğinin raporda belirtilmesi durumunda, üçüncü basamak resmi sağlık hizmet sunucularında düzenlenen en az bir çocuk hematoloji, çocuk onkoloji veya hematoloji uzman hekimlerinin düzenleyeceği 1 yıl süreli sağlık kurulu raporuna istinaden bu hekimlerce ikinci veya üçüncü basamak resmi sağlık hizmet sunucularında reçete edilmesi halinde bedelleri kurumca karşılanır.
+1) Çocuk ve erişkin Akut Lenfoblastik Lösemi (ALL) veya Non-HodginLenfoma tanısı konulan hastalarda L-asparaginase ve Pegaspargase kullanımına bağlı ciddi alerjik veya anafilaktik reaksiyon geliştiğinin raporda belirtilmesi durumunda, **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen en az bir çocuk hematoloji, çocuk onkoloji veya hematoloji uzman hekimlerinin düzenleyeceği 1 yıl süreli sağlık kurulu raporuna istinaden bu hekimlerce **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında reçete edilmesi halinde bedelleri kurumca karşılanır.
 
 **lll) (Ek:RG-16/3/2023-32134 Mükerrer) (95) Nelarabin;** hastalığı en az iki kemoterapi rejimiyle tedaviye yanıt vermeyen veya tekrarlayan T hücreli akut lenfoblastik lösemi (T-ALL) ve T hücreli lenfoblastik lenfoma (T-LBL) hastalarının tedavisinde, erişkin hematoloji veya çocuk hematoloji veya çocuk hematoloji ve onkoloji uzman hekimlerinden en az birinin yer aldığı 6 ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimler tarafından reçete edilmesi halinde Kurumca bedelleri karşılanır.
 
@@ -6089,7 +6103,7 @@ d) Kemik iliği nakline uygun olmayan.
 
 2) Tedaviye başlandıktan 6 ay sonra yapılan yanıt değerlendirmesinde dalak boyutunda bir azalma yoksa veya konstitusyonel semptomlarda (ateş, gece terlemesi, kilo kaybı veya kaşıntı vb. semptomlarından herhangi biri) tedavinin başlangıcından beri bir iyileşme görülmemişse tedavi kesilir. 6. ayda yapılan yanıt değerlendirmesi, devamında düzenlenecek her 3 aylık raporda belirtilir.
 
-3) Üçüncü basamak resmi sağlık hizmeti sunucularında bu durumların belirtildiği en az bir hematoloji uzman hekiminin bulunduğu 3 ay süreli sağlık kurulu raporuna dayanılarak hematoloji uzman hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır.
+3) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında bu durumların belirtildiği en az bir hematoloji uzman hekiminin bulunduğu 3 ay süreli sağlık kurulu raporuna dayanılarak hematoloji uzman hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 **yyy) (Ek:RG-29/6/2026-33295) (154) Ravulizumab yalnızca;**
 
@@ -6173,7 +6187,7 @@ c) PNH hastalarında 6 aylık crovalimab kullanım süresi sonunda; klinik fayda
 
 cccc) **(Ek:RG-12/12/2026-33458)(160)** Rozanoliksizumab yalnızca;
 
-1) Vücut ağırlığı 35 kg ve üzeri olan jeneralize miyastenia gravis tanılı yetişkin hastaların tedavisinde aşağıda yer alan kriterleri birlikte sağlayan hastalarda tedaviye başlanılması ve üçüncü basamak resmi sağlık hizmeti sunucularında 3 nöroloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 3 ay süreli sağlık kurulu raporuna istinaden nöroloji uzman hekimleri tarafından standart tedaviye ek tedavi olarak en fazla 6 ’şar haftalık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır. Her düzenlenen reçetede hastanın güncel vücut ağırlığı belirtilmelidir.
+1) Vücut ağırlığı 35 kg ve üzeri olan jeneralize miyastenia gravis tanılı yetişkin hastaların tedavisinde aşağıda yer alan kriterleri birlikte sağlayan hastalarda tedaviye başlanılması ve üçüncü basamak **(Mülga ibare:RG-31/12/2026-33477)(162)** (…) sağlık hizmeti sunucularında 3 nöroloji uzman hekiminin yer aldığı ve aşağıdaki durumların belirtildiği en fazla 3 ay süreli sağlık kurulu raporuna istinaden nöroloji uzman hekimleri tarafından standart tedaviye ek tedavi olarak en fazla 6 ’şar haftalık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır. Her düzenlenen reçetede hastanın güncel vücut ağırlığı belirtilmelidir.
 
 a) Asetilkolin Reseptör (AChR) antikorları veya kas spesifik tirozin kinaz (MuSK) antikorları serolojik olarak pozitif,
 
@@ -6229,7 +6243,7 @@ ffff) **(Ek:RG-12/12/2026-33458)(160)** Selperkatinib;
 
 4) Bu durumların belirtildiği en az bir tıbbi onkoloji uzman hekiminin bulunduğu tedavi protokolünü de gösterir 6 ay süreli sağlık kurulu raporuna dayanılarak tıbbi onkoloji uzman hekimi tarafından reçete edilmesi halinde progresyona kadar bedelleri Kurumca karşılanır.
 
-(4) **(Değişik:RG-30/8/2014-29104) (21)** SUT’un 4.2.14.C maddesinde yer alan ilaçlardan jinekolojik malignite tedavisinde endikasyonu bulunanlar, ilgili maddelerinde tanımlı uzman hekimlerin yanı sıra yalnızca üçüncü basamak sağlık kurumlarında olmak üzere jinekolojik malignite tedavisinde ayrıca kadın hastalıkları ve doğum uzmanı hekiminin yer aldığı sağlık kurulu raporuna dayanılarak bu uzman hekimlerce de reçete edilebilir.
+(4) **(Değişik:RG-30/8/2014-29104) (21)** SUT’un 4.2.14.C maddesinde yer alan ilaçlardan jinekolojik malignite tedavisinde endikasyonu bulunanlar, ilgili maddelerinde tanımlı uzman hekimlerin yanı sıra yalnızca üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında olmak üzere jinekolojik malignite tedavisinde ayrıca kadın hastalıkları ve doğum uzmanı hekiminin yer aldığı sağlık kurulu raporuna dayanılarak bu uzman hekimlerce de reçete edilebilir.
 
 (5) **(Ek:RG-10/7/2025-32952) (134)** Bu fıkrada belirtilen etkin maddeleri içeren ilaçlar yalnızca aşağıdaki endikasyonlarda belirlenen koşullarda yatarak tedavide hastanelerce temin edilerek kullanılması ve en fazla üçer ay süreli tıbbi onkoloji uzman hekiminin yer aldığı tedavi protokolünü de gösterir sağlık kurulu raporuna dayanılarak tıbbi onkoloji uzman hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır (Raporda başka bir uzmanlık dalı gereken durumlar aşağıda ayrıca belirtilecektir.). Sağlık kurulu raporlarında, aşağıdaki maddelerde belirtilen özel durumlar ile teşhise esas teşkil eden radyoloji, patoloji veya sitoloji raporunun merkezi, tarihi ve numarası veya teşhise esas teşkil eden bilgiler, evre veya risk grubu, varsa daha önce uygulanan kanser tedavi planı yer almalıdır. Tedavinin devamı için düzenlenecek sağlık kurulu raporlarında hastalıkta progresyon olmadığı belirtilmelidir. Bu fıkrada yer alan ilaçların dozu belirtilmemiş ise Sağlık Bakanlığınca onaylı kısa ürün bilgisinde yer alan dozlarda kullanılmalıdır. Sağlık Uygulama Tebliği değişikliği ile tedavi basamaklarında değişiklik yapılması halinde tedavinin başlandığı tarihteki Sağlık Uygulama Tebliğinde yer alan başlangıç kriterleri geçerlidir.
 
@@ -6467,7 +6481,7 @@ iç hastalıkları, fiziksel tıp ve rehabilitasyon, romatoloji, ortopedi ve tra
 
 (7) Kalsitonin, ağrılı vertebral kırığı bulunan osteoporozlu hastalarda bu durumun, iç hastalıkları, fiziksel tıp ve rehabilitasyon, romatoloji, ortopedi ve travmatoloji, kadın hastalıkları ve doğum, endokrinoloji uzmanlarından en az birinin yer aldığı sağlık kurulu raporunda belirtilmesi halinde her ağrılı vertebral kırık durumunda en fazla 3 aylık tedavi dozu verilmesi koşulu ile bu uzman hekimlerce reçete edilebilir.
 
-(8) Kalsitonin, yalnızca **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında ; ağrılı vertebral kırığı bulunmayan osteoporozlu ve bifosfonatları tolere edemeyen veya yeterli yanıt alınamayan hastalarda, bu durumun iç hastalıkları, fiziksel tıp ve rehabilitasyon, ortopedi ve travmatoloji, romatoloji, kadın hastalıkları ve doğum, endokrinoloji uzmanlarından en az birinin yer aldığı sağlık kurulu raporunda belirtilmesi halinde, bu uzmanlarca reçete edilerek kullanılabilir.
+(8) Kalsitonin, yalnızca **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında ; ağrılı vertebral kırığı bulunmayan osteoporozlu ve bifosfonatları tolere edemeyen veya yeterli yanıt alınamayan hastalarda, bu durumun iç hastalıkları, fiziksel tıp ve rehabilitasyon, ortopedi ve travmatoloji, romatoloji, kadın hastalıkları ve doğum, endokrinoloji uzmanlarından en az birinin yer aldığı sağlık kurulu raporunda belirtilmesi halinde, bu uzmanlarca reçete edilerek kullanılabilir.
 
 (9) Aktif D vitaminleri (kalsitriol ve alfakalsidol) osteoporoz tedavisinde ödenmez. (EK-4/D Listesindeki düzenlemeler hariç)
 
@@ -6601,9 +6615,9 @@ a) Aşağıdaki kriterlerin tümünü karşılayan **(Ek ibare:RG-12/12/2026-334
 
 3) En az 6 aydır düzenli sistemik steroid altında kontrollü veya kontrolsüz astımı olması ve/veya yüksek doz inhaler kortikosteroid (>800 mcg/gün budesonid veya eşdeğeri **(Ek ibare:RG-21/4/2022-31816) (89)** , 6-11 yaş için >400 mcg/gün budesonid veya eşdeğeri ) ve inhaler uzun etkili beta iki agonist **(Değişik ibare:RG-30/12/2020-31350 2. Mükerrer) (136)** kombinasyonunu en az 1 (bir) yıldır kullanmakta olmasına rağmen kontrolsüz astımı olması (en az 3 gün sistemik kortikosteroid kullanımını gerektiren yılda en az 2 atağı olması).
 
-b) **(Değişik:RG-25/11/2025-33088) (140)** Üçüncü basamak resmi sağlık hizmeti sunucularında, en az bir alerji veya immünoloji ve alerji hastalıkları uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak göğüs hastalıkları, alerji veya immünoloji ve alerji hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır.
+b) **(Değişik:RG-25/11/2025-33088) (140)** **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında, en az bir alerji veya immünoloji ve alerji hastalıkları uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak göğüs hastalıkları, alerji veya immünoloji ve alerji hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır.
 
-c) **(Değişik:RG-25/11/2025-33088) (140)** İlk tedaviye yanıtın üçüncü basamak resmi sağlık hizmeti sunucularında 16 ncı haftada değerlendirilmesi ve tedaviye devamın uygun görülmesi halinde bu durumun belirtildiği en az bir alerji veya immünoloji ve alerji hastalıkları uzman hekiminin yer aldığı sağlık kurulu raporu ile göğüs hastalıkları, alerji veya immünoloji ve alerji hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır.
+c) **(Değişik:RG-25/11/2025-33088) (140)** İlk tedaviye yanıtın **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında 16 ncı haftada değerlendirilmesi ve tedaviye devamın uygun görülmesi halinde bu durumun belirtildiği en az bir alerji veya immünoloji ve alerji hastalıkları uzman hekiminin yer aldığı sağlık kurulu raporu ile göğüs hastalıkları, alerji veya immünoloji ve alerji hastalıkları uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 (4) **(Ek:RG-4/9/2019-30878 Mükerrer) (123)** Uzun etkili solunum yolu beta-agonistleri (LABA) ve inhale kortikosteroidler (İKS) gruplarında mono olarak yer alan ürünlerin tek başına veya birlikte reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
@@ -6697,7 +6711,7 @@ c) Sağlık raporunda hastanın kullandığı uzun etkili bronkodilatör ve/veya
 
 **4.2.27.A.1 -(Değişik başlık:RG-8/3/2025-32835) (123) Faktörler**
 
-(1) Hastanın tanısı, faktör düzeyi, **(Mülga ibare:RG-25/8/2022-31934 Mükerrer) (94)** inhibitör düzeyini belirten hematoloji uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak, hematoloji uzman hekiminin olmadığı hastanelerde ise üç iç hastalıkları ya da üç çocuk sağlığı ve hastalıkları uzman hekimi tarafından düzenlenecek 1 yıl süreli sağlık kurulu raporuna dayanılarak, hematoloji veya iç hastalıkları veya çocuk sağlığı ve hastalıkları uzman hekimi tarafından reçetelenir. Sağlık Bakanlığı mevzuatı kapsamında hastaya özel hemofili takip karnesine de yazılır. **(Ek cümle:RG-2/11/2024-32710) (115)** Faktör kullanımı için hastaya düzenlenecek ilk rapor üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenmelidir.
+(1) Hastanın tanısı, faktör düzeyi, **(Mülga ibare:RG-25/8/2022-31934 Mükerrer) (94)** inhibitör düzeyini belirten hematoloji uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak, hematoloji uzman hekiminin olmadığı hastanelerde ise üç iç hastalıkları ya da üç çocuk sağlığı ve hastalıkları uzman hekimi tarafından düzenlenecek 1 yıl süreli sağlık kurulu raporuna dayanılarak, hematoloji veya iç hastalıkları veya çocuk sağlığı ve hastalıkları uzman hekimi tarafından reçetelenir. Sağlık Bakanlığı mevzuatı kapsamında hastaya özel hemofili takip karnesine de yazılır. **(Ek cümle:RG-2/11/2024-32710) (115)** Faktör kullanımı için hastaya düzenlenecek ilk rapor **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenmelidir.
 
 a) Faktör düzeyi **(Değişik ibare:RG-7/10/2016-29850) (71)** % l' veya altında ve/veya ayda üçten fazla kanaması olan proflaksi hastalarında haftalık faktör kullanım miktarı 4500 üniteyi geçemez. Haftalık faktör kullanımının 4500 üniteyi geçmesi gerektiği durumlarda, bu duruma sebep olan gerekçelerin belirtileceği **(Değişik ibare:RG-25/3/2025-32852)** (125) 6 aya kadar süreli yeni rapor düzenlenir.
 
@@ -6705,7 +6719,7 @@ b) Hemofili hastalarında; akut kanama yaşanması ya da cerrahi girişim gerekm
 
 c) **(Ek:RG-29/8/2026-33355) (157)** Eftrenonakog alfa; Hemofili B (konjenital faktör IX eksikliği) profilaksi tedavisinde, 12 yaş altı hastalarda haftada bir 60 IU/kg, 12-18 yaş aralığındaki hastalarda ise haftada bir 50 IU/kg dozu aşmayacak şekilde kullanılması halinde bedeli Kurumca karşılanır. 18 yaş altı hastalarda akut kanama yaşanması ya da cerrahi girişim gerekmesi halinde bu fıkranın (b) bendi kapsamında bedeli Kurumca karşılanır.
 
-(2) Acil müracaatlarda, hastanın tam teşekküllü sağlık kurumlarına başvurması halinde hemofili takip karnesinin mevcut olmaması veya bu belge mevcut olmasına rağmen ilaçta doz arttırılmasını gerektirecek yeni bir endikasyonun gelişmesi halinde ilk mesai gününde raporun çıkarılması, reçete veya tabela üzerinde bu durumun hekimin el yazısı ile belirtilmesi koşuluyla hastanın tedavisi sağlanacaktır. Acil durumlarda hastaya en fazla bir günlük dozda ilaç reçete edilerek hematoloji uzman hekiminin bulunduğu hastaneye sevk edilecektir.
+(2) Acil müracaatlarda, hastanın tam teşekküllü sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularına başvurması halinde hemofili takip karnesinin mevcut olmaması veya bu belge mevcut olmasına rağmen ilaçta doz arttırılmasını gerektirecek yeni bir endikasyonun gelişmesi halinde ilk mesai gününde raporun çıkarılması, reçete veya tabela üzerinde bu durumun hekimin el yazısı ile belirtilmesi koşuluyla hastanın tedavisi sağlanacaktır. Acil durumlarda hastaya en fazla bir günlük dozda ilaç reçete edilerek hematoloji uzman hekiminin bulunduğu hastaneye sevk edilecektir.
 
 (3) **(Değişik:RG-2/11/2024-32710) (115)** Faktör VIIa;
 
@@ -6729,7 +6743,7 @@ a) Hafif orta şiddetteki kanamalarda, merkezi sinir sistemi kanamalarında, hay
 
 b) Proflaksi tedavisinde; Faktör VIII inhibitör titresi<5 BU (Bethesda Ünitesi) oluncaya kadar haftalık faktör kullanım miktarı 4500 üniteyi geçmemek kaydıyla hematoloji uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak hematoloji uzman hekimlerince, bu hekimlerin bulunmadığı hastanelerde bu durumun belirtilmesi koşuluyla iç hastalıkları ve/veya çocuk sağlığı ve hastalıkları uzman hekimleri tarafından reçete edilebilir. Faktör inhibitör titresi 5 BU’nun altında ise proflaksi tedavisi sonlandırılır. **(Ek cümle:RG-7/10/2016-29850) (71)** Düşük titreli yüksek yanıtlı hastalarda, bu durumun belirtildiği yeni bir rapor düzenlenerek 5BU’nun altında da proflaksi tedavisine devam edilebilir. Haftalık faktör kullanımının 4500 üniteyi geçmesi gerektiği durumlarda, bu duruma sebep olan gerekçelerin belirtileceği **(Değişik ibare:RG-25/3/2025-32852)** (125) 6 aya kadar süreli yeni rapor düzenlenir.
 
-(6) **(Ek:RG-9/9/2017-30175) (96)** İmmün tolerans tedavisi (İTT); sadece üçüncü basamak sağlık hizmeti sunucularında, üç hematoloji uzman hekiminin yer aldığı **(Değişik ibare:RG-25/3/2025-32852)** (125) 6 aya kadar süreli sağlık kurulu raporuna dayanılarak, sadece hematoloji uzman hekimlerince reçete edilebilir. İTT tedavisi açısından maksimum tedavi süresi 1 yıldır. Tedavi süresinin tamamlanması sonrasında hastanın İTT tedavisine vermiş olduğu yanıtın belirtildiği sağlık kurulu raporu da düzenlenecektir. Hastanın takip ve tedavi edildiği sağlık kurumlarında, hastalar adına dosyalar açılacak ve tüm bilgiler istendiğinde Kuruma ibraz edilmek üzere bu dosyada muhafaza edilecektir.
+(6) **(Ek:RG-9/9/2017-30175) (96)** İmmün tolerans tedavisi (İTT); sadece üçüncü basamak sağlık hizmeti sunucularında, üç hematoloji uzman hekiminin yer aldığı **(Değişik ibare:RG-25/3/2025-32852)** (125) 6 aya kadar süreli sağlık kurulu raporuna dayanılarak, sadece hematoloji uzman hekimlerince reçete edilebilir. İTT tedavisi açısından maksimum tedavi süresi 1 yıldır. Tedavi süresinin tamamlanması sonrasında hastanın İTT tedavisine vermiş olduğu yanıtın belirtildiği sağlık kurulu raporu da düzenlenecektir. Hastanın takip ve tedavi edildiği sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında, hastalar adına dosyalar açılacak ve tüm bilgiler istendiğinde Kuruma ibraz edilmek üzere bu dosyada muhafaza edilecektir.
 
 a) Tedaviye başlama kriterleri; 11 (on bir) yaşından gün almamış, faktör düzeyi %1 ve altında, inhibitör titresi de 10 BU (bethesda ünitesi) (10 değeri dahil) arasında olan HR titrajlı inhibitörlü hemofili-A tanılı hastalarda İTT’ ne başlanabilir. İTT için kötü yanıt kriterleri taşıyan hastalarda (inhibitör tanısı üzerinden 5 yıl geçmiş olması veya tepe inhibitör titresinin 200 BU/ml’nin üzerinde olması) İTT tedavisi Kurumca karşılanmaz (Bu kriterlerin raporda belirtilmesi gerekir.).
 
@@ -6767,7 +6781,7 @@ b) Konjenital faktör VIII eksikliği olan hemofili A hastaları daha önce emic
 
 (2) Marstacimabın 300 mg yükleme dozu sonrası haftada bir kez en fazla 150 mg dozda reçete edilmesi halinde bedeli Kurumca karşılanır.
 
-(3) Üçüncü basamak resmi sağlık hizmeti sunucularında en az bir hematoloji uzman hekiminin yer aldığı, hastanın tanısını, faktör düzeyini, inhibitör düzeyini belirten 3 ay süreli sağlık kurulu raporuna dayanılarak, hematoloji uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır. İlk 3 aylık tedavi en fazla birer aylık dozda olacak şekilde reçetelenir.
+(3) Üçüncü basamak **(Mülga ibare:RG-31/12/2026-33477)(162)** (…) sağlık hizmeti sunucularında en az bir hematoloji uzman hekiminin yer aldığı, hastanın tanısını, faktör düzeyini, inhibitör düzeyini belirten 3 ay süreli sağlık kurulu raporuna dayanılarak, hematoloji uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır. İlk 3 aylık tedavi en fazla birer aylık dozda olacak şekilde reçetelenir.
 
 **4.2.27.B - Anti Rh kullanım ilkeleri**
 
@@ -6787,7 +6801,7 @@ b) Konjenital faktör VIII eksikliği olan hemofili A hastaları daha önce emic
 
 (1) Human albümin preparatları, yalnızca yatarak tedavi gören hastalara, albümin düzeyi 2.5g/dl ve altında ise uzman hekimlerce reçete edilebilir. Laboratuvar sonuçları ve kullanılan miktar epikrizde belirtilir.
 
-(2) **(Değişik:RG-18/6/2016-29746) (52)** Yatarak tedavilerde Kurumla sözleşmeli resmi sağlık kurumunca temin edilememesi durumunda, günlük doz ve tedavi protokolünü ve kan albümin düzeyinin 2.5g/dl ve altında olduğunu gösterir uzman hekim raporuna dayanılarak en fazla 3 günlük dozda **(Mülga ibare:RG-4/9/2019-30878 Mükerrer) (123)** (…) Yatan/ Günübirlik Hasta” ibaresi ve başhekimlik onayı ile reçete düzenlenmesi kaydıyla karşılanır ve ödenen tutar ilgili sağlık kurumunun alacağından Tebliğin 4.1.2 numaralı maddesi kapsamında mahsup edilir.
+(2) **(Değişik:RG-18/6/2016-29746) (52)** Yatarak tedavilerde **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ve kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları, Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucuları ve devlet üniversitelerine ait üçüncü basamak sağlık hizmeti sunucuları tarafından temin edilememesi durumunda, günlük doz ve tedavi protokolünü ve kan albümin düzeyinin 2.5g/dl ve altında olduğunu gösterir uzman hekim raporuna dayanılarak en fazla 3 günlük dozda **(Mülga ibare:RG-4/9/2019-30878 Mükerrer) (123)** (…) Yatan/ Günübirlik Hasta” ibaresi ve başhekimlik onayı ile reçete düzenlenmesi kaydıyla karşılanır ve ödenen tutar ilgili sağlık kurumunun alacağından Tebliğin 4.1.2 numaralı maddesi kapsamında mahsup edilir.
 
 (3) **(Ek ibare:RG-16/6/2020-31157 Mükerrer) (134)** Kan albümin düzeyi ölçümleri Konjenital Nefrotik Sendrom tanılı bebeklerde 15 günde bir, Nefrotik Sendrom tanılı çocuk hastalarda haftada bir yapılır. Plazmaferezde veya karaciğer nakli yapılmış hastalarda kan albümin düzeyi şartı aranmaz.
 
@@ -7079,7 +7093,7 @@ b) Tedaviye cevabın yetersiz olduğunun belirlenmesi açısından;
 
 **4.2.33.E- Sistinozisli hastalarda korneal sistin kristal yataklarının tedavisinde kullanılan ilaçların kullanım ilkeleri (Ek:RG-16/3/2023-32134 Mükerrer) (95)**
 
-(1) **(Değişik:RG-19/10/2023-32344) (100)** Sisteamin hidroklorür (Merkaptamin hidroklorür) etkin maddesini içeren ilaçların, genetik tetkik ile 17. kromozomda CTNS gen mutasyonu saptanarak veya lökosit içi sistin ile sistinozis tanısı almış ve yarık lamba ile sistin kristallerinin görüldüğü yetişkinlerde ve 2 yaşından büyük çocuklarda, bu durumun belirtildiği üçüncü basamak sağlık kurumlarında en az biri göz hastalıkları uzman hekimi olmak kaydıyla, göz hastalıkları, çocuk nefroloji, çocuk metabolizma hastalıkları uzman hekimlerince düzenlenen bir yıl süreli sağlık kurulu raporuna istinaden bu hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır. İdame tedavide tedavi yanıtına ilişkin değerlendirme (korneal sistin kristallerinde azalma ve hastanın semptomatik olarak rahatlaması) her raporda belirtilir. Hastanın semptomatik olarak rahatlamaması veya fotofobi semptomlarının artması veya görme keskinliğinin düşmesi halinde tedavi sonlandırılır.
+(1) **(Değişik:RG-19/10/2023-32344) (100)** Sisteamin hidroklorür (Merkaptamin hidroklorür) etkin maddesini içeren ilaçların, genetik tetkik ile 17. kromozomda CTNS gen mutasyonu saptanarak veya lökosit içi sistin ile sistinozis tanısı almış ve yarık lamba ile sistin kristallerinin görüldüğü yetişkinlerde ve 2 yaşından büyük çocuklarda, bu durumun belirtildiği **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında en az biri göz hastalıkları uzman hekimi olmak kaydıyla, göz hastalıkları, çocuk nefroloji, çocuk metabolizma hastalıkları uzman hekimlerince düzenlenen bir yıl süreli sağlık kurulu raporuna istinaden bu hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır. İdame tedavide tedavi yanıtına ilişkin değerlendirme (korneal sistin kristallerinde azalma ve hastanın semptomatik olarak rahatlaması) her raporda belirtilir. Hastanın semptomatik olarak rahatlamaması veya fotofobi semptomlarının artması veya görme keskinliğinin düşmesi halinde tedavi sonlandırılır.
 
 **4.2.33.F- (Ek:RG-2/11/2024-32710) (115) Ranibizumabın prematüre retinopatisi tedavisinde kullanım ilkeleri**
 
@@ -7189,7 +7203,7 @@ b) Güncel Multipl Skleroz (MS) tanı kriterlerini karşılayan EDSS skoru 7 ve 
 
 (2) **(Değişik:RG-4/9/2019-30878 Mükerrer) (123)** Pregabalin etken maddeli ilaçların mono veya sabit doz kombinasyonlarının **(Mülga ibare:RG-5/8/2024-32623 Mükerrer) (110)** romatoloji, algoloji, deri ve zührevi hastalıkları, endokrinoloji ve metabolizma hastalıkları, nöroloji, fiziksel tıp ve rehabilitasyon, nefroloji, ortopedi ve travmatoloji, geriatri veya beyin cerrahisi uzman hekimlerinden en az birinin yer aldığı **(Değişik ibare:RG-9/5/2024-32541 Mükerrer) (106)** ikinci veya üçüncü basamak sağlık hizmeti sunucularında düzenlenen 6 ay süreli sağlık kurulu raporuna istinaden bu hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır. **(Ek cümle:RG-25/8/2022-31934 Mükerrer) (94)** Pregabalin ve gabapentin kombine olarak kullanılamaz.
 
-(3) Duloksetin; diyabetik periferal nöropatik ağrı tedavisinde; endokrinoloji ve metabolizma hastalıkları uzman hekimleri tarafından veya üçüncü basamak sağlık kurumlarında nöroloji uzman hekimleri tarafından reçete edilir. Bu basamaklarda ve bu uzman hekimler tarafından düzenlenen uzman hekim raporuna dayanılarak da tüm hekimlerce reçete edilebilir.
+(3) Duloksetin; diyabetik periferal nöropatik ağrı tedavisinde; endokrinoloji ve metabolizma hastalıkları uzman hekimleri tarafından veya üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında nöroloji uzman hekimleri tarafından reçete edilir. Bu basamaklarda ve bu uzman hekimler tarafından düzenlenen uzman hekim raporuna dayanılarak da tüm hekimlerce reçete edilebilir.
 
 (4) Alfa lipoik asit (kombinasyonları dahil);
 
@@ -7203,13 +7217,13 @@ b) **(Mülga:RG-12/12/2026-33458)(160)**
 
 (1) Prospektüsünde kronik kas iskelet ağrısı ve/veya fibromiyalji endikasyonu olan ilaçlar; romatoloji, ortopedi, fizik tedavi ve rehabilitasyon ve algoloji uzmanları tarafından veya bu hekimlerden birinin düzenlediği uzman hekim raporuna dayanılarak yine bu hekimlerce reçete edilebilir.
 
-(2) **(Ek:RG-4/9/2019-30878 Mükerrer) (123)** Pregabalin etken maddeli ilaçların mono veya sabit doz kombinasyonlarının, **(Ek ibare:RG-2/11/2024-32710) (115)** ikinci veya üçüncü basamak sağlık kurumlarında düzenlenen romatoloji, ortopedi ve travmatoloji, fizik tedavi ve rehabilitasyon **(Ek ibare:RG-2/11/2024-32710) (115)** , nöroloji veya algoloji uzman hekimlerinden en az birinin yer aldığı en fazla **(Değişik ibare:RG-2/11/2024-32710) (115)** 6 ay süreli sağlık kurulu raporuna istinaden bu hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
+(2) **(Ek:RG-4/9/2019-30878 Mükerrer) (123)** Pregabalin etken maddeli ilaçların mono veya sabit doz kombinasyonlarının, **(Ek ibare:RG-2/11/2024-32710) (115)** ikinci veya üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında düzenlenen romatoloji, ortopedi ve travmatoloji, fizik tedavi ve rehabilitasyon **(Ek ibare:RG-2/11/2024-32710) (115)** , nöroloji veya algoloji uzman hekimlerinden en az birinin yer aldığı en fazla **(Değişik ibare:RG-2/11/2024-32710) (115)** 6 ay süreli sağlık kurulu raporuna istinaden bu hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 **4.2.36 - Parkinson tedavisinde ilaç kullanım ilkeleri**
 
 (1) Apomorfin , kabergolin, entakapon ve kombinasyonları, rasajilin, pergolid mezilat, pramipexol hidroklorür , bornaprin hidroklorür ve ropinirol etken maddelerini içeren ilaçlar; nöroloji **(Ek ibare:RG-7/10/2016-29850) (71)** veya geriatri uzmanı tarafından veya bu uzman hekimin düzenlediği uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilir.
 
-(2) Tolkapon; entakaponun etkisiz kaldığı veya direnç geliştiği vakalarda; **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında , bu durumun belirtildiği nöroloji **(Ek ibare:RG-7/10/2016-29850) (71)** veya geriatri uzman hekimi tarafından düzenlenecek uzman hekim raporuna dayanılarak nöroloji ve iç hastalıkları uzman hekimleri tarafından en fazla 1 aylık ilaç miktarında reçete edilir.
+(2) Tolkapon; entakaponun etkisiz kaldığı veya direnç geliştiği vakalarda; **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında , bu durumun belirtildiği nöroloji **(Ek ibare:RG-7/10/2016-29850) (71)** veya geriatri uzman hekimi tarafından düzenlenecek uzman hekim raporuna dayanılarak nöroloji ve iç hastalıkları uzman hekimleri tarafından en fazla 1 aylık ilaç miktarında reçete edilir.
 
 (3) Amantadin sülfat; parkinson hastalığının tedavisi ile ilaçlara bağlı oluşmuş ekstrapiramidal reaksiyonların tedavisinde (tremor, rijidite, hipo veya akinezi), nöroloji **(Ek ibare:RG-7/10/2016-29850) (71)** veya geriatri uzmanı tarafından veya bu uzman hekimin düzenlediği uzman hekim raporuna dayanılarak tüm hekimlerce reçete edilir.
 
@@ -7221,7 +7235,7 @@ b) **(Mülga:RG-12/12/2026-33458)(160)**
 
 **4.2.37.A - Pegvisomant**
 
-(1) Cerrahi ve/veya radyasyon terapisine rağmen veya genel durumu operasyon ve/veya radyasyon terapisine uygun olmayan aktif akromegalisi olan ve en az 12 aylık süre ile ve tam dozda uzun etkili somatostatin analogları ile tedaviye rağmen IGF-1 düzeyleri yaşa göre belirlenen normal değerlerin üstünde kalan hastalarda kullanılabilir. Bu hastalar için **(Değişik ibare:RG-25/3/2025-32852)** (125) üçüncü basamak resmi sağlık hizmeti sunucularında içinde en az bir endokrinoloji ve metabolizma uzmanının yer aldığı sağlık kurulu raporu düzenlenecektir.
+(1) Cerrahi ve/veya radyasyon terapisine rağmen veya genel durumu operasyon ve/veya radyasyon terapisine uygun olmayan aktif akromegalisi olan ve en az 12 aylık süre ile ve tam dozda uzun etkili somatostatin analogları ile tedaviye rağmen IGF-1 düzeyleri yaşa göre belirlenen normal değerlerin üstünde kalan hastalarda kullanılabilir. Bu hastalar için **(Değişik ibare:RG-25/3/2025-32852)** (125) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında içinde en az bir endokrinoloji ve metabolizma uzmanının yer aldığı sağlık kurulu raporu düzenlenecektir.
 
 (2) Tedavinin başlangıcında; IGF-1 kontrolü yapılarak ve en düşük dozdan başlanarak iki ay süre ile geçerli sağlık kurulu raporu düzenlenecek, bu sürenin sonunda yine IGF-1 kontrolü yapılarak iki kez ikişer aylık iki rapor daha düzenlenebilecek ve bu şekilde başlangıç tedavi süresi toplam 6 ayı aşmayacaktır.
 
@@ -7269,7 +7283,7 @@ c) Bu fıkradaki kriterlere uyan hastalara başlangıç dozu rapor şartı aranm
 
 (1) Kseroderma pigmentosum **(Ek ibare:RG-8/2/2022-31744 Mükerrer) (87)** ve albinizm (okülokütanöz) tedavisinde kullanılan güneşten koruyucu kremlerin bedelleri aylık **(Değişik ibare:RG-8/4/2026-33218) (151)** 249,48 (iki yüz kırk dokuz virgül kırk sekiz) TL’yi geçmemek kaydıyla sağlık kurulu raporu, reçete ve faturaya dayanılarak sağlık sosyal güvenlik merkezleri tarafından şahıs bazında ödenir.
 
-(2) Bu kremler, üçüncü basamak sağlık kurumlarında düzenlenen en az bir cilt hastalıkları uzman hekiminin bulunduğu sağlık kurulu raporuna dayanılarak, tüm sağlık kurum/kuruluşlarında cilt hastalıkları uzman hekimlerince en fazla üç aylık dozda reçete edilebilir.
+(2) Bu kremler, üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında düzenlenen en az bir cilt hastalıkları uzman hekiminin bulunduğu sağlık kurulu raporuna dayanılarak, tüm sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında cilt hastalıkları uzman hekimlerince en fazla üç aylık dozda reçete edilebilir.
 
 (3) Bu kremler, UVA ve UVB ışınlarının her ikisini de etkin şekilde bloke eden, SPF en az 30 olan, fiziksel (çinko oksit veya titanyum dioksit içeren) ve/veya kombine filtre içeren özelliklerde olmalıdır.
 
@@ -7371,7 +7385,7 @@ b) IVF tedavisi için düzenlenen sağlık kurulu raporunda belirtilen ilaçlar,
 
 a) Kalsiyum kanal blokerleri ve intravenöz iloprost ile en az 3 ay süreyle tedavi görmüş ve yanıt alınamamış ve en az biri 2 mm’den fazla çapı ve görünebilir derinliği olan ağrılı kardinal ülser olmak üzere multiple (≥4 adet) dijital ülseri olan hastalarda tedaviye başlanır. **(Ek cümle:RG-25/11/2025-33088) (140)** Bosentan etkin maddesini 32 mg dozunda içeren ilaçlar ise bu durumları karşılayan ve yutma güçlüğü çeken (yoğun bakımda tedavi gören veya entübe veya ağızdan beslenemeyen veya nazogastrik beslenme zorunluluğu olan) erişkin hastalarda raporda belirtilmesi koşulu ile reçetelenmesi halinde bedeli Kurumca karşılanır.
 
-b) Bu hususların belirtildiği, üçüncü basamak sağlık kurumlarında en az bir romatoloji uzman hekiminin bulunduğu 6 ay süreli sağlık kurulu raporuna dayanılarak yine bu sağlık kurumlarında romatoloji uzman hekimlerince reçetelenir.
+b) Bu hususların belirtildiği, üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında en az bir romatoloji uzman hekiminin bulunduğu 6 ay süreli sağlık kurulu raporuna dayanılarak yine bu sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında romatoloji uzman hekimlerince reçetelenir.
 
 c) **(Mülga:RG-16/6/2020-31157 Mükerrer) (134)**
 
@@ -7383,7 +7397,7 @@ c) **(Mülga:RG-16/6/2020-31157 Mükerrer) (134)**
 
 **4.2.46.A. (Ek başlık:RG-25/9/2024-32673) (114) Idiyopatik Pulmoner Fibrozis (IPF) tedavisinde ilaç kullanım ilkeleri;**
 
-(1) Pirfenidon **(Ek ibare:RG-9/9/2017-30175) (96)** ve Nintedanib etken maddesini içeren ilaçlar; üçüncü basamak sağlık kurumlarında en az üç göğüs hastalıkları uzman hekiminin bulunduğu **(Değişik ibare:RG-10/5/2018-30417 Mükerrer) (110)** 1 yıl süreli sağlık kurulu raporuna dayanılarak tüm göğüs hastalıkları uzman hekimlerince reçetelenir.
+(1) Pirfenidon **(Ek ibare:RG-9/9/2017-30175) (96)** ve Nintedanib etken maddesini içeren ilaçlar; üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında en az üç göğüs hastalıkları uzman hekiminin bulunduğu **(Değişik ibare:RG-10/5/2018-30417 Mükerrer) (110)** 1 yıl süreli sağlık kurulu raporuna dayanılarak tüm göğüs hastalıkları uzman hekimlerince reçetelenir.
 
 (2) **(Ek:RG-9/9/2017-30175) (96) (Değişik:RG-10/5/2018-30417 Mükerrer) (110)** Karbonmonoksit difüzyon kapasitesi (DLCO) ≥%30, Forced Vital Kapasitesi (FVC) ≥%50 **(Değişik ibare:RG-30/12/2020-31350 2. Mükerrer) (136)** iken akciğer biyopsisi ve/veya toraks yüksek çözünürlüklü bilgisayarlı tomografi (HRCT) ile IPF tanısı konmuş ve bununla birlikte bağ dokusu belirteçleri açısından değerlendirilmiş hastalarda antifibrotik tedavi başlanır. Sağlık kurulu raporunda **(Ek ibare:RG-30/12/2020-31350 2. Mükerrer) (136)** DLCO ve FVC değerlerinin yanı sıra ;
 
@@ -7431,7 +7445,7 @@ v. yeni gelişen veya artan bal peteği görünümü,
 
 vi. volüm kaybında artış.
 
-(2) Bu durumların belirtildiği üçüncü basamak sağlık kurumlarında göğüs hastalıkları hekimlerince 1 yıl süreli sağlık kurulu raporuna dayanılarak göğüs hastalıkları uzman hekimlerince reçetelenmesi halinde Kurumca bedeli karşılanır. Sağlık kurulu raporunda DLCO, FVC değerlerinin tarihi ile HRCT görüntüleme raporunun tarihi belirtilmesi gerekmektedir.
+(2) Bu durumların belirtildiği üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında göğüs hastalıkları hekimlerince 1 yıl süreli sağlık kurulu raporuna dayanılarak göğüs hastalıkları uzman hekimlerince reçetelenmesi halinde Kurumca bedeli karşılanır. Sağlık kurulu raporunda DLCO, FVC değerlerinin tarihi ile HRCT görüntüleme raporunun tarihi belirtilmesi gerekmektedir.
 
 (3) Hastalar her 12 ayda bir yeniden değerlendirilmelidir. Bu değerlendirmelerde;
 
@@ -7443,7 +7457,7 @@ b) Tedavinin devamı için düzenlenen raporlarda ilaç başlama kriterleri aran
 
 (1) Karbonmonoksit difüzyon kapasitesi (DLCO) ≥%30, Forced Vital Kapasitesi (FVC) ≥%50 ve toraks yüksek çözünürlüklü bilgisayarlı tomografi (HRCT) ile %10’dan fazla fibrozis alanı varlığı gösteren sistemik skleroza bağlı interstisyel akciğer hastalarında nintedanib ile tedaviye başlanması halinde bedeli Kurumca karşılanır.
 
-(2) Bu durumların belirtildiği üçüncü basamak sağlık kurumlarında en az bir romatoloji uzman hekimi ve en az bir göğüs hastalıkları uzman hekiminin yer aldığı 1 yıl süreli sağlık kurulu raporuna dayanılarak göğüs hastalıkları, romatoloji veya iç hastalıkları uzman hekimlerince reçetelenir. Sağlık kurulu raporunda DLCO, FVC değerlerinin tarihi ile HRCT görüntüleme raporunun tarihi belirtilmesi gerekmektedir.
+(2) Bu durumların belirtildiği üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında en az bir romatoloji uzman hekimi ve en az bir göğüs hastalıkları uzman hekiminin yer aldığı 1 yıl süreli sağlık kurulu raporuna dayanılarak göğüs hastalıkları, romatoloji veya iç hastalıkları uzman hekimlerince reçetelenir. Sağlık kurulu raporunda DLCO, FVC değerlerinin tarihi ile HRCT görüntüleme raporunun tarihi belirtilmesi gerekmektedir.
 
 (3) Hastalar her 12 ayda bir yeniden değerlendirilmelidir. Bu değerlendirmelerde;
 
@@ -7461,11 +7475,11 @@ a) En az 6 ay düzenli diyet eşliğinde metformin veya glitazon içeren tedavi 
 
 b) En az 6 ay düzenli fibrat grubu ilaçlar ile trigliserid düşürücü tedaviye rağmen Trigliserid > 300 mg/dl olması,
 
-kriterlerinden en az birinin sağlandığı vakalarda; üçüncü basamak resmi sağlık hizmeti sunucularında, çocuk endokrinoloji ve/veya çocuk metabolizma ve/veya çocuk endokrinoloji ve metabolizma ve/veya erişkin endokrinoloji ve metabolizma uzmanlarınca düzenlenecek 6 ay süreli sağlık kurulu raporu ile yine üçüncü basamak resmi sağlık hizmeti sunucularında bu uzmanlık dallarınca reçetelenerek tedaviye başlanır.
+kriterlerinden en az birinin sağlandığı vakalarda; **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında, çocuk endokrinoloji ve/veya çocuk metabolizma ve/veya çocuk endokrinoloji ve metabolizma ve/veya erişkin endokrinoloji ve metabolizma uzmanlarınca düzenlenecek 6 ay süreli sağlık kurulu raporu ile yine **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında bu uzmanlık dallarınca reçetelenerek tedaviye başlanır.
 
 (2) Konjenital leptin eksikliği tanısında;
 
-Erken başlangıçlı (1 yaştan önce) morbid obezitesi olan (2 yaşın altında boya göre vücut ağırlığı > %140, 2 yaş ve üzerinde Vücut Kitle İndeksi Standart Deviasyon Skoru > 3SDS olan) Leptin düzeyinin biyokimyasal olarak <2 ng/ml olduğu veya moleküler genetik tetkik ile Leptin geninde homozigot mutasyonun gösterildiği vakalarda; üçüncü basamak resmi sağlık hizmeti sunucularında çocuk endokrinoloji ve/veya çocuk metabolizma ve/veya çocuk endokrinoloji ve metabolizma ve/veya erişkin endokrinoloji ve metabolizma uzmanlarınca düzenlenecek 6 ay süreli sağlık kurulu raporu ile yine üçüncü basamak resmi sağlık hizmeti sunucularında bu uzmanlık dallarınca reçetelenerek tedaviye başlanır.
+Erken başlangıçlı (1 yaştan önce) morbid obezitesi olan (2 yaşın altında boya göre vücut ağırlığı > %140, 2 yaş ve üzerinde Vücut Kitle İndeksi Standart Deviasyon Skoru > 3SDS olan) Leptin düzeyinin biyokimyasal olarak <2 ng/ml olduğu veya moleküler genetik tetkik ile Leptin geninde homozigot mutasyonun gösterildiği vakalarda; **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında çocuk endokrinoloji ve/veya çocuk metabolizma ve/veya çocuk endokrinoloji ve metabolizma ve/veya erişkin endokrinoloji ve metabolizma uzmanlarınca düzenlenecek 6 ay süreli sağlık kurulu raporu ile yine **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında bu uzmanlık dallarınca reçetelenerek tedaviye başlanır.
 
 (3) Jeneralize lipodistrofi tanısında tedavinin devam kriterleri;
 
@@ -7475,11 +7489,11 @@ a) Başlangıç HbA1c düzeyinde en az 1,5 (%) düşüş olması ve bu düzeyin 
 
 b) Başlangıç trigliserid düzeyinde en az %30 oranında düşüş olması ve bu düzeyin 6 aydan sonra da korunmaya devam edilmesi,
 
-kriterlerinden en az birinin sağlandığı vakalarda üçüncü basamak resmi sağlık hizmeti sunucularında, çocuk endokrinoloji ve/veya çocuk metabolizma ve/veya çocuk endokrinoloji ve metabolizma ve/veya erişkin endokrinoloji ve metabolizma uzmanlarınca düzenlenecek 6 ay süreli sağlık kurulu raporu ile yine üçüncü basamak resmi sağlık hizmeti sunucularında bu uzmanlık dallarınca reçetelenerek tedaviye devam edilir.
+kriterlerinden en az birinin sağlandığı vakalarda **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında, çocuk endokrinoloji ve/veya çocuk metabolizma ve/veya çocuk endokrinoloji ve metabolizma ve/veya erişkin endokrinoloji ve metabolizma uzmanlarınca düzenlenecek 6 ay süreli sağlık kurulu raporu ile yine **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında bu uzmanlık dallarınca reçetelenerek tedaviye devam edilir.
 
 **4.2.48 - Kolik asit kullanım ilkeleri ; (Değişik:RG-25/8/2022-31934 Mükerrer) (94)**
 
-(1) Kalıtsal safra asit metabolizması bozuklukları veya Zellweger spektrum bozukluğu tanılı hastalarda; üçüncü basamak resmi sağlık hizmet sunucularında çocuk endokrinoloji, çocuk endokrinolojisi ve metabolizma hastalıkları, çocuk metabolizma hastalıkları, erişkin endokrinoloji ve metabolizma hastalıkları, çocuk ve erişkin gastroenteroloji uzman hekimlerinden en az ikisinin yer aldığı 6 ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimlerce reçetelenir. Mevcut enzim eksikliğinin genetik olarak doğrulandığı test sonucunun raporda belirtilmesi gerekmektedir.
+(1) Kalıtsal safra asit metabolizması bozuklukları veya Zellweger spektrum bozukluğu tanılı hastalarda; **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında çocuk endokrinoloji, çocuk endokrinolojisi ve metabolizma hastalıkları, çocuk metabolizma hastalıkları, erişkin endokrinoloji ve metabolizma hastalıkları, çocuk ve erişkin gastroenteroloji uzman hekimlerinden en az ikisinin yer aldığı 6 ay süreli sağlık kurulu raporuna dayanılarak bu uzman hekimlerce reçetelenir. Mevcut enzim eksikliğinin genetik olarak doğrulandığı test sonucunun raporda belirtilmesi gerekmektedir.
 
 **4.2.49 – (Başlığı ile Birlikte Değişik:RG-26/4/2025-32882) (128) Spinal Musküler Atrofi hastalığında nusinersen sodium ve risdiplam kullanım ilkeleri**
 
@@ -7561,11 +7575,11 @@ b) Hipoksik iskemik ensefalopati tanısı almamış olmalı ve hipoksik doğuma 
 
 **4.2.49.C– Spinal Musküler Atrofi hastalığında nusinersen sodium ve risdiplam genel kullanım ilkeleri (Değişik:RG-26/4/2025-32882) (128)**
 
-(1) Nusinersen tedavisi; Ulusal Yenidoğan SMA Tarama Programından gelen hastalar ile SMA Tip-1 hastalarında çocuk nöroloji uzman hekiminin yer aldığı sağlık kurulu raporuna istinaden, SMA Tip-2 ve SMA Tip-3 hastalarında en az birisi çocuk nöroloji/nöroloji uzmanı olmak üzere ortopedi ve travmatoloji veya beyin ve sinir cerrahisi uzman hekiminin yer aldığı sağlık kurulu raporuna istinaden reçetelenir. İlk 4 uygulama için 3 ay süreli, sonraki uygulamalar için 4 ay süreli Kurumca belirlenen üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen sağlık kurulu raporuna istinaden Kurumca belirlenen üçüncü basamak resmi sağlık hizmeti sunucularında çocuk nöroloji veya nöroloji uzman hekimi tarafından her bir uygulama için ayrı ayrı reçete edilmesi halinde bedeli Kurumca karşılanır. İlaç kullanımı için belirlenen koşulların raporda belirtilmesi gereklidir.
+(1) Nusinersen tedavisi; Ulusal Yenidoğan SMA Tarama Programından gelen hastalar ile SMA Tip-1 hastalarında çocuk nöroloji uzman hekiminin yer aldığı sağlık kurulu raporuna istinaden, SMA Tip-2 ve SMA Tip-3 hastalarında en az birisi çocuk nöroloji/nöroloji uzmanı olmak üzere ortopedi ve travmatoloji veya beyin ve sinir cerrahisi uzman hekiminin yer aldığı sağlık kurulu raporuna istinaden reçetelenir. İlk 4 uygulama için 3 ay süreli, sonraki uygulamalar için 4 ay süreli Kurumca belirlenen **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen sağlık kurulu raporuna istinaden Kurumca belirlenen **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında çocuk nöroloji veya nöroloji uzman hekimi tarafından her bir uygulama için ayrı ayrı reçete edilmesi halinde bedeli Kurumca karşılanır. İlaç kullanımı için belirlenen koşulların raporda belirtilmesi gereklidir.
 
-(2) Risdiplam tedavisi çocuk nöroloji/nöroloji uzman hekiminin yer aldığı; Ulusal Yenidoğan SMA Tarama Programından gelen hastalar ile SMA Tip-1 hastalarında en fazla 3 ay süreli, SMA Tip-2 ve SMA Tip-3 hastalarında en fazla 6 ay süreli Kurumca belirlenen üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen sağlık kurulu raporuna istinaden Kurumca belirlenen üçüncü basamak resmi sağlık hizmeti sunucularında çocuk nöroloji veya nöroloji uzman hekimi tarafından reçete edilmesi halinde bedeli Kurumca karşılanır. Reçetelerde hastanın kilosu belirtilmelidir. İlaç kullanımı için belirlenen koşulların raporda belirtilmesi gereklidir. Reçeteler en fazla 2 aylık dozda olmalıdır.
+(2) Risdiplam tedavisi çocuk nöroloji/nöroloji uzman hekiminin yer aldığı; Ulusal Yenidoğan SMA Tarama Programından gelen hastalar ile SMA Tip-1 hastalarında en fazla 3 ay süreli, SMA Tip-2 ve SMA Tip-3 hastalarında en fazla 6 ay süreli Kurumca belirlenen **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen sağlık kurulu raporuna istinaden Kurumca belirlenen **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında çocuk nöroloji veya nöroloji uzman hekimi tarafından reçete edilmesi halinde bedeli Kurumca karşılanır. Reçetelerde hastanın kilosu belirtilmelidir. İlaç kullanımı için belirlenen koşulların raporda belirtilmesi gereklidir. Reçeteler en fazla 2 aylık dozda olmalıdır.
 
-(3) Nusinersen sodium ve risdiplam etkin maddeli ilaçların; tescili yapılmış yenidoğan ve çocuk yoğun bakım servisi bulunan, bünyesinde çocuk nörolojisi uzmanının da yer aldığı, beslenme ve diyetetik ile fizik tedavi ve rehabilitasyon hizmetlerinin multidisipliner bir yaklaşımla sunulabileceği Kurumca belirlenen üçüncü basamak resmi sağlık hizmeti sunucularında kullanılması halinde bedeli Kurumca karşılanır.
+(3) Nusinersen sodium ve risdiplam etkin maddeli ilaçların; tescili yapılmış yenidoğan ve çocuk yoğun bakım servisi bulunan, bünyesinde çocuk nörolojisi uzmanının da yer aldığı, beslenme ve diyetetik ile fizik tedavi ve rehabilitasyon hizmetlerinin multidisipliner bir yaklaşımla sunulabileceği Kurumca belirlenen **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında kullanılması halinde bedeli Kurumca karşılanır.
 
 (4) Gen temelli tedavilerin tümü [gen replasman tedavisi ve <i>SMN2</i> modifiye eden tedaviler (nusinersen, risdiplam)] birlikte kullanılmamalıdır. **(Ek cümle:RG-29/6/2026-33295) (154)** Gen replasman tedavisinin tek seferlik uygulama olması nedeniyle, bu tedavi sonrasında nusinersen veya risdiplam kullanılması halinde bedelleri Kurumca karşılanmaz.
 
@@ -7575,13 +7589,13 @@ b) Hipoksik iskemik ensefalopati tanısı almamış olmalı ve hipoksik doğuma 
 
 **4.2.50. Chenodeoxycholic Acid kullanım ilkeleri; (Ek:RG-4/2/2018-30322) (102)**
 
-(1) **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** Yalnızca, Cerebrotendinous Xanthomatosis hastalığının tedavisinde “CYP27A1 genindeki mutasyonun belgelendirilmesi ve **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** üçüncü basamak resmi sağlık hizmeti sunucusunda en az bir çocuk metabolizma veya çocuk endokrinoloji ve metabolizma hastalıkları uzman hekiminin yer aldığı **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** 1 yıl süreli sağlık kurulu raporuna dayanılarak, çocuk metabolizma, çocuk endokrinoloji ve metabolizma veya çocuk/erişkin nöroloji uzman hekimleri tarafından reçete edilmesi halinde bedeli ödenir.
+(1) **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** Yalnızca, Cerebrotendinous Xanthomatosis hastalığının tedavisinde “CYP27A1 genindeki mutasyonun belgelendirilmesi ve **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında en az bir çocuk metabolizma veya çocuk endokrinoloji ve metabolizma hastalıkları uzman hekiminin yer aldığı **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** 1 yıl süreli sağlık kurulu raporuna dayanılarak, çocuk metabolizma, çocuk endokrinoloji ve metabolizma veya çocuk/erişkin nöroloji uzman hekimleri tarafından reçete edilmesi halinde bedeli ödenir.
 
 **4.2.51- Droksidopa kullanım ilkeleri; (Ek:RG-28/12/2018-30639 Mükerrer) (110)**
 
 (1) Enzim düzeyi ölçülmek suretiyle ve/veya moleküler tetkik ile dopamin beta hidroksilaz eksikliğinin tespit edildiği ve diğer tedavi seçeneklerine yanıt alınamayan semptomatik nörojenik ortostatik hipotansiyon hastalığının tedavisinde kullanılması halinde bedelleri Kurumca karşılanır.
 
-(2) Üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmet sunucularında düzenlenen metabolizma hastalıkları, endokrinoloji ve kardiyoloji uzmanının yer aldığı sağlık kurulu raporuna dayanılarak, metabolizma hastalıkları, endokrinoloji ve kardiyoloji uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
+(2) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen metabolizma hastalıkları, endokrinoloji ve kardiyoloji uzmanının yer aldığı sağlık kurulu raporuna dayanılarak, metabolizma hastalıkları, endokrinoloji ve kardiyoloji uzman hekimleri tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 **4.2.52- Febuksostat kullanım ilkeleri; (Ek:RG-28/12/2018-30639 Mükerrer) (110)**
 
@@ -7605,13 +7619,13 @@ b) **(Değişik:RG-29/6/2026-33295) (154)** Hematoloji veya onkoloji uzman hekim
 
 (1) ≥12 yaş ve ≥30 kg ağırlığında olan adolesanlarda ve yetişkinlerde;
 
-a) “Leishmania donovani”nin neden olduğu visseral leishmaniasis tanısı almış hastaların tedavisinde; amphoterisin B tedavisine yanıtsızlık ya da ciddi yan etki nedeniyle amphoterisin B tedavisinin kontrendike olduğu durumlarda veya HIV pozitif hastalarda amphoterisin B ile kombine olarak üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmet sunucularında , enfeksiyon hastalıkları ve klinik mikrobiyoloji veya çocuk enfeksiyon hastalıkları uzman hekimince düzenlenen sağlık raporuna istinaden enfeksiyon hastalıkları ve klinik mikrobiyoloji veya çocuk enfeksiyon hastalıkları uzman hekimi tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
+a) “Leishmania donovani”nin neden olduğu visseral leishmaniasis tanısı almış hastaların tedavisinde; amphoterisin B tedavisine yanıtsızlık ya da ciddi yan etki nedeniyle amphoterisin B tedavisinin kontrendike olduğu durumlarda veya HIV pozitif hastalarda amphoterisin B ile kombine olarak **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında , enfeksiyon hastalıkları ve klinik mikrobiyoloji veya çocuk enfeksiyon hastalıkları uzman hekimince düzenlenen sağlık raporuna istinaden enfeksiyon hastalıkları ve klinik mikrobiyoloji veya çocuk enfeksiyon hastalıkları uzman hekimi tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
-b) “Leishmania braziliensis”, “leishmania guyanensis” veya “leishmania panamensis” in neden olduğu kutanöz leishmaniasis tanısı almış hastaların tedavisinde; antimon bileşiklerine veya amphoterisin B tedavisine yanıtsızlık ya da ciddi yan etki nedeniyle bu ilaçların kontrendike olduğu durumlarda veya bağışıklık sistemi baskılanmış hastalarda nüks gelişmesi durumunda üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer ) (94)** resmi sağlık hizmet sunucularında , en az bir enfeksiyon hastalıkları ve klinik mikrobiyoloji veya çocuk enfeksiyon hastalıkları uzman hekimi ile en az bir deri ve zührevi hastalıkları uzman hekiminin yer aldığı üç ay süreli sağlık kurulu raporuna istinaden, enfeksiyon hastalıkları ve klinik mikrobiyoloji veya çocuk enfeksiyon hastalıkları veya deri ve zührevi hastalıkları uzman hekimi tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
+b) “Leishmania braziliensis”, “leishmania guyanensis” veya “leishmania panamensis” in neden olduğu kutanöz leishmaniasis tanısı almış hastaların tedavisinde; antimon bileşiklerine veya amphoterisin B tedavisine yanıtsızlık ya da ciddi yan etki nedeniyle bu ilaçların kontrendike olduğu durumlarda veya bağışıklık sistemi baskılanmış hastalarda nüks gelişmesi durumunda **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında , en az bir enfeksiyon hastalıkları ve klinik mikrobiyoloji veya çocuk enfeksiyon hastalıkları uzman hekimi ile en az bir deri ve zührevi hastalıkları uzman hekiminin yer aldığı üç ay süreli sağlık kurulu raporuna istinaden, enfeksiyon hastalıkları ve klinik mikrobiyoloji veya çocuk enfeksiyon hastalıkları veya deri ve zührevi hastalıkları uzman hekimi tarafından reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 **4.2.55- (Ek:RG-1/2/2019-30673) (119) Natriumflouride kullanım ilkeleri**
 
-(1) Koklear otoskleroz veya erken tanı almış ve cerrahi tedavi için uygun olmayan diğer otoskleroz hastalarında üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer ) (94)** resmi sağlık hizmet sunucularında kulak burun boğaz uzman hekimi tarafından düzenlenen uzman hekim raporuna dayanılarak kulak burun boğaz uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır.
+(1) Koklear otoskleroz veya erken tanı almış ve cerrahi tedavi için uygun olmayan diğer otoskleroz hastalarında **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında kulak burun boğaz uzman hekimi tarafından düzenlenen uzman hekim raporuna dayanılarak kulak burun boğaz uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 **4.2.56- (Ek:RG-1/2/2019-30673) (119) Large Neutral Amino Acids (LNNA) etken maddesini içeren beslenme ürünlerinin kullanım ilkeleri**
 
@@ -7651,7 +7665,7 @@ b) Ancak iki aydan uzun süreli sistemik kortikosteroid ve siklosporin kullanım
 
 Yukarıdaki kriterlerin hiçbirinin sağlanamaması durumu tedavide yanıtsızlık olarak değerlendirilir ve tedaviye son verilir.
 
-(3) Üçüncü basamak resmi sağlık hizmet sunucularında, üç deri ve zührevi hastalıkları uzman hekiminin yer aldığı 4 ay süreli sağlık kurulu raporuna dayanılarak deri ve zührevi hastalıkları uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Upadasitinib, abrositinib **(Ek ibare:RG-26/4/2025-32882) (127)** , barisitinib ve dupilumab birlikte kullanılamaz.
+(3) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında, üç deri ve zührevi hastalıkları uzman hekiminin yer aldığı 4 ay süreli sağlık kurulu raporuna dayanılarak deri ve zührevi hastalıkları uzman hekimlerince reçete edilmesi halinde bedelleri Kurumca karşılanır. Upadasitinib, abrositinib **(Ek ibare:RG-26/4/2025-32882) (127)** , barisitinib ve dupilumab birlikte kullanılamaz.
 
 (4) Dupilumab tedavisine yanıtsızlık durumunda dupilumab öncesinde kullanılmamış olması şartıyla abrositinib **(Ek ibare:RG-26/4/2025-32882) (127)** , barisitinib veya upadasitinib tedavilerinden herhangi birine geçilebilir.
 
@@ -7661,7 +7675,7 @@ Yukarıdaki kriterlerin hiçbirinin sağlanamaması durumu tedavide yanıtsızl�
 
 **4.2.59- (Ek:RG-9/5/2020-31122) (132) Belinostat kullanım ilkeleri**
 
-(1) Relaps Refrakter Periferik T Hücreli Lenfoma hastalarında tedavi olarak kullanımı uygundur. Üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer ) (94)** resmi sağlık hizmet sunucularında düzenlenen en az bir hematoloji veya hematoloji-onkoloji uzmanının yer aldığı 3 (üç) ay süreli sağlık kurulu raporuna dayanılarak ilgili uzman hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
+(1) Relaps Refrakter Periferik T Hücreli Lenfoma hastalarında tedavi olarak kullanımı uygundur. **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen en az bir hematoloji veya hematoloji-onkoloji uzmanının yer aldığı 3 (üç) ay süreli sağlık kurulu raporuna dayanılarak ilgili uzman hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 **4.2.60- (Ek:RG-9/5/2020-31122) (132) Sodium benzoate kullanım ilkeleri**
 
@@ -7695,7 +7709,7 @@ e) Sekonder hiperamonemiler.
 
 (3) Lizinurik protein intoleransı **(Ek ibare:RG-28/4/2021-31468 Mükerrer)** ve/veya Non-ketotik hiperglisinemi (glisin metabolizması bozuklukları/glisin ensefalopatisi) **(Ek ibare:RG-28/4/2021-31468 Mükerrer)** ve/veya Non-ketotik hiperglisinemi (glisin metabolizması bozuklukları/glisin ensefalopatisi) endikasyonunda,
 
-(4) Yukarıdaki durumlardan herhangi birinin belirtildiği, üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer ) (94)** resmi sağlık hizmet sunucularında çocuk metabolizma uzman hekimi veya çocuk endokrinolojisi ve metabolizma hastalıkları uzman hekimlerinden biri tarafından düzenlenen 6 ay süreli uzman hekim raporuna dayanılarak bu uzman hekimlerce veya çocuk sağlığı ve hastalıkları uzman hekimlerince reçete edilmesi halinde,
+(4) Yukarıdaki durumlardan herhangi birinin belirtildiği, **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında çocuk metabolizma uzman hekimi veya çocuk endokrinolojisi ve metabolizma hastalıkları uzman hekimlerinden biri tarafından düzenlenen 6 ay süreli uzman hekim raporuna dayanılarak bu uzman hekimlerce veya çocuk sağlığı ve hastalıkları uzman hekimlerince reçete edilmesi halinde,
 
 bedelleri Kurumca karşılanır.
 
@@ -7719,13 +7733,13 @@ c) Kalıcı yara izi veya şekil bozukluğuna yol açma riski taşıyan hemanjiy
 
 **4.2.64- (Ek:RG-28/4/2021-31468 Mükerrer) (140) Wilson hastalığında D-penicillamine kullanım ilkeleri**
 
-(1) Wilson hastalığı tanılı hastaların tedavisinde, üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer ) (94)** resmi sağlık hizmet sunucularında nöroloji, çocuk nörolojisi, gastroenteroloji, çocuk gastroenterolojisi uzman hekimlerinden biri tarafından düzenlenen sağlık raporuna istinaden, tüm hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
+(1) Wilson hastalığı tanılı hastaların tedavisinde, **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında nöroloji, çocuk nörolojisi, gastroenteroloji, çocuk gastroenterolojisi uzman hekimlerinden biri tarafından düzenlenen sağlık raporuna istinaden, tüm hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 **4.2.65- Diyabetik ayak ülserinde epidermal büyüme faktörü (topikal formu) kullanım ilkeleri (Ek:RG-11/8/2021-31565 Mükerrer) (145)**
 
-(1) Konvansiyonel yara tedavi prensiplerinin uygulanmasına rağmen yarada iyileşmenin izlenmediği kuru veya yaş gangrensiz, osteomiyeliti ve enfeksiyonu tedavi olmuş, Wagner 1 veya 2 nöropatik diyabetik ayak ülserleri olan hastalarda, ikinci **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** basamak ya da üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** enfeksiyon hastalıkları ve klinik mikrobiyoloji, kalp ve damar cerrahisi, ortopedi ve travmatoloji, plastik, rekonstrüktif ve estetik cerrahi, endokrinoloji ve metabolizma hastalıkları veya genel cerrahi uzman **(Değişik ibare:RG-17/1/2026-33140)** (146) hekimlerince 4 (dört) hafta süreli **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** uzman hekim raporuna istinaden yine bu uzman hekimler tarafından 4 (dört) haftalık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
+(1) Konvansiyonel yara tedavi prensiplerinin uygulanmasına rağmen yarada iyileşmenin izlenmediği kuru veya yaş gangrensiz, osteomiyeliti ve enfeksiyonu tedavi olmuş, Wagner 1 veya 2 nöropatik diyabetik ayak ülserleri olan hastalarda, **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ve kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci basamak hastane olarak kabul edilen tıp fakülteleri bulunan vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları ya da Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** enfeksiyon hastalıkları ve klinik mikrobiyoloji, kalp ve damar cerrahisi, ortopedi ve travmatoloji, plastik, rekonstrüktif ve estetik cerrahi, endokrinoloji ve metabolizma hastalıkları veya genel cerrahi uzman **(Değişik ibare:RG-17/1/2026-33140)** (146) hekimlerince 4 (dört) hafta süreli **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** uzman hekim raporuna istinaden yine bu uzman hekimler tarafından 4 (dört) haftalık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
-(2) 4 (dört) haftalık tedavi sonrasında yanıt alınan hastalarda tedavinin devamının gerekmesi halinde; ikinci **(Ek ibare:RG-25/8/2022-31934 Mükerrer) (94)** basamak ya da üçüncü basamak **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** enfeksiyon hastalıkları ve klinik mikrobiyoloji, kalp ve damar cerrahisi, ortopedi ve travmatoloji, plastik, rekonstrüktif ve estetik cerrahi, endokrinoloji ve metabolizma hastalıkları veya genel cerrahi uzman **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hekimlerince düzenlenen 4 (dört) hafta süreli **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** uzman hekim raporuna istinaden yine bu uzman hekimler tarafından 4 (dört) haftalık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
+(2) 4 (dört) haftalık tedavi sonrasında yanıt alınan hastalarda tedavinin devamının gerekmesi halinde; **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı ve kamu kurumlarına ait ikinci basamak sağlık hizmeti sunucuları ile Sağlık Bakanlığınca ikinci basamak hastane olarak kabul edilen tıp fakülteleri bulunan vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucuları ya da Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** enfeksiyon hastalıkları ve klinik mikrobiyoloji, kalp ve damar cerrahisi, ortopedi ve travmatoloji, plastik, rekonstrüktif ve estetik cerrahi, endokrinoloji ve metabolizma hastalıkları veya genel cerrahi uzman **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hekimlerince düzenlenen 4 (dört) hafta süreli **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** uzman hekim raporuna istinaden yine bu uzman hekimler tarafından 4 (dört) haftalık dozda reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 (3) Maksimum tedavi süresi yılda 8 (sekiz) hafta olup bu süre boyunca en fazla kullanılabilecek ilaç kutu adedi 8 (sekiz)’dir.
 
@@ -7759,21 +7773,21 @@ veya
 
 2) Mayo Clinic sınıflandırmasına göre MR veya CT ile ölçülen böbrek hacminin 1D veya 1E olması
 
-(2) Üçüncü basamak resmi sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** en az bir nefroloji uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak nefroloji uzmanlarınca reçete edilmesi halinde bedeli ödenir. Rapor en fazla 1 yıl süreyle geçerli olup, yukarıda yer alan kriterler belirtilir. Maksimum doz günde 120 mg’yi aşmamalıdır. GFR<25 ml/dk olduğunda ilaç sonlandırılır.
+(2) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında **(Mülga ibare:RG-16/3/2023-32134 Mükerrer) (95)** en az bir nefroloji uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak nefroloji uzmanlarınca reçete edilmesi halinde bedeli ödenir. Rapor en fazla 1 yıl süreyle geçerli olup, yukarıda yer alan kriterler belirtilir. Maksimum doz günde 120 mg’yi aşmamalıdır. GFR<25 ml/dk olduğunda ilaç sonlandırılır.
 
 **4.2.68- 3,4 diaminopyridin kullanım ilkeleri (Ek:RG-25/8/2022-31934 Mükerrer) (94)**
 
 (1) 6 Yaş üzeri çocuklar ve yetişkin hastalarda:
 
-Elektrofizyolojik test ve/veya klinik değerlendirmeyle tanı konulmuş Lambert Eaton Miyastenik Sendromlu (LEMS) veya genetik analiz ile tanı konulmuş konjenital miyastenik sendromlu hastaların tedavisi için, üçüncü basamak resmi sağlık hizmet sunucularında düzenlenen ve yukarıda yer alan tanı kriterlerinin belirtildiği, en az bir çocuk nöroloji ve/veya nöroloji uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak bu uzman hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
+Elektrofizyolojik test ve/veya klinik değerlendirmeyle tanı konulmuş Lambert Eaton Miyastenik Sendromlu (LEMS) veya genetik analiz ile tanı konulmuş konjenital miyastenik sendromlu hastaların tedavisi için, **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen ve yukarıda yer alan tanı kriterlerinin belirtildiği, en az bir çocuk nöroloji ve/veya nöroloji uzman hekiminin yer aldığı sağlık kurulu raporuna dayanılarak bu uzman hekimlerce reçete edilmesi halinde bedelleri Kurumca karşılanır.
 
 **4.2.69- Sakrosidaz kullanım ilkeleri (Ek:RG-16/3/2023-32134 Mükerrer) (95)**
 
 (1) Sükraz-izomaltaz eksikliği klinik tablosu bulunan ve sükraz-izomaltaz (SI) geninde homozigot mutasyonu ya da bileşik heterozigot mutasyonu genetik analiz ile kanıtlanmış jeneralize sükraz-izomaltaz eksikliği olan;
 
-a) Pediatrik hastaların tedavisi için; üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen ve yukarıda yer alan tanı kriterlerinin belirtildiği, en az bir çocuk gastroentroloji uzman hekiminin yer aldığı üç çocuk sağlığı ve hastalıkları uzman hekimince düzenlenecek sağlık kurulu raporuna istinaden çocuk sağlığı ve hastalıkları uzman hekimlerince reçete edilmesi halinde,
+a) Pediatrik hastaların tedavisi için; **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen ve yukarıda yer alan tanı kriterlerinin belirtildiği, en az bir çocuk gastroentroloji uzman hekiminin yer aldığı üç çocuk sağlığı ve hastalıkları uzman hekimince düzenlenecek sağlık kurulu raporuna istinaden çocuk sağlığı ve hastalıkları uzman hekimlerince reçete edilmesi halinde,
 
-b) Yetişkin hastaların tedavisi için; üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen ve yukarıda yer alan tanı kriterlerinin belirtildiği, en az bir gastroentereoloji uzman hekiminin yer aldığı sağlık kurulu raporuna istinaden gastroentereloji uzman hekimlerince reçete edilmesi halinde,
+b) Yetişkin hastaların tedavisi için; **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen ve yukarıda yer alan tanı kriterlerinin belirtildiği, en az bir gastroentereoloji uzman hekiminin yer aldığı sağlık kurulu raporuna istinaden gastroentereloji uzman hekimlerince reçete edilmesi halinde,
 
 bedeli Kurumca karşılanır.
 
@@ -7821,7 +7835,7 @@ e) Tahmini GFR’nin 30 ml/dk/1,72m 2 ’nin üzerinde olması,
 
 f) Modifiye vücut kitle indeksinin (VKİ x serum albümin mg/dl) 600’den büyük olması.
 
-(3) Üçüncü basamak **(Değişik ibare:RG-25/3/2025-32852)** (125) resmi sağlık hizmeti sunucularında ; hastalığın tanı kriterleri ile ilaca başlama kriterlerini sağlayan ve bu durumların belirtildiği üç kardiyoloji uzman hekiminden oluşan 3 ay süreli sağlık kurulu raporuna istinaden kardiyoloji uzman hekimlerince reçetelenmesi halinde bedelleri Kurumca karşılanır.
+(3) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında ; hastalığın tanı kriterleri ile ilaca başlama kriterlerini sağlayan ve bu durumların belirtildiği üç kardiyoloji uzman hekiminden oluşan 3 ay süreli sağlık kurulu raporuna istinaden kardiyoloji uzman hekimlerince reçetelenmesi halinde bedelleri Kurumca karşılanır.
 
 (4) İlaca başlanan hastalarda; her üç ayda bir yapılan değerlendirmede tahmini GFR’nin 30 ml/dk/1,72m 2 ’nin üzerinde olması, ciddi karaciğer yetmezliğinin gelişmemiş olması ve altı dakika yürüme mesafesinin 100 m’nin üzerinde olmasının ve NYHA fonksiyonel kapasite I-III olmasının korunması halinde bu durumların raporda belirtilmesi koşuluyla 3 aylık raporlarla ilaca devam edilebilir.
 
@@ -7833,7 +7847,7 @@ f) Modifiye vücut kitle indeksinin (VKİ x serum albümin mg/dl) 600’den büy
 
 (2) 3 ay sonra yapılan değerlendirmede klinik olarak hastalık evresinin değişmediğinin (hastanın ev dışında desteksiz yürümeye devam ettiği) raporda belirtilmesi halinde 6 aylık idame rapor ile tedaviye devam edilebilir. Rapor süresinin sonunda tedavinin devamı için yapılan değerlendirmede hastalık evresinin değişmediği (hastanın ev dışında desteksiz yürümeye devam ettiği) yeni düzenlenecek her raporda belirtilmelidir. Tedavi, hastalığın Evre 2’ ye geçmesi (yürüme için desteğe ihtiyaç duyulması) halinde sonlandırılır.
 
-(3) Üçüncü basamak resmi sağlık hizmeti sunucularında yukarıdaki durumların belirtildiği üç nöroloji uzman hekiminin bulunduğu sağlık kurulu raporuna dayanılarak nöroloji uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır.
+(3) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında, devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında ve Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında yukarıdaki durumların belirtildiği üç nöroloji uzman hekiminin bulunduğu sağlık kurulu raporuna dayanılarak nöroloji uzman hekimleri tarafından reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 **4.2.71. (Ek:RG-2/11/2024-32710) (115) Amiloidoz hastalığında ilaç kullanım ilkeleri**
 
@@ -7901,7 +7915,7 @@ Sonraki devam raporlarında başlangıca göre tedaviden fayda sağlandığını
 
 (4) Sonlandırma kriterleri: Devam kriterlerinden hiçbirini sağlamayan hastalarda tedavi sonlandırılır. Tedaviye 6 aydan fazla süre ile ara veren hastalarda başlangıç kriterleri aranır.
 
-(5) Rapor ve reçeteleme koşulları: Üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen en az bir göğüs hastalıkları uzman hekiminin yer aldığı 6 ay süreli sağlık kurulu raporuna istinaden göğüs hastalıkları uzman hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır.
+(5) Rapor ve reçeteleme koşulları: **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen en az bir göğüs hastalıkları uzman hekiminin yer aldığı 6 ay süreli sağlık kurulu raporuna istinaden göğüs hastalıkları uzman hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 **4.2.74- (Ek:RG-8/4/2026-33218) (151) Kalp yetmezliği ve kronik böbrek hastalığında dapagliflozin ve empagliflozin kullanım ilkeleri**
 
@@ -7945,7 +7959,7 @@ c) Tedavi ile yıllık uzama hızı 2 cm ve altında olan veya epifizi kapanmı�
 
 (5) Rapor ve reçeteleme koşulları:
 
-a) Üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen en az bir çocuk endokrinolojisi veya çocuk endokrinolojisi ve metabolizma hastalıkları uzman hekiminin yer aldığı 1 yıl süreli sağlık kurulu raporuna istinaden çocuk endokrinolojisi veya çocuk endokrinolojisi ve metabolizma uzman hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır.
+a) **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenen en az bir çocuk endokrinolojisi veya çocuk endokrinolojisi ve metabolizma hastalıkları uzman hekiminin yer aldığı 1 yıl süreli sağlık kurulu raporuna istinaden çocuk endokrinolojisi veya çocuk endokrinolojisi ve metabolizma uzman hekimlerince reçete edilmesi halinde bedeli Kurumca karşılanır.
 
 **4.3 - Yurt dışından ilaç getirilmesi**
 
@@ -7953,7 +7967,7 @@ a) Üçüncü basamak resmi sağlık hizmeti sunucularında düzenlenen en az bi
 
 (2) Sağlık Bakanlığınca, yurt dışından getirtilebilecek ilaç listesi yayımlanması halinde listede yer alacak ilaçlar için ayrıca onay aranmayacaktır.
 
-(3) Yurt dışından temini halinde bedeli ödenecek olan ilaçlar “Yurt Dışı İlaç Fiyat Listesi” nde (EK-4/C) belirtilmiştir. Bu listede yer almayan ilaçların bedelleri Kurumca ödenmez. Bu liste Kurumun resmi internet sitesinde yayımlanır. **(Ek cümle:RG-4/9/2019-30878 Mükerrer) (123)** EK-4/C Listesinde yer almayan ilaçların EK-4/C Listesine alınmasına yönelik başvuruların (eşdeğer ilaç uygulaması kapsamında yapılan eşdeğer ilaç kaydı başvuruları hariç olmak üzere) Kurumca değerlendirmeye alınabilmesi için; üçüncü basamak resmi sağlık **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hizmet sunucularında düzenlenmiş sağlık kurulu raporu ile üçüncü basamak resmi sağlık **(Değişik ibare:RG-25/8/2022-31934 Mükerrer) (94)** hizmet sunucularında düzenlenmiş reçetenin Kuruma ibraz edilmesi gerekmektedir.
+(3) Yurt dışından temini halinde bedeli ödenecek olan ilaçlar “Yurt Dışı İlaç Fiyat Listesi” nde (EK-4/C) belirtilmiştir. Bu listede yer almayan ilaçların bedelleri Kurumca ödenmez. Bu liste Kurumun resmi internet sitesinde yayımlanır. **(Ek cümle:RG-4/9/2019-30878 Mükerrer) (123)** EK-4/C Listesinde yer almayan ilaçların EK-4/C Listesine alınmasına yönelik başvuruların (eşdeğer ilaç uygulaması kapsamında yapılan eşdeğer ilaç kaydı başvuruları hariç olmak üzere) Kurumca değerlendirmeye alınabilmesi için; **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenmiş sağlık kurulu raporu ile **(Değişik ibare:RG-31/12/2026-33477)(162)** Sağlık Bakanlığı üçüncü basamak sağlık hizmeti sunucularında veya devlet ve vakıf üniversitelerine ait üçüncü basamak sağlık hizmeti sunucularında veya Sağlık Bakanlığınca üçüncü basamak kabul edilen vakıf üniversiteleri ile iş birliği protokolü bulunan özel sağlık hizmeti sunucularında düzenlenmiş reçetenin Kuruma ibraz edilmesi gerekmektedir.
 
 (4) **(Değişik:RG-18/1/2016-29597)** EK-4/C Listesinde yer alan ilaçların kişilerin kendi imkânları ile (yurt dışından veya yurt içinden) temini halinde, ilaç bedelleri Kurumca belirlenen mevzuat kapsamında hak sahibi adına banka aracılığıyla ödenir. Bu şekilde ödemesi yapılacak ilacın bedeli, farklı finansal modeller kapsamında değerlendirilen ilaçlar dahil olmak üzere, aynı ilacın Kuruma mal oluş bedelinden fazla olamaz. Farklı finansal modeller kapsamında değerlendirilen ve Kurumun internet sayfasında kamu baz fiyatları (ilacın 11/12/2015 tarihli ve 29559 sayılı Resmî Gazete’de yayımlanan Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde yer alan güncel referans ülkelerdeki veya bu referans ülkelerde ruhsatlı olmaması halinde ruhsatlı olduğu Avrupa ülkelerindeki en düşük depocuya satış fiyatından yüksek olmamak koşulu ile farklı finansal model sözleşmeleri kapsamında belirlenen fiyat) yayımlanan yurtdışı ilaçları hak sahiplerinin kendi imkanlarıyla temin etmeleri halinde ilaç bedelleri; ilacın Kurumla protokolü bulunan tedarikçiden protokollerde belirlenen süreler dahilinde temin edilemediğinin belgelenmesi kaydıyla Kuruma mal oluş bedeli üzerinden ödenir.
 
@@ -8051,7 +8065,7 @@ b) Hastalar ve eczaneler tarafından ulaşılabilir olması amacıyla azami biri
 
 **4.5.3 - İlaç bedellerinin ödenmesi**
 
-(1) Sağlık kurum ve kuruluşlarında yatarak sağlanan tedaviler sonucu doğan ilaç bedelleri SUT hükümlerine uyulmak kaydıyla Kurum tarafından karşılanır.
+(1) Sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında yatarak sağlanan tedaviler sonucu doğan ilaç bedelleri SUT hükümlerine uyulmak kaydıyla Kurum tarafından karşılanır.
 
 (2) Ayakta yapılan tedavilerde kullanılan ilaç bedellerinden, ilaç kurum indirimi, eczane tarafından yapılan indirim ile birlikte hasta katılım payı düşüldükten sonra kalan tutarlar Kurum tarafından ödenecektir.
 
@@ -8063,11 +8077,11 @@ b) Hastalar ve eczaneler tarafından ulaşılabilir olması amacıyla azami biri
 
 (1) Kan ihtiyacının karşılanmasında güvenli kan temini esas olup, hasta yakınlarının kan verecek kişileri bulmasının sebep olduğu sağlık ve sosyal sorunları önlemek için, Kızılay kan birimlerinde kan ve kan bileşenlerinin bulunduğu durumlarda, replasman kan alınma yöntemi tercih edilmeyecektir.
 
-(2) İkinci ve üçüncü basamak sağlık kurum ve kuruluşlarınca, hastalar için hekimler tarafından gerekli görülen kan ve kan bileşenleri (eritrosit süspansiyonu, tam kan, trombosit, plazma, vb.), Sağlık Bakanlığınca ruhsatlandırılmış kan hizmet birimleri ile Kızılay’a ait kan birimi bulunan yerlerde, bu birimlerden temin edilir. Sağlık kurum ve kuruluşlarınca, hastalara kan temin ettirilmeyecektir. Sağlık kurum ve kuruluşlarınca temin edilmesi zorunlu olduğu halde temin edilmeyerek hastaya aldırılan kan ve kan bileşenlerine ait fatura bedeli hastaya ödenir ve ilgili sağlık kurum ve kuruluşlarından mahsup edilir.
+(2) İkinci ve üçüncü basamak sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularınca, hastalar için hekimler tarafından gerekli görülen kan ve kan bileşenleri (eritrosit süspansiyonu, tam kan, trombosit, plazma, vb.), Sağlık Bakanlığınca ruhsatlandırılmış kan hizmet birimleri ile Kızılay’a ait kan birimi bulunan yerlerde, bu birimlerden temin edilir. Sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularınca, hastalara kan temin ettirilmeyecektir. Sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularınca temin edilmesi zorunlu olduğu halde temin edilmeyerek hastaya aldırılan kan ve kan bileşenlerine ait fatura bedeli hastaya ödenir ve ilgili sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularından mahsup edilir.
 
-(3) SUT eki EK-2/B Listesi üzerinden faturalandırılan tedaviler için kullanılması gerekli görülen ve sağlık kurumlarınca temin edilen kan ve kan bileşenlerinin bedelleri, epikrizde kan bileşeninin adı, sayısı, **(Değişik ibare:RG-8/6/2017- 30090) (89)** ISBT (International Society of Blood Transfusion) 128 kan barkod numaralarının belirtilmesi kaydıyla, SUT eki EK-2/B Listesi puanları esas alınarak Kurumca sağlık kurum ve kuruluşuna ödenir.
+(3) SUT eki EK-2/B Listesi üzerinden faturalandırılan tedaviler için kullanılması gerekli görülen ve sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularınca temin edilen kan ve kan bileşenlerinin bedelleri, epikrizde kan bileşeninin adı, sayısı, **(Değişik ibare:RG-8/6/2017- 30090) (89)** ISBT (International Society of Blood Transfusion) 128 kan barkod numaralarının belirtilmesi kaydıyla, SUT eki EK-2/B Listesi puanları esas alınarak Kurumca sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucusuna ödenir.
 
-(4) SUT eki EK-2/C Listesi kapsamında yer alan işlemler için sağlık kurum ve kuruluşlarında kullanılan kan ve kan bileşenleri, tanıya dayalı işlem puanlarına dâhil olduğundan Kuruma fatura edilemez. **(Ek:RG-25/8/2016-29812) (61)** (Ancak 705371, 705430 ve 705440 kodlu kan bileşenlerinin tanıya dayalı işlemler kapsamında kullanılması halinde bu kan bileşenlerinin puanının **(Değişik ibare:RG-11/10/2017-30207) (99)** %36’sı **(Ek ibare:RG-25/3/2017-30018) (84)** ,705372 ve 705373 kodlu kan bileşenlerinin kullanılması halinde **(Değişik ibare:RG-11/10/2017-30207) (99)** %24’ü , 705441 kodlu kan bileşenin kullanılması halinde **(Değişik ibare:RG-11/10/2017-30207) (99)** %20’si , 705442 ve 705443 kodlu kan bileşenlerinin kullanılması halinde ise **(Değişik ibare:RG-11/10/2017-30207) (99)** %28’i sağlık hizmeti sunucusunca ayrıca faturalandırılır. Tüm kan bileşenlerinin **(Ek ibre:RG-8/6/2017- 30090) (89)** ISBT (International Society of Blood Transfusion) 128 kan barkod numaraları ile birlikte MEDULA sistemine kaydedilmesi zorunludur.)
+(4) SUT eki EK-2/C Listesi kapsamında yer alan işlemler için sağlık **(Değişik ibare:RG-31/12/2026-33477)(162)** hizmeti sunucularında kullanılan kan ve kan bileşenleri, tanıya dayalı işlem puanlarına dâhil olduğundan Kuruma fatura edilemez. **(Ek:RG-25/8/2016-29812) (61)** (Ancak 705371, 705430 ve 705440 kodlu kan bileşenlerinin tanıya dayalı işlemler kapsamında kullanılması halinde bu kan bileşenlerinin puanının **(Değişik ibare:RG-11/10/2017-30207) (99)** %36’sı **(Ek ibare:RG-25/3/2017-30018) (84)** ,705372 ve 705373 kodlu kan bileşenlerinin kullanılması halinde **(Değişik ibare:RG-11/10/2017-30207) (99)** %24’ü , 705441 kodlu kan bileşenin kullanılması halinde **(Değişik ibare:RG-11/10/2017-30207) (99)** %20’si , 705442 ve 705443 kodlu kan bileşenlerinin kullanılması halinde ise **(Değişik ibare:RG-11/10/2017-30207) (99)** %28’i sağlık hizmeti sunucusunca ayrıca faturalandırılır. Tüm kan bileşenlerinin **(Ek ibre:RG-8/6/2017- 30090) (89)** ISBT (International Society of Blood Transfusion) 128 kan barkod numaraları ile birlikte MEDULA sistemine kaydedilmesi zorunludur.)
 
 **4.7 - Faktör ve diğer kan ürünlerinin reçete edilmesi ve hemofili hastalarının bildirim zorunluluğu**
 
@@ -8958,3 +8972,25 @@ Tebliğ olunur.
 (160) Bu değişiklik yayımı tarihinden 5 iş günü sonra yürürlüğe girer.
 
 (161) Bu değişiklik 1/1/2027 tarihinde yürürlüğe girer.
+
+
+(162) Bu değişiklik 1/1/2027 tarihinde yürürlüğe girer.
+
+(163) Bu değişiklik yayımı tarihinden 20 iş günü sonra yürürlüğe girer.
+
+### 31.12.2026 değişikliği: ekler
+
+*31.12.2026 tarihli ve 33477 sayılı Resmî Gazete'deki aşağıdaki ek hükümleri, bu sayfada tam tablo olarak yeniden yayımlanmamıştır; PDF bağlantılarındaki resmî metin esas alınmalıdır.*
+
+- [Madde 100, EK-2/B](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=15): 603640, 701068, 701361, 701362, 701363, 701364, 801364, 801365, 801531 kodlu işlem satırları ve PSİKİYATRİK ÇALIŞMALAR başlıklı satır değiştirilmiştir.
+- [Madde 101, EK-2/C](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=16): P603640 ve P701068 satırları değiştirilmiştir.
+- [Madde 102, EK-2/D-1](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=17): F başlığının 2(f) bendi, TABLO 4 ve TABLO 6 değiştirilmiştir.
+- [Madde 103, EK-3 listeleri](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=18): EK-3/A, EK-3/C-2, EK-3/C-3, EK-3/C-4, EK-3/C-5, EK-3/E-1, EK-3/E-2, EK-3/F-1, EK-3/F-4, EK-3/G, EK-3/H, EK-3/I, EK-3/K, EK-3/L, EK-3/M, EK-3/N-2, EK-3/O, EK-3/R, EK-3/S listeleri Ek-1–19 ile değiştirilmiştir. [Ek dosyaları: resmî PDF s. 20–424](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=20).
+- [Madde 104, EK-3/N-3](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=18): Genel Hükümler değiştirilmiştir.
+- [Madde 105, EK-3/HIM](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=18): Kardiyovasküler Sistem ve Girişimsel Radyoloji Tıbbi Malzemeler Listesi Ek-20 olarak eklenmiştir.
+- [Madde 106, EK-4/A ve EK-4/C](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=18): Ek-21 ve Ek-22 ile değiştirilmiştir.
+- [Madde 107, EK-4/D](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=18): 15.4.1 numaralı maddeye “15.4.1.22. Olipudaz alfa*” alt maddesi eklenmiştir.
+- [Madde 108, EK-4/F](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=18): 37, 75, 78 ve 84 numaralı maddeler değiştirilmiştir.
+- [Madde 109, EK-4/G](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=18): 59 numaralı madde değiştirilmiştir.
+
+**Yürürlük:** Değişiklik Tebliği'nin [110 uncu maddesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-23.pdf#page=19) uyarınca yukarıdaki 100–103, 105, 107, 108(a–c) ve 109 uncu maddeler 1/1/2027 tarihinde yürürlüğe girer. Ancak 103(a)'daki OR3260, OR3270, OR3280 ve OR3290 kodlu satırlar ile 38 inci madde yayımı tarihinden 20 iş günü sonra; 104 üncü madde ve 108(ç) yayımı tarihinden 5 iş günü sonra; 106 ncı maddedeki listeler ise 110(ç) ve (d)'deki özel yürürlük hükümlerine göre yürürlüğe girer. EK-4/A listesinde tarihli satırlar belirtilen tarihlerde, tarih bulunmayan ilaçlar yayımları tarihlerinde, listeye giriş tarihinde (*) olanlar 1/1/2027 tarihinde, ilaç adında (**) olanlar 22/12/2026 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer. EK-4/C listesinde belirtilen giriş, çıkış, fiyat/isim/etkin madde/barkod değişiklik tarihlerine uyulur, tarih alanında (*) bulunanlar yayımı tarihinden 5 iş günü sonra yürürlüğe girer.
