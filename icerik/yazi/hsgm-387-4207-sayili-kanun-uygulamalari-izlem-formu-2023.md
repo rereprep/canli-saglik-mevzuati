@@ -2,7 +2,7 @@
 id: "hsgm-387-4207-sayili-kanun-uygulamalari-izlem-formu-2023"
 baslik: "4207 Sayılı Kanun Uygulamaları İzlem Formu 2023"
 tur: "yazi"
-konu_ek: "2023 yılında kullanılan formdur. Güncel form için 4207 Sayılı Kanun Uygulamaları İzleme Formu 2026 kaydına bakınız."
+konu_ek: "2023 yılında kullanılan formdur. 01.01.2027’den itibaren güncel tutarlar için 4207 Sayılı Kanun Uygulamaları İzleme Formu 2027 kaydına bakınız."
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "http://hsgm.saglik.gov.tr/depo/Mevzuat/Tebligler/4207_Sayili_Kanun_Kapsaminda_Uygulanan_Para_Cezalari_2023.pdf"

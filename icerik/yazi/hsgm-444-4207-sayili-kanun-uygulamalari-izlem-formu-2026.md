@@ -2,6 +2,7 @@
 id: "hsgm-444-4207-sayili-kanun-uygulamalari-izlem-formu-2026"
 baslik: "4207 Sayılı Kanun Uygulamaları İzleme Formu 2026"
 tur: "yazi"
+konu_ek: "2026 yılında kullanılan formdur. 01.01.2027’den itibaren güncel tutarlar için 4207 Sayılı Kanun Uygulamaları İzleme Formu 2027 kaydına bakınız."
 birim: "Halk Sağlığı Genel Müdürlüğü"
 kaynak: "T.C. Sağlık Bakanlığı Halk Sağlığı Genel Müdürlüğü (hsgm.saglik.gov.tr)"
 kaynak_url: "https://havanikoru.saglik.gov.tr/depo/mevzuat/tebligler/4207_Sayili_Kanun_Kapsaminda_Uygulanan_Para_Cezalari_2026.pdf"
